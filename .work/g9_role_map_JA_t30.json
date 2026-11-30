@@ -1,0 +1,13 @@
+{
+ "_comment": "Phep gan vai -> clip tham chieu BAN TIENG NHAT (Higgs). TACH RIENG khoi g9_role_map.json / _EN (QUY_TAC_AUDIO_HIGGS §4.4). Clip bat buoc duoi _JA.",
+ "_status": "Vong 2 (01/11/2026, nguoi dung dong y thu): H ja2/H_jactrl_t01 (122,1 Hz, CER mau 1,2%), D ja3/D_smokerbass_ja3_t02 (87,4 Hz, CER mau 1,9%); C/N1/N2 giu. Vong 1 (H_vnctrl_ja_t02 + D_lowgrowl_ja3_t01) truot G9 D-H 1,33 nc — sao luu .work/_cu/ja_vong1_20261101/.",
+ "_emotion_tags": false,
+ "H": "H_JA.wav",
+ "D": "D_JA.wav",
+ "C": "C_JA.wav",
+ "N1": "W_MALE_YOUNG_JA.wav",
+ "N2": "W5_HIGH_JA.wav",
+ "_unified_2026-11-26": "Vai N2 (JA) đổi từ 'N2_JA.wav' sang 'W_MALE_YOUNG_JA.wav' — bộ giọng phụ ĐỒNG NHẤT 3 ngôn ngữ (người dùng chốt 26/11/2026): clip JA sinh từ CÙNG prompt + CÙNG seed 7 của bản VI (W_MALE_YOUNG), chỉ đổi mã ngôn ngữ trong prompt. F0 179.1 Hz (bản VI 177.3 Hz, lệch +1.8 Hz / +0.18 nc) · CER 0.00641025641025641% · 17.43s. Bản gốc: .work/_cu/unified_20261126/g9_role_map_JA.json.bak_20261126_093444",
+ "_t30_2026-11-26": "Tập 30 (hồ sơ Nguyễn Đức Nghĩa, chung cư G4 Trung Hòa) — G14: giới vai phụ lấy từ BẢNG PHÂN VAI của kịch bản. N1 = cư dân chung cư G4, 'Nam thanh niên' ⇒ giọng NAM trẻ (W_MALE_YOUNG_JA.wav). N2 = Hoàng Thị Yến (bạn gái của đối tượng), 'Nữ trẻ' ⇒ giọng NỮ trẻ (W5_HIGH_JA.wav). KHÁC Tập 28/29: ở Tập 30 CẢ N1 VÀ N2 đều đứng liền kề Chuyên gia C (1.04→1.05 · 4.04→4.05 · 5.04→5.05) ⇒ mọi cặp N↔C phải ≥ 4 nửa cung. G9: N1 nam 177 Hz (dải 143–190 Hz ✅, cách Host 6,7 nc · Điều tra viên 12,6 nc). N2 nữ 289–300 Hz ⇒ cách C_VI (207 Hz) ≈ 6 nc · C_EN (186 Hz) ≈ 7,7 nc · C_JA (228,6 Hz) ≈ 4,2 nc ✅ (JA cần ≥ 288 Hz vì C_JA đọc cao). G14b: clip EN/JA sinh từ CÙNG prompt W5_HIGH + quét seed theo F0 ⇒ cùng một người ở VI/EN/JA. Người dùng chốt 26/11/2026.",
+ "_scope": "Bảng gán vai RIÊNG cho Tập 30 — bảng chung (g9_role_map_JA.json) giữ nguyên cho Tập 26–29."
+}

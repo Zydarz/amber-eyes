@@ -1,0 +1,176 @@
+{
+ "en": {
+  "role": "N2 (nữ trẻ)",
+  "lang": "en",
+  "name": "W5_HIGH_EN",
+  "source_take": "en_s1515.wav",
+  "source_f0_hz": 250.0,
+  "psola_semitones": 2.73,
+  "f0_hz": 296.3,
+  "vi_ref_f0": 292.7,
+  "delta_vs_vi_semitones": 0.21,
+  "delta_vs_target_semitones": -0.22,
+  "seconds": 13.67,
+  "lufs": -18.0,
+  "tp_dbfs": -2.0,
+  "cer_pct": 0.0,
+  "asr": "Those years at Trenton Base we grew familiar with the straight roads and the silent corridors.  Every morning everyone paused at the brass plaque above the main gate and nobody ever mentioned what had happened afterwards.  I still remember the face of the night watchman on that final night.",
+  "file": "assets/voice_ref_voxcpm2_en/W5_HIGH_EN.wav",
+  "sweep": [
+   {
+    "file": "en_s1515.wav",
+    "f0_hz": 250.0
+   },
+   {
+    "file": "en_s101.wav",
+    "f0_hz": 237.6
+   },
+   {
+    "file": "en_s505.wav",
+    "f0_hz": 237.6
+   },
+   {
+    "file": "en_s1616.wav",
+    "f0_hz": 233.0
+   },
+   {
+    "file": "en_s1313.wav",
+    "f0_hz": 358.2
+   },
+   {
+    "file": "en_s303.wav",
+    "f0_hz": 224.3
+   },
+   {
+    "file": "en_s202.wav",
+    "f0_hz": 216.2
+   },
+   {
+    "file": "en_s1414.wav",
+    "f0_hz": 203.4
+   },
+   {
+    "file": "en_s1212.wav",
+    "f0_hz": 200.0
+   },
+   {
+    "file": "en_s1010.wav",
+    "f0_hz": 192.0
+   },
+   {
+    "file": "en_s606.wav",
+    "f0_hz": 192.0
+   },
+   {
+    "file": "en_s707.wav",
+    "f0_hz": 192.0
+   },
+   {
+    "file": "en_s909.wav",
+    "f0_hz": 192.0
+   },
+   {
+    "file": "en_s1111.wav",
+    "f0_hz": 177.8
+   },
+   {
+    "file": "en_s808.wav",
+    "f0_hz": 175.2
+   },
+   {
+    "file": "en_s404.wav",
+    "f0_hz": 173.3
+   }
+  ],
+  "license": "Apache-2.0",
+  "commercial_checked": true,
+  "why": "Vai N2 Tập 30 (Hoàng Thị Yến — nữ trẻ theo kịch bản). N2 đứng liền kề Chuyên gia C (4.04→4.05) ⇒ cần ≥4 nc với C (JA cần ≥288 Hz vì C_JA đọc 228,6 Hz). Sinh từ CÙNG prompt W5_HIGH (VoxCPM2 Voice Design) + quét seed; take cao nhất nâng TD-PSOLA về đúng F0 bản VI ⇒ G14b 0 nc."
+ },
+ "ja": {
+  "role": "N2 (nữ trẻ)",
+  "lang": "ja",
+  "name": "W5_HIGH_JA",
+  "source_take": "ja_s1010.wav",
+  "source_f0_hz": 292.7,
+  "psola_semitones": 0.0,
+  "f0_hz": 296.3,
+  "vi_ref_f0": 292.7,
+  "delta_vs_vi_semitones": 0.21,
+  "delta_vs_target_semitones": -0.22,
+  "seconds": 20.99,
+  "lufs": -17.9,
+  "tp_dbfs": -1.6,
+  "cer_pct": 0.13815789473684212,
+  "asr": "トレントン基地で過ごした年月 私たちは真っすぐな道筋と静かな 労化には慣れていました 毎朝全員が正面現彤の心項 の名番の前で立ち止まりその後に何が起きたかについて誰も口 を消しませんでした 私は最後の夜の予禁ペーの顔を 今でも専念に覚えています",
+  "file": "assets/voice_ref_voxcpm2_ja/W5_HIGH_JA.wav",
+  "sweep": [
+   {
+    "file": "ja_s1010.wav",
+    "f0_hz": 292.7
+   },
+   {
+    "file": "ja_s707.wav",
+    "f0_hz": 292.7
+   },
+   {
+    "file": "ja_s1313.wav",
+    "f0_hz": 289.2
+   },
+   {
+    "file": "ja_s505.wav",
+    "f0_hz": 296.3
+   },
+   {
+    "file": "ja_s606.wav",
+    "f0_hz": 315.8
+   },
+   {
+    "file": "ja_s1212.wav",
+    "f0_hz": 266.7
+   },
+   {
+    "file": "ja_s1515.wav",
+    "f0_hz": 263.7
+   },
+   {
+    "file": "ja_s1616.wav",
+    "f0_hz": 328.8
+   },
+   {
+    "file": "ja_s202.wav",
+    "f0_hz": 250.0
+   },
+   {
+    "file": "ja_s303.wav",
+    "f0_hz": 242.4
+   },
+   {
+    "file": "ja_s1414.wav",
+    "f0_hz": 235.3
+   },
+   {
+    "file": "ja_s404.wav",
+    "f0_hz": 352.9
+   },
+   {
+    "file": "ja_s808.wav",
+    "f0_hz": 230.8
+   },
+   {
+    "file": "ja_s101.wav",
+    "f0_hz": 363.6
+   },
+   {
+    "file": "ja_s1111.wav",
+    "f0_hz": 369.2
+   },
+   {
+    "file": "ja_s909.wav",
+    "f0_hz": 413.8
+   }
+  ],
+  "license": "Apache-2.0",
+  "commercial_checked": true,
+  "why": "Vai N2 Tập 30 (Hoàng Thị Yến — nữ trẻ theo kịch bản). N2 đứng liền kề Chuyên gia C (4.04→4.05) ⇒ cần ≥4 nc với C (JA cần ≥288 Hz vì C_JA đọc 228,6 Hz). Sinh từ CÙNG prompt W5_HIGH (VoxCPM2 Voice Design) + quét seed; take cao nhất nâng TD-PSOLA về đúng F0 bản VI ⇒ G14b 0 nc."
+ }
+}

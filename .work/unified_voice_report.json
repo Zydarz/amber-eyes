@@ -1,0 +1,225 @@
+{
+ "N1_en": {
+  "role": "N1",
+  "lang": "en",
+  "seed": 101,
+  "prompt": "A woman in her late thirties, low-pitched and warm with a deep rounded resonance, calm and unhurried, intimate close-mic narration, English Standard, neutral and reflective tone, moderately slow pace",
+  "vi_clip": "W6_LOW",
+  "vi_ref_f0": 179.1,
+  "vi_clone_f0": 184.6,
+  "sweep": [
+   {
+    "seed": 42,
+    "f0_hz": 206.9
+   },
+   {
+    "seed": 101,
+    "f0_hz": 190.5
+   },
+   {
+    "seed": 2024,
+    "f0_hz": 208.7
+   },
+   {
+    "seed": 777,
+    "f0_hz": 205.1
+   },
+   {
+    "seed": 999,
+    "f0_hz": 200.0
+   }
+  ],
+  "source_file": "assets/voice_ref_voxcpm2_en/W6_LOW_unified_s101.wav",
+  "raw": ".work/voxcpm_raw/UNIFIED/N1_en_s101.wav",
+  "seconds": 24.09,
+  "f0_hz": 190.5,
+  "delta_vs_vi_hz": 11.4,
+  "delta_vs_vi_semitones": 1.07,
+  "lufs": -17.9,
+  "tp_dbfs": -1.5,
+  "peak": 0.841,
+  "cer_pct": 0.0,
+  "asr": "In the eyes of all of us at Trenton Base, Colonel Williams was the very picture of perfection.  He was calm, correct down to every crease of his uniform, worked tirelessly,  and never once raised his voice at a subordinate.  But after everything came to light, whenever we recall his placid gaze at the parades,  we all feel a chill. We had stood beside a most dangerous predator and still bowed our heads in admiration.",
+  "packaged": true,
+  "text": "In the eyes of all of us at Trenton base, Colonel Williams was the very picture of perfection. He was calm, correct down to every crease of his uniform, worked tirelessly, and never once raised his voice at a subordinate. But after everything came to light, whenever we recall his placid gaze at the parades, we all feel a chill. We had stood beside a most dangerous predator, and still bowed our heads in admiration."
+ },
+ "N1_ja": {
+  "role": "N1",
+  "lang": "ja",
+  "seed": 777,
+  "prompt": "A woman in her late thirties, low-pitched and warm with a deep rounded resonance, calm and unhurried, intimate close-mic narration, Japanese Standard, neutral and reflective tone, moderately slow pace",
+  "vi_clip": "W6_LOW",
+  "vi_ref_f0": 179.1,
+  "vi_clone_f0": 184.6,
+  "sweep": [
+   {
+    "seed": 42,
+    "f0_hz": 230.8
+   },
+   {
+    "seed": 101,
+    "f0_hz": 193.5
+   },
+   {
+    "seed": 2024,
+    "f0_hz": 275.9
+   },
+   {
+    "seed": 777,
+    "f0_hz": 180.5
+   },
+   {
+    "seed": 999,
+    "f0_hz": 203.4
+   }
+  ],
+  "source_file": "assets/voice_ref_voxcpm2_ja/W6_LOW_unified_s777.wav",
+  "raw": ".work/voxcpm_raw/UNIFIED/N1_ja_s777.wav",
+  "seconds": 24.63,
+  "f0_hz": 180.5,
+  "delta_vs_vi_hz": 1.4,
+  "delta_vs_vi_semitones": 0.13,
+  "lufs": -17.9,
+  "tp_dbfs": -1.4,
+  "peak": 0.842,
+  "cer_pct": 0.11162790697674418,
+  "asr": "トレントン基地の我々にとってウィアムスタイズは完璧そのものの存在でした。 冷静で、軍服の日代一つまで規範正しく、頼まなく働き、 部下に対して声をあらげたことは一度もありませんでした。 しかしすべてが録件した後、 エッペーシキの時の彼の平成な視線を思い出すたびに、 我々は寂しいの詰めたさを感じます。 我々は最も危険な保食者の隣に立ちながら、 それでも怪らしく頭を下げたのです。",
+  "packaged": true,
+  "text": "トレントン基地の我々にとって、ウィiams大尉は完璧そのものの存在でした。冷静で、軍服のひだ一つまで規範正しく、絶え間なく働き、部下に対して声を荒らげたことは一度もありませんでした。しかしすべてが露見したあと、閲兵式のときの彼の平静な視線を思い出すたびに、我々は背筋の冷たさを感じます。我々は最も危険な捕食者の隣に立ちながら、それでも恭しく頭を下げたのです。"
+ },
+ "N2_en": {
+  "role": "N2",
+  "lang": "en",
+  "seed": 123,
+  "prompt": "A young man in his early to mid twenties, medium-pitched and clear with a light youthful timbre, conversational and natural, English Standard, strictly neutral tone, steady everyday pace",
+  "vi_clip": "W_MALE_YOUNG",
+  "vi_ref_f0": 177.3,
+  "vi_clone_f0": 173.3,
+  "sweep": [
+   {
+    "seed": 123,
+    "f0_hz": 184.6
+   },
+   {
+    "seed": 456,
+    "f0_hz": 132.6
+   },
+   {
+    "seed": 789,
+    "f0_hz": 117.6
+   },
+   {
+    "seed": 101112,
+    "f0_hz": 141.2
+   }
+  ],
+  "source_file": "assets/voice_ref_voxcpm2_en/W_MALE_YOUNG_unified_s123.wav",
+  "raw": ".work/voxcpm_raw/UNIFIED/N2_en_s123.wav",
+  "seconds": 22.23,
+  "f0_hz": 181.8,
+  "delta_vs_vi_hz": 4.5,
+  "delta_vs_vi_semitones": 0.44,
+  "lufs": -17.9,
+  "tp_dbfs": -1.5,
+  "peak": 0.841,
+  "cer_pct": 0.0,
+  "asr": "The late night bus runs pretty infrequently, so I usually have to walk quite a distance.  The road is quiet at that hour, with only a few streetlights on, and I find myself wondering  how far I will go.  I usually listen to familiar songs to make the walk feel shorter.  The night breeze rattles the iron fence, while occasional motorbikes speed past and disappear  into the darkness.",
+  "packaged": true,
+  "text": "The late-night bus runs pretty infrequently, so I usually have to walk quite a distance. The road is quiet at that hour, with only a few streetlights on, and I find myself wondering how far I will go. I usually listen to familiar songs to make the walk feel shorter. The night breeze rattles the iron fence, while occasional motorbikes speed past and disappear into the darkness."
+ },
+ "N2_ja": {
+  "role": "N2",
+  "lang": "ja",
+  "seed": 7,
+  "prompt": "A young man in his early to mid twenties, medium-pitched and clear with a light youthful timbre, conversational and natural, Japanese Standard, strictly neutral tone, steady everyday pace",
+  "vi_clip": "W_MALE_YOUNG",
+  "vi_ref_f0": 177.3,
+  "vi_clone_f0": 173.3,
+  "sweep": [
+   {
+    "seed": 7,
+    "f0_hz": 179.1
+   },
+   {
+    "seed": 42,
+    "f0_hz": 122.4
+   },
+   {
+    "seed": 101,
+    "f0_hz": 131.5
+   },
+   {
+    "seed": 2024,
+    "f0_hz": 175.2
+   },
+   {
+    "seed": 777,
+    "f0_hz": 147.2
+   },
+   {
+    "seed": 999,
+    "f0_hz": 132.6
+   },
+   {
+    "seed": 31337,
+    "f0_hz": 110.6
+   },
+   {
+    "seed": 8080,
+    "f0_hz": 149.1
+   }
+  ],
+  "source_file": "assets/voice_ref_voxcpm2_ja/W_MALE_YOUNG_unified_s7.wav",
+  "raw": ".work/voxcpm_raw/UNIFIED/N2_ja_s7.wav",
+  "seconds": 17.43,
+  "f0_hz": 179.1,
+  "delta_vs_vi_hz": 1.8,
+  "delta_vs_vi_semitones": 0.18,
+  "lufs": -17.9,
+  "tp_dbfs": -1.6,
+  "peak": 0.825,
+  "cer_pct": 0.00641025641025641,
+  "asr": "最終バスの感覚はかなり長いため、いつも長い距離を歩くことになります。 その時間帯の道は静まり帰り、わずかな街頭だけがともっています。 普段は音楽を聞きながら夜道を歩くようにしています。 夜風が鉄のフェンスを固かたと揺らし、 時よりバイクが通りすぎては闇の向こうへと消えていきます。",
+  "packaged": true,
+  "text": "最終バスの間隔はかなり長いため、いつも長い距離を歩くことになります。その時間帯の道は静まり返り、わずかな街灯だけが灯っています。普段は音楽を聴きながら夜道を歩くようにしています。夜風が鉄のフェンスをカタカタと揺らし、時折バイクが通り過ぎては闇の向こうへと消えていきます。"
+ },
+ "N1_vi_control": {
+  "role": "N1",
+  "lang": "vi",
+  "prompt": "A woman in her late thirties, low-pitched and warm with a deep rounded resonance, calm and unhurried, intimate close-mic narration, Vietnamese Standard, neutral and reflective tone, moderately slow pace",
+  "vi_ref_f0": 179.1,
+  "takes": [
+   {
+    "seed": 42,
+    "f0_hz": 201.7,
+    "seconds": 27.52,
+    "raw": ".work/voxcpm_raw/UNIFIED/N1_vi_s42.wav"
+   },
+   {
+    "seed": 101,
+    "f0_hz": 195.1,
+    "seconds": 26.88,
+    "raw": ".work/voxcpm_raw/UNIFIED/N1_vi_s101.wav"
+   },
+   {
+    "seed": 2024,
+    "f0_hz": 244.9,
+    "seconds": 25.44,
+    "raw": ".work/voxcpm_raw/UNIFIED/N1_vi_s2024.wav"
+   },
+   {
+    "seed": 777,
+    "f0_hz": 193.5,
+    "seconds": 26.4,
+    "raw": ".work/voxcpm_raw/UNIFIED/N1_vi_s777.wav"
+   },
+   {
+    "seed": 999,
+    "f0_hz": 179.1,
+    "seconds": 28.16,
+    "raw": ".work/voxcpm_raw/UNIFIED/N1_vi_s999.wav"
+   }
+  ],
+  "packaged": false
+ }
+}

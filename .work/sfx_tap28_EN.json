@@ -1,0 +1,43 @@
+{
+ "_doc": "Bảng âm thanh stereo Tập 28 — hồ sơ Lê Văn Luyện (tiệm vàng Ngọc Bích, Phố Sàn, Bắc Giang, 8/2011). Đọc bởi build_audio3.py::place_sheet(). Nhịp nghỉ + tắt nhạc ở câu hé lộ do acting_tap28.json quy định (A13).",
+ "ambience": [
+  ["1.02#1", "1.11#6", "t28/amb_thunder_distant.wav", -30],
+  ["1.02#1", "1.11#6", "rain_loop.wav", -33],
+  ["2.02#1", "2.10#12", "t28/amb_wind_mountain_pass.wav", -31],
+  ["3.02#1", "3.08#8", "t2/amb_office_night.wav", -32],
+  ["4.02#1", "4.12#5", "amb_crowd_murmur_courtroom.wav", -30],
+  ["5.02#1", "5.05#17", "t28/amb_crowd_murmur_hall_1000.wav", -33]
+ ],
+ "cues": [
+  ["1.03", "start", 0.0, "fx_footsteps_run_wet_pavement.wav", -14],
+  ["1.03", "start", 0.5, "t28/fx_roller_shutter_slam.wav", -12],
+  ["1.05", "start", 0.0, "fx_ambulance_siren_distant.wav", -15],
+  ["1.05", "start", 0.8, "t28/fx_metal_barrier_drop.wav", -12],
+  ["1.08", "start", 0.0, "t2/fx_camera_shutter.wav", -15],
+  ["1.08", "start", 0.7, "t2/fx_pen_scribble.wav", -17],
+  ["1.12", "start", 0.0, "t2/fx_sub_drop.wav", -12],
+  ["2.03", "start", 0.0, "t28/amb_wind_mountain_pass.wav", -14],
+  ["2.03", "start", 1.2, "t2/fx_police_radio.wav", -16],
+  ["2.05", "start", 0.0, "fx_handcuff_snap.wav", -12],
+  ["2.05", "start", 0.5, "t28/fx_footsteps_chase_forest.wav", -14],
+  ["2.07", "start", 0.0, "t2/fx_camera_shutter.wav", -13],
+  ["2.07", "start", 0.4, "amb_crowd_murmur_press.wav", -17],
+  ["4.01", "start", 0.0, "gavel.wav", -11],
+  ["4.03", "start", 0.0, "gavel.wav", -10],
+  ["4.05", "start", 0.0, "t2/fx_paper_folder.wav", -15],
+  ["4.05", "start", 0.6, "fx_mic_hum_feedback.wav", -19],
+  ["4.07", "start", 0.0, "t28/fx_crying_family_representative.wav", -13],
+  ["4.07", "start", 0.8, "amb_crowd_murmur_courtroom.wav", -18]
+ ],
+ "music_drop": {
+  "_doc": "Tắt nhạc có giai điệu ở câu hé lộ — im lặng làm câu nói nặng hơn. [từ câu, đến câu]",
+  "ranges": [
+   ["1.02#8", "1.02#8"],
+   ["1.04#9", "1.04#9"],
+   ["2.09#6", "2.09#6"],
+   ["4.08#5", "4.08#5"],
+   ["4.09#1", "4.09#1"],
+   ["5.04#8", "5.04#8"]
+  ]
+ }
+}

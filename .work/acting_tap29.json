@@ -1,0 +1,1692 @@
+{
+  "_meta": {
+    "episode": "29",
+    "lang": "vi",
+    "description": "Diễn xuất & nhịp nghỉ Tập 29 (vi) — 240 câu",
+    "total_sentences": 240,
+    "pause_count": 240,
+    "rules": "G3 (4 cảm xúc an toàn) · G4 (lệch tốc độ −0,06…+0,02) · G5 (pitch = 0) · A13 (file _pause_after riêng cho từng ngôn ngữ)"
+  },
+  "_pause_after": {
+    "1.02#1": 0.5,
+    "1.02#2": 0.45,
+    "1.02#3": 0.9,
+    "1.02#4": 0.45,
+    "1.02#5": 0.5,
+    "1.02#6": 0.9,
+    "1.02#7": 0.5,
+    "1.02#8": 0.9,
+    "1.02#9": 0.9,
+    "1.04#1": 0.45,
+    "1.04#2": 0.5,
+    "1.04#3": 0.45,
+    "1.04#4": 0.5,
+    "1.04#5": 0.45,
+    "1.04#6": 0.9,
+    "1.04#7": 0.9,
+    "1.04#8": 0.9,
+    "1.04#9": 0.45,
+    "1.04#10": 0.9,
+    "1.06#1": 0.9,
+    "1.06#2": 0.5,
+    "1.06#3": 0.45,
+    "1.06#4": 0.9,
+    "1.06#5": 0.45,
+    "1.06#6": 0.9,
+    "1.06#7": 0.45,
+    "1.06#8": 0.8,
+    "1.07#1": 0.9,
+    "1.07#2": 0.5,
+    "1.07#3": 0.45,
+    "1.07#4": 0.9,
+    "1.07#5": 0.9,
+    "1.07#6": 0.5,
+    "1.07#7": 0.8,
+    "1.09#1": 0.5,
+    "1.09#2": 0.45,
+    "1.09#3": 0.5,
+    "1.09#4": 0.45,
+    "1.09#5": 0.9,
+    "1.09#6": 0.9,
+    "1.09#7": 0.5,
+    "1.09#8": 0.9,
+    "1.09#9": 0.8,
+    "1.10#1": 0.45,
+    "1.10#2": 0.9,
+    "1.10#3": 0.45,
+    "1.10#4": 0.5,
+    "1.10#5": 0.45,
+    "1.10#6": 0.5,
+    "1.10#7": 0.9,
+    "1.11#1": 0.5,
+    "1.11#2": 0.45,
+    "1.11#3": 0.9,
+    "1.11#4": 0.45,
+    "1.11#5": 0.5,
+    "1.11#6": 0.9,
+    "2.02#1": 0.5,
+    "2.02#2": 0.45,
+    "2.02#3": 0.5,
+    "2.02#4": 0.9,
+    "2.02#5": 0.8,
+    "2.04#1": 0.45,
+    "2.04#2": 0.5,
+    "2.04#3": 0.45,
+    "2.04#4": 0.5,
+    "2.04#5": 0.9,
+    "2.04#6": 0.5,
+    "2.04#7": 0.9,
+    "2.04#8": 0.9,
+    "2.04#9": 0.8,
+    "2.05#1": 0.5,
+    "2.05#2": 0.45,
+    "2.05#3": 0.5,
+    "2.05#4": 0.45,
+    "2.05#5": 0.5,
+    "2.05#6": 0.45,
+    "2.05#7": 0.9,
+    "2.06#1": 0.45,
+    "2.06#2": 0.9,
+    "2.06#3": 0.45,
+    "2.06#4": 0.9,
+    "2.06#5": 0.9,
+    "2.06#6": 0.5,
+    "2.06#7": 0.8,
+    "2.07#1": 0.9,
+    "2.07#2": 0.45,
+    "2.07#3": 0.9,
+    "2.07#4": 0.45,
+    "2.07#5": 0.5,
+    "2.07#6": 0.8,
+    "2.08#1": 0.9,
+    "2.08#2": 0.45,
+    "2.08#3": 0.5,
+    "2.08#4": 0.9,
+    "2.08#5": 0.9,
+    "2.08#6": 0.45,
+    "2.08#7": 0.9,
+    "2.08#8": 0.45,
+    "2.08#9": 0.9,
+    "2.08#10": 0.9,
+    "3.02#1": 0.5,
+    "3.02#2": 0.9,
+    "3.02#3": 0.5,
+    "3.02#4": 0.45,
+    "3.02#5": 0.9,
+    "3.02#6": 0.8,
+    "3.03#1": 0.5,
+    "3.03#2": 0.45,
+    "3.03#3": 0.9,
+    "3.03#4": 0.45,
+    "3.03#5": 0.9,
+    "3.03#6": 0.45,
+    "3.03#7": 0.5,
+    "3.03#8": 0.9,
+    "3.03#9": 0.5,
+    "3.03#10": 0.9,
+    "3.03#11": 0.5,
+    "3.03#12": 0.9,
+    "3.03#13": 0.5,
+    "3.03#14": 0.9,
+    "3.04#1": 0.5,
+    "3.04#2": 0.45,
+    "3.04#3": 0.9,
+    "3.04#4": 0.9,
+    "3.05#1": 0.5,
+    "3.05#2": 0.9,
+    "3.05#3": 0.5,
+    "3.05#4": 0.45,
+    "3.05#5": 0.5,
+    "3.05#6": 0.9,
+    "3.05#7": 0.5,
+    "3.05#8": 0.45,
+    "3.05#9": 0.5,
+    "3.05#10": 0.9,
+    "3.05#11": 0.9,
+    "3.05#12": 0.45,
+    "3.05#13": 0.5,
+    "3.05#14": 0.45,
+    "3.05#15": 0.9,
+    "3.06#1": 0.9,
+    "3.06#2": 0.5,
+    "3.06#3": 0.9,
+    "3.07#1": 0.5,
+    "3.07#2": 0.45,
+    "3.07#3": 0.5,
+    "3.07#4": 0.9,
+    "3.07#5": 0.9,
+    "3.07#6": 0.45,
+    "3.07#7": 0.5,
+    "3.07#8": 0.9,
+    "3.07#9": 0.8,
+    "3.08#1": 0.45,
+    "3.08#2": 0.5,
+    "3.08#3": 0.8,
+    "4.02#1": 0.5,
+    "4.02#2": 0.45,
+    "4.02#3": 0.5,
+    "4.02#4": 0.45,
+    "4.02#5": 0.9,
+    "4.02#6": 0.9,
+    "4.02#7": 0.5,
+    "4.02#8": 0.8,
+    "4.04#1": 0.5,
+    "4.04#2": 0.9,
+    "4.04#3": 0.5,
+    "4.04#4": 0.45,
+    "4.04#5": 0.5,
+    "4.04#6": 0.9,
+    "4.05#1": 0.5,
+    "4.05#2": 0.45,
+    "4.05#3": 0.5,
+    "4.05#4": 0.9,
+    "4.05#5": 0.5,
+    "4.05#6": 0.9,
+    "4.05#7": 0.8,
+    "4.06#1": 0.45,
+    "4.06#2": 0.5,
+    "4.06#3": 0.9,
+    "4.06#4": 0.9,
+    "4.06#5": 0.9,
+    "4.07#1": 0.9,
+    "4.07#2": 0.45,
+    "4.07#3": 0.9,
+    "4.07#4": 0.9,
+    "4.07#5": 0.9,
+    "4.07#6": 0.9,
+    "4.07#7": 0.9,
+    "4.07#8": 0.9,
+    "4.09#1": 0.9,
+    "4.09#2": 0.45,
+    "4.09#3": 0.5,
+    "4.09#4": 0.9,
+    "4.09#5": 0.9,
+    "4.09#6": 0.8,
+    "4.10#1": 0.5,
+    "4.10#2": 0.45,
+    "4.10#3": 0.9,
+    "4.10#4": 0.45,
+    "4.10#5": 0.5,
+    "4.10#6": 0.8,
+    "4.11#1": 0.9,
+    "4.11#2": 0.45,
+    "4.11#3": 0.9,
+    "4.11#4": 0.8,
+    "5.02#1": 0.5,
+    "5.02#2": 0.9,
+    "5.02#3": 0.5,
+    "5.02#4": 0.45,
+    "5.02#5": 0.5,
+    "5.02#6": 0.9,
+    "5.03#1": 0.9,
+    "5.03#2": 0.45,
+    "5.03#3": 0.9,
+    "5.03#4": 0.8,
+    "5.04#1": 0.5,
+    "5.04#2": 0.9,
+    "5.04#3": 0.5,
+    "5.04#4": 0.45,
+    "5.04#5": 0.5,
+    "5.04#6": 0.9,
+    "5.04#7": 0.8,
+    "5.05#1": 0.45,
+    "5.05#2": 0.5,
+    "5.05#3": 0.45,
+    "5.05#4": 0.5,
+    "5.05#5": 0.45,
+    "5.05#6": 0.9,
+    "5.05#7": 0.45,
+    "5.05#8": 0.5,
+    "5.05#9": 0.45,
+    "5.05#10": 0.5,
+    "5.05#11": 0.45,
+    "5.05#12": 0.9,
+    "5.05#13": 0.45,
+    "5.05#14": 0.5,
+    "5.05#15": 0.9,
+    "5.05#16": 0.9,
+    "5.05#17": 0.9,
+    "5.05#18": 0.5,
+    "5.05#19": 0.8
+  },
+  "1.02#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vào đêm ngày hai mươi hai tháng bảy năm 1991, hai sĩ quan tuần tra của thành phố Milwaukee thuộc bang Wisconsin đang di chuyển chậm trên đại lộ Kilbourn."
+  },
+  "1.02#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Giữa không gian đêm hè oi bức và tĩnh mịch, một người đàn ông da màu bất ngờ lao ra giữa lòng đường trong trạng thái hoảng loạn tột cùng."
+  },
+  "1.02#3": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khuôn mặt người đàn ông đẫm mồ hôi, co giật từng hồi vì sang chấn tâm lý cấp tính sau nhiều giờ bị giam cầm trong căn phòng tử thần."
+  },
+  "1.02#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trên cổ tay người này vẫn còn lủng lẳng một chiếc còng sắt sáng loáng của cảnh sát."
+  },
+  "1.02#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vật chứng kim loại lạnh lẽo đó như một dấu ấn tàn bạo của sự khống chế và tước đoạt tự do."
+  },
+  "1.02#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hơi thở dồn dập và đôi mắt mở to thất thần của anh ta khiến hai sĩ quan lập tức dừng xe và rút vũ khí phòng vệ."
+  },
+  "1.02#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Người đàn ông vừa thở dốc vừa chỉ tay về phía khu chung cư Oxford Apartments cũ kỹ nằm cách đó không xa."
+  },
+  "1.02#8": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Lời cầu cứu thất thanh xé toang sự im ắng của bóng đêm, báo hiệu một vết nứt kinh hoàng sắp hé lộ trong lòng thành phố."
+  },
+  "1.02#9": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Anh ta run rẩy kêu cứu rằng có một gã đàn ông kỳ dị vừa giam cầm và đe dọa tước đoạt sinh mạng của anh ta bên trong căn hộ số 213."
+  },
+  "1.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Người đàn ông vừa thoát chết trong gang tấc đó có tên là Tracy Edwards, ba mươi hai tuổi."
+  },
+  "1.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Theo lời khai ban đầu, Edwards đã gặp một gã thanh niên tóc vàng đeo kính cận với vẻ ngoài nhút nhát tại một quán rượu địa phương vào buổi tối cùng ngày."
+  },
+  "1.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Gã thanh niên tự xưng là một nhiếp ảnh gia chuyên nghiệp và đề nghị trả cho Edwards một trăm đô la để anh đến căn hộ của hắn làm người mẫu chụp ảnh."
+  },
+  "1.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Người lạ mặt tạo cho đối phương một ảo giác an toàn hoàn hảo bằng thái độ khiêm nhường và giọng nói nhẹ nhàng."
+  },
+  "1.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vì cần tiền trang trải cuộc sống và nhận thấy đối phương có vẻ ngoài trí thức, hiền lành, Edwards đã đồng ý đi theo."
+  },
+  "1.04#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nhưng ngay khi bước chân qua cánh cửa căn hộ số 213, bầu không khí ngột ngạt và một mùi hôi nồng nặc khó tả đã xộc thẳng vào khứu giác của anh."
+  },
+  "1.04#7": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Thứ mùi tanh nồng của sự phân hủy bị che đậy vụng về bằng chất tẩy rửa nồng nặc khiến cơ thể nạn nhân lập tức kích hoạt phản xạ báo động."
+  },
+  "1.04#8": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trước khi Edwards kịp nhận ra điều bất thường, gã thanh niên đã bất ngờ khóa trái cửa và bấm còng sắt vào một bên cổ tay anh."
+  },
+  "1.04#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong suốt nhiều giờ đồng hồ giam cầm, gã chủ nhà vừa liên tục uống rượu say mèm vừa phát đi phát lại một bộ phim kinh dị trên màn hình tivi."
+  },
+  "1.04#10": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Âm thanh u ám từ màn hình hòa lẫn với tiếng kim loại va chạm biến căn phòng thành một cái bẫy tâm lý ngột ngạt không lối thoát."
+  },
+  "1.06#1": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trong khoảnh khắc đối mặt với tử thần, bản năng sinh tồn mãnh liệt đã mách bảo Edwards không được tỏ ra hoảng sợ hay kích động hung thủ."
+  },
+  "1.06#2": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Anh giả vờ ngoan ngoãn lắng nghe những lời lảm nhảm kỳ quặc của đối phương để tìm kiếm thời cơ sơ hở."
+  },
+  "1.06#3": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Edwards hiểu rằng bất kỳ dấu hiệu hoảng loạn nào cũng có thể kích động cơn thịnh nộ bạo lực của kẻ đang nắm giữ sinh mạng mình."
+  },
+  "1.06#4": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi gã thanh niên mất tập trung trong cơn say, Edwards đã dùng hết sức bình sinh tung một cú đấm thẳng vào mặt hắn rồi lao ra hành lang."
+  },
+  "1.06#5": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Anh khéo léo dùng những lời an ủi để ru ngủ cơn nghi ngờ ái kỷ của kẻ săn mồi."
+  },
+  "1.06#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Anh đạp tung cánh cửa thoát hiểm của tòa chung cư và chạy thục mạng ra đường lộ tìm kiếm sự trợ giúp."
+  },
+  "1.06#7": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hai sĩ quan cảnh sát tuần tra quyết định đi cùng Edwards quay trở lại căn hộ số 213 để xác minh sự việc và mở chiếc còng sắt."
+  },
+  "1.06#8": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đó là một quyết định sinh tử xuất phát từ trực giác sinh tồn phi thường trong khoảnh khắc cận kề cái chết."
+  },
+  "1.07#1": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cho đến tận bây giờ, tôi vẫn không thể nào quên được ánh mắt vô hồn và lạnh ngắt như mắt rắn của hắn trong căn phòng tối tăm đó."
+  },
+  "1.07#2": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn bật chiếc tivi chiếu cảnh ma quái rồi ép tôi phải ngồi im trên mép giường để hắn áp tai vào lồng ngực tôi nghe nhịp đập trái tim."
+  },
+  "1.07#3": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn thì thầm những câu nói kỳ quặc rằng hắn không muốn tôi rời đi, hắn muốn giữ tôi ở lại căn phòng đó mãi mãi."
+  },
+  "1.07#4": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tôi nhìn thấy một chiếc thùng nhựa lớn màu xanh bốc lên mùi hóa chất nồng nặc cùng những vết bẩn kỳ dị loang lổ trên sàn nhà."
+  },
+  "1.07#5": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tôi biết nếu tôi kêu la hay chống cự dữ dội lúc đó, hắn sẽ lập tức ra tay tước đoạt mạng sống của tôi ngay tại chỗ."
+  },
+  "1.07#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tôi đã phải cố gắng giữ bình tĩnh, giả vờ hứa sẽ ở lại làm bạn với hắn để hắn buông lỏng cảnh giác trong giây lát."
+  },
+  "1.07#7": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cú đấm vào mặt hắn và cú lao qua cánh cửa đêm hôm ấy chính là ranh giới duy nhất giữa sự sống và cái chết của đời tôi."
+  },
+  "1.09#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi gõ cửa căn hộ số 213, người ra mở cửa là một người đàn ông ba mươi mốt tuổi có dáng người cao gầy, cử chỉ nhã nhặn và đeo một cặp kính gọng kim loại lớn."
+  },
+  "1.09#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó chính là Jeffrey Dahmer, một công nhân làm việc tại nhà máy sản xuất sô cô la ở địa phương."
+  },
+  "1.09#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dahmer tỏ ra vô cùng bình thản và giải thích với các sĩ quan rằng đây chỉ là một hiểu lầm nhỏ sau một cuộc nhậu say xỉn."
+  },
+  "1.09#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vẻ ngoài lịch thiệp và dáng vẻ nhút nhát của người chủ nhà đã dựng nên một tấm bình phong che giấu hoàn hảo."
+  },
+  "1.09#5": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tuy nhiên, khi một sĩ quan bước vào phòng ngủ để tìm chìa khóa mở còng tay theo chỉ dẫn của nạn nhân, một cảnh tượng kinh hoàng đã phơi bày trước mắt."
+  },
+  "1.09#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bên trong ngăn kéo tủ đầu giường là hàng loạt bức ảnh chụp các thi thể nạn nhân trong trạng thái rùng rợn không thể chối cãi."
+  },
+  "1.09#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhưng bản năng nghiệp vụ mách bảo người sĩ quan rằng sự bình thản quá mức trước cáo buộc bạo lực luôn là dấu hiệu bất thường."
+  },
+  "1.09#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Ngay lập tức, còi báo động khẩn cấp được kích hoạt và căn hộ 213 trở thành tâm chấn của một trong những vụ án chấn động nhất lịch sử tư pháp nước Mỹ."
+  },
+  "1.09#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những bức ảnh lưu giữ chiến tích tàn độc ấy chính là bằng chứng tố giác sự tha hóa tột cùng của nhân tính."
+  },
+  "1.10#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi tôi nhận được cuộc gọi khẩn cấp vào nửa đêm và bước chân vào căn hộ 213, mùi hóa chất nồng nặc và không khí ẩm mốc đã làm sống mũi tôi cay xè."
+  },
+  "1.10#2": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong suốt hai mươi năm làm điều tra hình sự, tôi chưa từng chứng kiến một không gian sống nào mang đậm màu sắc u ám và quái đản đến mức như vậy."
+  },
+  "1.10#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Mùi hóa chất công nghiệp và sự lạnh lẽo bao trùm không gian khiến bất cứ ai bước vào cũng phải rùng mình."
+  },
+  "1.10#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chúng tôi tìm thấy các dụng cụ cưa cắt, hóa chất bảo quản sinh học và hàng loạt vật chứng chứng minh tội ác đã diễn ra liên tục suốt nhiều năm trời."
+  },
+  "1.10#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ thủ ác đã biến chính không gian sinh hoạt hằng ngày thành một nhà xưởng tội ác khép kín."
+  },
+  "1.10#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Jeffrey Dahmer bị khống chế ngay tại sàn nhà và áp giải về trụ sở cảnh sát trung tâm thành phố Milwaukee trong sự ngỡ ngàng của cư dân khu chung cư."
+  },
+  "1.10#7": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trước mắt chúng tôi lúc đó là một mê cung tội ác chưa từng có tiền lệ đòi hỏi một cuộc đấu trí tâm lý kéo dài nhiều ngày đêm."
+  },
+  "1.11#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vụ bắt giữ Jeffrey Dahmer lập tức gây rúng động dư luận toàn cầu và đặt ra hàng loạt câu hỏi nhức nhối về sự tắc trách của các cơ quan chức năng."
+  },
+  "1.11#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự yên bình giả tạo của khu phố trung tâm lập tức tan vỡ khi hàng loạt xe cảnh sát phong tỏa tòa nhà."
+  },
+  "1.11#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Phía sau vẻ ngoài nhút nhát và giọng nói trầm tĩnh của gã công nhân nhà máy là một chuỗi hành vi sát hại mười bảy mạng người kéo dài suốt mười ba năm."
+  },
+  "1.11#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Người dân xung quanh bàng hoàng nhận ra bóng ma tội ác bấy lâu nay đã sống cạnh họ mà không hề bị phát giác."
+  },
+  "1.11#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhưng điều khiến các nhà tâm thần học sửng sốt nhất không chỉ là con số nạn nhân, mà chính là động cơ kỳ quặc bắt nguồn từ một nỗi sợ bệnh lý sâu thẳm trong tâm trí hắn."
+  },
+  "1.11#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Câu hỏi nhức nhối nhất lúc này là làm thế nào một cá nhân có thể che giấu bóng tối kinh hoàng ấy suốt hơn một thập kỷ."
+  },
+  "2.02#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sáng ngày hai mươi ba tháng bảy năm 1991, Jeffrey Dahmer được đưa vào phòng thẩm vấn đặc biệt tại Sở Cảnh sát Milwaukee."
+  },
+  "2.02#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Căn phòng hỏi cung nhỏ hẹp trở thành không gian đối thoại sinh tử giữa trật tự pháp lý và sự hỗn loạn tâm thần."
+  },
+  "2.02#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khác hoàn toàn với những tên sát nhân hàng loạt hung hãn hay gian xảo thường thấy, Dahmer ngồi thu mình trên chiếc ghế sắt với thái độ im lặng tuyệt đối."
+  },
+  "2.02#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự im lặng ban đầu của nghi phạm phản ánh một cơ chế phòng vệ tự động trước nguy cơ bị phán xét."
+  },
+  "2.02#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ban chuyên án hiểu rằng nếu sử dụng các biện pháp bức cung hay đe dọa vũ lực, cánh cửa tâm lý của kẻ thủ ác sẽ vĩnh viễn đóng chặt."
+  },
+  "2.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trọng trách mở khóa tâm trí kẻ sát nhân được giao cho Thám tử Patrick Kennedy, một điều tra viên dày dạn kinh nghiệm và có trực giác tâm lý sắc bén."
+  },
+  "2.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thay vì tiếp cận Dahmer như một con quái vật, Kennedy đã chọn cách đối xử với hắn như một con người bình thường đang chìm đắm trong bế tắc."
+  },
+  "2.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kennedy hiểu rằng việc đối đầu gay gắt chỉ làm nghi phạm khép chặt cánh cửa giao tiếp."
+  },
+  "2.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Viên thám tử tự tay mang cà phê, thuốc lá và một bữa ăn ấm nóng vào phòng hỏi cung cho nghi phạm."
+  },
+  "2.04#5": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự tôn trọng cơ bản dành cho nhân phẩm đối phương đã phá vỡ bức tường phòng thủ kiên cố nhất."
+  },
+  "2.04#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ông lắng nghe những lời tâm sự đứt quãng của Dahmer về tuổi thơ cô độc mà không hề tỏ thái độ ghê tởm hay phán xét đạo đức."
+  },
+  "2.04#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự tôn trọng và lắng nghe chân thành của người điều tra viên đã chạm trúng vào tử huyệt tâm lý khao khát được kết nối của Dahmer."
+  },
+  "2.04#8": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Và sau nhiều giờ im lặng, dòng thác thú tội lịch sử kéo dài hơn sáu mươi tiếng đồng hồ bắt đầu tuôn trào không ngừng nghỉ."
+  },
+  "2.04#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Việc nghi phạm từ chối sự can thiệp của luật sư là dấu hiệu đầu tiên cho thấy nhu cầu tự thú đang bùng nổ."
+  },
+  "2.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tôi nhận ra Dahmer là một kẻ mang mặc cảm cô đơn và tự ti cùng cực về chính bản thân mình."
+  },
+  "2.05#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn nói với tôi bằng một chất giọng đều đều, không hề cao giọng hay kích động, như thể đang kể về cuộc đời của một người xa lạ nào đó."
+  },
+  "2.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dahmer không hề biểu lộ sự thách thức hay tìm cách chối bỏ trách nhiệm hình sự."
+  },
+  "2.05#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn từ chối quyền có luật sư bào chữa và khẳng định mình sẵn sàng khai nhận tất cả mọi chi tiết mà cảnh sát muốn biết."
+  },
+  "2.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn bảo rằng hắn không muốn ai phải bào chữa cho những tội lỗi ghê tởm mà hắn đã gây ra cho các gia đình nạn nhân."
+  },
+  "2.05#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những bản vẽ chi tiết do chính tay hắn phác thảo đã giúp cảnh sát tái hiện đầy đủ từng manh mối."
+  },
+  "2.05#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Điều hắn khao khát nhất lúc đó là được giải tỏa gánh nặng tâm lý đè nặng lên tâm trí hắn suốt hơn một thập kỷ lẩn trốn trong bóng tối."
+  },
+  "2.06#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trong lời khai chi tiết của mình, Dahmer bắt đầu lần ngược lại vụ án mạng đầu tiên diễn ra vào năm 1978 tại bang Ohio, khi hắn mới tròn mười tám tuổi."
+  },
+  "2.06#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự kiện người mẹ bỏ đi và người cha vắng nhà đã để lại một vết nứt tình cảm vĩnh viễn không thể hàn gắn."
+  },
+  "2.06#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nạn nhân đầu tiên là một thanh niên đi nhờ xe tên là Steven Hicks, người mà Dahmer đã mời về nhà để cùng uống bia và nghe nhạc."
+  },
+  "2.06#4": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khi người bạn mới quen ngỏ ý muốn rời đi, một cơn hoảng loạn tột độ vì sợ bị bỏ rơi lại một mình đã bùng phát trong não bộ của Dahmer."
+  },
+  "2.06#5": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cơn hoảng loạn bị bỏ rơi trỗi dậy như một cơn lốc hủy diệt khi người bạn mới quen chuẩn bị rời khỏi căn nhà."
+  },
+  "2.06#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn không thể chấp nhận sự thật rằng người đó sẽ bước ra khỏi cánh cửa và biến mất khỏi cuộc đời hắn."
+  },
+  "2.06#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trong cơn bốc đồng mất kiểm soát, Dahmer đã dùng vật nặng tấn công nạn nhân từ phía sau chỉ để ngăn không cho người bạn đó rời đi."
+  },
+  "2.07#1": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chi tiết gây ám ảnh nhất trong lời khai của Dahmer là động cơ gây án hoàn toàn khác biệt so với các sát nhân tàn bạo khác."
+  },
+  "2.07#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn khẳng định hắn không hề có khoái cảm khi nhìn thấy nạn nhân phải trải qua sự đau đớn hay giãy giụa sợ hãi."
+  },
+  "2.07#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Mục tiêu của hắn không phải là hành hạ thể xác nạn nhân, mà là ngăn chặn sự chia lìa bằng mọi giá."
+  },
+  "2.07#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là lý do tại sao trong tất cả các vụ án sau này, hắn luôn bí mật nghiền thuốc ngủ loại nặng pha vào đồ uống để chuốc cho nạn nhân chìm vào giấc ngủ sâu."
+  },
+  "2.07#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn muốn nạn nhân không biết gì và ra đi một cách nhẹ nhàng nhất, bởi mục đích tối hậu của hắn chỉ là giữ thể xác họ ở lại bên mình mãi mãi."
+  },
+  "2.07#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ảo tưởng biến tha nhân thành một vật thể vĩnh cửu bên mình đã bắt rễ sâu sắc từ vụ án đầu tiên này."
+  },
+  "2.08#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Dahmer khai nhận suốt mười ba năm, hắn sống trong một trạng thái phân liệt tâm trí đầy đau đớn giữa phần người và phần con."
+  },
+  "2.08#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trước mỗi lần chuẩn bị tiếp cận và ra tay với nạn nhân, hắn luôn phải uống một lượng rượu cực lớn để làm tê liệt hoàn toàn lý trí và lương tâm."
+  },
+  "2.08#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Chất cồn liều cao đóng vai trò như một hóa chất gây tê liệt lương tri trước khi hắn bước qua ranh giới cấm kỵ."
+  },
+  "2.08#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn thú nhận rằng trong trạng thái hoàn toàn tỉnh táo, hắn ghê tởm chính những suy nghĩ và hành vi bệnh hoạn của bản thân mình."
+  },
+  "2.08#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn ghê tởm hành vi của chính mình nhưng hoàn toàn bất lực trước cơn nghiện quyền lực kiểm soát con người."
+  },
+  "2.08#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sau khi bị bắt, Dahmer tự nguyện vẽ sơ đồ chi tiết, cung cấp danh tính và hỗ trợ cảnh sát nhận dạng toàn bộ mười bảy nạn nhân."
+  },
+  "2.08#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự mâu thuẫn nội tâm gay gắt giữa sự ghê sợ và dục vọng thống trị đã đẩy tâm trí hắn vào vùng tối tăm nhất."
+  },
+  "2.08#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cuộc thẩm vấn sáu mươi giờ đã phơi bày một chân dung tội phạm phức tạp chưa từng có trong lịch sử tâm thần học pháp y."
+  },
+  "2.08#9": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Một kẻ săn mồi máu lạnh nhưng đồng thời cũng là một bệnh nhân tâm thần bị giam cầm trong ngục tù cô đơn do chính mình tạo ra."
+  },
+  "2.08#10": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sau mỗi lần gây án, nỗi cô đơn lại quay trở lại gặm nhấm tâm hồn hắn với sự tàn nhẫn gấp bội."
+  },
+  "3.02#1": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khi hồ sơ của Jeffrey Dahmer được chuyển giao cho các chuyên gia tâm lý học tội phạm hàng đầu nước Mỹ, một cuộc giải phẫu não bộ toàn diện đã được tiến hành."
+  },
+  "3.02#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Các chuyên gia tâm thần học pháp y phải đối mặt với một câu hỏi hóc búa về ranh giới giữa bệnh lý và sự tàn ác."
+  },
+  "3.02#3": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Các bác sĩ tâm thần học pháp y phải đối mặt với một câu hỏi hóc búa mang tính sống còn đối với phán quyết của tòa án."
+  },
+  "3.02#4": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cần phải bóc tách từng tầng nhận thức để thấu hiểu căn nguyên của một nhân cách bị biến dạng nghiêm trọng."
+  },
+  "3.02#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Điều gì đã biến một đứa trẻ sinh ra trong một gia đình trí thức trung lưu bình thường trở thành một kẻ sát nhân bệnh hoạn đến mức cực đoan?"
+  },
+  "3.02#6": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Câu trả lời nằm ở sự giao thoa nguy hiểm giữa chấn thương thời thơ ấu, chứng nghiện rượu sớm và rối loạn nhân cách ranh giới."
+  },
+  "3.03#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Phân tích lịch sử phát triển thời thơ ấu của Dahmer cho thấy những lỗ hổng gắn kết tình cảm vô cùng nghiêm trọng ngay từ những năm đầu đời."
+  },
+  "3.03#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Mẹ của Dahmer mắc chứng trầm cảm nặng và lạm dụng thuốc an thần trong suốt thai kỳ cũng như sau khi sinh con."
+  },
+  "3.03#3": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Người mắc chứng rối loạn nhân cách ranh giới thường trải qua những cơn hoảng loạn tột độ khi đối diện với nguy cơ chia ly."
+  },
+  "3.03#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cha của hắn là một nhà hóa học thường xuyên vắng nhà và hai vợ chồng liên tục xảy ra những cuộc cãi vã bạo lực triền miên."
+  },
+  "3.03#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khoảng trống cảm xúc thời niên thiếu đã biến thành một hố đen nuốt chửng khả năng thiết lập mối quan hệ lành mạnh."
+  },
+  "3.03#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong thuyết gắn kết của tâm lý học, Dahmer đã phát triển một kiểu gắn kết lo âu né tránh cực đoan do không nhận được sự phản hồi cảm xúc từ người mẹ."
+  },
+  "3.03#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dahmer không thể chịu đựng được ý niệm rằng đối phương có quyền tự do lựa chọn bước ra khỏi cuộc đời hắn."
+  },
+  "3.03#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đỉnh điểm của sự tổn thương là vào năm mười tám tuổi, cha mẹ hắn ly hôn và cả hai đều bỏ đi, để mặc Dahmer sống trơ trọi một mình trong ngôi nhà hoang vắng suốt nhiều tháng."
+  },
+  "3.03#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn nhìn nhận sự từ chối không phải như một hành vi giao tiếp xã hội bình thường, mà như một đòn hủy diệt bản ngã."
+  },
+  "3.03#10": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nỗi sợ hãi sâu sắc về việc bị thế giới ruồng bỏ đã biến thành một vết sẹo tâm lý vĩnh viễn không thể chữa lành trong tiềm thức của hắn."
+  },
+  "3.03#11": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ảo tưởng sở hữu tuyệt đối sinh ra từ chính sự bất lực thảm hại trong việc tìm kiếm sự thấu cảm của tha nhân."
+  },
+  "3.03#12": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Kể từ thời điểm đó, khái niệm về sự rời đi của người khác đối với Dahmer đồng nghĩa với một sự hủy diệt tinh thần tột cùng mà hắn không thể chịu đựng nổi."
+  },
+  "3.03#13": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nỗi đau đớn cô độc khiến hắn tìm mọi cách để biến con người thành những vật trưng bày câm lặng."
+  },
+  "3.03#14": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đây là sự biểu hiện cực đoan nhất của hội chứng sợ chia ly biến tướng thành hành vi săn mồi."
+  },
+  "3.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Để chống chọi lại sự trống rỗng và cô đơn bao trùm, Dahmer đã tìm đến rượu từ những năm học cấp ba như một phương tiện tự điều trị tâm lý lệch lạc."
+  },
+  "3.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự biến dạng nhân cách này đã đẩy kẻ thủ ác lún sâu vào một vòng xoáy bệnh hoạn không thể tự dứt ra."
+  },
+  "3.04#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cơn nghiện chất cồn ngày càng trầm trọng đã làm tê liệt chức năng điều hành của vỏ não trước trán, nơi chịu trách nhiệm kiểm soát xung động và phán đoán đạo đức."
+  },
+  "3.04#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đồng thời, những ảo tưởng tình dục lệch lạc bắt đầu hình thành và chiếm đoạt toàn bộ đời sống nội tâm của gã thanh niên cô độc."
+  },
+  "3.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Về mặt lâm sàng, Jeffrey Dahmer được chẩn đoán mắc đồng thời Rối loạn nhân cách ranh giới, Rối loạn nhân cách phân liệt và Rối loạn ác tính kiểm soát đối tượng."
+  },
+  "3.05#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đặc trưng lớn nhất của Rối loạn nhân cách ranh giới chính là nỗi sợ bị bỏ rơi điên cuồng, khiến bệnh nhân sẵn sàng làm mọi cách phi lý để ngăn chặn người khác rời xa mình."
+  },
+  "3.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hiện tượng khách thể hóa này cho phép kẻ thủ ác tước bỏ hoàn toàn nhân tính của người đối diện."
+  },
+  "3.05#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tuy nhiên, ở Dahmer, hội chứng này kết hợp với sự suy thoái cảm xúc đã dẫn đến một cơ chế bệnh lý kỳ dị gọi là Giải thể nhân cách và Khách thể hóa con người."
+  },
+  "3.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một vật thể vô tri sẽ không bao giờ biết phán xét, không tranh cãi và quan trọng nhất là không bao giờ rời bỏ hắn."
+  },
+  "3.05#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trong tâm trí bệnh hoạn của hắn, những người bạn tình không còn được nhìn nhận như những cá thể sống có ý chí, cảm xúc và quyền tự do riêng biệt."
+  },
+  "3.05#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự lệch lạc nhận thức này phản ánh một nỗ lực tuyệt vọng nhằm trốn tránh cảm giác bị tổn thương tinh thần."
+  },
+  "3.05#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn nhìn nhận họ như những vật thể hoặc những con búp bê mà hắn có thể hoàn toàn sở hữu và điều khiển theo ý muốn độc đoán của mình."
+  },
+  "3.05#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những thí nghiệm vô nhân tính được tiến hành chỉ để tạo ra một sinh thể ngoan ngoãn phục tùng tuyệt đối."
+  },
+  "3.05#10": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn thừa nhận trong các buổi giám định tâm thần rằng hắn thực hiện tội ác không phải vì thù ghét hay muốn trừng phạt các nạn nhân."
+  },
+  "3.05#11": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khi những nỗ lực bệnh lý đó liên tiếp thất bại, hắn rơi vào trạng thái bế tắc và hoảng loạn nhận thức."
+  },
+  "3.05#12": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn làm điều đó vì hắn khao khát tuyệt vọng tạo ra một người bạn đồng hành hoàn hảo, một thực thể hoàn toàn phục tùng và sẽ vĩnh viễn không bao giờ có thể bước chân ra đi."
+  },
+  "3.05#13": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tội ác tiếp theo lại được thực hiện như một phản ứng dây chuyền để lấp đầy hố sâu thất vọng."
+  },
+  "3.05#14": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là một mê cung nhận thức khép kín, nơi mỗi bước đi sai lầm lại đòi hỏi một tội ác lớn hơn để che đậy."
+  },
+  "3.05#15": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn trở thành tù nhân của chính những ảo tưởng bệnh hoạn do bộ não méo mó của mình sản sinh ra."
+  },
+  "3.06#1": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự lệch lạc đến mức điên rồ này đã dẫn Dahmer đến những thử nghiệm phi nhân tính nhằm làm tê liệt ý chí của nạn nhân để biến họ thành những người phục tùng tuyệt đối."
+  },
+  "3.06#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự phân tách tâm lý này là lời giải thích then chốt cho lối sống hai mặt của Jeffrey Dahmer suốt nhiều năm."
+  },
+  "3.06#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những nỗ lực bệnh hoạn ấy thất bại liên tiếp chỉ càng đẩy hắn lún sâu hơn vào vòng xoáy hủy diệt và những cơn ác mộng không lối thoát."
+  },
+  "3.07#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một cơ chế tâm lý phòng vệ quan trọng khác cần được làm rõ ở Dahmer là sự Phân mảnh tâm trí hay còn gọi là kỹ thuật đóng băng cảm xúc."
+  },
+  "3.07#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ban ngày, hắn vẫn có thể đi làm việc cần mẫn tại nhà máy sô cô la, chào hỏi đồng nghiệp bằng thái độ lễ phép và cư xử hòa nhã với mọi người xung quanh."
+  },
+  "3.07#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cơ chế chia ngăn nhận thức giúp bộ não cô lập cảm giác tội lỗi ra khỏi đời sống sinh hoạt thường nhật."
+  },
+  "3.07#4": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nhưng khi đêm xuống và cơn say ập đến, phần nhân cách săn mồi đen tối được kích hoạt và nắm quyền kiểm soát toàn bộ hành vi của hắn."
+  },
+  "3.07#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Rượu đóng vai trò như một chất dung môi hóa học cho phép hắn vượt qua rào cản đạo đức và cảm giác ghê tởm của chính bản thân mình."
+  },
+  "3.07#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn cư xử hoàn toàn nhã nhặn tại nơi làm việc như một con người bình thường không tì vết."
+  },
+  "3.07#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn thú nhận rằng nếu không uống say đến mức mất đi cảm giác thực tế, hắn không bao giờ có đủ dũng khí để thực hiện những hành vi tội lỗi tột cùng đó."
+  },
+  "3.07#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đây là sự tương phản bi thảm giữa một kẻ có nhận thức đầy đủ về tội lỗi nhưng lại hoàn toàn đầu hàng trước những xung động bệnh lý của cái tôi tha hóa."
+  },
+  "3.07#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chính sự phân ly này đã vô hiệu hóa khả năng tự điều chỉnh hành vi và triệt tiêu mọi rào cản đạo đức."
+  },
+  "3.08#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự kết hợp độc hại giữa chấn thương bị bỏ rơi, hội chứng nghiện chất và ảo tưởng kiểm soát toàn năng đã biến căn hộ 213 thành một cỗ máy tử thần khép kín."
+  },
+  "3.08#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dahmer đã sống trong địa ngục tâm lý đó suốt nhiều năm cho đến khi bản năng sinh tồn của một nạn nhân dũng cảm đã phá vỡ sự im lặng của bóng tối."
+  },
+  "3.08#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Giờ đây, khi sự thật đã hoàn toàn phơi bày, sân khấu được chuyển dịch về phòng xử án của thành phố Milwaukee cho một cuộc tranh luận tư pháp lịch sử."
+  },
+  "4.02#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vào tháng giêng năm 1992, phiên tòa xét xử Jeffrey Dahmer chính thức mở màn tại Tòa án hạt Milwaukee trong sự bảo vệ an ninh nghiêm ngặt chưa từng có."
+  },
+  "4.02#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hàng ngàn phóng viên từ khắp nơi trên thế giới đã đổ về tòa án để đưa tin về vụ án chấn động này."
+  },
+  "4.02#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hàng trăm phóng viên từ khắp nơi trên thế giới đổ về tòa án để theo dõi cuộc đối đầu lịch sử."
+  },
+  "4.02#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một vách ngăn bằng kính chống đạn dày đặc biệt đã được lắp đặt ngay giữa phòng xử án để ngăn cách bị cáo với đám đông thân nhân đang sục sôi phẫn nộ."
+  },
+  "4.02#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Jeffrey Dahmer ngồi sau tấm kính trong bộ âu phục chỉnh tề, ánh mắt cúi gằm xuống bàn và gần như không bao giờ ngước nhìn lên cử tọa."
+  },
+  "4.02#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Không khí bên trong khán phòng đặc quánh sự phẫn nộ và nỗi đau đớn khôn nguôi của dư luận."
+  },
+  "4.02#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Điểm đặc biệt của phiên tòa này là Dahmer đã chủ động thừa nhận toàn bộ hành vi giết người ở tất cả các tội danh bị truy tố."
+  },
+  "4.02#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trọng tâm tranh tụng duy nhất của phiên tòa xoay quanh một câu hỏi pháp y tâm thần then chốt: Dahmer có bị điên loạn mất năng lực trách nhiệm hình sự hay không?"
+  },
+  "4.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các luật sư bào chữa lập luận rằng Dahmer mắc chứng rối loạn tâm thần cực kỳ nghiêm trọng, dẫn đến việc hắn hoàn toàn không thể kiểm soát được hành vi của mình."
+  },
+  "4.04#2": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Họ cho rằng không một người có lý trí bình thường nào lại có thể thực hiện những hành vi quái đản và phi nhân tính đến mức như vậy."
+  },
+  "4.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Luật sư bào chữa nhấn mạnh rằng hành vi của Dahmer bắt nguồn từ những xung động tâm thần không thể kháng cự."
+  },
+  "4.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Do đó, phía bào chữa đề nghị bồi thẩm đoàn tuyên bố bị cáo không có năng lực chịu trách nhiệm hình sự vì lý do tâm thần và đưa vào bệnh viện tâm thần điều trị suốt đời."
+  },
+  "4.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Họ tìm cách thuyết phục bồi thẩm đoàn rằng một nhân cách tan vỡ không thể mang đầy đủ năng lực chịu tội."
+  },
+  "4.04#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ngược lại, bên công tố quyết tâm chứng minh rằng Dahmer hoàn toàn tỉnh táo, nhận thức rõ sai trái và phải nhận bản án thích đáng trong nhà tù liên bang."
+  },
+  "4.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chúng tôi đã phối hợp chặt chẽ với các công tố viên để cung cấp những bằng chứng không thể chối cãi về khả năng kiểm soát hành vi có tính toán của Dahmer."
+  },
+  "4.05#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thứ nhất, hắn luôn cẩn thận chọn lựa những nạn nhân thuộc nhóm yếu thế trong xã hội, những người mà hắn tin rằng sự vắng mặt của họ sẽ ít bị phát hiện ngay lập tức."
+  },
+  "4.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thứ hai, hắn chuẩn bị công phu các loại thuốc ngủ, khóa cửa cách âm và luôn chờ đợi cho đến khi nạn nhân mất hoàn toàn khả năng phản kháng mới hành động."
+  },
+  "4.05#4": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đặc biệt nhất là tình tiết khi bị cảnh sát tuần tra kiểm tra vào tháng năm năm đó, hắn đã tỏ ra hoàn toàn bình tĩnh, nói dối mạch lạc và đánh lừa được cả hai sĩ quan công vụ."
+  },
+  "4.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn biết rõ thời điểm nào cần che giấu hành vi và cách thức xóa bỏ dấu vết để tránh sự can thiệp của pháp luật."
+  },
+  "4.05#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một kẻ thực sự loạn thần mất trí sẽ không bao giờ có khả năng đóng kịch tinh vi và che giấu dấu vết hiện trường một cách có hệ thống như vậy."
+  },
+  "4.05#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn biết rất rõ hành vi của mình là sai trái trước pháp luật, và việc hắn cố tình che giấu tội ác chính là bằng chứng xác thực nhất về sự tỉnh táo."
+  },
+  "4.06#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Không khí bên trong phòng xử án trở nên nghẹt thở khi đại diện các gia đình nạn nhân bước lên bục nhân chứng để đưa ra lời khai tác động tội phạm."
+  },
+  "4.06#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Từng nhân chứng bước lên bục khai báo mang theo những kỷ vật và câu chuyện đau xót về những người con đã mất."
+  },
+  "4.06#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những nỗi đau đớn tột cùng tích tụ qua hàng năm trời không tin tức của người thân đã vỡ òa thành những tiếng khóc xé lòng trước vành móng ngựa."
+  },
+  "4.06#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tiếng khóc nghẹn ngào của những người mẹ đã làm tan chảy cả những trái tim sắt đá nhất trong phòng xử."
+  },
+  "4.06#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cả phòng xử án như lặng đi trước sự kiên cường và nỗi uất nghẹn của những người mẹ, người chị đã vĩnh viễn mất đi người thân yêu nhất của mình."
+  },
+  "4.07#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Suốt bao nhiêu tháng ngày ròng rã, gia đình chúng tôi đã sống trong sự tuyệt vọng, đi phát từng tờ rơi tìm kiếm con em mình ở mọi góc phố."
+  },
+  "4.07#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Chúng tôi đã hy vọng rằng con tôi chỉ đi lạc đâu đó, hoặc đang bận rộn mưu sinh ở một thành phố xa xôi nào đó và sẽ sớm trở về nhà."
+  },
+  "4.07#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nhưng sự thật tàn khốc đã cướp đi tất cả mọi hy vọng nhỏ nhoi cuối cùng của một người mẹ già."
+  },
+  "4.07#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Kẻ ngồi sau lớp kính kia không hề điên, hắn là một kẻ ích kỷ và máu lạnh đã coi sinh mạng của những đứa trẻ vô tội như những món đồ chơi của riêng hắn."
+  },
+  "4.07#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn đã cướp đi tương lai, ước mơ và sự sống của con trai tôi chỉ để thỏa mãn sự cô đơn bệnh hoạn của bản thân mình."
+  },
+  "4.07#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Không có một bản án hay sự trừng phạt nào trên cõi đời này có thể bù đắp được khoảng trống tang thương mà hắn đã để lại trong trái tim chúng tôi."
+  },
+  "4.07#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Chúng tôi đứng ở đây hôm nay không phải để cầu xin lòng thương hại, mà để đòi lại sự công bằng và phẩm giá tối thiểu cho những người đã khuất."
+  },
+  "4.07#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Công lý phải được thực thi nghiêm minh để linh hồn các nạn nhân được thanh thản và xã hội này không còn phải chứng kiến thêm một bi kịch nào tương tự nữa."
+  },
+  "4.09#1": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sau nhiều tuần làm việc căng thẳng và cân nhắc kỹ lưỡng từng bản giám định tâm thần, bồi thẩm đoàn đã đưa ra phán quyết lịch sử."
+  },
+  "4.09#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Họ đồng thuận bác bỏ hoàn toàn lập luận bào chữa về việc mất năng lực trách nhiệm hình sự của phía bị cáo."
+  },
+  "4.09#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bồi thẩm đoàn khẳng định Jeffrey Dahmer hoàn toàn tỉnh táo về mặt pháp lý trong suốt quá trình thực hiện toàn bộ mười sáu vụ giết người tại bang Wisconsin."
+  },
+  "4.09#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Thẩm phán Laurence Gram đã tuyên phạt Dahmer mười sáu bản án tù chung thân liên tiếp, tương đương với mức án chín trăm năm mươi bảy năm tù không có cơ hội ân xá."
+  },
+  "4.09#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Mỗi bản án tù chung thân là một tuyên ngôn đanh thép khẳng định giá trị thiêng liêng của mạng sống con người."
+  },
+  "4.09#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đây là phán quyết nghiêm khắc nhất mà hệ thống tư pháp có thể đưa ra nhằm cách ly vĩnh viễn kẻ thủ ác khỏi đời sống xã hội văn minh."
+  },
+  "4.10#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Phán quyết của tòa án Milwaukee mang ý nghĩa bước ngoặt trong lịch sử tâm thần học pháp y hiện đại."
+  },
+  "4.10#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự phân định rạch ròi giữa bệnh lý tâm thần và trách nhiệm đạo đức là cốt lõi của công lý văn minh."
+  },
+  "4.10#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nó khẳng định một nguyên tắc pháp lý tối thượng: Việc một cá nhân mang các rối loạn tâm thần nặng nề không đồng nghĩa với việc họ được miễn trừ trách nhiệm hình sự đối với tội ác của mình."
+  },
+  "4.10#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một kẻ có thể chịu đựng những rối loạn sâu sắc nhưng vẫn phải đối mặt với sự trừng phạt nếu còn khả năng lựa chọn hành vi."
+  },
+  "4.10#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chừng nào kẻ phạm tội vẫn còn khả năng phân biệt ranh giới đúng sai và có năng lực che giấu hành vi, pháp luật vẫn sẽ buộc họ phải chịu trách nhiệm toàn diện trước công lý."
+  },
+  "4.10#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Pháp luật không cho phép bất kỳ ai lấy tổn thương cá nhân làm cái cớ để hủy hoại tự do của người khác."
+  },
+  "4.11#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hai năm sau ngày tuyên án, vào tháng mười một năm 1994, Jeffrey Dahmer đã bị một tù nhân cùng buồng giam sát hại bên trong nhà tù an ninh nghiêm ngặt Columbia."
+  },
+  "4.11#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những ngày tháng cuối đời sau song sắt là thời gian duy nhất Dahmer buộc phải đối diện trần trụi với chính mình."
+  },
+  "4.11#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cuộc đời tăm tối của một trong những sát nhân hàng loạt khét tiếng nhất thế kỷ hai mươi đã khép lại, nhưng những dư chấn tâm lý và bài học xã hội của nó vẫn còn nguyên giá trị."
+  },
+  "4.11#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cái chết bất ngờ đã đặt dấu chấm hết cho cuộc đời tăm tối nhưng mở ra những câu hỏi sâu sắc về nhân tính."
+  },
+  "5.02#1": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hơn ba thập kỷ đã trôi qua kể từ đêm Tracy Edwards trốn thoát khỏi căn hộ số 213, hồ sơ Jeffrey Dahmer vẫn là một trường hợp kinh điển được giảng dạy tại các học viện cảnh sát và khoa tâm thần học."
+  },
+  "5.02#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Thảm kịch này mãi mãi khắc ghi như một vết sẹo đau đớn trong ký ức của các gia đình và toàn xã hội."
+  },
+  "5.02#3": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Vụ án không chỉ phơi bày sự trượt dài của một cá nhân mang vết thương tâm lý không được chữa lành, mà còn bộc lộ những lỗ hổng chết người trong hệ thống giám sát xã hội đương thời."
+  },
+  "5.02#4": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những thành kiến xã hội, sự thờ ơ của cộng đồng xung quanh và sự thiếu nhạy bén của lực lượng thực thi pháp luật đã vô tình tạo điều kiện cho cái ác ẩn mình suốt nhiều năm."
+  },
+  "5.02#5": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự thiếu cảnh giác của cộng đồng và sự rạn nứt trong các mối liên kết xã hội đã tạo nên mảnh đất màu mỡ cho tội ác."
+  },
+  "5.02#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhìn lại thảm kịch này, chúng ta cần rút ra những bài học cảnh tỉnh sâu sắc để bảo vệ bản thân và những người xung quanh trước những nguy cơ săn mồi tiềm ẩn."
+  },
+  "5.03#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Từ góc độ điều tra thực chiến, bài học xương máu lớn nhất của vụ án Dahmer chính là việc không bao giờ được phép xem nhẹ bất kỳ lời kêu cứu nào của người dân."
+  },
+  "5.03#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong quá khứ, các sĩ quan cảnh sát từng có cơ hội ngăn chặn tội ác sớm hơn nếu họ lắng nghe một cách nghiêm túc những cảnh báo bất an từ những người phụ nữ hàng xóm trong khu chung cư."
+  },
+  "5.03#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự thờ ơ hay định kiến trong việc tiếp nhận thông tin từ người dân có thể phải trả giá bằng sinh mạng con người."
+  },
+  "5.03#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự cảnh giác, tính chuyên nghiệp và sự nhạy cảm với những dấu hiệu bất thường tại cộng đồng là tấm khiên vững chắc nhất để ngăn ngừa những thảm kịch tái diễn."
+  },
+  "5.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dưới lăng kính tâm lý học hành vi, thảm kịch Dahmer là một minh chứng đắt giá cho thấy sự nguy hiểm khôn lường của tình trạng cô lập xã hội kéo dài."
+  },
+  "5.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Mỗi sự cô lập cảm xúc kéo dài đều là một tín hiệu báo động cần được xã hội lắng nghe và sẻ chia kịp thời."
+  },
+  "5.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi một đứa trẻ bị bỏ rơi và lớn lên trong sự thiếu hụt kết nối cảm xúc, nếu không có sự can thiệp y tế và tâm lý kịp thời, những suy nghĩ lệch lạc sẽ âm thầm đâm chồi trong bóng tối."
+  },
+  "5.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Gia đình và nhà trường cần đặc biệt quan tâm đến những thanh thiếu niên có xu hướng thu mình cực đoan, lạm dụng rượu sớm hoặc có biểu hiện vô cảm với nỗi đau của các sinh vật sống."
+  },
+  "5.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một cộng đồng lành mạnh là nơi mọi cá nhân đều được kết nối và không ai bị bỏ rơi trong tuyệt vọng."
+  },
+  "5.04#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự lắng nghe chân thành, tình yêu thương và việc điều trị tâm lý chuyên nghiệp từ sớm chính là liều thuốc giải duy nhất để ngăn ngừa một nhân cách trượt dài vào con đường tha hóa."
+  },
+  "5.04#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là trách nhiệm chung của cả gia đình, nhà trường và toàn bộ hệ thống an sinh xã hội."
+  },
+  "5.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Để trang bị cho quý vị thính giả những kỹ năng nhận diện thực tế, chúng tôi xin đúc kết bốn dấu hiệu cảnh báo đỏ phòng ngừa hành vi săn mồi thao túng dựa trên hồ sơ vụ án này."
+  },
+  "5.05#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu cảnh báo thứ nhất là sự thân mật vội vã và những lời đề nghị tài chính hoặc vật chất bất thường từ một người mới quen biết."
+  },
+  "5.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự hiểu biết sâu sắc về các thủ thuật tâm lý của kẻ săn mồi là vũ khí phòng vệ hiệu quả nhất."
+  },
+  "5.05#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những kẻ săn mồi nguy hiểm thường dùng tiền bạc, quà tặng hoặc những cơ hội làm việc hấp dẫn một cách vô lý để nhanh chóng lấy lòng tin và dụ dỗ nạn nhân vào không gian kín."
+  },
+  "5.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu cảnh báo thứ hai là sự kiên quyết mời mọc sử dụng đồ uống hoặc thức ăn đã được mở sẵn và không rõ nguồn gốc."
+  },
+  "5.05#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hãy luôn ghi nhớ nguyên tắc an toàn: Tuyệt đối không tiêu thụ các loại đồ uống bị che khuất tầm mắt chuẩn bị hoặc khi người lạ cố tình thúc ép quý vị phải uống một cách bất thường."
+  },
+  "5.05#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu cảnh báo thứ ba là chiến thuật thao túng tâm lý dựa trên sự thương hại và cảm giác tội lỗi giả tạo."
+  },
+  "5.05#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những kẻ thao túng thường tự đóng vai một người cô đơn đáng thương, bị cả thế giới ruồng bỏ để khơi gợi lòng trắc ẩn của đối phương và ngăn cản họ rời đi."
+  },
+  "5.05#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi quý vị cảm thấy không thoải mái nhưng đối phương liên tục nài nỉ và tìm cách phong tỏa lối thoát hiểm, đó là lúc bản năng sinh tồn phải được kích hoạt ngay lập tức."
+  },
+  "5.05#10": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu cảnh báo thứ tư là sự bất thường của không gian sống và những mùi hương hóa chất lạ lùng trong nhà ở của người mới quen."
+  },
+  "5.05#11": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bất kỳ sự kỳ quặc nào về môi trường xung quanh, khóa cửa khác thường hay đồ vật mờ ám đều là tín hiệu khẩn cấp yêu cầu quý vị phải rời đi ngay mà không chần chừ."
+  },
+  "5.05#12": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hành động dũng cảm và tỉnh táo của Tracy Edwards trong đêm định mệnh năm 1991 là bài học mẫu mực về kỹ năng sinh tồn trong không gian kín."
+  },
+  "5.05#13": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự nhạy bén với những bất thường xung quanh sẽ giúp bảo vệ chính bản thân và những người thân yêu."
+  },
+  "5.05#14": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Giữ bình tĩnh, không kích động sự giận dữ của kẻ thủ ác, giả vờ vâng lời để làm đối phương lơ là và chớp lấy thời cơ duy nhất để thoát thân chính là chìa khóa cứu mạng."
+  },
+  "5.05#15": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khép lại hồ sơ Jeffrey Dahmer, chúng ta nhận ra rằng bóng tối tâm lý của con người là một mê cung vô cùng phức tạp và đáng sợ khi bị sự cô đơn độc hại nuốt chửng."
+  },
+  "5.05#16": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nỗi sợ bị bỏ rơi là một cảm xúc tự nhiên của con người, nhưng khi nó bị bóp méo thành lòng tham muốn chiếm hữu và tước đoạt tự do của tha nhân, nó sẽ hóa thành thảm kịch kinh hoàng."
+  },
+  "5.05#17": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ánh sáng của sự kết nối chân thành, sự tỉnh táo của lý trí và tình yêu thương trách nhiệm giữa con người với con người chính là phương thuốc màu nhiệm nhất để bảo vệ cuộc sống."
+  },
+  "5.05#18": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cảm ơn quý vị thính giả đã đồng hành cùng podcast Amber Eyes trong chuyến hành trình giải mã những bí ẩn sâu thẳm nhất của tâm lý học tội phạm."
+  },
+  "5.05#19": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Xin chào tạm biệt và hẹn gặp lại quý vị trong những hồ sơ chuyên sâu tiếp theo của chúng tôi."
+  }
+}

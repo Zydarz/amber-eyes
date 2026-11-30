@@ -20,6 +20,15 @@ Từ khoá bắt buộc: **PHẢI** · **CẤM** · **NÊN** (tuân thủ nguyê
 | **M6** | **Tối thiểu 30 phút kiểm tra tiến trình 1 lần (Quy tắc L11)** | Khi chạy sinh audio dài hàng trăm câu, AI PHẢI kiểm tra log định kỳ mỗi 30 phút (tiến độ câu, tốc độ gen, CER Whisper, cảnh báo kẹt vòng lặp multi-take). Tuyệt đối không để tiến trình chạy thả nổi không giám sát. |
 | **M5** | **Mô hình UTMOSv2 trên Mac BẮT BUỘC đặt `device="cpu"`** | PyTorch trên macOS không có CUDA; nếu không chỉ định `device="cpu"`, UTMOSv2 sẽ mặc định gọi `cuda:0` và crash `AssertionError`. |
 
+> [!IMPORTANT]
+> **Vì sao qua nhiều lớp kiểm tra mà audio vẫn có thể mất tiếng (4 điểm mù cần nhớ):**
+> 1. **Lỗi ngẫu nhiên của TTS + giới hạn của `trim_silence_tail` (M3):** Higgs đôi khi sinh khoảng câm dài (21–26 s) ở giữa/đầu câu; `trim_silence_tail` chỉ cắt đuôi và dừng ngay khi gặp tiếng tách/nhiễu $\ge -45\text{ dBFS}$.
+> 2. **Nhạc nền che lấp ở cổng V4:** Cổng V4 đo trên master đã trộn nhạc nên nhạc nền lấp mất khoảng lặng giọng.
+> 3. **CER & stems giả không bắt được mất giọng:** CER chỉ đo nội dung chữ; `make_pseudo_stems.py` cắt từ master có sẵn nhạc nên không thay thế được kiểm tra mất giọng (phải dùng `qc_master_voice_presence.py`).
+> 4. **Lệch lượt trộn / dùng lại ASR cũ:** Dùng kết quả ASR của kịch bản cũ hoặc `stems` / `timeline` / `master` lệch lượt trộn (`mtime` cách nhau $> 120\text{ s}$) sẽ cho kết quả xanh giả.
+>
+> $\Rightarrow$ Luôn chạy đủ **2 tầng**: `qc_voice_sentence.py --fix --asr` trên máy TTS (M3b) và `qc_voice_gap.py` trên stems giọng gộp sau `build_audio3.py` (`AGENTS.md` A14).
+
 ---
 
 ## 1. Môi trường phần cứng và Cài đặt phần mềm

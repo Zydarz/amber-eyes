@@ -1,0 +1,1692 @@
+{
+  "_meta": {
+    "episode": "28",
+    "lang": "vi",
+    "description": "Diễn xuất & nhịp nghỉ Tập 28 (vi) — 240 câu",
+    "total_sentences": 240,
+    "pause_count": 240,
+    "rules": "G3 (4 cảm xúc an toàn) · G4 (lệch tốc độ −0,06…+0,02) · G5 (pitch = 0) · A13 (file _pause_after riêng cho từng ngôn ngữ)"
+  },
+  "_pause_after": {
+    "1.02#1": 0.5,
+    "1.02#2": 0.45,
+    "1.02#3": 0.5,
+    "1.02#4": 0.45,
+    "1.02#5": 0.5,
+    "1.02#6": 0.45,
+    "1.02#7": 0.9,
+    "1.02#8": 0.9,
+    "1.04#1": 0.5,
+    "1.04#2": 0.45,
+    "1.04#3": 0.5,
+    "1.04#4": 0.45,
+    "1.04#5": 0.5,
+    "1.04#6": 0.9,
+    "1.04#7": 0.5,
+    "1.04#8": 0.9,
+    "1.04#9": 0.9,
+    "1.06#1": 0.45,
+    "1.06#2": 0.5,
+    "1.06#3": 0.45,
+    "1.06#4": 0.5,
+    "1.06#5": 0.45,
+    "1.06#6": 0.9,
+    "1.06#7": 0.8,
+    "1.07#1": 0.5,
+    "1.07#2": 0.45,
+    "1.07#3": 0.9,
+    "1.07#4": 0.45,
+    "1.07#5": 0.9,
+    "1.07#6": 0.45,
+    "1.07#7": 0.8,
+    "1.09#1": 0.45,
+    "1.09#2": 0.5,
+    "1.09#3": 0.45,
+    "1.09#4": 0.5,
+    "1.09#5": 0.45,
+    "1.09#6": 0.5,
+    "1.09#7": 0.45,
+    "1.09#8": 0.5,
+    "1.09#9": 0.45,
+    "1.09#10": 0.9,
+    "1.09#11": 0.45,
+    "1.09#12": 0.9,
+    "1.10#1": 0.45,
+    "1.10#2": 0.5,
+    "1.10#3": 0.45,
+    "1.10#4": 0.5,
+    "1.10#5": 0.45,
+    "1.10#6": 0.5,
+    "1.10#7": 0.8,
+    "1.11#1": 0.5,
+    "1.11#2": 0.45,
+    "1.11#3": 0.5,
+    "1.11#4": 0.45,
+    "1.11#5": 0.9,
+    "1.11#6": 0.8,
+    "2.02#1": 0.5,
+    "2.02#2": 0.45,
+    "2.02#3": 0.5,
+    "2.02#4": 0.45,
+    "2.02#5": 0.9,
+    "2.04#1": 0.45,
+    "2.04#2": 0.5,
+    "2.04#3": 0.45,
+    "2.04#4": 0.5,
+    "2.04#5": 0.45,
+    "2.04#6": 0.5,
+    "2.04#7": 0.9,
+    "2.04#8": 0.9,
+    "2.06#1": 0.45,
+    "2.06#2": 0.5,
+    "2.06#3": 0.45,
+    "2.06#4": 0.9,
+    "2.06#5": 0.45,
+    "2.06#6": 0.5,
+    "2.06#7": 0.8,
+    "2.08#1": 0.5,
+    "2.08#2": 0.45,
+    "2.08#3": 0.5,
+    "2.08#4": 0.45,
+    "2.08#5": 0.9,
+    "2.08#6": 0.9,
+    "2.09#1": 0.5,
+    "2.09#2": 0.45,
+    "2.09#3": 0.5,
+    "2.09#4": 0.45,
+    "2.09#5": 0.9,
+    "2.09#6": 0.9,
+    "2.10#1": 0.5,
+    "2.10#2": 0.45,
+    "2.10#3": 0.5,
+    "2.10#4": 0.45,
+    "2.10#5": 0.5,
+    "2.10#6": 0.45,
+    "2.10#7": 0.5,
+    "2.10#8": 0.45,
+    "2.10#9": 0.5,
+    "2.10#10": 0.45,
+    "2.10#11": 0.9,
+    "2.10#12": 0.8,
+    "3.02#1": 0.5,
+    "3.02#2": 0.7,
+    "3.02#3": 0.5,
+    "3.02#4": 0.8,
+    "3.03#1": 0.5,
+    "3.03#2": 0.45,
+    "3.03#3": 0.5,
+    "3.03#4": 0.45,
+    "3.03#5": 0.5,
+    "3.03#6": 0.45,
+    "3.03#7": 0.9,
+    "3.03#8": 0.8,
+    "3.04#1": 0.5,
+    "3.04#2": 0.45,
+    "3.04#3": 0.9,
+    "3.04#4": 0.9,
+    "3.05#1": 0.5,
+    "3.05#2": 0.45,
+    "3.05#3": 0.5,
+    "3.05#4": 0.45,
+    "3.05#5": 0.5,
+    "3.05#6": 0.45,
+    "3.05#7": 0.5,
+    "3.05#8": 0.9,
+    "3.05#9": 0.8,
+    "3.06#1": 0.45,
+    "3.06#2": 0.5,
+    "3.06#3": 0.8,
+    "3.07#1": 0.7,
+    "3.07#2": 0.7,
+    "3.07#3": 0.5,
+    "3.07#4": 0.45,
+    "3.07#5": 0.5,
+    "3.07#6": 0.45,
+    "3.07#7": 0.5,
+    "3.07#8": 0.45,
+    "3.07#9": 0.5,
+    "3.07#10": 0.45,
+    "3.07#11": 0.5,
+    "3.07#12": 0.45,
+    "3.07#13": 0.5,
+    "3.07#14": 0.45,
+    "3.07#15": 0.5,
+    "3.07#16": 0.9,
+    "3.07#17": 0.9,
+    "3.07#18": 0.8,
+    "3.08#1": 0.5,
+    "3.08#2": 0.45,
+    "3.08#3": 0.5,
+    "3.08#4": 0.45,
+    "3.08#5": 0.5,
+    "3.08#6": 0.45,
+    "3.08#7": 0.9,
+    "3.08#8": 0.8,
+    "4.02#1": 0.5,
+    "4.02#2": 0.45,
+    "4.02#3": 0.5,
+    "4.02#4": 0.45,
+    "4.02#5": 0.9,
+    "4.02#6": 0.9,
+    "4.04#1": 0.5,
+    "4.04#2": 0.45,
+    "4.04#3": 0.5,
+    "4.04#4": 0.45,
+    "4.04#5": 0.9,
+    "4.06#1": 0.45,
+    "4.06#2": 0.5,
+    "4.06#3": 0.45,
+    "4.06#4": 0.5,
+    "4.06#5": 0.45,
+    "4.06#6": 0.5,
+    "4.06#7": 0.8,
+    "4.08#1": 0.5,
+    "4.08#2": 0.45,
+    "4.08#3": 0.9,
+    "4.08#4": 0.45,
+    "4.08#5": 0.9,
+    "4.09#1": 0.9,
+    "4.09#2": 0.5,
+    "4.09#3": 0.45,
+    "4.09#4": 0.5,
+    "4.09#5": 0.9,
+    "4.09#6": 0.5,
+    "4.09#7": 0.45,
+    "4.09#8": 0.9,
+    "4.10#1": 0.45,
+    "4.10#2": 0.5,
+    "4.10#3": 0.45,
+    "4.10#4": 0.5,
+    "4.10#5": 0.45,
+    "4.10#6": 0.8,
+    "4.11#1": 0.45,
+    "4.11#2": 0.5,
+    "4.11#3": 0.45,
+    "4.11#4": 0.5,
+    "4.11#5": 0.45,
+    "4.11#6": 0.5,
+    "4.11#7": 0.9,
+    "4.11#8": 0.8,
+    "4.12#1": 0.45,
+    "4.12#2": 0.5,
+    "4.12#3": 0.45,
+    "4.12#4": 0.9,
+    "4.12#5": 0.8,
+    "5.02#1": 0.5,
+    "5.02#2": 0.45,
+    "5.02#3": 0.5,
+    "5.02#4": 0.45,
+    "5.02#5": 0.5,
+    "5.02#6": 0.9,
+    "5.02#7": 0.9,
+    "5.03#1": 0.45,
+    "5.03#2": 0.5,
+    "5.03#3": 0.45,
+    "5.03#4": 0.8,
+    "5.04#1": 0.45,
+    "5.04#2": 0.5,
+    "5.04#3": 0.45,
+    "5.04#4": 0.5,
+    "5.04#5": 0.45,
+    "5.04#6": 0.5,
+    "5.04#7": 0.9,
+    "5.04#8": 0.9,
+    "5.05#1": 0.45,
+    "5.05#2": 0.5,
+    "5.05#3": 0.45,
+    "5.05#4": 0.5,
+    "5.05#5": 0.45,
+    "5.05#6": 0.5,
+    "5.05#7": 0.45,
+    "5.05#8": 0.5,
+    "5.05#9": 0.45,
+    "5.05#10": 0.5,
+    "5.05#11": 0.45,
+    "5.05#12": 0.5,
+    "5.05#13": 0.45,
+    "5.05#14": 0.5,
+    "5.05#15": 0.45,
+    "5.05#16": 0.9,
+    "5.05#17": 0.8
+  },
+  "1.02#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Vào những ngày cuối tháng 8 năm 2011, một cơn bão nhiệt đới dữ dội kèm theo mưa lớn kéo dài đã quét qua vùng trung du thuộc tỉnh Bắc Giang."
+  },
+  "1.02#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tại khu vực Phố Sàn sầm uất nằm ven Quốc lộ 31 thuộc huyện Lục Nam, một vụ cướp tiệm vàng với mức độ tàn khốc chưa từng có đã bất ngờ diễn ra."
+  },
+  "1.02#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Căn nhà bốn tầng khang trang của tiệm vàng Ngọc Bích, một cơ sở kinh doanh kim hoàn có tiếng trong vùng, đã trở thành hiện trường của một thảm kịch kinh hoàng."
+  },
+  "1.02#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cả gia đình người chủ tiệm vàng gồm hai vợ chồng và con gái nhỏ mười tám tháng tuổi đã bị kẻ thủ ác tước đoạt sinh mạng một cách tàn nhẫn."
+  },
+  "1.02#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Người duy nhất còn sống sót là cô con gái đầu lòng tám tuổi của gia đình."
+  },
+  "1.02#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự kiện chấn động này lập tức làm rung chuyển đời sống bình yên của người dân và trở thành tâm điểm chú ý đặc biệt của toàn thể xã hội."
+  },
+  "1.02#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Một bầu không khí hoang mang tột độ nhanh chóng bao trùm khắp các nẻo đường của thị trấn nhỏ ven quốc lộ."
+  },
+  "1.02#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Người dân địa phương bàng hoàng không dám tin rằng một tội ác kinh hoàng như vậy lại có thể xảy ra ngay giữa cộng đồng vốn thuần nông và yên bình."
+  },
+  "1.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khoảng gần chín giờ sáng ngày 24 tháng 8 năm 2011, những người hàng xóm xung quanh nhận thấy tiệm vàng Ngọc Bích vẫn đóng chặt cửa cuốn một cách bất thường."
+  },
+  "1.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thông thường vào giờ này mỗi ngày, cửa hàng đã mở cửa đón khách tấp nập và chủ tiệm vàng đã chuẩn bị các tủ trưng bày trang sức."
+  },
+  "1.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhiều cuộc điện thoại gọi vào số máy cá nhân của hai vợ chồng chủ tiệm đều chỉ nhận lại những hồi chuông reo kéo dài vô vọng."
+  },
+  "1.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nghi ngờ có sự cố chập điện hoặc ngạt khí bên trong căn nhà kín cổng cao tường, người thân và hàng xóm đã mượn thang trèo lên ban công tầng hai để kiểm tra."
+  },
+  "1.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi cánh cửa kính phía sau ban công hé mở, một khung cảnh tang thương tột cùng đã hiện ra trước mắt những người có mặt."
+  },
+  "1.04#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những tiếng tri hô hoảng loạn xé toang bầu không khí ẩm ướt của buổi sáng mùa mưa bão và lan nhanh khắp khu phố buôn bán sầm uất."
+  },
+  "1.04#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lực lượng công an địa phương cùng các y bác sĩ cấp cứu đã lập tức có mặt để phong tỏa hiện trường và đưa cháu bé sống sót đi viện."
+  },
+  "1.04#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Cả khu phố buôn bán náo nhiệt ven quốc lộ bỗng chốc rơi vào sự câm lặng bàng hoàng tột độ."
+  },
+  "1.04#9": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những ánh mắt hoảng sợ của người dân nhìn vào căn nhà đóng kín phản ánh sự sụp đổ hoàn toàn của cảm giác an toàn quen thuộc."
+  },
+  "1.06#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhận định đây là vụ án giết người cướp tài sản có tính chất đặc biệt nghiêm trọng, lãnh đạo Bộ Công an đã lập tức phát lệnh chỉ đạo phá án khẩn cấp."
+  },
+  "1.06#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ban chuyên án đặc biệt được thành lập với sự phối hợp chặt chẽ giữa Cục Cảnh sát Hình sự, Viện Khoa học Hình sự và Công an tỉnh Bắc Giang."
+  },
+  "1.06#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hàng trăm điều tra viên và giám định viên tinh nhuệ nhất đã được huy động về Phố Sàn để thực hiện công tác khám nghiệm hiện trường tỉ mỉ."
+  },
+  "1.06#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Mọi dấu vết đường vân, dấu vết sinh học và sợi vải trên các tầng lầu đều được soi chiếu và thu thập thận trọng."
+  },
+  "1.06#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Áp lực dư luận thời điểm đó vô cùng to lớn khi những đồn đoán về một băng nhóm giang hồ chuyên nghiệp được truyền thông lan truyền rộng rãi."
+  },
+  "1.06#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Trước sự phẫn nộ tột cùng của xã hội, lực lượng phá án hiểu rằng việc làm rõ chân tướng hung thủ là mệnh lệnh danh dự tối thượng."
+  },
+  "1.06#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Từng giả thuyết điều tra được đặt lên bàn cân phân tích kỹ lưỡng nhằm không bỏ sót bất kỳ manh mối dù là nhỏ nhất."
+  },
+  "1.07#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hãy hình dung buổi sáng hôm ấy qua ánh mắt của những người hàng xóm ở Phố Sàn."
+  },
+  "1.07#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tiệm vàng nhà anh Ngọc đã muộn mà vẫn chưa mở cửa, ai cũng lấy làm lạ."
+  },
+  "1.07#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Với bà con lối xóm, vợ chồng anh Ngọc là những người chịu thương chịu khó và hòa nhã."
+  },
+  "1.07#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khi cháu bé được đưa lên xe cứu thương, cả khu phố lặng đi vì xót xa."
+  },
+  "1.07#5": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Không ai tin nổi lại có kẻ nhẫn tâm ra tay với cả một gia đình lương thiện như vậy."
+  },
+  "1.07#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nhiều ngày sau đó, nỗi sợ hãi vẫn bao trùm cả khu phố."
+  },
+  "1.07#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Ai cũng chỉ mong lực lượng công an sớm bắt được kẻ thủ ác."
+  },
+  "1.09#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Qua công tác khám nghiệm hiện trường, các chuyên gia hình sự đã phát hiện ra nhiều dấu vết đột nhập vô cùng táo tợn nhưng cũng đầy sơ hở."
+  },
+  "1.09#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ đột nhập đã lợi dụng đêm mưa để vào nhà qua lối ban công phía trên."
+  },
+  "1.09#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn ẩn nấp bên trong căn nhà suốt nhiều giờ."
+  },
+  "1.09#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hầu hết số vàng ta và vàng tây trong các tủ kính trưng bày ở tầng một đã bị gom sạch, để lại nhiều vết cạy phá vội vã."
+  },
+  "1.09#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đặc biệt, việc hung thủ bỏ quên một số vật dụng cá nhân cùng những dấu vết sinh học lạ đã giúp lực lượng điều tra thu hẹp đáng kể diện đối tượng nghi vấn."
+  },
+  "1.09#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các dấu hiệu hiện trường phản ánh hành vi của một đối tượng đơn độc, có sự liều lĩnh bột phát và tâm lý hoảng loạn cực độ khi bị phát hiện."
+  },
+  "1.09#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những vết xáo trộn lung tung và tủ kính vỡ nát cho thấy kẻ thủ ác không hề có sự điềm tĩnh của một tên trộm nhà nghề."
+  },
+  "1.09#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn hành động trong sự cuống cuồng mất kiểm soát và vơ vét tài sản theo bản năng tháo chạy."
+  },
+  "1.09#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các chuyên gia Viện Khoa học Hình sự đã tỉ mỉ trích xuất từng mẫu AND và dấu vết sinh học vương vãi trên nền gạch."
+  },
+  "1.09#10": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những bằng chứng sinh học quý giá này khẳng định hung thủ chắc chắn đã bị thương trong quá trình giằng co với chủ nhà."
+  },
+  "1.09#11": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đây là mắt xích khoa học vững chắc giúp định hướng khoanh vùng đối tượng nghi vấn tại các cơ sở y tế lân cận."
+  },
+  "1.09#12": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bức tranh hiện trường dần hé lộ chân dung của một kẻ liều lĩnh, bế tắc và chứa đầy sự bất ổn về mặt tâm lý."
+  },
+  "1.10#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ngay khi phân tích dấu vết để lại trên các tầng lầu, chúng tôi đã nhận thấy sự hỗn loạn tâm lý rất lớn của kẻ gây án."
+  },
+  "1.10#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đây không phải là phương thức hành động của một băng nhóm tội phạm có tổ chức hay những tên cướp chuyên nghiệp dày dạn kinh nghiệm."
+  },
+  "1.10#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hung thủ đã để lại những dấu vết sinh học không thuộc về các nạn nhân, cho thấy đối tượng cũng bị thương tại hiện trường."
+  },
+  "1.10#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Qua rà soát hàng nghìn đối tượng thanh thiếu niên bất hảo trên địa bàn, chúng tôi phát hiện một thông tin trinh sát vô cùng quan trọng tại xã Thanh Sơn."
+  },
+  "1.10#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một thiếu niên mười bảy tuổi tên là Lê Văn Luyện vừa trở về nhà với vết thương ở tay và có biểu hiện bất minh về tài chính."
+  },
+  "1.10#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đối tượng này đã từng đi phụ hồ nhưng thời gian gần đây sa đà vào các quán trò chơi điện tử và có dấu hiệu nợ nần tiền bạc."
+  },
+  "1.10#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những biểu hiện bất thường về tâm lý và vết thương băng bó ở bàn tay của Luyện lập tức biến hắn thành đối tượng nghi vấn số một của chuyên án."
+  },
+  "1.11#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thông tin trinh sát quý giá ấy đã trở thành chiếc chìa khóa quyết định mở toang cánh cửa bí mật của toàn bộ chuyên án."
+  },
+  "1.11#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhưng khi lực lượng công an ập đến nơi ở của đối tượng tại xã Thanh Sơn, Lê Văn Luyện đã nhanh chân tẩu thoát vào màn sương mù vùng biên viễn."
+  },
+  "1.11#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một cuộc đại truy lùng xuyên biên giới nghẹt thở chuẩn bị mở màn để đưa kẻ thủ ác ra trước ánh sáng của công lý."
+  },
+  "1.11#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lệnh truy nã đặc biệt nguy hiểm được phát đi trên toàn bộ các phương tiện thông tin đại chúng và hệ thống cửa khẩu quốc gia."
+  },
+  "1.11#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Các mũi trinh sát hình sự phối hợp cùng bộ đội biên phòng khẩn trương siết chặt từng nẻo đường mòn miền sơn cước."
+  },
+  "1.11#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cả xã hội nín thở dõi theo từng bước chân của lực lượng chức năng trong cuộc chạy đua nghẹt thở với thời gian."
+  },
+  "2.02#1": {
+    "emotion": "neutral",
+    "speed": 0.02,
+    "pitch": 0,
+    "text": "Sau khi trốn khỏi địa phương, Lê Văn Luyện tìm đường lên vùng biên giới Lạng Sơn."
+  },
+  "2.02#2": {
+    "emotion": "neutral",
+    "speed": 0.02,
+    "pitch": 0,
+    "text": "Trước tính chất đặc biệt nghiêm trọng của vụ án, Bộ Công an đã phát lệnh truy nã đặc biệt trên toàn quốc đối với đối tượng nguy hiểm này."
+  },
+  "2.02#3": {
+    "emotion": "neutral",
+    "speed": 0.02,
+    "pitch": 0,
+    "text": "Hàng nghìn cán bộ chiến sĩ thuộc lực lượng công an và bộ đội biên phòng đã được huy động chốt chặn toàn bộ các đường mòn, lối mở dọc tuyến biên giới phía Bắc."
+  },
+  "2.02#4": {
+    "emotion": "neutral",
+    "speed": 0.02,
+    "pitch": 0,
+    "text": "Mọi thông tin nhận dạng về kẻ đào tẩu mười bảy tuổi được chuyển thẳng đến từng đồn biên phòng và các chốt kiểm soát vùng cao."
+  },
+  "2.02#5": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cuộc vây ráp quy mô chưa từng có diễn ra trong điều kiện địa hình rừng núi hiểm trở và thời tiết mưa bão khắc nghiệt."
+  },
+  "2.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn tính đường trốn ra nước ngoài qua các lối mòn biên giới."
+  },
+  "2.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ thủ ác sống trong nỗi hoang mang tột cùng và luôn nơm nớp lo sợ bị bắt giữ."
+  },
+  "2.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ban chuyên án đã phối hợp với gia đình đối tượng để thực hiện các biện pháp nghiệp vụ tác động tâm lý."
+  },
+  "2.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đồng thời, lực lượng Bộ đội Biên phòng tỉnh Lạng Sơn đã bố trí các mũi trinh sát mật phục nghiêm ngặt tại các điểm hiểm yếu ở khu vực đồn Na Hình."
+  },
+  "2.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Luyện dần nhận ra mình không còn đường lui."
+  },
+  "2.04#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chỉ vài ngày sau khi vụ án xảy ra, khoảnh khắc quyết định của chuyên án đã chính thức diễn ra."
+  },
+  "2.04#7": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Kẻ đào tẩu kiệt quệ sau những đêm dài lẩn trốn trong các lùm cây và khe suối ẩm ướt."
+  },
+  "2.04#8": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nỗi sợ hãi cái chết và sự đói khát cùng cực đã đè bẹp hoàn toàn sự liều lĩnh mù quáng ban đầu của hắn."
+  },
+  "2.06#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tại khu vực biên giới huyện Văn Lãng, tỉnh Lạng Sơn, lực lượng biên phòng đã phát hiện một thanh niên khả nghi."
+  },
+  "2.06#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đối tượng đang tìm cách di chuyển qua một con đường mòn heo hút."
+  },
+  "2.06#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các mũi phục kích đã nhanh chóng khống chế đối tượng an toàn."
+  },
+  "2.06#4": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tại Đồn Biên phòng Na Hình, người thanh niên ấy thừa nhận mình chính là Lê Văn Luyện."
+  },
+  "2.06#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Giây phút ấy, toàn bộ Ban chuyên án như trút được một gánh nặng ngàn cân."
+  },
+  "2.06#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi bị áp giải vào đồn, đối tượng có biểu hiện mệt mỏi, sợ hãi nhưng thái độ lại vô cùng lầm lì và kiệm lời."
+  },
+  "2.06#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những lời khai ngắn ngủi đầu tiên đã chính thức xác nhận việc bắt giữ thành công kẻ gây ra vụ thảm sát tiệm vàng."
+  },
+  "2.08#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lê Văn Luyện sau đó được áp giải từ Lạng Sơn về Công an tỉnh Bắc Giang dưới sự bảo vệ tối đa."
+  },
+  "2.08#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Rất đông phóng viên và người dân đã tập trung để chứng kiến kẻ gây ra thảm án."
+  },
+  "2.08#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trái ngược với những hình dung của dư luận về một gã giang hồ hung dữ, kẻ đứng trước ống kính truyền thông là một thiếu niên gầy gò."
+  },
+  "2.08#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chính sự đối lập ghê gớm giữa độ tuổi còn quá trẻ và mức độ tàn khốc của hành vi phạm tội đã đặt ra một dấu hỏi lớn cho toàn xã hội."
+  },
+  "2.08#5": {
+    "emotion": "surprised",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tại sao một thanh niên mới lớn, xuất thân từ một gia đình lao động bình thường, lại có thể thực hiện một chuỗi tội ác tày trời đến như vậy?"
+  },
+  "2.08#6": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự bình thản đến lạnh lùng trên khuôn mặt của Luyện khi đối diện với ống kính máy ảnh đã khiến nhiều người phải rùng mình kinh ngạc."
+  },
+  "2.09#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong những buổi thẩm vấn đầu tiên tại trại tạm giam, Lê Văn Luyện đã khai nhận toàn bộ quá trình phạm tội với một thái độ bình thản đến rợn người."
+  },
+  "2.09#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn khai rằng mục đích ban đầu chỉ là đột nhập trộm cắp vàng để lấy tiền chuộc chiếc xe máy mượn của người chú rể mà hắn đã đem đi cầm cố lấy tiền chơi game."
+  },
+  "2.09#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn đột nhập vào tiệm vàng từ lúc nửa đêm và ẩn nấp chờ cơ hội."
+  },
+  "2.09#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thế nhưng, khi trời vừa rạng sáng, việc bất ngờ chạm mặt người chủ nhà đã làm đảo lộn hoàn toàn kế hoạch trộm cắp ban đầu của hắn."
+  },
+  "2.09#5": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đối tượng khai nhận đã chuẩn bị sẵn hung khí từ trước nhưng khẳng định bản thân ban đầu không có ý định tước đoạt sinh mạng ai."
+  },
+  "2.09#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Tuy nhiên, sự bế tắc và nỗi hoảng loạn khi kế hoạch đổ bể đã đẩy đối tượng vào một chuỗi hành động mất kiểm soát tàn bạo."
+  },
+  "2.10#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lời khai của Luyện đã hé lộ khoảnh khắc bước ngoặt biến một vụ trộm cắp tài sản thành một thảm án."
+  },
+  "2.10#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong không gian chật hẹp của căn nhà khóa kín, sự xuất hiện bất ngờ của người chủ nhà đã làm sụp đổ hoàn toàn toan tính ban đầu của hắn."
+  },
+  "2.10#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nỗi sợ hãi tột cùng bị bắt giữ đã kích hoạt một phản ứng cuồng nộ để bịt đầu mối."
+  },
+  "2.10#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ thủ ác đã không còn kiểm soát được lý trí và gây ra một bi kịch không thể cứu vãn."
+  },
+  "2.10#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự tàn nhẫn bột phát ấy phản ánh lỗ hổng nghiêm trọng trong việc kiểm soát xung động hành vi của lứa tuổi mới lớn."
+  },
+  "2.10#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Và các chuyên gia tâm lý học tội phạm đã bắt tay vào bóc tách cấu trúc tâm thần của một tội phạm vị thành niên trượt ngã từ thế giới ảo."
+  },
+  "2.10#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ở lứa tuổi mười bảy, ranh giới giữa một hành vi bồng bột và một tội ác kinh hoàng đôi khi mỏng manh đến đáng sợ."
+  },
+  "2.10#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi bị dồn vào chân tường, những đứa trẻ thiếu hụt kỹ năng sống có xu hướng chọn những giải pháp cực đoan và hủy diệt nhất."
+  },
+  "2.10#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bi kịch tại Phố Sàn là một minh chứng đớn đau cho sự sụp đổ của hệ thống kiềm chế cảm xúc."
+  },
+  "2.10#10": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đồng thời, sự bao che mù quáng của những người thân trong gia đình sau đó cũng phơi bày những lỗ hổng đạo đức nghiêm trọng."
+  },
+  "2.10#11": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Người cha vì thương con sai cách đã tiếp tay chôn giấu tang vật và đưa con đi trốn, tự biến mình thành đồng phạm trước pháp luật."
+  },
+  "2.10#12": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tất cả những chi tiết giằng xé ấy đã đưa vụ án trở thành một hồ sơ nghiên cứu kinh điển về tâm lý học hành vi và xã hội học gia đình."
+  },
+  "3.02#1": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hồ sơ Lê Văn Luyện đã trở thành một hồi chuông cảnh tỉnh đau đớn nhất cho các nhà tâm lý học giáo dục và tội phạm học vị thành niên tại Việt Nam."
+  },
+  "3.02#2": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Dưới góc độ khoa học hành vi, làm thế nào một thiếu niên chưa tròn mười tám tuổi lại có thể thực hiện một hành vi tàn khốc vượt quá sức tưởng tượng của xã hội?"
+  },
+  "3.02#3": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Để trả lời cho câu hỏi nhức nhối ấy, các chuyên gia đã đi sâu phân tích sự phát triển tâm sinh lý dở dang của lứa tuổi vị thành niên và tác động nguy hại của thế giới ảo."
+  },
+  "3.02#4": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đó là nơi sự thiếu hụt kỹ năng sống kết hợp với sự nghiện ngập bạo lực đã tạo nên một quả bom nổ chậm trong nhân cách."
+  },
+  "3.03#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Theo các nghiên cứu về tâm thần học phát triển, não bộ của người ở lứa tuổi mười bảy chưa hoàn thiện toàn diện về mặt sinh học, đặc biệt là vùng vỏ não trước trán."
+  },
+  "3.03#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đây là khu vực chịu trách nhiệm chính trong việc kiểm soát xung động cảm xúc, cân nhắc rủi ro và đánh giá hậu quả dài hạn của hành vi."
+  },
+  "3.03#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lê Văn Luyện bỏ học từ sớm, thiếu hụt sự giáo dục nền tảng và dành phần lớn thời gian đắm chìm trong các trò chơi điện tử bạo lực."
+  },
+  "3.03#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thế giới ảo với những màn chiến đấu bạo lực không hồi kết đã tạo ra hiện tượng khử nhạy cảm cảm xúc đối với bạo lực ngoài đời thực."
+  },
+  "3.03#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi một đứa trẻ liên tục tiếp xúc với các cảnh tượng bạo lực trong game, hệ thần kinh của chúng dần coi sự hủy diệt là một điều bình thường và giảm sút nghiêm trọng lòng trắc ẩn."
+  },
+  "3.03#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là trạng thái trơ lì cảm xúc nguy hiểm, khiến đối tượng mất đi khả năng thấu cảm trước nỗi đau đớn của đồng loại."
+  },
+  "3.03#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Khi đối mặt với hoàn cảnh thực tế, những phản xạ giải quyết vấn đề bằng bạo lực trong thế giới ảo rất dễ dàng bị kích hoạt."
+  },
+  "3.03#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự biến dạng nhân cách này diễn ra âm thầm mà ngay cả những người thân cận nhất trong gia đình cũng không hề hay biết."
+  },
+  "3.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Áp lực nợ nần cùng nỗi sợ hãi gia đình phát hiện chiếc xe máy bị cầm cố đã đẩy Luyện vào ngõ cụt."
+  },
+  "3.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn không tìm kiếm sự giúp đỡ từ người thân mà tự mình vạch ra một kế hoạch kiếm tiền đầy liều lĩnh."
+  },
+  "3.04#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự non nớt trong nhận thức khiến hắn tin rằng một vụ trộm tiệm vàng có thể diễn ra êm thấm như một nhiệm vụ trong trò chơi điện tử."
+  },
+  "3.04#4": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hắn không hề lường trước được rằng đời thực không bao giờ có nút quay lại hay cơ hội làm lại từ đầu."
+  },
+  "3.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong tội phạm học, chúng tôi gọi hiện tượng này là Hội chứng chuột cùng đường hay Cơn cuồng loạn do hoảng loạn cực độ."
+  },
+  "3.05#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi đối tượng đột nhập vào một không gian kín và bất ngờ bị phát hiện, cơ chế sợ hãi nguyên thủy lập tức kích hoạt phản ứng chống trả hoặc tháo chạy."
+  },
+  "3.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ở những người trưởng thành có nhận thức đầy đủ, họ có thể buông xuôi, chấp nhận đầu hàng hoặc tìm cách chạy thoát thân."
+  },
+  "3.05#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thế nhưng với một thiếu niên mười bảy tuổi bị chi phối bởi bản năng và sự trơ lì cảm xúc, phản xạ của hắn lại là tấn công điên cuồng để bịt đầu mối."
+  },
+  "3.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong khoảnh khắc ấy, đối tượng hoàn toàn mất kiểm soát lý trí và hành động như một cỗ máy tự động theo quán tính sợ hãi."
+  },
+  "3.05#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn không còn ý thức được tính chất tàn khốc của hành vi mà chỉ bị thúc đẩy bởi một mục tiêu duy nhất: không để ai nhận diện được mình."
+  },
+  "3.05#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là một cơn hoảng loạn mù quáng, biến một vụ trộm cắp bồng bột thành một thảm kịch kinh hoàng."
+  },
+  "3.05#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hành vi này thể hiện sự sụp đổ toàn diện của năng lực ức chế hành vi ở lứa tuổi chưa thành niên."
+  },
+  "3.05#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi nỗi sợ hãi tột cùng kết hợp với sự thiếu hụt hoàn toàn về mặt đạo đức, hậu quả tạo ra luôn là sự hủy diệt khôn lường."
+  },
+  "3.06#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự ngụy biện và trốn tránh trách nhiệm thường là phản ứng tâm lý phổ biến của những kẻ phạm tội ở lứa tuổi mới lớn."
+  },
+  "3.06#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn tự huyễn hoặc bản thân rằng mọi chuyện chỉ là tai nạn ngoài ý muốn do hoàn cảnh xô đẩy."
+  },
+  "3.06#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhưng thực tế tàn khốc đã chứng minh rằng một khi ranh giới đạo đức bị vượt qua, cái giá phải trả là vô cùng đắt."
+  },
+  "3.07#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Một câu hỏi cốt lõi mà xã hội luôn đặt ra là: Tại sao kẻ thủ ác lại có những biểu hiện hối hận sau khi bị bắt giữ?"
+  },
+  "3.07#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cơ chế tâm lý thực sự đằng sau những giọt nước mắt và lời xin lỗi muộn màng ấy là gì?"
+  },
+  "3.07#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Về mặt khoa học hành vi, chúng ta cần phân biệt rất rạch ròi giữa hai trạng thái: Sự tự thương hại bản ngã và Sự ăn năn lương tri chân thực."
+  },
+  "3.07#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi vừa bị bắt và đứng trước nguy cơ đối mặt với sự trừng phạt nghiêm khắc, tâm lý phạm nhân thường rơi vào trạng thái hoảng loạn vì sự sụp đổ của tương lai cá nhân."
+  },
+  "3.07#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Họ khóc, họ cúi đầu, họ nói lời xin lỗi, nhưng phần lớn động lực lúc đó xuất phát từ nỗi sợ hãi cho chính bản thân mình."
+  },
+  "3.07#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Họ thương xót cho số phận của mình, sợ hãi cảnh giam cầm và ám ảnh trước sự căm giận của xã hội hơn là thực sự thấu cảm trọn vẹn nỗi đau của gia đình nạn nhân."
+  },
+  "3.07#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là cơ chế tự vệ tâm lý tự nhiên nhằm tìm kiếm sự tha thứ hoặc giảm nhẹ hình phạt."
+  },
+  "3.07#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Thế nhưng, sự ăn năn lương tri chân thực lại là một quá trình tâm lý diễn tiến hoàn toàn khác và cần có thời gian trưởng thành về nhận thức."
+  },
+  "3.07#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ở lứa tuổi mười bảy, hệ thần kinh của Luyện chưa đủ độ chín chắn để hiểu hết sức nặng của sự mất mát vĩnh viễn."
+  },
+  "3.07#10": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chỉ khi thời gian trôi qua trong không gian tĩnh lặng của trại giam, khi vỏ não hoàn thiện sinh học sau tuổi hai mươi lăm, sự thức tỉnh mới thực sự bắt đầu."
+  },
+  "3.07#11": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là lúc kẻ thủ ác đối diện với thực tế tàn nhẫn: gia đình tan nát, cha đi tù vì che giấu cho mình, mẹ và các em phải tha hương cầu thực trong sự kỳ thị."
+  },
+  "3.07#12": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chứng kiến sự sụp đổ toàn diện của chính dòng họ mình chính là chiếc mỏ neo hiện thực nghiền nát cơ chế ngụy biện của hắn."
+  },
+  "3.07#13": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lúc này, nỗi đau lương tâm mới chuyển hóa từ sự sợ hãi cá nhân thành chấn thương đạo đức sâu sắc."
+  },
+  "3.07#14": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ phạm tội nhận ra rằng không có bất kỳ lời xin lỗi nào, không có bất kỳ hình phạt nào có thể bù đắp được những gì đã mất."
+  },
+  "3.07#15": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự dằn vặt nội tâm lúc ấy trở thành một bản án tinh thần chung thân, nặng nề hơn mọi bức tường giam giữ."
+  },
+  "3.07#16": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nghiên cứu về cơ chế hối hận cho thấy sự chuyển biến tâm lý của con người từ trạng thái trơ lì đến thức tỉnh là một hành trình đầy đau đớn."
+  },
+  "3.07#17": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Nó đòi hỏi kẻ phạm tội phải lột bỏ toàn bộ lớp vỏ tự vệ để đối diện trực diện với sự ghê tởm của tội ác do chính mình gây ra."
+  },
+  "3.07#18": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó cũng là bài học sâu sắc nhất về giáo dục nhân cách và phục thiện trong công tác cải tạo phạm nhân."
+  },
+  "3.08#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Những phân tích khoa học hành vi đã làm sáng tỏ cơ chế tâm lý dẫn đến bước trượt dài đen tối của một thiếu niên mới lớn."
+  },
+  "3.08#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Giờ là lúc chiếc vành móng ngựa tại Tòa án Bắc Giang sẽ đưa ra phán quyết nghiêm khắc của công lý, khép lại vụ án làm rung động cả một thế hệ."
+  },
+  "3.08#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là một phiên tòa không chỉ xét xử tội ác mà còn mở ra những cuộc tranh luận pháp lý sâu sắc về nguyên tắc nhân đạo đối với người chưa thành niên."
+  },
+  "3.08#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Từng ánh mắt, từng lời khai tại phòng xử án sẽ phản ánh cuộc đấu tranh cam go giữa sự trừng phạt và tính nhân văn của pháp luật."
+  },
+  "3.08#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hàng nghìn người dân từ khắp nơi đổ về mang theo sự phẫn nộ tột cùng của cộng đồng xã hội."
+  },
+  "3.08#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Pháp đình Bắc Giang chuẩn bị bước vào một phiên xử lịch sử đầy giằng xé giữa lý trí và cảm xúc."
+  },
+  "3.08#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Mọi diễn biến tại tòa đều được truyền thông và công chúng theo dõi sát sao từng giờ."
+  },
+  "3.08#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó sẽ là thời khắc sự thật được phơi bày trọn vẹn dưới ánh sáng của nền tư pháp nghiêm minh."
+  },
+  "4.02#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sáng ngày 10 tháng 1 năm 2012, Tòa án nhân dân tỉnh Bắc Giang đã chính thức mở phiên tòa xét xử sơ thẩm công khai vụ án Lê Văn Luyện."
+  },
+  "4.02#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Rất đông người dân từ khắp nơi đã đổ về trụ sở tòa án để theo dõi phiên xử."
+  },
+  "4.02#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lực lượng cảnh sát tư pháp và cảnh sát cơ động đã phải thiết lập nhiều vòng bảo vệ an ninh nghiêm ngặt để đảm bảo trật tự cho phiên xử."
+  },
+  "4.02#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đứng trước vành móng ngựa, bị cáo Lê Văn Luyện cúi đầu khi trả lời thẩm vấn."
+  },
+  "4.02#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bản cáo trạng dài của Viện Kiểm sát nhân dân đã truy tố bị cáo về ba tội danh: Giết người, Cướp tài sản và Lạm dụng tín nhiệm chiếm đoạt tài sản."
+  },
+  "4.02#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Từng lời luận tội của vị công tố viên vang lên giữa sự im lặng ngột ngạt và những tiếng thở dài uất nghẹn của những người tham dự."
+  },
+  "4.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi được hội đồng xét xử thẩm vấn về động cơ và diễn biến gây án, Lê Văn Luyện đã thừa nhận toàn bộ hành vi phạm tội đúng như cáo trạng truy tố."
+  },
+  "4.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hắn khai nhận rằng bản thân hành động một mình, không hề có đồng phạm nào cùng đột nhập vào tiệm vàng như những đồn đoán trước đó."
+  },
+  "4.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tại tòa, Luyện bày tỏ sự ăn năn và mong được người sống sót duy nhất tha thứ."
+  },
+  "4.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tuy nhiên, sự ân hận muộn màng ấy không thể nào xoa dịu được nỗi căm phẫn tột cùng và những giọt nước mắt uất nghẹn của thân nhân người đã khuất."
+  },
+  "4.04#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Giọng nói lí nhí và ánh mắt lảng tránh của bị cáo càng làm dâng lên những làn sóng bất bình từ phía gia đình nạn nhân."
+  },
+  "4.06#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Quá trình điều tra toàn diện và lời khai của bị cáo hoàn toàn trùng khớp với các dấu vết tại hiện trường tiệm vàng."
+  },
+  "4.06#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Phần lớn số vàng mà Luyện chiếm đoạt đã được cơ quan điều tra thu hồi."
+  },
+  "4.06#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kết quả giám định độ tuổi của Viện Khoa học Hình sự xác định chính xác ngày sinh của Lê Văn Luyện là ngày 18 tháng 10 năm 1993."
+  },
+  "4.06#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Điều này đồng nghĩa với việc tại thời điểm gây án ngày 24 tháng 8 năm 2011, bị cáo mới được mười bảy tuổi, mười tháng và sáu ngày, tức chưa đủ mười tám tuổi."
+  },
+  "4.06#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đây chính là tình tiết pháp lý mấu chốt chi phối toàn bộ khung hình phạt mà pháp luật có thể áp dụng đối với bị cáo."
+  },
+  "4.06#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dù mức độ phạm tội đặc biệt nghiêm trọng và gây phẫn nộ tột cùng, nhưng việc xét xử bắt buộc phải tuân thủ nghiêm ngặt các quy định của Bộ luật Hình sự Việt Nam."
+  },
+  "4.06#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nguyên tắc pháp chế xã hội chủ nghĩa đòi hỏi sự thượng tôn pháp luật tuyệt đối và không thể nhân danh sự phẫn nộ để vi phạm luật định."
+  },
+  "4.08#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Trong suốt hai ngày diễn ra phiên tòa, những giọt nước mắt đau đớn của thân nhân gia đình bị hại đã khiến cả khán phòng không khỏi xót xa."
+  },
+  "4.08#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đại diện gia đình nạn nhân liên tục yêu cầu phải áp dụng mức án cao nhất đối với bị cáo để trả lại sự công bằng cho người đã khuất."
+  },
+  "4.08#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Một cuộc tranh luận pháp lý nảy lửa đã diễn ra giữa sự căm phẫn chính đáng của dư luận xã hội và sự thượng tôn của quy định pháp luật hiện hành."
+  },
+  "4.08#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhiều người dân mang theo di ảnh các nạn nhân đứng kín ngoài sân tòa, tạo nên một áp lực tinh thần vô cùng nặng nề đối với Hội đồng xét xử."
+  },
+  "4.08#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Không gian pháp đình rung lên trong sự xung đột giữa công lý cảm xúc và trật tự pháp quyền chuẩn mực."
+  },
+  "4.09#1": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hãy hình dung những cảm xúc giằng xé của người dân theo dõi phiên tòa mùa đông năm ấy."
+  },
+  "4.09#2": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Về mặt tình cảm, ai nấy đều căm phẫn và mong muốn hình phạt cao nhất cho kẻ thủ ác."
+  },
+  "4.09#3": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Thế nhưng, pháp luật không thể xét xử bằng sự giận dữ nhất thời."
+  },
+  "4.09#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Quy định không áp dụng án tử hình đối với người chưa thành niên là một nguyên tắc nhân đạo phổ quát mà Việt Nam đã cam kết trước cộng đồng quốc tế."
+  },
+  "4.09#5": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đó là sự bảo vệ mang tính thể chế nhằm cho những người lầm lỡ ở độ tuổi vị thành niên một cơ hội duy nhất để cải tạo và nhận thức lại giá trị cuộc sống."
+  },
+  "4.09#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bản án mười tám năm tù có thể chưa làm thỏa mãn hoàn toàn cơn giận dữ của gia đình nạn nhân, nhưng nó thể hiện tính nghiêm minh và chuẩn mực của một nền pháp quyền văn minh."
+  },
+  "4.09#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bài học lớn nhất ở đây là trách nhiệm của gia đình và xã hội trong việc uốn nắn, giáo dục con cái trước khi quá muộn."
+  },
+  "4.09#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đừng để những đứa trẻ trượt dài vào bóng tối của sự thiếu hiểu biết để rồi gây ra những bi kịch không bao giờ có thể hàn gắn."
+  },
+  "4.10#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Ngày 11 tháng 1 năm 2012, Tòa án nhân dân tỉnh Bắc Giang đã chính thức tuyên đọc bản án sơ thẩm đối với Lê Văn Luyện."
+  },
+  "4.10#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tòa tuyên phạt bị cáo mười tám năm tù về tội Giết người, mười tám năm tù về tội Cướp tài sản và chín tháng tù về tội Lạm dụng tín nhiệm chiếm đoạt tài sản."
+  },
+  "4.10#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Áp dụng Điều 74 Bộ luật Hình sự năm 1999 về người chưa thành niên phạm tội, mức hình phạt chung cao nhất không quá mười tám năm tù, hội đồng xét xử tuyên phạt Lê Văn Luyện mười tám năm tù giam."
+  },
+  "4.10#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đến ngày 30 tháng 3 năm 2012, Tòa Phúc thẩm Tòa án nhân dân Tối cao tại Hà Nội đã mở phiên phúc thẩm, bác toàn bộ kháng cáo của đại diện bị hại và giữ nguyên mức án mười tám năm tù."
+  },
+  "4.10#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các đối tượng có hành vi che giấu tội phạm và không tố giác tội phạm trong gia đình Luyện cũng lần lượt phải nhận những bản án tù thích đáng."
+  },
+  "4.10#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bản án khép lại quy trình tố tụng nhưng mở ra những câu hỏi nhức nhối về trách nhiệm của cộng đồng đối với thế hệ tương lai."
+  },
+  "4.11#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bản án đối với Lê Văn Luyện là một minh chứng rõ nét cho sự kiên định của nền tư pháp Việt Nam trước các nguyên tắc bảo vệ quyền trẻ em và người chưa thành niên."
+  },
+  "4.11#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hình phạt tù giam không chỉ là sự trừng phạt mà còn mang tính chất giáo dục, cải tạo để người phạm tội có cơ hội nhìn nhận lại lỗi lầm sâu sắc của mình."
+  },
+  "4.11#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đồng thời, vụ án cũng là hồi chuông cảnh báo khẩn thiết cho các nhà làm luật và các nhà hoạch định chính sách xã hội về việc phòng ngừa tội phạm thanh thiếu niên từ gốc rễ."
+  },
+  "4.11#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Chúng ta cần xây dựng các cơ chế hỗ trợ tâm lý học đường và kiểm soát các nội dung độc hại trên không gian mạng."
+  },
+  "4.11#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Gia đình phải là thành trì vững chắc đầu tiên phát hiện và ngăn chặn những biểu hiện lệch lạc hành vi của con em."
+  },
+  "4.11#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự kết nối tình cảm và giáo dục giá trị sống là chiếc phao cứu sinh duy nhất giúp trẻ em không rơi vào cạm bẫy tội lỗi."
+  },
+  "4.11#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đừng để sự thờ ơ của người lớn biến những đứa trẻ non nớt thành những kẻ lạc lối không nơi nương tựa."
+  },
+  "4.11#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Mỗi bản án đối với người chưa thành niên đều là một thất bại đau xót trong công tác giáo dục chung của toàn xã hội."
+  },
+  "4.12#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cánh cửa nhà tù đã khép lại sau lưng Lê Văn Luyện, nhưng những dư chấn và nỗi đau của vụ án tiệm vàng Ngọc Bích thì vẫn còn ám ảnh khôn nguôi."
+  },
+  "4.12#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đó là lời nhắc nhở nghiêm khắc về sự cảnh giác bảo vệ tài sản và những kỹ năng sống còn khi đối mặt với hiểm nguy trong đêm tối."
+  },
+  "4.12#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Bi kịch ấy đòi hỏi mỗi gia đình phải nhìn nhận lại cách quản lý con cái và chăm sóc sức khỏe tinh thần cho thanh thiếu niên."
+  },
+  "4.12#4": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Chỉ có sự đồng hành thấu hiểu của cha mẹ mới có thể ngăn chặn những mầm mống sa ngã từ sớm."
+  },
+  "4.12#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Và giờ đây, những bài học đắt giá ấy cần được đúc kết thành những nguyên tắc hành vi thiết thực để bảo vệ mỗi mái ấm bình yên."
+  },
+  "5.02#1": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hơn một thập kỷ đã trôi qua kể từ đêm mưa bão định mệnh năm 2011 tại Phố Sàn, nhịp sống sầm uất đã quay trở lại trên những con phố kinh doanh của huyện Lục Nam."
+  },
+  "5.02#2": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Người con gái nhỏ năm xưa nay đã trưởng thành, lớn lên trong sự yêu thương và đùm bọc của người thân và cộng đồng."
+  },
+  "5.02#3": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Thời gian có thể làm mờ đi nhiều thứ, nhưng những bài học đắt giá về an toàn cộng đồng và quản lý thanh thiếu niên thì chưa bao giờ cũ."
+  },
+  "5.02#4": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự bình yên của mỗi mái ấm không chỉ phụ thuộc vào sự nghiêm minh của pháp luật, mà còn bắt đầu từ sự cảnh giác sáng suốt của từng cá nhân trong đời sống hàng ngày."
+  },
+  "5.02#5": {
+    "emotion": "neutral",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Những vết thương thể xác có thể lành lặn theo năm tháng, nhưng ký ức đau thương vẫn đòi hỏi một sự nhìn nhận nghiêm túc từ toàn xã hội."
+  },
+  "5.02#6": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Chúng ta không thể thay đổi quá khứ, nhưng hoàn toàn có thể xây dựng một tương lai an toàn hơn từ những bài học đắt giá."
+  },
+  "5.02#7": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Đó là bổn phận thiêng liêng của thế hệ đi trước đối với sự bình an của con trẻ hôm nay và mai sau."
+  },
+  "5.03#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dưới góc độ phòng ngừa tội phạm, bài học đắt giá nhất là các cơ sở kinh doanh vàng bạc, đá quý và tài sản giá trị lớn cần phải đầu tư bài bản cho hệ thống an ninh."
+  },
+  "5.03#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Việc bố trí các lớp bảo vệ từ xa, hệ thống báo động chống đột nhập tự động kết nối với cơ quan công an là những biện pháp sống còn để ngăn chặn kẻ gian từ sớm."
+  },
+  "5.03#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Đồng thời, các gia đình tuyệt đối không nên cất giữ quá nhiều tài sản tiền mặt tại nơi ở mà không có sự bảo vệ chuyên nghiệp."
+  },
+  "5.03#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự kết hợp giữa công nghệ giám sát hiện đại và ý thức cảnh giác tự thân là chiếc chìa khóa vững chắc nhất để bảo vệ cơ sở kinh doanh."
+  },
+  "5.04#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Về mặt tâm lý học hành vi, kẻ đột nhập vào ban đêm thường ở trong trạng thái căng thẳng thần kinh tột độ và rất dễ bị kích động bạo lực."
+  },
+  "5.04#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi bất ngờ phát hiện có kẻ gian trong nhà, ưu tiên số một của gia chủ phải luôn là bảo vệ tính mạng của bản thân và người thân thay vì tiếc nuối tài sản."
+  },
+  "5.04#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Việc dồn kẻ trộm vào chân tường hoặc có những hành động đối đầu trực diện bất ngờ có thể kích hoạt cơn cuồng loạn bạo lực để bịt đầu mối của chúng."
+  },
+  "5.04#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự bình tĩnh, tìm nơi ẩn nấp an toàn và kín đáo báo tin cho lực lượng chức năng là kỹ năng sinh tồn quan trọng nhất trong tình huống hiểm nghèo."
+  },
+  "5.04#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Tuyệt đối không nên mạo hiểm tính mạng để giằng co tài sản khi đối phương đã thủ sẵn vũ khí nguy hiểm trong tay."
+  },
+  "5.04#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Kẻ đột nhập khi bị đe dọa phát hiện sẽ hành động theo bản năng sinh tồn điên cuồng nhất của một con thú cùng đường."
+  },
+  "5.04#7": {
+    "emotion": "fearful",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Bảo toàn mạng sống cho bản thân và con cái luôn là chiến thắng tối thượng trong mọi cuộc đối đầu với tội phạm."
+  },
+  "5.04#8": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Sự sáng suốt trong khoảnh khắc sinh tử chính là ranh giới mong manh giữa sự sống và cái chết."
+  },
+  "5.05#1": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Để giúp quý vị khán giả nâng cao ý thức cảnh giác và trang bị kỹ năng tự bảo vệ an toàn cho gia đình trước nguy cơ tội phạm đột nhập, kênh Amber Eyes xin chia sẻ bốn dấu hiệu cảnh báo đỏ kinh điển được đúc kết từ hồ sơ vụ án này."
+  },
+  "5.05#2": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu thứ nhất: Những biểu hiện sa đà quá mức vào các trò chơi điện tử bạo lực, bỏ bê học hành và sự biến dạng cảm xúc ở lứa tuổi thanh thiếu niên."
+  },
+  "5.05#3": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi một đứa trẻ dành quá nhiều thời gian trong thế giới ảo và bộc lộ sự cáu bẳn, trơ lì trước các vấn đề đạo đức, đó là tín hiệu báo động về sự suy thoái nhân cách."
+  },
+  "5.05#4": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Các bậc phụ huynh cần chủ động kiểm soát thời gian sử dụng internet của con cái, tăng cường các hoạt động thể chất và xây dựng sự kết nối cảm xúc gia đình thường xuyên."
+  },
+  "5.05#5": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu thứ hai: Tình trạng nợ nần giấu giếm, thói quen cầm cố tài sản và những khoản chi tiêu bất minh của con em trong gia đình."
+  },
+  "5.05#6": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Lê Văn Luyện đã mang xe máy đi cầm cố lấy tiền tiêu xài trước khi nảy sinh ý định cướp tài sản để chuộc lại phương tiện."
+  },
+  "5.05#7": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nếu bạn phát hiện người thân có những dấu hiệu túng quẫn tài chính bất thường hoặc tham gia vào các trò cá cược cờ bạc, hãy lập tức can thiệp và tìm giải pháp hỗ trợ kịp thời trước khi sự việc trượt dài quá xa."
+  },
+  "5.05#8": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu thứ ba: Những sơ hở chết người trong hệ thống an ninh ban đêm của các căn nhà phố, đặc biệt là các ban công và cửa kính trên các tầng cao."
+  },
+  "5.05#9": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Nhiều gia đình thường chỉ chú trọng gia cố cửa chính ở tầng trệt mà lơ là cửa ban công phía trên, tạo cơ hội cho kẻ gian lợi dụng cây xanh hay mái tôn để leo trèo đột nhập vào những đêm mưa gió."
+  },
+  "5.05#10": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hãy luôn kiểm tra và khóa chặt toàn bộ các lối ra vào, lắp đặt lưới an toàn ban công và trang bị hệ thống cảm biến chuyển động tự động chiếu sáng."
+  },
+  "5.05#11": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Dấu hiệu thứ tư: Thiếu kỹ năng ứng phó sinh tồn và xử lý tình huống khi bất ngờ đối mặt với kẻ đột nhập có vũ khí trong đêm tối."
+  },
+  "5.05#12": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Khi phát hiện có kẻ lạ trong nhà, tuyệt đối không được la hét hoảng loạn hoặc đơn độc đuổi bắt nếu không có đủ khả năng tự vệ an toàn."
+  },
+  "5.05#13": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Hãy lập tức đưa người già và trẻ nhỏ vào phòng kín, khóa chặt chốt trong, gọi điện thoại khẩn cấp cho cơ quan công an hoặc hàng xóm để được hỗ trợ kịp thời."
+  },
+  "5.05#14": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Sự an toàn tính mạng của con người phải luôn là mục tiêu tối thượng vượt lên trên mọi giá trị vật chất của đời sống."
+  },
+  "5.05#15": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Cảm ơn quý vị đã dành thời gian đồng hành cùng Amber Eyes trong tập hồ sơ tâm lý học tội phạm đầy day dứt và mang giá trị cảnh tỉnh sâu sắc ngày hôm nay."
+  },
+  "5.05#16": {
+    "emotion": "sad",
+    "speed": -0.02,
+    "pitch": 0,
+    "text": "Hãy nhấn nút đăng ký kênh, bật chuông thông báo và chia sẻ video ý nghĩa này đến những người thân xung quanh bạn để cùng nhau lan tỏa tri thức an toàn."
+  },
+  "5.05#17": {
+    "emotion": "neutral",
+    "speed": 0.0,
+    "pitch": 0,
+    "text": "Xin chào tạm biệt và hẹn gặp lại quý vị trong những tập hồ sơ tiếp theo."
+  }
+}
