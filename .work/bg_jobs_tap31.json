@@ -310,8 +310,8 @@
   {
     "name": "t31_a2_09_echo_chamber_dark_room",
     "act": 2,
-    "sentences": "2.05#5,2.05#6",
-    "desc": "Căn phòng kín với bốn bức tường gương tối phản chiếu vô tận, ẩn dụ cho chiếc buồng vang tâm lý trên không gian mạng.",
+    "sentences": "2.05#9,2.05#10",
+    "desc": "Căn phòng kín với bốn bức tường gương tối phản chiếu vô tận, ẩn dụ cho hiệu ứng buồng vang của hội nhóm ẩn danh nơi ý nghĩ lệch lạc được cổ súy và bình thường hóa.",
     "prompt": "Surreal architectural noir interior of a windowless room lined with dark mirrors reflecting a single dim blue light infinitely, metaphor for an online echo chamber, no text."
   },
   {
@@ -1156,14 +1156,37 @@
   },
   {
     "name": "t31_a2_07b_rejected_messages_dark_screen",
-    "prompt": "Deep noir graphic novel illustration, multiple dark smartphone screens fading into black except one cold glowing screen in the center, symbolic metaphor of many people refusing and only one agreeing, moody chiaroscuro lighting, no text, no letters, no watermark, 16:9"
+    "prompt": "Deep noir graphic novel illustration, a row of dark silhouetted figures each with one hand raised in refusal, one lone silhouette set apart from them reaching forward, cold blue lamplight, deep shadows, symbolic metaphor of many people refusing and only one agreeing, moody chiaroscuro lighting, 16:9",
+    "act": 2,
+    "sentences": "2.05#12,2.05#13",
+    "desc": "Hàng loạt bóng người tối cùng giơ tay từ chối, chỉ một bóng người tách ra phía trước, biểu tượng cho phần lớn người dừng lại vì ranh giới đạo đức và nỗi sợ pháp luật — chỉ một người đồng ý để hai nửa lệch lạc khớp vào nhau."
   },
   {
     "name": "t31_a2_08b_fragile_glass_threads_dark",
-    "prompt": "Deep noir graphic novel illustration, thin red threads snapped in darkness beside a cracked blank porcelain mask on a dark wooden table, symbolic metaphor of self-destruction and paralyzed survival instinct, moody chiaroscuro lighting, no text, no letters, 16:9"
+    "prompt": "Deep noir graphic novel illustration, thin red threads snapped in darkness beside a cracked blank porcelain mask on a dark wooden table, symbolic metaphor of self-destruction and paralyzed survival instinct, moody chiaroscuro lighting, no text, no letters, 16:9",
+    "act": 2,
+    "sentences": "2.05#5,2.05#6",
+    "desc": "Sợi dây đỏ mảnh bị đứt trong bóng tối bên cạnh chiếc mặt nạ sứ trắng nứt, ẩn dụ cho sợi dây neo giữ đời thực bị đứt gãy và giá trị bản thân bị xói mòn."
   },
   {
     "name": "t31_a2_10c_pathological_lock_and_key",
-    "prompt": "Deep noir graphic novel illustration, close-up of an antique iron padlock and a dark metal key fitting together under cold blue-grey rim light, deep shadows, symbolic metaphor of pathological lock-and-key between two minds, no text, no letters, 16:9"
+    "prompt": "Deep noir graphic novel illustration, close-up of an antique iron padlock and a dark metal key fitting together under cold blue-grey rim light, deep shadows, symbolic metaphor of pathological lock-and-key between two minds, no text, no letters, 16:9",
+    "act": 2,
+    "sentences": "2.05#11",
+    "desc": "Chiếc ổ khóa sắt cổ và chiếc chìa khóa khớp vào nhau dưới ánh sáng xanh xám lạnh, biểu tượng cho hiện tượng khớp khóa bệnh lý giữa hai tâm trí lệch lạc."
+  },
+  {
+    "name": "t31_a2_10d_moral_neutralization_self_deception",
+    "act": 2,
+    "sentences": "2.05#14",
+    "desc": "Bóng người trong chiếc áo khoác trắng trơn, một tay rỗng đưa ra như nhận món quà vô hình, cổ đầu thay bằng một khối bầu dục trơn không nét mặt, biểu tượng cho tự huyễn rằng mình chỉ đang đáp ứng một yêu cầu có sẵn để triệt tiêu cảm giác tội lỗi.",
+    "prompt": "Deep noir graphic novel illustration, a dark silhouetted figure in a plain undecorated white coat with one empty hand held out palm-up, the head a smooth featureless blank oval, cold blue rim light from one side, deep shadows, symbolic metaphor of self-deception and neutralizing guilt, moody chiaroscuro lighting, 16:9"
+  },
+  {
+    "name": "t31_a2_10e_inviolable_life_no_bargain",
+    "act": 2,
+    "sentences": "2.05#15,2.05#16",
+    "desc": "Bàn tay trần đặt trên mặt đá lạnh, một đường sáng trắng sắc cạnh chia làm hai bên sáng và tối, biểu tượng cho ranh giới bất khả xâm phạm — sự đồng thuận không bao giờ hợp pháp hóa hành vi.",
+    "prompt": "Deep noir graphic novel illustration, close-up of a bare human hand resting flat on a cold stone surface, a hard line of white light dividing the lit stone from deep shadow, plain bare wall behind, symbolic metaphor of an inviolable boundary that cannot be traded away, moody chiaroscuro lighting, 16:9"
   }
 ]

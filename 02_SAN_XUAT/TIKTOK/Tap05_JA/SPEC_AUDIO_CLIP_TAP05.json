@@ -1,5 +1,5 @@
 {
- "_readme": "Đặc tả audio và kịch bản dựng TikTok Tập 05 (JA) — sinh tự động bởi .work/_build_tk_tap05.py.",
+ "_readme": "Đặc tả audio và kịch bản dựng TikTok Tập 05 (JA) — cập nhật 30/11/2026.",
  "_episode": "Tap05",
  "_language": "JA",
  "_title": "紫のフロッピーディスクと悪性自己愛",
@@ -13,937 +13,638 @@
  "_clips_summary": [
   {
    "clip": "TK1",
-   "title": "紫のフロッピーディスクとメタデータの罠",
+   "title": "フロッピーディスクの罠",
    "signs": [
     4,
     8
    ],
-   "lines_count": 11,
-   "est_duration_s": 85.9
+   "lines_count": 10,
+   "est_duration_s": 54.7
   },
   {
    "clip": "TK2",
-   "title": "教会評議会議長と30年間の社会的仮面",
-   "signs": [
-    9,
-    3
-   ],
-   "lines_count": 10,
-   "est_duration_s": 85.7
-  },
-  {
-   "clip": "TK3",
-   "title": "忘却への恐怖と『要因X』という妄想の盾",
+   "title": "13年沈黙の矛盾",
    "signs": [
     6,
     5
    ],
    "lines_count": 10,
-   "est_duration_s": 87.9
+   "est_duration_s": 61.1
+  },
+  {
+   "clip": "TK3",
+   "title": "パークシティの完璧な隣人",
+   "signs": [
+    9,
+    3
+   ],
+   "lines_count": 10,
+   "est_duration_s": 62.0
   },
   {
    "clip": "TK4",
-   "title": "BTKの娘・ケリーが背負った地獄",
+   "title": "BTKの娘が迎えた結婚式の悪夢",
    "signs": [
     3,
     1
    ],
-   "lines_count": 11,
-   "est_duration_s": 82.1
+   "lines_count": 10,
+   "est_duration_s": 61.1
   },
   {
    "clip": "TK5",
-   "title": "日常に潜む仮面を見抜く4つの生存危険信号",
+   "title": "死より残酷な罰",
    "signs": [
+    4,
     10
    ],
-   "lines_count": 12,
-   "est_duration_s": 86.7
+   "lines_count": 10,
+   "est_duration_s": 57.0
   }
  ],
  "clips": {
   "TK1": {
-   "title": "紫のフロッピーディスクとメタデータの罠",
-   "theme": "自己愛の崩壊とデジタル鑑識による全能感の粉砕",
-   "signs": [
-    4,
-    8
-   ],
-   "total_est_duration_s": 85.9,
+   "title": "フロッピーディスクの罠",
    "bgm": "bgm_ambient_tension.mp3",
-   "bgm_desc": "第4幕 — 本編BGM: bgm_ambient_tension.mp3",
-   "sfx": [
-    "amb_winter_wind.wav（環境音）",
-    "fx_floppy_insert.wav",
-    "fx_keyboard_typing.wav",
-    "fx_tension_tick.wav",
-    "fx_stinger.wav"
-   ],
-   "overlays": [
-    {
-     "after_id": "TK1.01#1",
-     "text": "事件ファイル05：DENNIS RADER（BTK）",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK1.01#4",
-     "text": "3行広告494番：『レックス、送っても大丈夫だ』",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK1.01#5",
-     "text": "紫色の1.44MB MEMOREX製フロッピーディスク",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK1.01#8",
-     "text": "メタデータ抽出：DENNIS＆キリスト・ルーテル教会",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK1.01#10",
-     "text": "誇大自己愛の完全崩壊（NARCISSISTIC COLLAPSE）",
-     "dur_s": 3.0
-    }
-   ],
+   "est_duration_s": 54.7,
    "lines": [
     {
-     "clip_line_id": "TK1.01#1",
+     "id": "TK1.01#1",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.5,
+     "speed": -0.02,
+     "pause_after": 0.4,
      "bg": "tk05_handwritten_note_floppy",
-     "motion": "still",
-     "text": "30年間逃亡し続けたシリアルキラー。紫のフロッピー1枚で自ら罠に堕ちた。",
-     "src_script": "hook — không phải dữ kiện kịch bản",
-     "est_duration_s": 5.94
+     "motion": "push",
+     "text": "連続殺人犯が警察に手紙で尋ねた。フロッピーディスクは追跡されますか？",
+     "source": "hook"
     },
     {
-     "clip_line_id": "TK1.01#2",
-     "role": "H",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_handwritten_note_floppy",
-     "motion": "pan",
-     "text": "公式記録によると、彼は信じられないほど無邪気な質問を記していました：『フロッピーディスクでやり取りしてもコンピュータまで追跡されませんか？",
-     "src_script": "4.02#6",
-     "est_duration_s": 11.02
-    },
-    {
-     "clip_line_id": "TK1.01#3",
+     "id": "TK1.01#2",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_handwritten_note_floppy",
+     "motion": "pan",
+     "text": "冗談のようだが、これは三十年間逃亡を続けたBTKの実際の質問だった。",
+     "source": "4.02#6"
+    },
+    {
+     "id": "TK1.01#3",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_newspaper_classified_494",
      "motion": "still",
-     "text": "2005年1月28日、The Wichita Eagle紙の広告欄に短いメッセージが掲載されました：『レックス、送っても大丈夫だ』。",
-     "src_script": "4.04#5",
-     "est_duration_s": 11.01
+     "text": "警察はすぐさま新聞の案内欄に罠を仕掛けた。「レックス、送っても大丈夫だ」と。",
+     "source": "4.04#5"
     },
     {
-     "clip_line_id": "TK1.01#4",
-     "role": "D",
+     "id": "TK1.01#4",
+     "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_purple_floppy_disk",
      "motion": "pull",
-     "text": "封筒の中には、書類に包まれた1.44メガバイトの紫色Memorex製フロッピーディスクが入っていました。",
-     "src_script": "4.04#8",
-     "est_duration_s": 9.06
+     "text": "それを信じた彼は、紫色のフロッピーディスクを送りつけた。",
+     "source": "4.04#8"
     },
     {
-     "clip_line_id": "TK1.01#5",
+     "id": "TK1.01#5",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_digital_forensics_lab",
      "motion": "pan",
-     "text": "「紫色のディスクは厳重な証拠品管理の下、直ちにデジタル鑑識室へと運ばれました。",
-     "src_script": "4.06#1",
-     "est_duration_s": 6.49
+     "text": "彼は知らなかった。ワードファイルには隠れた履歴が残ることを。",
+     "source": "4.06#1"
     },
     {
-     "clip_line_id": "TK1.01#6",
+     "id": "TK1.01#6",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_metadata_screen",
      "motion": "push",
-     "text": "1行目には『最終更新者：Dennis』。",
-     "src_script": "4.06#6",
-     "est_duration_s": 3.62
+     "text": "わずか数分の解析で二行の文字が浮かんだ。「最終更新者：デニス」。",
+     "source": "4.06#6"
     },
     {
-     "clip_line_id": "TK1.01#7",
+     "id": "TK1.01#7",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_metadata_screen",
-     "motion": "still",
-     "text": "そして2行目には『登録団体：キリスト・ルーテル教会』」",
-     "src_script": "4.06#7",
-     "est_duration_s": 4.68
-    },
-    {
-     "clip_line_id": "TK1.01#8",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_church_website_search",
-     "motion": "pull",
-     "text": "教会の公式ウェブサイトが開き、役員名簿が表示されました：教会評議会の会長はまさにDennis Raderだったのです。",
-     "src_script": "4.08#2",
-     "est_duration_s": 10.14
+     "motion": "still",
+     "text": "そして登録組織名は「キリスト・ルーテル教会」。",
+     "source": "4.06#7"
     },
     {
-     "clip_line_id": "TK1.01#9",
+     "id": "TK1.01#8",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
+     "speed": -0.02,
+     "pause_after": 0.6,
      "bg": "tk05_interrogation_confrontation",
      "motion": "push",
-     "text": "彼はLandwehr警部を呆然と見つめ、抗議するように『なぜフロッピーについて私に嘘をついたのですか』と尋ねました。",
-     "src_script": "4.12#2",
-     "est_duration_s": 10.14
+     "text": "逮捕された彼は呆然と尋ねた。「なぜディスクについて嘘をついたんだ？」",
+     "source": "4.12#2"
     },
     {
-     "clip_line_id": "TK1.01#10",
+     "id": "TK1.01#9",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
+     "speed": -0.03,
+     "pause_after": 0.7,
      "bg": "tk05_interrogation_confrontation",
      "motion": "still",
-     "text": "Landwehr警部の答えは痛烈なまでに簡潔でした：『あなたを逮捕するためです』。",
-     "src_script": "4.12#3",
-     "est_duration_s": 7.37
+     "text": "警部補は冷ややかに答えた。「お前を逮捕するためだ」。",
+     "source": "4.12#3"
     },
     {
-     "clip_line_id": "TK1.01#11",
+     "id": "TK1.01#10",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.0,
+     "speed": -0.02,
+     "pause_after": 0.0,
      "bg": "tk05_amber_eyes_dossier_05",
      "motion": "still",
-     "text": "Amber Eyes第5話。プロフィールリンクから完全版ドキュメンタリーをご覧ください。",
-     "src_script": "CTA — không phải dữ kiện kịch bản",
-     "est_duration_s": 6.49
+     "text": "だが彼はどうやって三十年間もFBIを欺き続けたのか？本編はプロフィールのリンクから。",
+     "source": "CTA"
     }
    ]
   },
   "TK2": {
-   "title": "教会評議会議長と30年間の社会的仮面",
-   "theme": "ハロー効果と怪物性を隔離する心理的分断（コンパートメンタライゼーション）",
-   "signs": [
-    9,
-    3
-   ],
-   "total_est_duration_s": 85.7,
-   "bgm": "bgm_jazz_noir.mp3",
-   "bgm_desc": "第2幕 — 本編BGM: bgm_jazz_noir.mp3",
-   "sfx": [
-    "amb_suburban_evening.wav（環境音）",
-    "fx_lawnmower_distant.wav",
-    "fx_door_creak.wav",
-    "fx_tension_tick.wav",
-    "fx_stinger.wav"
-   ],
-   "overlays": [
-    {
-     "after_id": "TK2.01#1",
-     "text": "社会の巨大な死角：模範市民という完璧な仮面",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK2.01#4",
-     "text": "キリスト・ルーテル教会 評議会議長",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK2.01#6",
-     "text": "芝生の長さを厳格に取り締まる公務員",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK2.01#8",
-     "text": "ハロー効果（後光効果）と集団の正常性バイアス",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK2.01#9",
-     "text": "精神の分断（コンパートメンタライゼーション）",
-     "dur_s": 3.0
-    }
-   ],
+   "title": "13年沈黙の矛盾",
+   "bgm": "bgm_sub_drone.mp3",
+   "est_duration_s": 61.1,
    "lines": [
     {
-     "clip_line_id": "TK2.01#1",
+     "id": "TK2.01#1",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.5,
-     "bg": "tk05_rader_house_park_city",
-     "motion": "still",
-     "text": "敬虔な教会のリーダー。スカウトの指導員。その正体は30年間の殺人鬼。",
-     "src_script": "hook — không phải dữ kiện kịch bản",
-     "est_duration_s": 5.63
-    },
-    {
-     "clip_line_id": "TK2.01#2",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_rader_house_park_city",
-     "motion": "pan",
-     "text": "「しかし、市民を最も驚愕させたのは、Dennis Raderが周囲に完璧に構築していた社会的な仮面でした。",
-     "src_script": "2.06#1",
-     "est_duration_s": 9.06
-    },
-    {
-     "clip_line_id": "TK2.01#3",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_lutheran_church_exterior",
-     "motion": "still",
-     "text": "キリスト・ルーテル教会の教会評議会議長として、信徒から信頼されて鍵の管理や財務運営を任されていました。",
-     "src_script": "2.06#4",
-     "est_duration_s": 8.9
-    },
-    {
-     "clip_line_id": "TK2.01#4",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_scout_camp_campfire",
-     "motion": "pan",
-     "text": "カブスカウトの隊長として、地元の子供たちに野外技術や正直さの大切さを熱心に教えていました。",
-     "src_script": "2.06#5",
-     "est_duration_s": 7.92
-    },
-    {
-     "clip_line_id": "TK2.01#5",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_compliance_truck_street",
+     "speed": -0.02,
+     "pause_after": 0.4,
+     "bg": "tk05_fear_of_oblivion",
      "motion": "push",
-     "text": "そして1991年からは、Park City市役所の規則遵守指導員として、公用車で見回りを行い、芝生の長さを測り、放し飼いの動物を取り締まっていました。",
-     "src_script": "2.06#6",
-     "est_duration_s": 12.64
+     "text": "三十年間も逃げ切ったのに、なぜ犯人は自ら警察を挑発する手紙を送ったのか？",
+     "source": "hook"
     },
     {
-     "clip_line_id": "TK2.01#6",
+     "id": "TK2.01#2",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
-     "bg": "tk05_compliance_measuring_tape",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_detective_war_room",
+     "motion": "pan",
+     "text": "黙ってさえいれば、彼は生涯を自由のまま終えられるはずだった。",
+     "source": "1.14#1"
+    },
+    {
+     "id": "TK2.01#3",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_book_manuscript_desk",
      "motion": "still",
-     "text": "息が詰まるほど厳格で病的な細かさは、元軍人らしい厳格な原則主義として周囲に受け入れられていたのです。",
-     "src_script": "2.06#7",
-     "est_duration_s": 8.83
+     "text": "二〇〇四年初頭、三十周年記事が「BTKはすでに死亡したかも」と報じた。",
+     "source": "1.14#3-4"
     },
     {
-     "clip_line_id": "TK2.01#7",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
-     "bg": "tk05_two_faces_silhouette",
-     "motion": "push",
-     "text": "まさにこの『ハロー効果』と集団的な正常性バイアスが、30年間にわたり町の目を曇らせる巨大な死角を作り出しました」",
-     "src_script": "2.06#8",
-     "est_duration_s": 9.81
-    },
-    {
-     "clip_line_id": "TK2.01#8",
+     "id": "TK2.01#4",
      "role": "C",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.7,
-     "bg": "tk05_concrete_wall_divide",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_narcissist_mirror_shadow",
+     "motion": "push",
+     "text": "悪性自己愛者にとって、忘れ去られることは投獄よりも耐え難い苦痛だ。",
+     "source": "1.14#5"
+    },
+    {
+     "id": "TK2.01#5",
+     "role": "C",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_narcissist_mirror_shadow",
+     "motion": "still",
+     "text": "自分が与えた恐怖を世間が忘れることを、彼は決して許せなかった。",
+     "source": "1.14#6"
+    },
+    {
+     "id": "TK2.01#6",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_btk_signature_letter",
      "motion": "pull",
-     "text": "彼は家族や地域での生活と、暗い捕食妄想の世界との間に、見えないコンクリートの壁を築いたのです。",
-     "src_script": "3.02#3",
-     "est_duration_s": 8.71
+     "text": "注目への渇望が彼に隠れ蓑を破らせ、「怪物はまだ生きている」と手紙を書かせた。",
+     "source": "1.14#7"
     },
     {
-     "clip_line_id": "TK2.01#9",
+     "id": "TK2.01#7",
      "role": "C",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.7,
-     "bg": "tk05_family_dinner_warmth",
-     "motion": "still",
-     "text": "家族や親族は、公的な仮面を維持するための『正常性の防壁』として利用されていました。",
-     "src_script": "3.02#6",
-     "est_duration_s": 7.68
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_factor_x_shadow",
+     "motion": "push",
+     "text": "心の中で彼は「ファクターX」という妄想を作り出し、すべての罪を押し付けた。",
+     "source": "3.02#7"
     },
     {
-     "clip_line_id": "TK2.01#10",
+     "id": "TK2.01#8",
+     "role": "C",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.6,
+     "bg": "tk05_projection_mask",
+     "motion": "still",
+     "text": "そうすることで、残虐な罪を犯しながらも自分は善良な市民だと信じ込んだ。",
+     "source": "3.04#3"
+    },
+    {
+     "id": "TK2.01#9",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.0,
+     "speed": -0.02,
+     "pause_after": 0.6,
+     "bg": "tk05_two_faces_silhouette",
+     "motion": "pull",
+     "text": "記憶されたいという中毒が、彼を自らの罠へと真っ直ぐ導いたのだ。",
+     "source": "3.04#3"
+    },
+    {
+     "id": "TK2.01#10",
+     "role": "H",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.0,
      "bg": "tk05_amber_eyes_dossier_05",
      "motion": "still",
-     "text": "Amber Eyes第5話。プロフィールリンクから完全版ドキュメンタリーをご覧ください。",
-     "src_script": "CTA — không phải dữ kiện kịch bản",
-     "est_duration_s": 6.49
+     "text": "「ファクターX」の深層心理はYouTube第05話で完全解説。リンクはプロフィールに。",
+     "source": "CTA"
     }
    ]
   },
   "TK3": {
-   "title": "忘却への恐怖と『要因X』という妄想の盾",
-   "theme": "心理的起爆点と責任転嫁の防衛機制『要因X』",
-   "signs": [
-    6,
-    5
-   ],
-   "total_est_duration_s": 87.9,
-   "bgm": "bgm_sub_drone.mp3",
-   "bgm_desc": "第1/3幕 — 本編BGM: bgm_sub_drone.mp3",
-   "sfx": [
-    "amb_dark_drone.wav（環境音）",
-    "fx_newspaper_rustle.wav",
-    "fx_whisper_shadow.wav",
-    "fx_tension_tick.wav",
-    "fx_stinger.wav"
-   ],
-   "overlays": [
-    {
-     "after_id": "TK3.01#1",
-     "text": "心理的起爆点：忘れ去られる恐怖",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK3.01#3",
-     "text": "地元紙特集：『BTKは死亡した可能性が高い』",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK3.01#5",
-     "text": "悪性自己愛のプライドへの致命的一撃",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK3.01#7",
-     "text": "妄想的免責概念『要因X（FACTOR X）』",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK3.01#8",
-     "text": "道徳的中和と責任の外部転嫁",
-     "dur_s": 3.0
-    }
-   ],
+   "title": "パークシティの完璧な隣人",
+   "bgm": "bgm_jazz_noir.mp3",
+   "est_duration_s": 62.0,
    "lines": [
     {
-     "clip_line_id": "TK3.01#1",
+     "id": "TK3.01#1",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.5,
-     "bg": "tk05_fear_of_oblivion",
-     "motion": "still",
-     "text": "怪物が最も恐れるもの。それは逮捕ではなく、世間から忘れ去られること。",
-     "src_script": "hook — không phải dữ kiện kịch bản",
-     "est_duration_s": 5.63
-    },
-    {
-     "clip_line_id": "TK3.01#2",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_detective_war_room",
-     "motion": "pan",
-     "text": "「2004年3月にその書簡が届いたとき、専従班が抱いた最大の疑問は、彼がどこにいるかではなく『なぜ今なのか』という点でした。",
-     "src_script": "1.14#1",
-     "est_duration_s": 10.69
-    },
-    {
-     "clip_line_id": "TK3.01#3",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_book_manuscript_desk",
-     "motion": "still",
-     "text": "2004年初頭、The Wichita Eagle紙がBTKの最初の事件から30年を記念する特集記事を大きく連載したのです。",
-     "src_script": "1.14#3",
-     "est_duration_s": 10.36
-    },
-    {
-     "clip_line_id": "TK3.01#4",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_book_manuscript_desk",
-     "motion": "pull",
-     "text": "記事では弁護士Robert Beattieによる出版予定の本に触れ、犯人はすでに死亡したか、忘れ去られたまま刑務所で老いているのではないかという仮説を提示していました。",
-     "src_script": "1.14#4",
-     "est_duration_s": 14.1
-    },
-    {
-     "clip_line_id": "TK3.01#5",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_narcissist_mirror_shadow",
+     "speed": -0.02,
+     "pause_after": 0.4,
+     "bg": "tk05_two_faces_silhouette",
      "motion": "push",
-     "text": "悪性自己愛に憑りつかれた人格にとって、それは病的な自尊心への致命的な一撃でした。",
-     "src_script": "1.14#5",
-     "est_duration_s": 7.11
+     "text": "子供にサバイバルを教え、教会の鍵を預かり、隣人の芝生の高さまで測る男。",
+     "source": "hook"
     },
     {
-     "clip_line_id": "TK3.01#6",
+     "id": "TK3.01#2",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_narcissist_mirror_shadow",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_lutheran_church_exterior",
+     "motion": "pan",
+     "text": "デニス・レイダーはルーテル教会の評議会議長として信徒から絶大な信頼を得ていた。",
+     "source": "2.06#4"
+    },
+    {
+     "id": "TK3.01#3",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_scout_camp_campfire",
      "motion": "still",
-     "text": "Dennis Raderは、世界が自分の絶対的な支配力と恐怖を忘れ去ることに耐えられなかったのです。",
-     "src_script": "1.14#6",
-     "est_duration_s": 8.57
+     "text": "毎週末にはボーイスカウトの指導者として、子供たちに道徳と誠実さを説いていた。",
+     "source": "2.06#5"
     },
     {
-     "clip_line_id": "TK3.01#7",
+     "id": "TK3.01#4",
      "role": "D",
      "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
-     "bg": "tk05_btk_signature_letter",
-     "motion": "pull",
-     "text": "世間の注目を求める絶望的な渇望が、彼を安全な殻から飛び出させ、怪物がまだ生きていることを誇示させました」",
-     "src_script": "1.14#7",
-     "est_duration_s": 9.16
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_compliance_truck_street",
+     "motion": "push",
+     "text": "市の条例監視員としては、隣人の芝生の高さまで細かく測るほどの厳格さだった。",
+     "source": "2.06#6"
     },
     {
-     "clip_line_id": "TK3.01#8",
+     "id": "TK3.01#5",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_compliance_measuring_tape",
+     "motion": "still",
+     "text": "だが周囲はそれを「元軍人らしい規律正しい性格」と笑い飛ばしていた。",
+     "source": "2.06#7"
+    },
+    {
+     "id": "TK3.01#6",
      "role": "C",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.7,
-     "bg": "tk05_factor_x_shadow",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_rader_house_park_city",
+     "motion": "pull",
+     "text": "これが「ハロー効果」だ。道徳の仮面を被った者の悪意に、人は盲目になる。",
+     "source": "2.06#8"
+    },
+    {
+     "id": "TK3.01#7",
+     "role": "C",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_concrete_wall_divide",
      "motion": "push",
-     "text": "そしてこの分断を正当化するため、Raderは自ら妄想的な概念を作り出しました：『要因X（Factor X）』です。",
-     "src_script": "3.02#7",
-     "est_duration_s": 10.24
+     "text": "彼の頭の中には、家庭の顔と捕食者の顔を隔てる分厚いコンクリートの壁があった。",
+     "source": "3.02#3"
     },
     {
-     "clip_line_id": "TK3.01#9",
-     "role": "H",
+     "id": "TK3.01#8",
+     "role": "C",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.7,
-     "bg": "tk05_projection_mask",
+     "speed": -0.02,
+     "pause_after": 0.6,
+     "bg": "tk05_family_dinner_warmth",
      "motion": "still",
-     "text": "行動科学の観点から、『要因X』の正体とは何だったのでしょうか？」",
-     "src_script": "3.04#3",
-     "est_duration_s": 5.53
+     "text": "妻子と教会は、三十年間も街全体を欺き続けるための完璧な盾となった。",
+     "source": "3.02#6"
     },
     {
-     "clip_line_id": "TK3.01#10",
+     "id": "TK3.01#9",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.0,
+     "speed": -0.02,
+     "pause_after": 0.6,
+     "bg": "tk05_shattered_mask_confession",
+     "motion": "pull",
+     "text": "愛する家族の目の前でその仮面が砕け散る日まで、誰も気づかなかった。",
+     "source": "4.14#1"
+    },
+    {
+     "id": "TK3.01#10",
+     "role": "H",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.0,
      "bg": "tk05_amber_eyes_dossier_05",
      "motion": "still",
-     "text": "Amber Eyes第5話。プロフィールリンクから完全版ドキュメンタリーをご覧ください。",
-     "src_script": "CTA — không phải dữ kiện kịch bản",
-     "est_duration_s": 6.49
+     "text": "デニス・レイダーの完全な心理プロファイルはプロフィールのリンクから。",
+     "source": "CTA"
     }
    ]
   },
   "TK4": {
-   "title": "BTKの娘・ケリーが背負った地獄",
-   "theme": "家庭への偽りの献身と残された家族の計り知れないトラウマ",
-   "signs": [
-    3,
-    1
-   ],
-   "total_est_duration_s": 82.1,
+   "title": "BTKの娘が迎えた結婚式の悪夢",
    "bgm": "bgm_piano_warm.mp3",
-   "bgm_desc": "第4幕 — 本編BGM: bgm_piano_warm.mp3",
-   "sfx": [
-    "amb_somber_room.wav（環境音）",
-    "fx_door_knock_fbi.wav",
-    "fx_heartbeat_slow.wav",
-    "fx_tear_sob.wav"
-   ],
-   "overlays": [
-    {
-     "after_id": "TK4.01#1",
-     "text": "仮面の裏で踏みにじられた無辜の家族の悲劇",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK4.01#3",
-     "text": "KERRI RAWSON：シリアルキラーの実の娘",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK4.01#5",
-     "text": "慈愛に満ちた父親と全米を震わせた怪物の二面性",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK4.01#7",
-     "text": "最も信じた絆の残酷な裏切り",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK4.01#9",
-     "text": "生涯消えることのない魂の傷跡",
-     "dur_s": 3.0
-    }
-   ],
+   "est_duration_s": 61.1,
    "lines": [
     {
-     "clip_line_id": "TK4.01#1",
+     "id": "TK4.01#1",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.5,
+     "speed": -0.02,
+     "pause_after": 0.4,
      "bg": "tk05_kerri_rawson_tears",
      "motion": "still",
-     "text": "自転車の乗り方を教え、結婚式で手を引いてくれた父。その朝、FBIが来た。",
-     "src_script": "hook — không phải dữ kiện kịch bản",
-     "est_duration_s": 5.94
+     "text": "結婚式でバージンロードを一緒に歩いた父が、実は三十年追われた殺人鬼だった。",
+     "source": "hook"
     },
     {
-     "clip_line_id": "TK4.01#2",
+     "id": "TK4.01#2",
      "role": "H",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.6,
+     "speed": -0.03,
+     "pause_after": 0.5,
      "bg": "tk05_rader_house_park_city",
      "motion": "pan",
-     "text": "「犯人の異常な自己陶酔の裏で、無辜の家族には計り知れない悲劇が突きつけられていました。",
-     "src_script": "4.14#1",
-     "est_duration_s": 7.09
+     "text": "犯人の傲慢さの裏で、何の罪もない家族の人生は一瞬で崩壊した。",
+     "source": "4.14#1"
     },
     {
-     "clip_line_id": "TK4.01#3",
+     "id": "TK4.01#3",
      "role": "H",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.6,
-     "bg": "tk05_rader_house_park_city",
-     "motion": "pull",
-     "text": "妻のPaulaは完全に崩壊し、2人の子供は生涯をかけて築いた幼少期の記憶が灰燼に帰す苦痛を味わいました。",
-     "src_script": "4.14#2",
-     "est_duration_s": 8.45
-    },
-    {
-     "clip_line_id": "TK4.01#4",
-     "role": "H",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_kerri_rawson_tears",
-     "motion": "still",
-     "text": "Dennis Raderの実の娘であるKerri Rawsonの痛切な告白をお聞きください」",
-     "src_script": "4.14#3",
-     "est_duration_s": 7.24
-    },
-    {
-     "clip_line_id": "TK4.01#5",
-     "role": "N2",
-     "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.6,
+     "speed": -0.03,
+     "pause_after": 0.5,
      "bg": "tk05_kerri_rawson_tears",
      "motion": "push",
-     "text": "「世界は父を怪物と見なしていますが、私にとっては最も模範的な父親でした。",
-     "src_script": "4.15#1",
-     "est_duration_s": 6.38
+     "text": "デニス・レイダーの実の娘、ケリ・ローソンの言葉を聞いてほしい。",
+     "source": "4.14#3"
     },
     {
-     "clip_line_id": "TK4.01#6",
+     "id": "TK4.01#4",
+     "role": "N2",
+     "emotion": "sad",
+     "speed": -0.03,
+     "pause_after": 0.5,
+     "bg": "tk05_family_dinner_warmth",
+     "motion": "still",
+     "text": "世界中が彼を怪物と呼ぶけれど、私にとって彼は誰よりも優しい理想の父でした。",
+     "source": "4.15#1"
+    },
+    {
+     "id": "TK4.01#5",
      "role": "N2",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_family_dinner_warmth",
      "motion": "pan",
-     "text": "自転車の乗り方を教えてくれ、夏には釣りに連れて行ってくれ、結婚式には誇らしげにバージンロードを一緒に歩いてくれました。",
-     "src_script": "4.15#2",
-     "est_duration_s": 10.08
+     "text": "自転車の乗り方を教え、釣りに連れ出し、結婚式では誇らしげに腕を組んでくれました。",
+     "source": "4.15#2"
     },
     {
-     "clip_line_id": "TK4.01#7",
+     "id": "TK4.01#6",
      "role": "N2",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.7,
+     "speed": -0.03,
+     "pause_after": 0.6,
      "bg": "tk05_highway_takedown_arrest",
-     "motion": "still",
-     "text": "FBI特別捜査官がドアを叩き、父がBTKだと告げられた瞬間、足元の世界が完全に崩れ去りました。",
-     "src_script": "4.15#3",
-     "est_duration_s": 8.25
+     "motion": "push",
+     "text": "FBIがドアを叩き「父がBTKだ」と告げた瞬間、足元の地面が崩れ落ちました。",
+     "source": "4.15#3"
     },
     {
-     "clip_line_id": "TK4.01#8",
+     "id": "TK4.01#7",
      "role": "N2",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.7,
+     "speed": -0.03,
+     "pause_after": 0.6,
      "bg": "tk05_shattered_mask_confession",
      "motion": "pull",
-     "text": "最大の苦痛は単なる恐怖ではなく、信じていた絆の完全な裏切りでした。",
-     "src_script": "4.15#4",
-     "est_duration_s": 6.0
+     "text": "一番辛かったのは恐怖ではなく、信じていたすべてを裏切られた絶望です。",
+     "source": "4.15#4"
     },
     {
-     "clip_line_id": "TK4.01#9",
+     "id": "TK4.01#8",
      "role": "N2",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.7,
+     "speed": -0.03,
+     "pause_after": 0.6,
      "bg": "tk05_narcissistic_throne",
      "motion": "still",
-     "text": "毎晩おやすみのキスをしてくれた優しい父親が、数多くの家庭を破壊した悪魔だったという真実をどう受け止めればいいのでしょうか？",
-     "src_script": "4.15#5",
-     "est_duration_s": 10.5
+     "text": "毎晩おやすみと言ってくれた人が、何十もの家族を破壊した現実をどう受け入れればいいのでしょう。",
+     "source": "4.15#5"
     },
     {
-     "clip_line_id": "TK4.01#10",
+     "id": "TK4.01#9",
      "role": "N2",
      "emotion": "sad",
-     "speed_offset": -0.04,
-     "pause_after_s": 0.8,
+     "speed": -0.03,
+     "pause_after": 0.7,
      "bg": "tk05_darkened_house_exterior",
      "motion": "push",
-     "text": "それは私の残りの人生で、決して消えることのない魂の傷跡です」",
-     "src_script": "4.15#6",
-     "est_duration_s": 5.62
+     "text": "それは私が生きている限り、決して癒えることのない魂の傷です。",
+     "source": "4.15#6"
     },
     {
-     "clip_line_id": "TK4.01#11",
+     "id": "TK4.01#10",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.0,
+     "speed": -0.02,
+     "pause_after": 0.0,
      "bg": "tk05_amber_eyes_dossier_05",
      "motion": "still",
-     "text": "Amber Eyes第5話。プロフィールリンクから完全版ドキュメンタリーをご覧ください。",
-     "src_script": "CTA — không phải dữ kiện kịch bản",
-     "est_duration_s": 6.49
+     "text": "レイダー家の扉の向こうの真実は第05話本編で。リンクはプロフィールに。",
+     "source": "CTA"
     }
    ]
   },
   "TK5": {
-   "title": "日常に潜む仮面を見抜く4つの生存危険信号",
-   "theme": "被害者学とBTK事件から導き出された4つの生存危険信号",
-   "signs": [
-    10
-   ],
-   "total_est_duration_s": 86.7,
+   "title": "死より残酷な罰",
    "bgm": "bgm_piano_warm.mp3",
-   "bgm_desc": "第5幕 — 本編BGM: bgm_piano_warm.mp3",
-   "sfx": [
-    "amb_gentle_night.wav（環境音）",
-    "fx_clock_chime.wav",
-    "fx_sub_drop.wav",
-    "fx_warm_resolve.wav"
-   ],
-   "overlays": [
-    {
-     "after_id": "TK5.01#1",
-     "text": "日常の捕食者を見抜く4つの生存危険信号",
-     "dur_s": 3.0
-    },
-    {
-     "after_id": "TK5.01#2",
-     "text": "1. 極端なルール統制への異常な執着",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK5.01#4",
-     "text": "2. 熱心な社交性の裏にある浅薄な情動（共感の欠如）",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK5.01#6",
-     "text": "3. 他人の私物を密かに収集・保管する異常癖",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK5.01#8",
-     "text": "4. 自己顕示欲と称賛への病的な執着",
-     "dur_s": 2.5
-    },
-    {
-     "after_id": "TK5.01#10",
-     "text": "命を守る進化の盾：内なる直感に耳を澄ませよ",
-     "dur_s": 3.0
-    }
-   ],
+   "est_duration_s": 57.0,
    "lines": [
     {
-     "clip_line_id": "TK5.01#1",
+     "id": "TK5.01#1",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.5,
-     "bg": "tk05_amber_eyes_dossier_05",
-     "motion": "still",
-     "text": "善人の仮面に隠れた捕食者を見抜く、4つの生存シグナル。",
-     "src_script": "hook — không phải dữ kiện kịch bản",
-     "est_duration_s": 4.58
+     "speed": -0.02,
+     "pause_after": 0.4,
+     "bg": "tk05_solitary_confinement_cell",
+     "motion": "push",
+     "text": "世界中から恐れられることに中毒だった男にとって、死より恐ろしい罰とは何か？",
+     "source": "hook"
     },
     {
-     "clip_line_id": "TK5.01#2",
+     "id": "TK5.01#2",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_shattered_mask_confession",
+     "motion": "pan",
+     "text": "二〇〇五年八月十八日、ウィチタの法廷。",
+     "source": "5.01#1"
+    },
+    {
+     "id": "TK5.01#3",
+     "role": "D",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_narcissistic_throne",
+     "motion": "still",
+     "text": "デニス・レイダーに下されたのは十の連続終身刑、仮釈放なしの最低百七十五年。",
+     "source": "5.01#2"
+    },
+    {
+     "id": "TK5.01#4",
+     "role": "C",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_projection_mask",
+     "motion": "push",
+     "text": "法廷で彼は反省の色を一切見せず、ただ自分への同情ばかりを口にした。",
+     "source": "5.01#4"
+    },
+    {
+     "id": "TK5.01#5",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
+     "speed": -0.02,
+     "pause_after": 0.5,
      "bg": "tk05_solitary_confinement_cell",
      "motion": "pull",
-     "text": "さらにこの悲劇は、日常の中で悪の仮面を見抜くための重大な警鐘を鳴らしています。",
-     "src_script": "5.04#3",
-     "est_duration_s": 6.49
+     "text": "八十歳を超えた今も、彼はエルドラド刑務所の独房に閉じ込められている。",
+     "source": "5.02#1"
     },
     {
-     "clip_line_id": "TK5.01#3",
-     "role": "C",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_rule_control",
-     "motion": "still",
-     "text": "第1の信号：極端なルール統制への執着 – マイクロマネジメントと病的な頑固さ。",
-     "src_script": "5.05#2",
-     "est_duration_s": 6.9
-    },
-    {
-     "clip_line_id": "TK5.01#4",
-     "role": "C",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_rule_control",
-     "motion": "push",
-     "text": "それは抑圧された支配欲が、暴力的な形で噴出する機会をうかがっている兆候かもしれません。",
-     "src_script": "5.05#4",
-     "est_duration_s": 7.92
-    },
-    {
-     "clip_line_id": "TK5.01#5",
-     "role": "C",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_shallow_affect",
-     "motion": "still",
-     "text": "第2の信号：社交的な外面の裏にある感情的な断絶 – 浅薄な情動（Shallow Affect）。",
-     "src_script": "5.05#5",
-     "est_duration_s": 8.27
-    },
-    {
-     "clip_line_id": "TK5.01#6",
-     "role": "C",
-     "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_shallow_affect",
-     "motion": "pull",
-     "text": "公的な道徳の外套は、サイコパスが冷酷さを隠すために最も好んで羽織る隠れ蓑なのです」",
-     "src_script": "5.05#7",
-     "est_duration_s": 7.58
-    },
-    {
-     "clip_line_id": "TK5.01#7",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_secret_trophies",
-     "motion": "still",
-     "text": "第3の信号：他人の私物を戦利品のように密かに収集する習癖。",
-     "src_script": "5.06#2",
-     "est_duration_s": 5.32
-    },
-    {
-     "clip_line_id": "TK5.01#8",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_secret_trophies",
-     "motion": "push",
-     "text": "それらの収集品は異常な妄想を煽る燃料となり、深刻な侵害行為への足がかりとなります。",
-     "src_script": "5.06#4",
-     "est_duration_s": 7.27
-    },
-    {
-     "clip_line_id": "TK5.01#9",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.6,
-     "bg": "tk05_redflag_narcissistic_hubris",
-     "motion": "still",
-     "text": "そして第4の信号：どんな代償を払ってでも認められ賞賛されたいという自己愛的な渇望。",
-     "src_script": "5.06#5",
-     "est_duration_s": 7.27
-    },
-    {
-     "clip_line_id": "TK5.01#10",
-     "role": "D",
-     "emotion": "neutral",
-     "speed_offset": -0.03,
-     "pause_after_s": 0.7,
-     "bg": "tk05_redflag_narcissistic_hubris",
-     "motion": "pull",
-     "text": "彼らは長年潜伏できても、自尊心を刺激されれば自ら隙を晒して自滅への道をたどるのです」",
-     "src_script": "5.06#7",
-     "est_duration_s": 7.53
-    },
-    {
-     "clip_line_id": "TK5.01#11",
+     "id": "TK5.01#6",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.8,
-     "bg": "tk05_closing_desk",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_darkened_house_exterior",
      "motion": "still",
-     "text": "異変を感じたときは自らの内なる直感が発する微かな声に常に耳を傾けてください、直感こそが人命を守るために進化が授けた最も尊い盾だからです。",
-     "src_script": "5.08#6",
-     "est_duration_s": 11.07
+     "text": "メディアもスポットライトもなく、外の世界から完全に遮断された空間。",
+     "source": "5.02#2"
     },
     {
-     "clip_line_id": "TK5.01#12",
+     "id": "TK5.01#7",
+     "role": "C",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.5,
+     "bg": "tk05_fear_of_oblivion",
+     "motion": "push",
+     "text": "生涯注目を浴びることに執着した男にとって、完全な沈黙こそが最も残酷な地獄だ。",
+     "source": "5.02#3"
+    },
+    {
+     "id": "TK5.01#8",
      "role": "H",
      "emotion": "neutral",
-     "speed_offset": -0.02,
-     "pause_after_s": 0.0,
+     "speed": -0.02,
+     "pause_after": 0.6,
      "bg": "tk05_closing_desk",
      "motion": "still",
-     "text": "Amber Eyes第5話。プロフィールリンクから完全版ドキュメンタリーをご覧ください。",
-     "src_script": "CTA — không phải dữ kiện kịch bản",
-     "est_duration_s": 6.49
+     "text": "彼は隣人も家族も警察も三十年間欺き通した。",
+     "source": "5.08#3"
+    },
+    {
+     "id": "TK5.01#9",
+     "role": "H",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.7,
+     "bg": "tk05_closing_desk",
+     "motion": "pull",
+     "text": "だが自分の中に潜む自己愛という怪物だけには、決して勝てなかった。",
+     "source": "5.08#3"
+    },
+    {
+     "id": "TK5.01#10",
+     "role": "H",
+     "emotion": "neutral",
+     "speed": -0.02,
+     "pause_after": 0.0,
+     "bg": "tk05_amber_eyes_dossier_05",
+     "motion": "still",
+     "text": "三十年に及ぶBTK事件の全記録はYouTube「Amber Eyes」で。リンクはプロフィールに。",
+     "source": "CTA"
     }
    ]
   }

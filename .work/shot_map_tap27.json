@@ -42,13 +42,21 @@
   "name": "t27_a1_06_morning_news_commotion_rural",
   "codes": [
    "1.02#6",
-   "1.02#7",
-   "1.02#8"
+   "1.02#7"
   ],
-  "est": 25.5
+  "est": 16.5
  },
  {
   "id": "1-006",
+  "act": 1,
+  "name": "t27_a1_06b_bright_midday_countryside_with_one_long_dark_shadow",
+  "codes": [
+   "1.02#8"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "1-007",
   "act": 1,
   "name": "t27_a1_08_worker_motorbike_arrival_dawn",
   "codes": [
@@ -57,7 +65,7 @@
   "est": 9.9
  },
  {
-  "id": "1-007",
+  "id": "1-008",
   "act": 1,
   "name": "t27_a1_03_wood_processing_yard_silent",
   "codes": [
@@ -66,7 +74,7 @@
   "est": 8.8
  },
  {
-  "id": "1-008",
+  "id": "1-009",
   "act": 1,
   "name": "t27_a1_09_iron_gate_creaking_ajar",
   "codes": [
@@ -75,7 +83,7 @@
   "est": 3.5
  },
  {
-  "id": "1-009",
+  "id": "1-010",
   "act": 1,
   "name": "t27_a1_10_worker_running_frantic_courtyard",
   "codes": [
@@ -85,7 +93,7 @@
   "est": 9.0
  },
  {
-  "id": "1-010",
+  "id": "1-011",
   "act": 1,
   "name": "t27_a1_11_distress_call_landline_phone",
   "codes": [
@@ -94,18 +102,26 @@
   "est": 9.1
  },
  {
-  "id": "1-011",
+  "id": "1-012",
   "act": 1,
   "name": "t27_a1_13_yellow_police_barrier_perimeter",
   "codes": [
    "1.04#7",
-   "1.04#8",
-   "1.04#9"
+   "1.04#8"
   ],
-  "est": 22.2
+  "est": 14.8
  },
  {
-  "id": "1-012",
+  "id": "1-013",
+  "act": 1,
+  "name": "t27_a1_13b_workers_frozen_in_front_of_iron_gate_mist_backs",
+  "codes": [
+   "1.04#9"
+  ],
+  "est": 7.4
+ },
+ {
+  "id": "1-014",
   "act": 1,
   "name": "t27_a1_15_c45_ministry_convoy_highway",
   "codes": [
@@ -114,7 +130,7 @@
   "est": 8.5
  },
  {
-  "id": "1-013",
+  "id": "1-015",
   "act": 1,
   "name": "t27_a1_14_provincial_police_convoy_arrival",
   "codes": [
@@ -124,7 +140,7 @@
   "est": 18.1
  },
  {
-  "id": "1-014",
+  "id": "1-016",
   "act": 1,
   "name": "t27_a1_17_forensic_team_rubber_bootprints",
   "codes": [
@@ -133,7 +149,7 @@
   "est": 8.2
  },
  {
-  "id": "1-015",
+  "id": "1-017",
   "act": 1,
   "name": "t27_a1_16_forensic_detectives_dossier_briefing",
   "codes": [
@@ -142,7 +158,7 @@
   "est": 9.1
  },
  {
-  "id": "1-016",
+  "id": "1-018",
   "act": 1,
   "name": "t27_a1_28_taskforce_headquarters_night_map",
   "codes": [
@@ -152,7 +168,7 @@
   "est": 14.8
  },
  {
-  "id": "1-017",
+  "id": "1-019",
   "act": 1,
   "name": "t27_a1_19_worker_testimony_tearful_corner",
   "codes": [
@@ -162,7 +178,7 @@
   "est": 10.3
  },
  {
-  "id": "1-018",
+  "id": "1-020",
   "act": 1,
   "name": "t27_a1_20_woodcraft_showroom_silent_furniture",
   "codes": [
@@ -172,7 +188,7 @@
   "est": 10.1
  },
  {
-  "id": "1-019",
+  "id": "1-021",
   "act": 1,
   "name": "t27_a1_31_incense_smoke_curling_somber",
   "codes": [
@@ -182,7 +198,7 @@
   "est": 10.9
  },
  {
-  "id": "1-020",
+  "id": "1-022",
   "act": 1,
   "name": "t27_a1_18_fingerprint_magnifier_investigation",
   "codes": [
@@ -191,7 +207,7 @@
   "est": 4.3
  },
  {
-  "id": "1-021",
+  "id": "1-023",
   "act": 1,
   "name": "t27_a1_22_undisturbed_safe_expensive_valuables",
   "codes": [
@@ -201,7 +217,7 @@
   "est": 18.1
  },
  {
-  "id": "1-022",
+  "id": "1-024",
   "act": 1,
   "name": "t27_a1_24_back_alley_dirt_trail_escape",
   "codes": [
@@ -210,7 +226,7 @@
   "est": 7.1
  },
  {
-  "id": "1-023",
+  "id": "1-025",
   "act": 1,
   "name": "t27_a1_21_iron_gate_lock_tamper_inspection",
   "codes": [
@@ -219,7 +235,7 @@
   "est": 8.2
  },
  {
-  "id": "1-024",
+  "id": "1-026",
   "act": 1,
   "name": "t27_a1_25_digital_clock_3am_glow",
   "codes": [
@@ -228,7 +244,7 @@
   "est": 9.3
  },
  {
-  "id": "1-025",
+  "id": "1-027",
   "act": 1,
   "name": "t27_a1_26_phone_screen_missed_calls_night",
   "codes": [
@@ -237,7 +253,7 @@
   "est": 7.7
  },
  {
-  "id": "1-026",
+  "id": "1-028",
   "act": 1,
   "name": "t27_a1_27_shadow_conspirator_whisper_night",
   "codes": [
@@ -247,17 +263,25 @@
   "est": 19.5
  },
  {
-  "id": "1-027",
+  "id": "1-029",
   "act": 1,
   "name": "t27_a1_12_neighbors_gathering_front_fence",
   "codes": [
-   "1.09#9",
-   "1.09#10"
+   "1.09#9"
   ],
-  "est": 25.9
+  "est": 12.1
  },
  {
-  "id": "1-028",
+  "id": "1-030",
+  "act": 1,
+  "name": "t27_a1_12b_worker_silhouette_frozen_at_yard_edge_hands_on_head",
+  "codes": [
+   "1.09#10"
+  ],
+  "est": 13.8
+ },
+ {
+  "id": "1-031",
   "act": 1,
   "name": "t27_a1_23_rubber_tree_plantation_perimeter_dusk",
   "codes": [
@@ -267,7 +291,7 @@
   "est": 17.8
  },
  {
-  "id": "1-029",
+  "id": "1-032",
   "act": 1,
   "name": "t27_a1_29_detectives_profiling_personal_vendetta",
   "codes": [
@@ -277,7 +301,7 @@
   "est": 17.6
  },
  {
-  "id": "1-030",
+  "id": "1-033",
   "act": 1,
   "name": "t27_a1_32_ex_boyfriend_shadow_crying_funeral",
   "codes": [
@@ -287,7 +311,7 @@
   "est": 20.1
  },
  {
-  "id": "1-031",
+  "id": "1-034",
   "act": 1,
   "name": "t27_a1_30_funeral_tent_white_drapes_waving",
   "codes": [
@@ -297,28 +321,52 @@
   "est": 19.0
  },
  {
-  "id": "1-032",
+  "id": "1-035",
+  "act": 1,
+  "name": "t27_a1_33a_detective_silhouette_watching_mourners_with_narrowed_attention",
+  "codes": [
+   "1.10#7"
+  ],
+  "est": 10.2
+ },
+ {
+  "id": "1-036",
   "act": 1,
   "name": "t27_a1_33_calculating_eyes_peeking_fingers",
   "codes": [
-   "1.10#7",
-   "1.11#1",
-   "1.11#2"
+   "1.11#1"
   ],
-  "est": 27.5
+  "est": 9.1
  },
  {
-  "id": "1-033",
+  "id": "1-037",
+  "act": 1,
+  "name": "t27_a1_33b_single_tear_falling_into_dark_pool_with_looming_shadow",
+  "codes": [
+   "1.11#2"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "1-038",
+  "act": 1,
+  "name": "t27_a1_07a_dark_ink_spreading_in_water_toward_village_lamps",
+  "codes": [
+   "1.11#3"
+  ],
+  "est": 7.4
+ },
+ {
+  "id": "1-039",
   "act": 1,
   "name": "t27_a1_07_rural_hamlet_fear_creeping",
   "codes": [
-   "1.11#3",
    "1.11#4"
   ],
-  "est": 20.1
+  "est": 12.7
  },
  {
-  "id": "1-034",
+  "id": "1-040",
   "act": 1,
   "name": "t27_a1_34_act1_closing_dossier_rain_falling",
   "codes": [
@@ -328,7 +376,7 @@
   "est": 14.2
  },
  {
-  "id": "2-035",
+  "id": "2-041",
   "act": 2,
   "name": "t27_a2_02_young_man_consoling_relatives_mask",
   "codes": [
@@ -338,7 +386,7 @@
   "est": 18.4
  },
  {
-  "id": "2-036",
+  "id": "2-042",
   "act": 2,
   "name": "t27_a2_01_mourner_crowd_observant_eyes",
   "codes": [
@@ -347,17 +395,25 @@
   "est": 8.2
  },
  {
-  "id": "2-037",
+  "id": "2-043",
   "act": 2,
   "name": "t27_a2_07_detectives_whispering_breakthrough",
   "codes": [
-   "2.02#4",
-   "2.02#5"
+   "2.02#4"
   ],
-  "est": 20.6
+  "est": 9.3
  },
  {
-  "id": "2-038",
+  "id": "2-044",
+  "act": 2,
+  "name": "t27_a2_07b_nervous_silhouette_glancing_over_shoulder_funeral_tent",
+  "codes": [
+   "2.02#5"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "2-045",
   "act": 2,
   "name": "t27_a2_05_disposable_sim_cards_scattered",
   "codes": [
@@ -367,7 +423,7 @@
   "est": 19.5
  },
  {
-  "id": "2-039",
+  "id": "2-046",
   "act": 2,
   "name": "t27_a2_06_urgent_text_messages_log",
   "codes": [
@@ -377,7 +433,7 @@
   "est": 18.7
  },
  {
-  "id": "2-040",
+  "id": "2-047",
   "act": 2,
   "name": "t27_a2_03_telecom_cell_tower_night_sky",
   "codes": [
@@ -387,7 +443,7 @@
   "est": 18.4
  },
  {
-  "id": "2-041",
+  "id": "2-048",
   "act": 2,
   "name": "t27_a2_20_bloodstained_jackets_investigation",
   "codes": [
@@ -396,7 +452,7 @@
   "est": 5.2
  },
  {
-  "id": "2-042",
+  "id": "2-049",
   "act": 2,
   "name": "t27_a2_27_reconstruction_evidence_diagram_board",
   "codes": [
@@ -405,7 +461,7 @@
   "est": 10.7
  },
  {
-  "id": "2-043",
+  "id": "2-050",
   "act": 2,
   "name": "t27_a2_08_interrogation_room_metal_table",
   "codes": [
@@ -414,7 +470,7 @@
   "est": 10.2
  },
  {
-  "id": "2-044",
+  "id": "2-051",
   "act": 2,
   "name": "t27_a2_09_alibi_woodshop_hoc_mon_shadow",
   "codes": [
@@ -423,7 +479,7 @@
   "est": 6.6
  },
  {
-  "id": "2-045",
+  "id": "2-052",
   "act": 2,
   "name": "t27_a2_04_bts_signal_logs_telecom_center",
   "codes": [
@@ -433,7 +489,7 @@
   "est": 16.5
  },
  {
-  "id": "2-046",
+  "id": "2-053",
   "act": 2,
   "name": "t27_a2_10_forensic_magnifying_hand_scratches",
   "codes": [
@@ -442,7 +498,7 @@
   "est": 8.5
  },
  {
-  "id": "2-047",
+  "id": "2-054",
   "act": 2,
   "name": "t27_a2_11_psychological_collapse_slumped_shoulders",
   "codes": [
@@ -451,7 +507,7 @@
   "est": 9.9
  },
  {
-  "id": "2-048",
+  "id": "2-055",
   "act": 2,
   "name": "t27_a2_12_signed_confession_document_quill",
   "codes": [
@@ -460,7 +516,7 @@
   "est": 7.7
  },
  {
-  "id": "2-049",
+  "id": "2-056",
   "act": 2,
   "name": "t27_a2_13_police_van_speeding_rain_night",
   "codes": [
@@ -469,7 +525,7 @@
   "est": 11.8
  },
  {
-  "id": "2-050",
+  "id": "2-057",
   "act": 2,
   "name": "t27_a2_16_accomplice_captured_shocked_face",
   "codes": [
@@ -478,7 +534,7 @@
   "est": 6.8
  },
  {
-  "id": "2-051",
+  "id": "2-058",
   "act": 2,
   "name": "t27_a2_18_weapon_cache_seized_evidence",
   "codes": [
@@ -487,7 +543,7 @@
   "est": 9.3
  },
  {
-  "id": "2-052",
+  "id": "2-059",
   "act": 2,
   "name": "t27_a2_26_taskforce_triumphant_press_briefing",
   "codes": [
@@ -497,7 +553,7 @@
   "est": 18.1
  },
  {
-  "id": "2-053",
+  "id": "2-060",
   "act": 2,
   "name": "t27_a2_28_public_relief_newspaper_readers",
   "codes": [
@@ -506,7 +562,7 @@
   "est": 7.7
  },
  {
-  "id": "2-054",
+  "id": "2-061",
   "act": 2,
   "name": "t27_a2_14_suburban_rental_quarters_alley",
   "codes": [
@@ -515,7 +571,7 @@
   "est": 7.7
  },
  {
-  "id": "2-055",
+  "id": "2-062",
   "act": 2,
   "name": "t27_a2_23_night_reconnaissance_motorcycle",
   "codes": [
@@ -524,7 +580,7 @@
   "est": 5.7
  },
  {
-  "id": "2-056",
+  "id": "2-063",
   "act": 2,
   "name": "t27_a2_25_weapons_purchase_market_shadow",
   "codes": [
@@ -533,7 +589,7 @@
   "est": 9.1
  },
  {
-  "id": "2-057",
+  "id": "2-064",
   "act": 2,
   "name": "t27_a2_19_white_plastic_zip_ties_bundle",
   "codes": [
@@ -542,7 +598,7 @@
   "est": 8.2
  },
  {
-  "id": "2-058",
+  "id": "2-065",
   "act": 2,
   "name": "t27_a2_24_locked_gate_unopened_relief",
   "codes": [
@@ -551,7 +607,7 @@
   "est": 5.7
  },
  {
-  "id": "2-059",
+  "id": "2-066",
   "act": 2,
   "name": "t27_a2_15_tactical_breach_wooden_door",
   "codes": [
@@ -560,7 +616,7 @@
   "est": 4.1
  },
  {
-  "id": "2-060",
+  "id": "2-067",
   "act": 2,
   "name": "t27_a2_21_third_conspirator_shadow_profile",
   "codes": [
@@ -570,7 +626,7 @@
   "est": 17.3
  },
  {
-  "id": "2-061",
+  "id": "2-068",
   "act": 2,
   "name": "t27_a2_22_whispering_conspiracy_coffee_shop",
   "codes": [
@@ -580,17 +636,25 @@
   "est": 16.5
  },
  {
-  "id": "2-062",
+  "id": "2-069",
   "act": 2,
   "name": "t27_a2_17_backpack_hidden_corner_evidence",
   "codes": [
-   "2.10#5",
-   "2.10#6"
+   "2.10#5"
   ],
-  "est": 19.8
+  "est": 11.8
  },
  {
-  "id": "2-063",
+  "id": "2-070",
+  "act": 2,
+  "name": "t27_a2_17b_tarnished_coins_on_dark_table_hand_reaching_slowly",
+  "codes": [
+   "2.10#6"
+  ],
+  "est": 8.0
+ },
+ {
+  "id": "2-071",
   "act": 2,
   "name": "t27_a2_29_handcuffed_suspects_in_convoy",
   "codes": [
@@ -600,17 +664,25 @@
   "est": 17.0
  },
  {
-  "id": "2-064",
+  "id": "2-072",
   "act": 2,
   "name": "t27_a2_30_cold_prison_hallway_solitary",
   "codes": [
-   "2.10#9",
-   "2.10#10"
+   "2.10#9"
   ],
-  "est": 20.9
+  "est": 11.6
  },
  {
-  "id": "2-065",
+  "id": "2-073",
+  "act": 2,
+  "name": "t27_a2_30b_hand_hesitating_over_door_handle_bright_light_behind_door",
+  "codes": [
+   "2.10#10"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "2-074",
   "act": 2,
   "name": "t27_a2_31_act2_closing_gavel_foreshadow",
   "codes": [
@@ -620,18 +692,26 @@
   "est": 16.2
  },
  {
-  "id": "3-066",
+  "id": "3-075",
+  "act": 3,
+  "name": "t27_a3_30a_woodworker_bench_with_tools_and_long_unlike_shadow_on_wall",
+  "codes": [
+   "3.02#1",
+   "3.02#2"
+  ],
+  "est": 21.2
+ },
+ {
+  "id": "3-076",
   "act": 3,
   "name": "t27_a3_30_psychological_dossier_analysis_act3",
   "codes": [
-   "3.02#1",
-   "3.02#2",
    "3.02#3"
   ],
-  "est": 31.6
+  "est": 10.4
  },
  {
-  "id": "3-067",
+  "id": "3-077",
   "act": 3,
   "name": "t27_a3_01_psychological_broken_mirror_ego",
   "codes": [
@@ -641,7 +721,7 @@
   "est": 17.6
  },
  {
-  "id": "3-068",
+  "id": "3-078",
   "act": 3,
   "name": "t27_a3_04_luxury_lifestyle_envy_wealth",
   "codes": [
@@ -650,7 +730,7 @@
   "est": 11.3
  },
  {
-  "id": "3-069",
+  "id": "3-079",
   "act": 3,
   "name": "t27_a3_03_narcissistic_mask_cracking_open",
   "codes": [
@@ -660,7 +740,7 @@
   "est": 19.2
  },
  {
-  "id": "3-070",
+  "id": "3-080",
   "act": 3,
   "name": "t27_a3_05_rejection_letter_scornful_gaze",
   "codes": [
@@ -669,17 +749,25 @@
   "est": 10.2
  },
  {
-  "id": "3-071",
+  "id": "3-081",
+  "act": 3,
+  "name": "t27_a3_02a_cracked_bowl_mended_with_gold_seams_sunlit_windowsill",
+  "codes": [
+   "3.03#6"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "3-082",
   "act": 3,
   "name": "t27_a3_02_portrait_broken_lovers_shadows",
   "codes": [
-   "3.03#6",
    "3.03#7"
   ],
-  "est": 21.2
+  "est": 12.4
  },
  {
-  "id": "3-072",
+  "id": "3-083",
   "act": 3,
   "name": "t27_a3_06_solitary_brooding_dark_room",
   "codes": [
@@ -688,7 +776,7 @@
   "est": 9.6
  },
  {
-  "id": "3-073",
+  "id": "3-084",
   "act": 3,
   "name": "t27_a3_07_evil_blueprint_sketch_desk",
   "codes": [
@@ -698,7 +786,7 @@
   "est": 16.5
  },
  {
-  "id": "3-074",
+  "id": "3-085",
   "act": 3,
   "name": "t27_a3_08_manipulator_whispering_puppet_master",
   "codes": [
@@ -708,40 +796,64 @@
   "est": 15.3
  },
  {
-  "id": "3-075",
+  "id": "3-086",
+  "act": 3,
+  "name": "t27_a3_09a_blank_case_file_beside_two_wooden_figures_one_tall_one_small",
+  "codes": [
+   "3.05#1"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "3-087",
   "act": 3,
   "name": "t27_a3_09_vulnerable_youth_debt_pressure",
   "codes": [
-   "3.05#1",
    "3.05#2",
    "3.05#3"
   ],
-  "est": 26.4
+  "est": 17.3
  },
  {
-  "id": "3-076",
+  "id": "3-088",
   "act": 3,
   "name": "t27_a3_10_silver_tongue_false_promise_cash",
   "codes": [
    "3.05#4",
-   "3.05#5",
-   "3.05#6"
+   "3.05#5"
   ],
-  "est": 19.7
+  "est": 12.8
  },
  {
-  "id": "3-077",
+  "id": "3-089",
+  "act": 3,
+  "name": "t27_a3_10b_plain_paper_bundle_dangling_on_thread_above_reaching_hand",
+  "codes": [
+   "3.05#6"
+  ],
+  "est": 6.8
+ },
+ {
+  "id": "3-090",
+  "act": 3,
+  "name": "t27_a3_11a_poor_worker_silhouette_open_empty_hands_under_net_of_shadow",
+  "codes": [
+   "3.05#7",
+   "3.05#8"
+  ],
+  "est": 17.0
+ },
+ {
+  "id": "3-091",
   "act": 3,
   "name": "t27_a3_11_motorcycle_journey_midnight_highway",
   "codes": [
-   "3.05#7",
-   "3.05#8",
    "3.05#9"
   ],
-  "est": 26.9
+  "est": 9.9
  },
  {
-  "id": "3-078",
+  "id": "3-092",
   "act": 3,
   "name": "t27_a3_13_first_threshold_crossed_panic",
   "codes": [
@@ -750,7 +862,7 @@
   "est": 5.2
  },
  {
-  "id": "3-079",
+  "id": "3-093",
   "act": 3,
   "name": "t27_a3_14_accomplice_begging_to_retreat",
   "codes": [
@@ -759,7 +871,7 @@
   "est": 5.7
  },
  {
-  "id": "3-080",
+  "id": "3-094",
   "act": 3,
   "name": "t27_a3_15_psychological_no_exit_threat",
   "codes": [
@@ -768,7 +880,7 @@
   "est": 7.7
  },
  {
-  "id": "3-081",
+  "id": "3-095",
   "act": 3,
   "name": "t27_a3_16_psychological_trap_point_of_no_return",
   "codes": [
@@ -778,7 +890,7 @@
   "est": 12.0
  },
  {
-  "id": "3-082",
+  "id": "3-096",
   "act": 3,
   "name": "t27_a3_17_cognitive_dissonance_paralyzed_will",
   "codes": [
@@ -788,7 +900,7 @@
   "est": 17.0
  },
  {
-  "id": "3-083",
+  "id": "3-097",
   "act": 3,
   "name": "t27_a3_12_young_victim_opening_iron_gate",
   "codes": [
@@ -797,7 +909,7 @@
   "est": 10.4
  },
  {
-  "id": "3-084",
+  "id": "3-098",
   "act": 3,
   "name": "t27_a3_18_compartmentalized_mind_cold_execution",
   "codes": [
@@ -806,7 +918,7 @@
   "est": 12.1
  },
  {
-  "id": "3-085",
+  "id": "3-099",
   "act": 3,
   "name": "t27_a3_22_narcissistic_god_complex_mercy",
   "codes": [
@@ -815,7 +927,7 @@
   "est": 8.2
  },
  {
-  "id": "3-086",
+  "id": "3-100",
   "act": 3,
   "name": "t27_a3_25_washing_stained_hands_riverbank",
   "codes": [
@@ -825,7 +937,7 @@
   "est": 15.6
  },
  {
-  "id": "3-087",
+  "id": "3-101",
   "act": 3,
   "name": "t27_a3_19_mastermind_calculating_cold_stare",
   "codes": [
@@ -835,17 +947,25 @@
   "est": 21.5
  },
  {
-  "id": "3-088",
+  "id": "3-102",
   "act": 3,
   "name": "t27_a3_29_arrogant_denial_facade_duong",
   "codes": [
-   "3.07#12",
-   "3.07#13"
+   "3.07#12"
   ],
-  "est": 21.2
+  "est": 9.6
  },
  {
-  "id": "3-089",
+  "id": "3-103",
+  "act": 3,
+  "name": "t27_a3_29b_calm_silhouette_upright_in_empty_courtroom_spotlight",
+  "codes": [
+   "3.07#13"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "3-104",
   "act": 3,
   "name": "t27_a3_28_sleepless_paranoia_eyes_wide",
   "codes": [
@@ -855,7 +975,7 @@
   "est": 16.7
  },
  {
-  "id": "3-090",
+  "id": "3-105",
   "act": 3,
   "name": "t27_a3_24_fleeing_motorcycle_taillight_disappearing",
   "codes": [
@@ -865,7 +985,7 @@
   "est": 17.8
  },
  {
-  "id": "3-091",
+  "id": "3-106",
   "act": 3,
   "name": "t27_a3_23_leaving_the_crime_scene_dawn",
   "codes": [
@@ -874,7 +994,7 @@
   "est": 14.1
  },
  {
-  "id": "3-092",
+  "id": "3-107",
   "act": 3,
   "name": "t27_a3_20_baby_na_sleeping_angelic",
   "codes": [
@@ -883,7 +1003,7 @@
   "est": 9.9
  },
  {
-  "id": "3-093",
+  "id": "3-108",
   "act": 3,
   "name": "t27_a3_21_killer_holding_crying_infant",
   "codes": [
@@ -892,17 +1012,25 @@
   "est": 9.9
  },
  {
-  "id": "3-094",
+  "id": "3-109",
   "act": 3,
   "name": "t27_a3_26_burning_bloody_clothes_ash",
   "codes": [
-   "3.08#3",
-   "3.08#4"
+   "3.08#3"
   ],
-  "est": 20.6
+  "est": 11.0
  },
  {
-  "id": "3-095",
+  "id": "3-110",
+  "act": 3,
+  "name": "t27_a3_26b_glass_wall_splitting_room_hard_shadow_and_warm_light",
+  "codes": [
+   "3.08#4"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "3-111",
   "act": 3,
   "name": "t27_a3_27_splitting_spoils_filthy_cash",
   "codes": [
@@ -912,7 +1040,7 @@
   "est": 16.2
  },
  {
-  "id": "3-096",
+  "id": "3-112",
   "act": 3,
   "name": "t27_a3_31_act3_closing_shattered_mask",
   "codes": [
@@ -922,7 +1050,7 @@
   "est": 15.1
  },
  {
-  "id": "4-097",
+  "id": "4-113",
   "act": 4,
   "name": "t27_a4_01_mobile_court_stadium_crowd",
   "codes": [
@@ -931,7 +1059,7 @@
   "est": 9.1
  },
  {
-  "id": "4-098",
+  "id": "4-114",
   "act": 4,
   "name": "t27_a4_02_armed_security_perimeter_court",
   "codes": [
@@ -940,7 +1068,7 @@
   "est": 6.3
  },
  {
-  "id": "4-099",
+  "id": "4-115",
   "act": 4,
   "name": "t27_a4_03_defendants_dock_three_suspects",
   "codes": [
@@ -949,29 +1077,45 @@
   "est": 9.6
  },
  {
-  "id": "4-100",
+  "id": "4-116",
   "act": 4,
   "name": "t27_a4_04_prosecutor_reading_indictment_gavel",
   "codes": [
-   "4.02#4",
+   "4.02#4"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-117",
+  "act": 4,
+  "name": "t27_a4_04b_hushed_hall_rows_of_silhouettes_from_behind_light_beam",
+  "codes": [
    "4.02#5",
    "4.02#6"
   ],
-  "est": 24.1
+  "est": 14.5
  },
  {
-  "id": "4-101",
+  "id": "4-118",
   "act": 4,
   "name": "t27_a4_05_duong_cold_confession_microphone",
   "codes": [
-   "4.04#1",
+   "4.04#1"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "4-119",
+  "act": 4,
+  "name": "t27_a4_05b_shut_wooden_door_thin_light_beneath_motionless_silhouette",
+  "codes": [
    "4.04#2",
    "4.04#3"
   ],
-  "est": 27.2
+  "est": 18.1
  },
  {
-  "id": "4-102",
+  "id": "4-120",
   "act": 4,
   "name": "t27_a4_06_tien_weeping_remorse_dock",
   "codes": [
@@ -981,7 +1125,7 @@
   "est": 20.1
  },
  {
-  "id": "4-103",
+  "id": "4-121",
   "act": 4,
   "name": "t27_a4_12_prosecution_counter_argument_firm",
   "codes": [
@@ -991,7 +1135,7 @@
   "est": 17.6
  },
  {
-  "id": "4-104",
+  "id": "4-122",
   "act": 4,
   "name": "t27_a4_11_defense_lawyer_plea_mitigation",
   "codes": [
@@ -1000,7 +1144,7 @@
   "est": 9.9
  },
  {
-  "id": "4-105",
+  "id": "4-123",
   "act": 4,
   "name": "t27_a4_07_thoai_regret_dock_downcast",
   "codes": [
@@ -1009,39 +1153,63 @@
   "est": 9.3
  },
  {
-  "id": "4-106",
+  "id": "4-124",
   "act": 4,
   "name": "t27_a4_25_legal_code_book_open_scales",
   "codes": [
-   "4.06#5",
+   "4.06#5"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "4-125",
+  "act": 4,
+  "name": "t27_a4_25b_wooden_gavel_on_block_with_six_candles_in_a_row",
+  "codes": [
    "4.06#6",
    "4.06#7"
   ],
-  "est": 25.8
+  "est": 15.3
  },
  {
-  "id": "4-107",
+  "id": "4-126",
   "act": 4,
   "name": "t27_a4_08_victims_family_portraits_wreath",
   "codes": [
-   "4.08#1",
+   "4.08#1"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "4-127",
+  "act": 4,
+  "name": "t27_a4_08b_long_dining_table_six_empty_chairs_pale_lamp",
+  "codes": [
    "4.08#2",
    "4.08#3"
   ],
-  "est": 27.2
+  "est": 17.8
  },
  {
-  "id": "4-108",
+  "id": "4-128",
   "act": 4,
   "name": "t27_a4_09_grandmother_tears_courtroom_bench",
   "codes": [
-   "4.08#4",
-   "4.08#5"
+   "4.08#4"
   ],
-  "est": 20.9
+  "est": 9.6
  },
  {
-  "id": "4-109",
+  "id": "4-129",
+  "act": 4,
+  "name": "t27_a4_09b_two_worn_old_hands_clasped_on_bare_wooden_bench",
+  "codes": [
+   "4.08#5"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "4-130",
   "act": 4,
   "name": "t27_a4_10_public_indignation_outrage_faces",
   "codes": [
@@ -1050,17 +1218,25 @@
   "est": 7.1
  },
  {
-  "id": "4-110",
+  "id": "4-131",
   "act": 4,
   "name": "t27_a4_26_sociological_reflection_broken_bonds",
   "codes": [
-   "4.09#2",
-   "4.09#3"
+   "4.09#2"
   ],
-  "est": 21.5
+  "est": 9.9
  },
  {
-  "id": "4-111",
+  "id": "4-132",
+  "act": 4,
+  "name": "t27_a4_26b_young_men_silhouettes_in_dock_from_behind_heads_lowered",
+  "codes": [
+   "4.09#3"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "4-133",
   "act": 4,
   "name": "t27_a4_13_deliberation_room_closed_door",
   "codes": [
@@ -1070,18 +1246,26 @@
   "est": 18.4
  },
  {
-  "id": "4-112",
+  "id": "4-134",
   "act": 4,
   "name": "t27_a4_21_grieving_relatives_leaving_graves",
   "codes": [
-   "4.09#6",
+   "4.09#6"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-135",
+  "act": 4,
+  "name": "t27_a4_21b_young_saplings_tied_to_stakes_in_courtyard_at_dawn",
+  "codes": [
    "4.09#7",
    "4.09#8"
   ],
-  "est": 26.9
+  "est": 17.3
  },
  {
-  "id": "4-113",
+  "id": "4-136",
   "act": 4,
   "name": "t27_a4_14_courtroom_standing_verdict_read",
   "codes": [
@@ -1090,7 +1274,7 @@
   "est": 8.2
  },
  {
-  "id": "4-114",
+  "id": "4-137",
   "act": 4,
   "name": "t27_a4_15_chief_judge_announcing_sentence",
   "codes": [
@@ -1099,7 +1283,7 @@
   "est": 9.1
  },
  {
-  "id": "4-115",
+  "id": "4-138",
   "act": 4,
   "name": "t27_a4_19_thoai_prison_sentence_escort",
   "codes": [
@@ -1108,7 +1292,7 @@
   "est": 7.1
  },
  {
-  "id": "4-116",
+  "id": "4-139",
   "act": 4,
   "name": "t27_a4_17_duong_stoic_verdict_acceptance",
   "codes": [
@@ -1117,7 +1301,7 @@
   "est": 8.8
  },
  {
-  "id": "4-117",
+  "id": "4-140",
   "act": 4,
   "name": "t27_a4_27_appeal_hearing_supreme_court",
   "codes": [
@@ -1127,7 +1311,7 @@
   "est": 17.0
  },
  {
-  "id": "4-118",
+  "id": "4-141",
   "act": 4,
   "name": "t27_a4_16_capital_punishment_hammer_drop",
   "codes": [
@@ -1136,7 +1320,7 @@
   "est": 8.8
  },
  {
-  "id": "4-119",
+  "id": "4-142",
   "act": 4,
   "name": "t27_a4_20_police_escort_van_leaving_court",
   "codes": [
@@ -1146,7 +1330,7 @@
   "est": 19.5
  },
  {
-  "id": "4-120",
+  "id": "4-143",
   "act": 4,
   "name": "t27_a4_28_solitary_confinement_death_row",
   "codes": [
@@ -1156,7 +1340,7 @@
   "est": 16.5
  },
  {
-  "id": "4-121",
+  "id": "4-144",
   "act": 4,
   "name": "t27_a4_24_little_baby_growing_up_silhouette",
   "codes": [
@@ -1165,7 +1349,7 @@
   "est": 9.9
  },
  {
-  "id": "4-122",
+  "id": "4-145",
   "act": 4,
   "name": "t27_a4_18_tien_fainting_dock_crying_mother",
   "codes": [
@@ -1174,7 +1358,7 @@
   "est": 12.1
  },
  {
-  "id": "4-123",
+  "id": "4-146",
   "act": 4,
   "name": "t27_a4_23_empty_wood_villa_sunset_desolation",
   "codes": [
@@ -1184,7 +1368,7 @@
   "est": 14.2
  },
  {
-  "id": "4-124",
+  "id": "4-147",
   "act": 4,
   "name": "t27_a4_22_six_white_tombstones_cemetery",
   "codes": [
@@ -1194,7 +1378,7 @@
   "est": 15.9
  },
  {
-  "id": "4-125",
+  "id": "4-148",
   "act": 4,
   "name": "t27_a4_29_act4_closing_gavel_resting",
   "codes": [
@@ -1204,7 +1388,7 @@
   "est": 20.6
  },
  {
-  "id": "5-126",
+  "id": "5-149",
   "act": 5,
   "name": "t27_a5_22_sunrise_over_binh_phuoc_rubber_hills",
   "codes": [
@@ -1214,7 +1398,7 @@
   "est": 20.1
  },
  {
-  "id": "5-127",
+  "id": "5-150",
   "act": 5,
   "name": "t27_a5_20_white_lotus_blossom_muddy_pond",
   "codes": [
@@ -1223,7 +1407,7 @@
   "est": 9.9
  },
  {
-  "id": "5-128",
+  "id": "5-151",
   "act": 5,
   "name": "t27_a5_02_psychological_compass_moral_guide",
   "codes": [
@@ -1232,7 +1416,7 @@
   "est": 10.2
  },
  {
-  "id": "5-129",
+  "id": "5-152",
   "act": 5,
   "name": "t27_a5_16_emotional_intelligence_breakup_counseling",
   "codes": [
@@ -1241,7 +1425,7 @@
   "est": 6.0
  },
  {
-  "id": "5-130",
+  "id": "5-153",
   "act": 5,
   "name": "t27_a5_19_buddhist_temple_bell_morning_peace",
   "codes": [
@@ -1250,7 +1434,7 @@
   "est": 7.4
  },
  {
-  "id": "5-131",
+  "id": "5-154",
   "act": 5,
   "name": "t27_a5_21_justice_and_healing_memorial_candle",
   "codes": [
@@ -1259,7 +1443,7 @@
   "est": 8.0
  },
  {
-  "id": "5-132",
+  "id": "5-155",
   "act": 5,
   "name": "t27_a5_10_home_security_cctv_motion_sensor",
   "codes": [
@@ -1268,7 +1452,7 @@
   "est": 11.0
  },
  {
-  "id": "5-133",
+  "id": "5-156",
   "act": 5,
   "name": "t27_a5_13_emergency_hotline_dialing_113",
   "codes": [
@@ -1277,7 +1461,7 @@
   "est": 11.6
  },
  {
-  "id": "5-134",
+  "id": "5-157",
   "act": 5,
   "name": "t27_a5_12_safe_room_protocols_emergency_latch",
   "codes": [
@@ -1286,7 +1470,7 @@
   "est": 9.6
  },
  {
-  "id": "5-135",
+  "id": "5-158",
   "act": 5,
   "name": "t27_a5_15_parental_guidance_adolescent_bonds",
   "codes": [
@@ -1295,7 +1479,7 @@
   "est": 9.9
  },
  {
-  "id": "5-136",
+  "id": "5-159",
   "act": 5,
   "name": "t27_a5_06_destructive_rage_broken_belongings",
   "codes": [
@@ -1305,7 +1489,7 @@
   "est": 18.7
  },
  {
-  "id": "5-137",
+  "id": "5-160",
   "act": 5,
   "name": "t27_a5_18_psychological_support_helpline_center",
   "codes": [
@@ -1314,7 +1498,7 @@
   "est": 9.3
  },
  {
-  "id": "5-138",
+  "id": "5-161",
   "act": 5,
   "name": "t27_a5_11_perimeter_lighting_floodlight_safety",
   "codes": [
@@ -1323,7 +1507,7 @@
   "est": 9.3
  },
  {
-  "id": "5-139",
+  "id": "5-162",
   "act": 5,
   "name": "t27_a5_01_amber_eyes_owl_symbol_beacon",
   "codes": [
@@ -1333,7 +1517,7 @@
   "est": 17.8
  },
  {
-  "id": "5-140",
+  "id": "5-163",
   "act": 5,
   "name": "t27_a5_23_traffic_flowing_highway13_renewed",
   "codes": [
@@ -1343,7 +1527,7 @@
   "est": 22.6
  },
  {
-  "id": "5-141",
+  "id": "5-164",
   "act": 5,
   "name": "t27_a5_14_community_neighborhood_watch_night",
   "codes": [
@@ -1352,7 +1536,7 @@
   "est": 13.8
  },
  {
-  "id": "5-142",
+  "id": "5-165",
   "act": 5,
   "name": "t27_a5_03_redflag1_toxic_entitlement_shadow",
   "codes": [
@@ -1362,7 +1546,7 @@
   "est": 17.8
  },
  {
-  "id": "5-143",
+  "id": "5-166",
   "act": 5,
   "name": "t27_a5_05_redflag2_revenge_threat_ultimatum",
   "codes": [
@@ -1371,18 +1555,26 @@
   "est": 11.8
  },
  {
-  "id": "5-144",
+  "id": "5-167",
+  "act": 5,
+  "name": "t27_a5_04a_silhouette_observing_lit_villa_through_dark_rubber_trees_dusk",
+  "codes": [
+   "5.05#5",
+   "5.05#6"
+  ],
+  "est": 18.4
+ },
+ {
+  "id": "5-168",
   "act": 5,
   "name": "t27_a5_04_possessive_surveillance_phone_tap",
   "codes": [
-   "5.05#5",
-   "5.05#6",
    "5.05#7"
   ],
-  "est": 28.3
+  "est": 9.9
  },
  {
-  "id": "5-145",
+  "id": "5-169",
   "act": 5,
   "name": "t27_a5_07_redflag3_manipulating_vulnerable_peers",
   "codes": [
@@ -1392,7 +1584,7 @@
   "est": 19.5
  },
  {
-  "id": "5-146",
+  "id": "5-170",
   "act": 5,
   "name": "t27_a5_08_peer_pressure_criminal_trap",
   "codes": [
@@ -1401,7 +1593,7 @@
   "est": 10.7
  },
  {
-  "id": "5-147",
+  "id": "5-171",
   "act": 5,
   "name": "t27_a5_09_redflag4_false_security_complacency",
   "codes": [
@@ -1411,7 +1603,7 @@
   "est": 18.7
  },
  {
-  "id": "5-148",
+  "id": "5-172",
   "act": 5,
   "name": "t27_a5_17_legal_education_schools_assembly",
   "codes": [
@@ -1420,7 +1612,7 @@
   "est": 12.7
  },
  {
-  "id": "5-149",
+  "id": "5-173",
   "act": 5,
   "name": "t27_a5_24_host_dossier_closing_desk_reflection",
   "codes": [
@@ -1429,7 +1621,7 @@
   "est": 8.2
  },
  {
-  "id": "5-150",
+  "id": "5-174",
   "act": 5,
   "name": "t27_a5_27_closing_card_amber_eyes_dossier",
   "codes": [
@@ -1438,7 +1630,7 @@
   "est": 10.4
  },
  {
-  "id": "5-151",
+  "id": "5-175",
   "act": 5,
   "name": "t27_a5_25_call_to_action_subscribe_bell_desk",
   "codes": [
@@ -1447,7 +1639,7 @@
   "est": 9.6
  },
  {
-  "id": "5-152",
+  "id": "5-176",
   "act": 5,
   "name": "t27_a5_26_closing_studio_corner_goodbye",
   "codes": [

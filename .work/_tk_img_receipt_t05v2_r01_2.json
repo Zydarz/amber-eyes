@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468841611022542",
+   "file_name": "tk05_factor_x_shadow.jpg"
+  },
+  {
+   "node_id": "468840962863399",
+   "file_name": "tk05_projection_mask.jpg"
+  }
+ ],
+ "failed_items": []
+}

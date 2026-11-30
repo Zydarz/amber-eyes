@@ -6,12 +6,14 @@
   02_SAN_XUAT/Ho_So_Toi_Pham/TapXX/BaoCao_Anh_TapXX_20261127.md
 """
 import json
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BG = ROOT / "assets" / "bg"
 WORK = ROOT / ".work"
-DATE = "2026-11-27"
+DATE = date.today().isoformat()
+STAMP = DATE.replace("-", "")
 
 HALLUC = "Ảnh đã tạo bằng Cloudflare Workers AI FLUX.1 (schnell), chuẩn Deep Noir H21/H25/H26, 2112×1188 PNG."
 
@@ -83,7 +85,7 @@ def report(ep):
         "",
     ]
 
-    dst = ROOT / "02_SAN_XUAT" / "Ho_So_Toi_Pham" / f"Tap{ep:02d}" / f"BaoCao_Anh_Tap{ep:02d}_{DATE.replace('-', '')}.md"
+    dst = ROOT / "02_SAN_XUAT" / "Ho_So_Toi_Pham" / f"Tap{ep:02d}" / f"BaoCao_Anh_Tap{ep:02d}_{STAMP}.md"
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print(f"Tap{ep:02d}: {total_ok}/{len(jobs)} anh · -> {dst.name}")

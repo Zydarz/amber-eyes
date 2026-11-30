@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468841435762969",
+   "file_name": "tk05_two_faces_silhouette.jpg"
+  },
+  {
+   "node_id": "468840940564639",
+   "file_name": "tk05_rader_house_park_city (1).jpg"
+  }
+ ],
+ "failed_items": []
+}

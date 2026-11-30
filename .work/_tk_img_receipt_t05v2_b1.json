@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468782124933344",
+   "file_name": "tk05_handwritten_note_floppy (1).jpg"
+  },
+  {
+   "node_id": "468781566853434",
+   "file_name": "tk05_purple_floppy_disk (1).jpg"
+  },
+  {
+   "node_id": "468781817983153",
+   "file_name": "tk05_digital_forensics_lab (1).jpg"
+  },
+  {
+   "node_id": "468782805663875",
+   "file_name": "tk05_church_website_search (2).jpg"
+  },
+  {
+   "node_id": "468781817983163",
+   "file_name": "tk05_interrogation_confrontation (1).jpg"
+  }
+ ],
+ "failed_items": []
+}

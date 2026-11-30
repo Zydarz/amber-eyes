@@ -1,232 +1,1425 @@
 [
  {
-  "id": "2-001",
-  "act": 2,
-  "name": "t42_a2_2_04",
+  "id": "1-001",
+  "act": 1,
+  "name": "t42_a1_01_saitama_suburb_summer_1988_heat_haze",
   "codes": [
-   "2.02#1",
+   "1.02#1"
+  ],
+  "est": 12.7
+ },
+ {
+  "id": "1-002",
+  "act": 1,
+  "name": "t42_a1_02_model_housing_estate_identical_rows",
+  "codes": [
+   "1.02#2"
+  ],
+  "est": 11.8
+ },
+ {
+  "id": "1-003",
+  "act": 1,
+  "name": "t42_a1_03_empty_neighborhood_playground_swing",
+  "codes": [
+   "1.02#3"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "1-004",
+  "act": 1,
+  "name": "t42_a1_04_storm_clouds_over_estate_rooftops",
+  "codes": [
+   "1.02#4"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "1-005",
+  "act": 1,
+  "name": "t42_a1_05_iruma_playground_red_ball_afternoon",
+  "codes": [
+   "1.02#5",
+   "1.02#6"
+  ],
+  "est": 16.7
+ },
+ {
+  "id": "1-006",
+  "act": 1,
+  "name": "t42_a1_06_twilight_town_chime_speaker_pole",
+  "codes": [
+   "1.02#7"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "1-007",
+  "act": 1,
+  "name": "t42_a1_07_search_flashlights_summer_woods",
+  "codes": [
+   "1.02#8"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "1-008",
+  "act": 1,
+  "name": "t42_a1_08_empty_lane_heat_haze_no_trace",
+  "codes": [
+   "1.02#9"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "1-009",
+  "act": 1,
+  "name": "t42_a1_09_ominous_sky_rice_fields_power_lines",
+  "codes": [
+   "1.02#10"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "1-010",
+  "act": 1,
+  "name": "t42_a1_10_police_desk_night_blank_folder_rain",
+  "codes": [
+   "1.04#1"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "1-011",
+  "act": 1,
+  "name": "t42_a1_11_hannou_country_road_october_dusk",
+  "codes": [
+   "1.04#2"
+  ],
+  "est": 11.0
+ },
+ {
+  "id": "1-012",
+  "act": 1,
+  "name": "t42_a1_12_school_gate_dawn_adult_silhouettes_fog",
+  "codes": [
+   "1.04#3"
+  ],
+  "est": 6.0
+ },
+ {
+  "id": "1-013",
+  "act": 1,
+  "name": "t42_a1_13_police_sweep_pine_forest_reservoir_dawn",
+  "codes": [
+   "1.04#4"
+  ],
+  "est": 11.0
+ },
+ {
+  "id": "1-014",
+  "act": 1,
+  "name": "t42_a1_14_silver_wagon_vanishing_heat_haze_road",
+  "codes": [
+   "1.04#5"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "1-015",
+  "act": 1,
+  "name": "t42_a1_15_dining_room_curtains_drawn_parent_checks_lock",
+  "codes": [
+   "1.04#6",
+   "1.04#7"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "1-016",
+  "act": 1,
+  "name": "t42_a1_16_task_force_room_blank_corkboard_red_thread",
+  "codes": [
+   "1.05#1",
+   "1.05#2"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "1-017",
+  "act": 1,
+  "name": "t42_a1_17_empty_small_desks_classroom_dusk",
+  "codes": [
+   "1.05#3"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "1-018",
+  "act": 1,
+  "name": "t42_a1_18_grey_station_wagon_parked_near_school_fence",
+  "codes": [
+   "1.05#4"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "1-019",
+  "act": 1,
+  "name": "t42_a1_19_kitten_in_hedge_suburban_lane_parked_car",
+  "codes": [
+   "1.05#5",
+   "1.05#6"
+  ],
+  "est": 20.3
+ },
+ {
+  "id": "1-020",
+  "act": 1,
+  "name": "t42_a1_20_saitama_farmland_aerial_winding_lanes_blank_map",
+  "codes": [
+   "1.05#7",
+   "1.05#8"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "1-021",
+  "act": 1,
+  "name": "t42_a1_21_imperial_palace_moat_dusk_grey_bridge",
+  "codes": [
+   "1.07#1"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "1-022",
+  "act": 1,
+  "name": "t42_a1_22_tokyo_shopping_street_shutters_half_closed_evening",
+  "codes": [
+   "1.07#2",
+   "1.07#3"
+  ],
+  "est": 19.0
+ },
+ {
+  "id": "1-023",
+  "act": 1,
+  "name": "t42_a1_23_curtained_windows_neighbors_peering_stranger_shadow",
+  "codes": [
+   "1.07#4"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "1-024",
+  "act": 1,
+  "name": "t42_a1_24_long_shadow_on_narrow_alley_wall",
+  "codes": [
+   "1.07#5"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "1-025",
+  "act": 1,
+  "name": "t42_a1_25_tokyo_alley_wet_asphalt_cherry_petals_1989",
+  "codes": [
+   "1.07#6"
+  ],
+  "est": 13.8
+ },
+ {
+  "id": "1-026",
+  "act": 1,
+  "name": "t42_a1_26_four_candles_stone_ledge_dusk",
+  "codes": [
+   "1.07#7"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "1-027",
+  "act": 1,
+  "name": "t42_a1_27_reporter_silhouette_desk_rainy_window_blank_notebook",
+  "codes": [
+   "1.07#8",
+   "1.07#9"
+  ],
+  "est": 16.7
+ },
+ {
+  "id": "1-028",
+  "act": 1,
+  "name": "t42_a1_28_utility_pole_blank_posters_station_underpass",
+  "codes": [
+   "1.07#10"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "1-029",
+  "act": 1,
+  "name": "t42_a1_29_women_silhouettes_hurrying_misty_road_headlights",
+  "codes": [
+   "1.07#11",
+   "1.07#12"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "1-030",
+  "act": 1,
+  "name": "t42_a1_30_empty_school_corridor_coat_hooks_late_afternoon",
+  "codes": [
+   "1.07#13"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "1-031",
+  "act": 1,
+  "name": "t42_a1_31_family_room_single_lamp_mother_silhouette_window",
+  "codes": [
+   "1.07#14"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "1-032",
+  "act": 1,
+  "name": "t42_a1_32_backstage_cardboard_town_set_lone_spotlight",
+  "codes": [
+   "1.08#1",
+   "1.08#2"
+  ],
+  "est": 18.4
+ },
+ {
+  "id": "1-033",
+  "act": 1,
+  "name": "t42_a1_33_huge_shadow_over_toy_village_table",
+  "codes": [
+   "1.08#3"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "1-034",
+  "act": 1,
+  "name": "t42_a1_34_tall_armchair_throne_empty_stage_spotlight",
+  "codes": [
+   "1.08#4"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "1-035",
+  "act": 1,
+  "name": "t42_a1_35_plain_smiling_mask_beside_vintage_camera",
+  "codes": [
+   "1.08#5"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "1-036",
+  "act": 1,
+  "name": "t42_a1_36_cracked_glass_floor_spiral_down_darkness",
+  "codes": [
+   "1.08#6",
+   "1.08#7"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "1-037",
+  "act": 1,
+  "name": "t42_a1_37_dense_cedar_forest_edge_night",
+  "codes": [
+   "1.09#1"
+  ],
+  "est": 6.0
+ },
+ {
+  "id": "1-038",
+  "act": 1,
+  "name": "t42_a1_38_door_ajar_wall_of_stacked_cassettes_glow",
+  "codes": [
+   "1.09#2",
+   "1.09#3"
+  ],
+  "est": 15.1
+ },
+ {
+  "id": "2-039",
+  "act": 2,
+  "name": "t42_a2_01_itsukaichi_town_hills_quiet_morning",
+  "codes": [
+   "2.02#1"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "2-040",
+  "act": 2,
+  "name": "t42_a2_02_grand_house_stone_wall_pine_printing_works",
+  "codes": [
    "2.02#2",
-   "2.02#3",
-   "2.02#4",
-   "2.02#5",
-   "2.02#6",
+   "2.02#3"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "2-041",
+  "act": 2,
+  "name": "t42_a2_03_cold_formal_dining_room_stiff_chairs",
+  "codes": [
+   "2.02#4"
+  ],
+  "est": 10.2
+ },
+ {
+  "id": "2-042",
+  "act": 2,
+  "name": "t42_a2_04_schoolboy_silhouette_hands_in_pockets_long_corridor",
+  "codes": [
+   "2.02#5"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "2-043",
+  "act": 2,
+  "name": "t42_a2_05_uniform_silhouettes_lineup_one_apart_courtyard",
+  "codes": [
+   "2.02#6"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "2-044",
+  "act": 2,
+  "name": "t42_a2_06_classroom_lone_back_desk_whispering_shadows_window",
+  "codes": [
    "2.02#7",
-   "2.02#8",
+   "2.02#8"
+  ],
+  "est": 17.0
+ },
+ {
+  "id": "2-045",
+  "act": 2,
+  "name": "t42_a2_07_boy_silhouette_walking_head_down_long_wall_dusk",
+  "codes": [
    "2.02#9"
   ],
-  "est": 88.8
+  "est": 9.6
  },
  {
-  "id": "2-002",
+  "id": "2-046",
   "act": 2,
-  "name": "t42_a2_2_18",
+  "name": "t42_a2_08_cracked_mirror_dark_room_shadow_reflection",
   "codes": [
-   "2.03#1",
+   "2.03#1"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "2-047",
+  "act": 2,
+  "name": "t42_a2_09_locked_small_room_light_under_door",
+  "codes": [
    "2.03#2",
-   "2.03#3",
-   "2.03#4",
-   "2.03#5",
-   "2.03#6",
+   "2.03#3"
+  ],
+  "est": 19.0
+ },
+ {
+  "id": "2-048",
+  "act": 2,
+  "name": "t42_a2_10_fortress_of_comics_and_blank_tapes_desk_lamp",
+  "codes": [
+   "2.03#4"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "2-049",
+  "act": 2,
+  "name": "t42_a2_11_dark_bedroom_glowing_television_silhouette_seated",
+  "codes": [
+   "2.03#5"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "2-050",
+  "act": 2,
+  "name": "t42_a2_12_shrunken_and_bloated_shadows_on_wall",
+  "codes": [
+   "2.03#6"
+  ],
+  "est": 13.5
+ },
+ {
+  "id": "2-051",
+  "act": 2,
+  "name": "t42_a2_13_looking_down_deep_dry_well_pale_circle_of_light",
+  "codes": [
    "2.03#7"
   ],
-  "est": 69.8
+  "est": 8.5
  },
  {
-  "id": "2-003",
+  "id": "2-052",
   "act": 2,
-  "name": "t42_a2_2_40",
+  "name": "t42_a2_14_veranda_warm_lamp_old_man_and_boy_tea",
   "codes": [
    "2.05#1",
-   "2.05#2",
-   "2.05#3",
-   "2.05#4",
+   "2.05#2"
+  ],
+  "est": 19.0
+ },
+ {
+  "id": "2-053",
+  "act": 2,
+  "name": "t42_a2_15_boy_silhouette_running_to_lit_sliding_door_rain",
+  "codes": [
+   "2.05#3"
+  ],
+  "est": 7.4
+ },
+ {
+  "id": "2-054",
+  "act": 2,
+  "name": "t42_a2_16_empty_veranda_folded_blanket_drizzle_may",
+  "codes": [
+   "2.05#4"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "2-055",
+  "act": 2,
+  "name": "t42_a2_17_snapped_mooring_rope_over_black_water_dusk",
+  "codes": [
    "2.05#5",
-   "2.05#6",
-   "2.05#7",
-   "2.05#8",
+   "2.05#6"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "2-056",
+  "act": 2,
+  "name": "t42_a2_18_dim_tatami_room_incense_empty_cushion",
+  "codes": [
+   "2.05#7"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "2-057",
+  "act": 2,
+  "name": "t42_a2_19_silent_saitama_road_stormy_sky_three_months_later",
+  "codes": [
+   "2.05#8"
+  ],
+  "est": 7.1
+ },
+ {
+  "id": "2-058",
+  "act": 2,
+  "name": "t42_a2_20_search_team_doorway_flashlights_on_staircase_night",
+  "codes": [
    "2.06#1",
-   "2.06#2",
-   "2.06#3",
-   "2.06#4",
-   "2.06#5",
+   "2.06#2"
+  ],
+  "est": 20.3
+ },
+ {
+  "id": "2-059",
+  "act": 2,
+  "name": "t42_a2_21_towers_of_blank_cassettes_floor_to_ceiling",
+  "codes": [
+   "2.06#3"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "2-060",
+  "act": 2,
+  "name": "t42_a2_22_colorless_piles_comics_and_tapes_one_lamp",
+  "codes": [
+   "2.06#4"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "2-061",
+  "act": 2,
+  "name": "t42_a2_23_crt_television_center_room_static_glare",
+  "codes": [
+   "2.06#5"
+  ],
+  "est": 8.0
+ },
+ {
+  "id": "2-062",
+  "act": 2,
+  "name": "t42_a2_24_dust_in_flicker_light_damp_newspaper_stacks",
+  "codes": [
    "2.06#6",
-   "2.06#7",
-   "2.06#8",
-   "2.07#1",
+   "2.06#7"
+  ],
+  "est": 15.1
+ },
+ {
+  "id": "2-063",
+  "act": 2,
+  "name": "t42_a2_25_locked_door_end_of_upstairs_corridor_flicker_under",
+  "codes": [
+   "2.06#8"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "2-064",
+  "act": 2,
+  "name": "t42_a2_26_cassette_room_symmetrical_towers_cold_blue_doorway",
+  "codes": [
+   "2.07#1"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "2-065",
+  "act": 2,
+  "name": "t42_a2_27_unspooled_blank_film_strip_across_dark_floor",
+  "codes": [
    "2.07#2",
-   "2.07#3",
-   "2.07#4",
-   "2.07#5",
+   "2.07#3"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "2-066",
+  "act": 2,
+  "name": "t42_a2_28_directors_chair_empty_soundstage_spotlight_hunched_shadow",
+  "codes": [
+   "2.07#4"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "2-067",
+  "act": 2,
+  "name": "t42_a2_29_family_dinner_steaming_bowls_silence_driveway_night",
+  "codes": [
+   "2.07#5"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "2-068",
+  "act": 2,
+  "name": "t42_a2_30_thick_glass_wall_lit_family_room_dark_room_hand",
+  "codes": [
    "2.07#6",
-   "2.07#7",
-   "2.08#1",
+   "2.07#7"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "2-069",
+  "act": 2,
+  "name": "t42_a2_31_dark_two_storey_house_single_lit_window_night",
+  "codes": [
+   "2.08#1"
+  ],
+  "est": 6.6
+ },
+ {
+  "id": "2-070",
+  "act": 2,
+  "name": "t42_a2_32_typewriter_scissors_blank_paper_strips_lamp",
+  "codes": [
    "2.08#2",
    "2.08#3"
   ],
-  "est": 236.7
+  "est": 17.0
  },
  {
-  "id": "3-004",
+  "id": "3-071",
   "act": 3,
-  "name": "t42_a3_3_35",
+  "name": "t42_a3_01_dark_window_lone_silhouette_watching_police_lights",
   "codes": [
    "3.02#1",
-   "3.02#2",
-   "3.02#3",
-   "3.02#4",
+   "3.02#2"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "3-072",
+  "act": 3,
+  "name": "t42_a3_02_tall_silhouette_on_rooftop_over_tokyo_night",
+  "codes": [
+   "3.02#3"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "3-073",
+  "act": 3,
+  "name": "t42_a3_03_plain_cardboard_box_on_doorstep_dawn",
+  "codes": [
+   "3.02#4"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "3-074",
+  "act": 3,
+  "name": "t42_a3_04_cardboard_box_kitchen_table_envelope_heavy_shadows",
+  "codes": [
    "3.02#5",
-   "3.02#6",
+   "3.02#6"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "3-075",
+  "act": 3,
+  "name": "t42_a3_05_storm_clouds_over_family_home_single_lit_window",
+  "codes": [
    "3.02#7",
    "3.02#8"
   ],
-  "est": 71.4
+  "est": 16.5
  },
  {
-  "id": "3-005",
+  "id": "3-076",
   "act": 3,
-  "name": "t42_a3_3_36",
+  "name": "t42_a3_06_paper_strips_glue_brush_desk_lamp_close",
   "codes": [
-   "3.03#1",
+   "3.03#1"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "3-077",
+  "act": 3,
+  "name": "t42_a3_07_stack_of_blank_typed_pages_ink_bottle_wood_desk",
+  "codes": [
    "3.03#2",
-   "3.03#3",
-   "3.03#4",
+   "3.03#3"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "3-078",
+  "act": 3,
+  "name": "t42_a3_08_empty_police_desks_chairs_pushed_back_tokyo_lights",
+  "codes": [
+   "3.03#4"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "3-079",
+  "act": 3,
+  "name": "t42_a3_09_document_forensic_lab_magnifier_uv_lamp_blank_sheets",
+  "codes": [
    "3.03#5",
-   "3.03#6",
-   "3.03#7",
-   "3.03#8",
+   "3.03#6"
+  ],
+  "est": 20.3
+ },
+ {
+  "id": "3-080",
+  "act": 3,
+  "name": "t42_a3_10_sealed_envelope_bare_bulb_angular_shadow",
+  "codes": [
+   "3.03#7"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "3-081",
+  "act": 3,
+  "name": "t42_a3_11_tweezers_magnifying_glass_blank_sheet_close",
+  "codes": [
+   "3.03#8"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "3-082",
+  "act": 3,
+  "name": "t42_a3_12_two_plain_featureless_masks_on_dark_wall",
+  "codes": [
    "3.04#1",
-   "3.04#2",
-   "3.04#3",
+   "3.04#2"
+  ],
+  "est": 17.3
+ },
+ {
+  "id": "3-083",
+  "act": 3,
+  "name": "t42_a3_13_vanity_mirror_covered_by_dark_cloth_silhouette",
+  "codes": [
+   "3.04#3"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "3-084",
+  "act": 3,
+  "name": "t42_a3_14_marionette_strings_from_darkness_over_toy_tokyo",
+  "codes": [
    "3.04#4",
-   "3.04#5",
+   "3.04#5"
+  ],
+  "est": 15.9
+ },
+ {
+  "id": "3-085",
+  "act": 3,
+  "name": "t42_a3_15_empty_theater_seats_rising_spotlit_lone_podium",
+  "codes": [
    "3.04#6",
-   "3.04#7",
-   "3.04#8",
+   "3.04#7"
+  ],
+  "est": 18.4
+ },
+ {
+  "id": "3-086",
+  "act": 3,
+  "name": "t42_a3_16_giant_shadow_on_wall_behind_small_desk",
+  "codes": [
+   "3.04#8"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "3-087",
+  "act": 3,
+  "name": "t42_a3_17_mother_silhouette_kitchen_table_telephone_rain_empty_chair",
+  "codes": [
    "3.06#1",
-   "3.06#2",
-   "3.06#3",
+   "3.06#2"
+  ],
+  "est": 20.6
+ },
+ {
+  "id": "3-088",
+  "act": 3,
+  "name": "t42_a3_18_black_rotary_telephone_dark_hallway_midnight",
+  "codes": [
+   "3.06#3"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "3-089",
+  "act": 3,
+  "name": "t42_a3_19_childs_empty_room_made_bed_stuffed_rabbit_moon",
+  "codes": [
    "3.06#4",
-   "3.06#5",
+   "3.06#5"
+  ],
+  "est": 16.2
+ },
+ {
+  "id": "3-090",
+  "act": 3,
+  "name": "t42_a3_20_stacked_plain_envelopes_newspaper_desk_journalists",
+  "codes": [
    "3.06#6",
-   "3.06#7",
+   "3.06#7"
+  ],
+  "est": 21.7
+ },
+ {
+  "id": "3-091",
+  "act": 3,
+  "name": "t42_a3_21_reporter_silhouette_in_doorway_family_home_evening_hat_in_hand",
+  "codes": [
    "3.06#8",
-   "3.06#9",
+   "3.06#9"
+  ],
+  "est": 16.2
+ },
+ {
+  "id": "3-092",
+  "act": 3,
+  "name": "t42_a3_22_newsroom_many_ringing_telephones_night_silhouettes",
+  "codes": [
    "3.06#10",
-   "3.06#11",
+   "3.06#11"
+  ],
+  "est": 17.3
+ },
+ {
+  "id": "3-093",
+  "act": 3,
+  "name": "t42_a3_23_tokyo_crowd_umbrellas_night_streetlights_silent",
+  "codes": [
    "3.06#12",
-   "3.06#13",
-   "3.06#14",
+   "3.06#13"
+  ],
+  "est": 18.1
+ },
+ {
+  "id": "3-094",
+  "act": 3,
+  "name": "t42_a3_24_halted_printing_press_dark_newsroom_dawn",
+  "codes": [
+   "3.06#14"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "3-095",
+  "act": 3,
+  "name": "t42_a3_25_chess_king_tilting_on_dark_board",
+  "codes": [
    "3.07#1",
-   "3.07#2",
+   "3.07#2"
+  ],
+  "est": 17.0
+ },
+ {
+  "id": "3-096",
+  "act": 3,
+  "name": "t42_a3_26_crowded_summer_park_silhouettes_one_parked_dark_wagon",
+  "codes": [
    "3.07#3",
-   "3.07#4",
+   "3.07#4"
+  ],
+  "est": 17.3
+ },
+ {
+  "id": "3-097",
+  "act": 3,
+  "name": "t42_a3_27_red_thread_net_tightening_over_dark_table",
+  "codes": [
    "3.07#5",
-   "3.07#6",
-   "3.07#7",
+   "3.07#6"
+  ],
+  "est": 14.2
+ },
+ {
+  "id": "3-098",
+  "act": 3,
+  "name": "t42_a3_28_hachioji_summer_park_cicadas_heat_empty_bench_afternoon",
+  "codes": [
+   "3.07#7"
+  ],
+  "est": 7.4
+ },
+ {
+  "id": "3-099",
+  "act": 3,
+  "name": "t42_a3_29_dew_spider_web_between_bushes_sunlit_park",
+  "codes": [
    "3.08#1",
    "3.08#2",
    "3.08#3"
   ],
-  "est": 354.1
+  "est": 22.2
  },
  {
-  "id": "4-006",
+  "id": "4-100",
   "act": 4,
-  "name": "t42_a4_4_04",
+  "name": "t42_a4_01_hachioji_park_shade_trees_bench_quiet_afternoon",
   "codes": [
    "4.02#1",
-   "4.02#2",
+   "4.02#2"
+  ],
+  "est": 20.9
+ },
+ {
+  "id": "4-101",
+  "act": 4,
+  "name": "t42_a4_02_empty_swing_still_moving_father_silhouette_alert",
+  "codes": [
    "4.02#3",
-   "4.02#4",
+   "4.02#4"
+  ],
+  "est": 16.7
+ },
+ {
+  "id": "4-102",
+  "act": 4,
+  "name": "t42_a4_03_shrubs_shaking_birds_scatter_man_silhouette_racing",
+  "codes": [
    "4.02#5",
-   "4.02#6",
+   "4.02#6"
+  ],
+  "est": 16.7
+ },
+ {
+  "id": "4-103",
+  "act": 4,
+  "name": "t42_a4_04_father_silhouette_dusk_hand_on_chest_empty_swing",
+  "codes": [
    "4.02#7",
-   "4.02#8",
-   "4.02#9",
+   "4.02#8"
+  ],
+  "est": 15.3
+ },
+ {
+  "id": "4-104",
+  "act": 4,
+  "name": "t42_a4_05_thicket_shaft_of_sunlight_vintage_camera_lying_in_grass",
+  "codes": [
+   "4.02#9"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "4-105",
+  "act": 4,
+  "name": "t42_a4_06_trampled_lawn_dropped_camera_dust_cloud_evening_sun",
+  "codes": [
    "4.02#10",
-   "4.02#11",
+   "4.02#11"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "4-106",
+  "act": 4,
+  "name": "t42_a4_07_bystander_silhouettes_gathering_park_police_lights_beyond_trees",
+  "codes": [
    "4.02#12",
-   "4.02#13",
+   "4.02#13"
+  ],
+  "est": 14.2
+ },
+ {
+  "id": "4-107",
+  "act": 4,
+  "name": "t42_a4_08_father_under_tree_hand_on_forehead_police_lights_faint",
+  "codes": [
    "4.02#14",
    "4.02#15"
   ],
-  "est": 129.2
+  "est": 18.1
  },
  {
-  "id": "4-007",
+  "id": "4-108",
   "act": 4,
-  "name": "t42_a4_4_22",
+  "name": "t42_a4_09_police_interview_room_bare_table_lamp_blinds",
   "codes": [
-   "4.03#1",
-   "4.03#2",
-   "4.03#3",
-   "4.03#4",
+   "4.03#1"
+  ],
+  "est": 10.4
+ },
+ {
+  "id": "4-109",
+  "act": 4,
+  "name": "t42_a4_10_evidence_table_vintage_camera_barred_window_silver_wagon",
+  "codes": [
+   "4.03#2"
+  ],
+  "est": 11.8
+ },
+ {
+  "id": "4-110",
+  "act": 4,
+  "name": "t42_a4_11_night_raid_police_lights_before_two_storey_house",
+  "codes": [
+   "4.03#3"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-111",
+  "act": 4,
+  "name": "t42_a4_12_desk_drawer_open_blank_photo_prints_detectives_frozen",
+  "codes": [
+   "4.03#4"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "4-112",
+  "act": 4,
+  "name": "t42_a4_13_interrogation_table_two_chairs_hanging_bulb_slumped_silhouette",
+  "codes": [
    "4.03#5",
-   "4.03#6",
+   "4.03#6"
+  ],
+  "est": 16.5
+ },
+ {
+  "id": "4-113",
+  "act": 4,
+  "name": "t42_a4_14_detectives_seated_dark_corridor_heads_lowered_dawn_window",
+  "codes": [
    "4.03#7",
-   "4.03#8",
+   "4.03#8"
+  ],
+  "est": 19.0
+ },
+ {
+  "id": "4-114",
+  "act": 4,
+  "name": "t42_a4_15_prison_visiting_room_glass_divider_two_empty_chairs",
+  "codes": [
    "4.04#1",
-   "4.04#2",
-   "4.04#3",
-   "4.04#4",
+   "4.04#2"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "4-115",
+  "act": 4,
+  "name": "t42_a4_16_courtroom_dock_silhouette_bowed_over_paper_scattered_sheets",
+  "codes": [
+   "4.04#3"
+  ],
+  "est": 10.2
+ },
+ {
+  "id": "4-116",
+  "act": 4,
+  "name": "t42_a4_17_long_eared_creature_shadow_on_prison_cell_wall_bare_bulb",
+  "codes": [
+   "4.04#4"
+  ],
+  "est": 11.0
+ },
+ {
+  "id": "4-117",
+  "act": 4,
+  "name": "t42_a4_18_prison_cell_bland_meal_tray_narrow_window_light",
+  "codes": [
    "4.04#5",
-   "4.04#6",
-   "4.04#7",
+   "4.04#6"
+  ],
+  "est": 17.6
+ },
+ {
+  "id": "4-118",
+  "act": 4,
+  "name": "t42_a4_19_ice_over_dark_water_faint_rectangles_beneath",
+  "codes": [
+   "4.04#7"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "4-119",
+  "act": 4,
+  "name": "t42_a4_20_neighbors_windows_silhouettes_watch_lone_family_home_lane",
+  "codes": [
    "4.05#1",
-   "4.05#2",
-   "4.05#3",
-   "4.05#4",
-   "4.05#5",
-   "4.05#6",
-   "4.05#7",
+   "4.05#2"
+  ],
+  "est": 20.1
+ },
+ {
+  "id": "4-120",
+  "act": 4,
+  "name": "t42_a4_21_shuttered_printing_shop_shutter_down_paper_scraps_blowing",
+  "codes": [
+   "4.05#3"
+  ],
+  "est": 13.8
+ },
+ {
+  "id": "4-121",
+  "act": 4,
+  "name": "t42_a4_22_elderly_man_silhouette_tatami_room_head_bowed_lamp",
+  "codes": [
+   "4.05#4"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "4-122",
+  "act": 4,
+  "name": "t42_a4_23_thick_plain_envelope_low_table_elderly_hands_lantern",
+  "codes": [
+   "4.05#5"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-123",
+  "act": 4,
+  "name": "t42_a4_24_wide_dark_river_winter_night_mist_bare_riverbank",
+  "codes": [
+   "4.05#6"
+  ],
+  "est": 14.3
+ },
+ {
+  "id": "4-124",
+  "act": 4,
+  "name": "t42_a4_25_single_paper_lantern_floating_black_river_ripples",
+  "codes": [
+   "4.05#7"
+  ],
+  "est": 8.5
+ },
+ {
+  "id": "4-125",
+  "act": 4,
+  "name": "t42_a4_26_family_altar_unlit_small_lamp_empty_cushion",
+  "codes": [
    "4.05#8",
-   "4.05#9",
+   "4.05#9"
+  ],
+  "est": 16.2
+ },
+ {
+  "id": "4-126",
+  "act": 4,
+  "name": "t42_a4_27_long_prison_corridor_identical_doors_cold_light",
+  "codes": [
    "4.05#10",
    "4.05#11"
   ],
-  "est": 252.5
+  "est": 16.2
  },
  {
-  "id": "5-008",
+  "id": "5-127",
   "act": 5,
-  "name": "t42_a4_4_22",
+  "name": "t42_a5_01_tokyo_courthouse_hall_tall_columns_long_benches",
   "codes": [
    "5.02#1",
-   "5.02#2",
-   "5.02#3",
-   "5.02#4",
-   "5.02#5",
+   "5.02#2"
+  ],
+  "est": 17.6
+ },
+ {
+  "id": "5-128",
+  "act": 5,
+  "name": "t42_a5_02_supreme_court_high_bench_robed_silhouettes_severe_light",
+  "codes": [
+   "5.02#3"
+  ],
+  "est": 13.5
+ },
+ {
+  "id": "5-129",
+  "act": 5,
+  "name": "t42_a5_03_courtroom_empty_gallery_single_beam_from_high_window",
+  "codes": [
+   "5.02#4"
+  ],
+  "est": 12.1
+ },
+ {
+  "id": "5-130",
+  "act": 5,
+  "name": "t42_a5_04_stone_courthouse_steps_rain_heavy_closed_door",
+  "codes": [
+   "5.02#5"
+  ],
+  "est": 6.3
+ },
+ {
+  "id": "5-131",
+  "act": 5,
+  "name": "t42_a5_05_prison_compound_dawn_high_wall_empty_watchtower_grey_sky",
+  "codes": [
    "5.02#6",
-   "5.02#7",
-   "5.02#8",
+   "5.02#7"
+  ],
+  "est": 20.1
+ },
+ {
+  "id": "5-132",
+  "act": 5,
+  "name": "t42_a5_06_scales_of_justice_dim_hall_one_pan_raised",
+  "codes": [
+   "5.02#8"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "5-133",
+  "act": 5,
+  "name": "t42_a5_07_parent_patrol_silhouettes_reflective_vests_school_crossing_dawn",
+  "codes": [
    "5.03#1",
-   "5.03#2",
-   "5.03#3",
-   "5.03#4",
+   "5.03#2"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "5-134",
+  "act": 5,
+  "name": "t42_a5_08_school_backpack_hanging_on_hook_small_buzzer_alarm",
+  "codes": [
+   "5.03#3"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "5-135",
+  "act": 5,
+  "name": "t42_a5_09_house_entrance_warm_light_blank_bird_emblem_dusk",
+  "codes": [
+   "5.03#4"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "5-136",
+  "act": 5,
+  "name": "t42_a5_10_security_cameras_on_poles_quiet_night_street_soft_light",
+  "codes": [
    "5.03#5",
-   "5.03#6",
-   "5.03#7",
-   "5.04#1",
-   "5.04#2",
-   "5.04#3",
-   "5.04#4",
+   "5.03#6"
+  ],
+  "est": 18.4
+ },
+ {
+  "id": "5-137",
+  "act": 5,
+  "name": "t42_a5_11_residential_lane_golden_dusk_lit_windows_safe",
+  "codes": [
+   "5.03#7"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "5-138",
+  "act": 5,
+  "name": "t42_a5_12_three_paper_lanterns_and_adult_crouching_beside_small_silhouette_crosswalk",
+  "codes": [
+   "5.04#1"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "5-139",
+  "act": 5,
+  "name": "t42_a5_13_adult_crouching_beside_small_silhouette_bright_crosswalk",
+  "codes": [
+   "5.04#2"
+  ],
+  "est": 13.2
+ },
+ {
+  "id": "5-140",
+  "act": 5,
+  "name": "t42_a5_14_lamp_beside_open_door_welcoming_into_dark_room",
+  "codes": [
+   "5.04#3"
+  ],
+  "est": 14.9
+ },
+ {
+  "id": "5-141",
+  "act": 5,
+  "name": "t42_a5_15_family_dining_table_chair_pulled_close_warm_listening",
+  "codes": [
+   "5.04#4"
+  ],
+  "est": 11.0
+ },
+ {
+  "id": "5-142",
+  "act": 5,
+  "name": "t42_a5_16_empty_park_path_dusk_lone_bench_protective_adult_far",
+  "codes": [
    "5.04#5",
-   "5.04#6",
-   "5.04#7",
+   "5.04#6"
+  ],
+  "est": 21.5
+ },
+ {
+  "id": "5-143",
+  "act": 5,
+  "name": "t42_a5_17_wall_of_warm_light_between_dark_woods_and_lit_house",
+  "codes": [
+   "5.04#7"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "5-144",
+  "act": 5,
+  "name": "t42_a5_18_aged_reporter_silhouette_window_tokyo_dawn_coffee_cup",
+  "codes": [
    "5.04#8",
-   "5.04#9",
-   "5.04#10",
+   "5.04#9"
+  ],
+  "est": 16.5
+ },
+ {
+  "id": "5-145",
+  "act": 5,
+  "name": "t42_a5_19_tokyo_highrises_dusk_one_small_lone_lit_window",
+  "codes": [
+   "5.04#10"
+  ],
+  "est": 11.0
+ },
+ {
+  "id": "5-146",
+  "act": 5,
+  "name": "t42_a5_20_community_hall_circle_silhouettes_kettle_warm_light",
+  "codes": [
    "5.04#11",
-   "5.04#12",
-   "5.04#13",
+   "5.04#12"
+  ],
+  "est": 19.2
+ },
+ {
+  "id": "5-147",
+  "act": 5,
+  "name": "t42_a5_21_neighbors_silhouettes_sharing_lantern_light_lane",
+  "codes": [
+   "5.04#13"
+  ],
+  "est": 10.2
+ },
+ {
+  "id": "5-148",
+  "act": 5,
+  "name": "t42_a5_22_lighthouse_beam_cutting_through_fog_dark_sea",
+  "codes": [
    "5.05#1",
-   "5.05#2",
+   "5.05#2"
+  ],
+  "est": 21.2
+ },
+ {
+  "id": "5-149",
+  "act": 5,
+  "name": "t42_a5_23_cherry_blossom_branches_school_road_spring_morning_petals",
+  "codes": [
    "5.05#3",
-   "5.05#4",
-   "5.05#5",
+   "5.05#4"
+  ],
+  "est": 21.5
+ },
+ {
+  "id": "5-150",
+  "act": 5,
+  "name": "t42_a5_24_open_window_morning_light_curtain_breeze",
+  "codes": [
+   "5.05#5"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "5-151",
+  "act": 5,
+  "name": "t42_a5_25_closed_dossier_amber_light_in_darkness_final",
+  "codes": [
    "5.05#6",
    "5.05#7"
   ],
-  "est": 341.6
+  "est": 10.1
  }
 ]

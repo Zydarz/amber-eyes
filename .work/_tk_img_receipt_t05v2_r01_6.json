@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468840962863416",
+   "file_name": "tk05_lutheran_church_exterior (1).jpg"
+  },
+  {
+   "node_id": "468840940564642",
+   "file_name": "tk05_scout_camp_campfire (1).jpg"
+  }
+ ],
+ "failed_items": []
+}

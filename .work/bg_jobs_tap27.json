@@ -37,14 +37,28 @@
   {
     "name": "t27_a1_06_morning_news_commotion_rural",
     "act": 1,
-    "sentences": "1.02#6,1.02#7,1.02#8",
+    "sentences": "1.02#6,1.02#7",
     "desc": "Khu phố ven quốc lộ xôn xao trong sương mờ, người dân tụ tập từ xa chỉ tay về phía căn biệt thự với vẻ bàng hoàng.",
     "prompt": "Distant view of a quiet rural Vietnamese roadside hamlet waking up to shocking commotion, indistinct townsfolk gathered in small whispering clusters under gloomy grey sky."
   },
   {
+    "name": "t27_a1_06b_bright_midday_countryside_with_one_long_dark_shadow",
+    "act": 1,
+    "sentences": "1.02#8",
+    "desc": "Miền quê thanh bình giữa ban ngày nắng, một vệt bóng đen dài đổ ngang — tội ác giữa thanh thiên bạch nhật.",
+    "prompt": "Bright midday sun over a peaceful rubber plantation countryside road with a single long dark shadow of a building falling across it, an unthinkable crime beside ordinary life, calm blue sky, no people, no signs, no writing."
+  },
+  {
+    "name": "t27_a1_07a_dark_ink_spreading_in_water_toward_village_lamps",
+    "act": 1,
+    "sentences": "1.11#3",
+    "desc": "Vệt mực đen loang trong nước từ một điểm ra những ngọn đèn làng — nỗi sợ lan khắp Chơn Thành.",
+    "prompt": "Dark ink slowly spreading through clear water from a single point toward a ring of tiny warm village lamps, fear spreading outward from one house to a whole community, no people, no writing."
+  },
+  {
     "name": "t27_a1_07_rural_hamlet_fear_creeping",
     "act": 1,
-    "sentences": "1.11#3,1.11#4",
+    "sentences": "1.11#4",
     "desc": "Ngõ xóm thanh bình của miền quê cao su nay bao trùm nỗi sợ hãi vô hình, những cánh cổng nhà đóng then cài chặt.",
     "prompt": "A peaceful rural red-dirt lane bordered by rubber trees, rustic houses with tightly shut iron gates, long ominous morning shadows, psychological dread in graphic noir."
   },
@@ -79,16 +93,30 @@
   {
     "name": "t27_a1_12_neighbors_gathering_front_fence",
     "act": 1,
-    "sentences": "1.09#9,1.09#10",
+    "sentences": "1.09#9",
     "desc": "Bên ngoài hàng rào sắt, những bóng người hàng xóm đứng lặng thinh nhìn vào sân, vẻ mặt bàng hoàng lo sợ.",
     "prompt": "Group of worried civilian silhouettes standing outside a perimeter security fence looking into a sprawling villa property, gloomy overcast atmosphere, heavy black ink linework."
   },
   {
+    "name": "t27_a1_12b_worker_silhouette_frozen_at_yard_edge_hands_on_head",
+    "act": 1,
+    "sentences": "1.09#10",
+    "desc": "Bóng người thợ đứng sững mép sân, hai tay ôm đầu — cú sốc nhận thức của người đầu tiên tới hiện trường.",
+    "prompt": "Faceless worker silhouette frozen at the edge of a yard in white morning mist with both hands pressed to his head, stunned stillness, a tall iron gate behind him, no signs, no writing."
+  },
+  {
     "name": "t27_a1_13_yellow_police_barrier_perimeter",
     "act": 1,
-    "sentences": "1.04#7,1.04#8,1.04#9",
+    "sentences": "1.04#7,1.04#8",
     "desc": "Dải ruy-băng phong tỏa hiện trường căng dọc hàng rào biệt thự ven Quốc lộ 13, đung đưa nhẹ trong gió sớm.",
     "prompt": "Stark visual of protective cordon tape strung tightly between perimeter concrete pillars, desolate highway shoulder background, investigative crime dossier look."
+  },
+  {
+    "name": "t27_a1_13b_workers_frozen_in_front_of_iron_gate_mist_backs",
+    "act": 1,
+    "sentences": "1.04#9",
+    "desc": "Những bóng người thợ đứng chết lặng trước cánh cổng sắt trong sương, quay lưng về phía ống kính.",
+    "prompt": "Group of worker silhouettes standing frozen in front of a tall iron gate in morning mist, seen strictly from behind, stunned stillness, no faces, no signs, no writing."
   },
   {
     "name": "t27_a1_14_provincial_police_convoy_arrival",
@@ -224,11 +252,25 @@
     "prompt": "Dramatic high-contrast silhouette of a young man kneeling from behind before a memorial draped with pale flowers, head bowed, theatrical grieving posture."
   },
   {
+    "name": "t27_a1_33a_detective_silhouette_watching_mourners_with_narrowed_attention",
+    "act": 1,
+    "sentences": "1.10#7",
+    "desc": "Bóng trinh sát lặng lẽ quan sát đám người đưa tang với sự chú ý sắc lạnh.",
+    "prompt": "Detective silhouette standing aside in a funeral tent watching the mourners with narrowed attention, white drapes and one dim lamp, nothing escapes his instinct, face hidden, no signs, no writing."
+  },
+  {
     "name": "t27_a1_33_calculating_eyes_peeking_fingers",
     "act": 1,
-    "sentences": "1.10#7,1.11#1,1.11#2",
+    "sentences": "1.11#1",
     "desc": "Góc nhìn cận cảnh đôi mắt sắc lạnh và dò xét hé nhìn qua kẽ ngón tay đang giả vờ gạt nước mắt, hé lộ tâm can quỷ dữ.",
     "prompt": "Extreme close-up of two hands covering a face lost in shadow, fingers slightly parted over pitch black, no facial features visible, sharp psychological noir lighting, chilling duplicity."
+  },
+  {
+    "name": "t27_a1_33b_single_tear_falling_into_dark_pool_with_looming_shadow",
+    "act": 1,
+    "sentences": "1.11#2",
+    "desc": "Giọt nước mắt rơi xuống vũng nước tối phản chiếu một bóng đen đang toan tính.",
+    "prompt": "Single tear falling into a dark pool whose reflection shows a looming dark silhouette quietly plotting, premeditated revenge hidden behind grief, cold light, no face, no writing."
   },
   {
     "name": "t27_a1_34_act1_closing_dossier_rain_falling",
@@ -282,9 +324,16 @@
   {
     "name": "t27_a2_07_detectives_whispering_breakthrough",
     "act": 2,
-    "sentences": "2.02#4,2.02#5",
+    "sentences": "2.02#4",
     "desc": "Hai điều tra viên trưởng ban chuyên án trao đổi ngắn gọn bên hành lang bệnh viện dã chiến, thời khắc phá án đã điểm.",
     "prompt": "Two experienced lead detectives whispering solemnly in a dimly lit hallway outside an incident command room, dramatic side lighting."
+  },
+  {
+    "name": "t27_a2_07b_nervous_silhouette_glancing_over_shoulder_funeral_tent",
+    "act": 2,
+    "sentences": "2.02#5",
+    "desc": "Bóng thanh niên liếc nhìn ra sau vai về phía các bóng công an trong rạp tang.",
+    "prompt": "Nervous silhouette of a young man glancing sideways over his shoulder toward distant uniformed figures at the back of a funeral tent, furtive posture, white drapes, face hidden, no signs, no writing."
   },
   {
     "name": "t27_a2_08_interrogation_room_metal_table",
@@ -352,9 +401,16 @@
   {
     "name": "t27_a2_17_backpack_hidden_corner_evidence",
     "act": 2,
-    "sentences": "2.10#5,2.10#6",
+    "sentences": "2.10#5",
     "desc": "Chiếc ba lô du lịch màu đen nhét sâu dưới gầm giường phòng trọ, nơi cất giấu toàn bộ kho hung khí chuẩn bị tinh vi.",
     "prompt": "Still life of a worn dark canvas backpack concealed under a low metal cot on a bare tiled floor, beam of light discovering the hidden cache."
+  },
+  {
+    "name": "t27_a2_17b_tarnished_coins_on_dark_table_hand_reaching_slowly",
+    "act": 2,
+    "sentences": "2.10#6",
+    "desc": "Những đồng xu xỉn màu trên bàn tối, bàn tay chậm rãi vươn tới — lòng tham kéo người ta đi theo.",
+    "prompt": "Tarnished gold coins glinting on a dark table beneath a lamp while a silhouette's hand reaches slowly toward them, material greed pulling a man along, face hidden, no writing."
   },
   {
     "name": "t27_a2_18_weapon_cache_seized_evidence",
@@ -443,9 +499,16 @@
   {
     "name": "t27_a2_30_cold_prison_hallway_solitary",
     "act": 2,
-    "sentences": "2.10#9,2.10#10",
+    "sentences": "2.10#9",
     "desc": "Ngã ba đường: một lối về ánh sáng xa, một lối vào hành lang nhà tù tối; bóng người đứng ở chỗ rẽ.",
     "prompt": "A fork in a dim path: one road leading toward a distant doorway of light, the other into a dark prison corridor, a lone silhouette standing at the divide, face hidden, a decisive choice."
+  },
+  {
+    "name": "t27_a2_30b_hand_hesitating_over_door_handle_bright_light_behind_door",
+    "act": 2,
+    "sentences": "2.10#10",
+    "desc": "Bàn tay do dự trên tay nắm cửa, ánh sáng ban mai sau cánh cửa — một quyết định dứt khoát.",
+    "prompt": "Hand hesitating over a plain door handle with bright morning light beyond the door and a dark room behind the person, one decisive step separating ordinary life from crime, no face, no writing."
   },
   {
     "name": "t27_a2_31_act2_closing_gavel_foreshadow",
@@ -462,9 +525,16 @@
     "prompt": "Symbolic conceptual shot of an ornate antique wall mirror shattered into jagged geometric shards, stark chiaroscuro, visual metaphor for Narcissistic Injury."
   },
   {
+    "name": "t27_a3_02a_cracked_bowl_mended_with_gold_seams_sunlit_windowsill",
+    "act": 3,
+    "sentences": "3.03#6",
+    "desc": "Chiếc bát sứ nứt được hàn bằng đường vàng trên bệ cửa sổ nắng — nỗi đau dần chữa lành theo thời gian.",
+    "prompt": "Cracked ceramic bowl mended with golden seams resting on a sunlit windowsill, pain that slowly heals with time, soft warm light, no people, no writing."
+  },
+  {
     "name": "t27_a3_02_portrait_broken_lovers_shadows",
     "act": 3,
-    "sentences": "3.03#6,3.03#7",
+    "sentences": "3.03#7",
     "desc": "Bức ảnh đôi uyên ương thuở mặn nồng bị xé làm đôi trên mặt bàn gỗ xước, vệt bóng tối cắt ngang giữa hai người.",
     "prompt": "Two halves of a torn blank photographic print lying apart on a scarred desk, surfaces plain and dark, beneath a single stark desk lamp beam, a broken bond."
   },
@@ -511,23 +581,44 @@
     "prompt": "Psychological conceptual visual: Dark towering silhouette holding theatrical wooden marionette crossbars, puppet strings vanishing into darkness."
   },
   {
+    "name": "t27_a3_09a_blank_case_file_beside_two_wooden_figures_one_tall_one_small",
+    "act": 3,
+    "sentences": "3.05#1",
+    "desc": "Hồ sơ trắng cạnh hai tượng gỗ, một cao một thấp — nghiên cứu điển hình về thao túng đồng phạm.",
+    "prompt": "Blank open case file on a desk beside two small wooden figures, one tall and one small, under a single lamp, a case study of psychological manipulation, no faces, no writing."
+  },
+  {
     "name": "t27_a3_09_vulnerable_youth_debt_pressure",
     "act": 3,
-    "sentences": "3.05#1,3.05#2,3.05#3",
+    "sentences": "3.05#2,3.05#3",
     "desc": "Vũ Văn Tiến gục đầu bên đống giấy nợ và hóa đơn tiền phòng trọ, sự yếu thế kinh tế biến hắn thành con mồi dễ thao túng.",
     "prompt": "Young vulnerable working-class man staring blankly at overdue bills and pawn tickets under a flickering bare lightbulb in a tiny humid room."
   },
   {
     "name": "t27_a3_10_silver_tongue_false_promise_cash",
     "act": 3,
-    "sentences": "3.05#4,3.05#5,3.05#6",
+    "sentences": "3.05#4,3.05#5",
     "desc": "Dương vỗ vai dụ dỗ Tiến bằng lời hứa đòi nợ giúp và chia chác khoản tiền lớn, che giấu hoàn toàn ý đồ sát hại đẫm máu.",
     "prompt": "Close two-shot silhouette of one man conspiratorially gripping another young man shoulder, whispering seductive false promises in deep gloom."
   },
   {
+    "name": "t27_a3_10b_plain_paper_bundle_dangling_on_thread_above_reaching_hand",
+    "act": 3,
+    "sentences": "3.05#6",
+    "desc": "Xấp giấy trơn buộc dây treo lơ lửng trên bàn tay đang vươn tới — lời hứa chia tiền đổi đời.",
+    "prompt": "Bundle of plain blank green paper sheets tied with string dangling on a thread above a reaching shadow hand in dim light, a promise of easy money, no faces, no numbers, no writing."
+  },
+  {
+    "name": "t27_a3_11a_poor_worker_silhouette_open_empty_hands_under_net_of_shadow",
+    "act": 3,
+    "sentences": "3.05#7,3.05#8",
+    "desc": "Người thợ nghèo ngồi bên bàn trống, hai tay mở rỗng, tấm lưới bóng tối phủ từ trên xuống.",
+    "prompt": "Poor young worker silhouette seated at a bare table under a dim lamp with both empty hands open, a faint net-like shadow draped over him from above, need turned into a trap, face hidden, no writing."
+  },
+  {
     "name": "t27_a3_11_motorcycle_journey_midnight_highway",
     "act": 3,
-    "sentences": "3.05#7,3.05#8,3.05#9",
+    "sentences": "3.05#9",
     "desc": "Hai bóng người trên chiếc xe máy phóng trong đêm gió lạnh hướng về Bình Phước, Tiến vẫn ngỡ đây là một chuyến đi xiết nợ đơn thuần.",
     "prompt": "A lone motorcycle speeding down an empty desolate highway flanked by ink-black trees under a clouded moonless night sky, taillight trailing."
   },
@@ -632,9 +723,16 @@
   {
     "name": "t27_a3_26_burning_bloody_clothes_ash",
     "act": 3,
-    "sentences": "3.08#3,3.08#4",
+    "sentences": "3.08#3",
     "desc": "Tủ gỗ cổ hai ngăn: một ngăn tối đóng chặt, một ngăn hé mở ánh sáng ấm và món đồ chơi nhỏ.",
     "prompt": "Antique wooden cabinet with two drawers: one dark drawer shut tight, one slightly open with a soft warm glow and a small wooden toy inside, a compartmentalized mind, no people."
+  },
+  {
+    "name": "t27_a3_26b_glass_wall_splitting_room_hard_shadow_and_warm_light",
+    "act": 3,
+    "sentences": "3.08#4",
+    "desc": "Bức tường kính chia căn phòng làm đôi: một nửa bóng tối gắt, một nửa ánh sáng ấm — phong tỏa cắn rứt.",
+    "prompt": "Glass wall splitting a bare room into two halves, one in hard shadow and one in warm light, a sealed door between them, the mind walling off guilt, no people, no writing."
   },
   {
     "name": "t27_a3_27_splitting_spoils_filthy_cash",
@@ -653,14 +751,28 @@
   {
     "name": "t27_a3_29_arrogant_denial_facade_duong",
     "act": 3,
-    "sentences": "3.07#12,3.07#13",
+    "sentences": "3.07#12",
     "desc": "Nguyễn Hải Dương tự tin chỉnh trang lại quần áo để chuẩn bị xuất hiện tại đám tang, tin rằng kế hoạch của mình không một kẽ hở.",
     "prompt": "Silhouette of a man seen from behind calmly smoothing the collar of a plain white shirt before a dim mirror whose reflection is pitch black, cold sociopathic confidence."
   },
   {
+    "name": "t27_a3_29b_calm_silhouette_upright_in_empty_courtroom_spotlight",
+    "act": 3,
+    "sentences": "3.07#13",
+    "desc": "Bóng người đứng thẳng bình thản giữa phòng xử trống dưới ánh đèn rọi — giữ hình ảnh kẻ dám làm dám chịu.",
+    "prompt": "Calm silhouette standing upright with squared shoulders in an empty courtroom under a spotlight, guarding his self-image to the last second, face hidden, no signs, no writing."
+  },
+  {
+    "name": "t27_a3_30a_woodworker_bench_with_tools_and_long_unlike_shadow_on_wall",
+    "act": 3,
+    "sentences": "3.02#1,3.02#2",
+    "desc": "Bàn thợ mộc ngăn nắp với đục và búa, bóng đổ trên tường mang hình dáng khác hẳn.",
+    "prompt": "Plain woodworker's bench with a chisel, a mallet and a neatly folded apron under a warm lamp, an ordinary gentle appearance, behind it a long dark shadow of a different shape on the wall, no people, no writing."
+  },
+  {
     "name": "t27_a3_30_psychological_dossier_analysis_act3",
     "act": 3,
-    "sentences": "3.02#1,3.02#2,3.02#3",
+    "sentences": "3.02#3",
     "desc": "Bản báo cáo giám định tâm thần học pháp y với các biểu đồ về Thang đo Ái kỷ và Rối loạn Nhân cách Chống đối xã hội.",
     "prompt": "Forensic psychiatric assessment file open on a mahogany desk, pages and abstract charts completely blank and unmarked with no writing at all."
   },
@@ -695,16 +807,30 @@
   {
     "name": "t27_a4_04_prosecutor_reading_indictment_gavel",
     "act": 4,
-    "sentences": "4.02#4,4.02#5,4.02#6",
+    "sentences": "4.02#4",
     "desc": "Vị công tố viên Viện Kiểm sát dõng dạc công bố bản cáo trạng đanh thép, từng chi tiết tội ác được phơi bày trước ánh sáng pháp luật.",
     "prompt": "Silhouette of an authoritative judicial prosecutor reading from legal indictment documents at a podium, judicial gavel visible in foreground."
   },
   {
+    "name": "t27_a4_04b_hushed_hall_rows_of_silhouettes_from_behind_light_beam",
+    "act": 4,
+    "sentences": "4.02#5,4.02#6",
+    "desc": "Khán phòng nín thở: các hàng bóng người nhìn từ phía sau dưới chùm sáng từ ô cửa cao.",
+    "prompt": "Hushed hall with rows of silhouettes seen strictly from behind sitting rigidly under cold overhead lamps, a long beam of light from a high window falling across them, breathless tension, no faces, no signs, no writing."
+  },
+  {
     "name": "t27_a4_05_duong_cold_confession_microphone",
     "act": 4,
-    "sentences": "4.04#1,4.04#2,4.04#3",
+    "sentences": "4.04#1",
     "desc": "Nguyễn Hải Dương đứng trước micro khai nhận rành rọt từng hành vi, giọng nói lạnh lùng đến rợn người không một lời ngụy biện.",
     "prompt": "Silhouette of the lead defendant speaking into a vintage public address microphone, face hidden in shadow, emotionless rigid posture in graphic noir."
+  },
+  {
+    "name": "t27_a4_05b_shut_wooden_door_thin_light_beneath_motionless_silhouette",
+    "act": 4,
+    "sentences": "4.04#2,4.04#3",
+    "desc": "Cánh cửa gỗ đóng kín, vệt sáng mỏng dưới khe, bóng người đứng bất động — bị ngăn cấm và coi thường.",
+    "prompt": "Shut wooden door with a thin line of light beneath it and a motionless silhouette standing before it in a gray room, flat cold lighting, forbidden and belittled, face hidden, no signs, no writing."
   },
   {
     "name": "t27_a4_06_tien_weeping_remorse_dock",
@@ -723,16 +849,30 @@
   {
     "name": "t27_a4_08_victims_family_portraits_wreath",
     "act": 4,
-    "sentences": "4.08#1,4.08#2,4.08#3",
+    "sentences": "4.08#1",
     "desc": "Hàng ghế thân nhân nạn nhân ôm sáu di ảnh quấn khăn tang trắng, nỗi đau xé lòng của những người cha, người mẹ mất đi cả gia đình.",
     "prompt": "Row of grieving relatives holding framed memorial portraits draped in white mourning cloth, sea of white headbands, unbearable sorrow."
   },
   {
+    "name": "t27_a4_08b_long_dining_table_six_empty_chairs_pale_lamp",
+    "act": 4,
+    "sentences": "4.08#2,4.08#3",
+    "desc": "Chiếc bàn ăn dài với sáu chiếc ghế trống dưới ngọn đèn nhợt — khoảng trống không gì bù đắp.",
+    "prompt": "Long family dining table with six empty chairs around it under a pale hanging lamp, the vast hollow left by loss, bare plain tabletop, no people, no writing."
+  },
+  {
     "name": "t27_a4_09_grandmother_tears_courtroom_bench",
     "act": 4,
-    "sentences": "4.08#4,4.08#5",
+    "sentences": "4.08#4",
     "desc": "Người bà già nua ôm di ảnh các cháu nhỏ vào lòng, những giọt nước mắt lăn dài trên gò má nhăn nheo làm rung động lương tri triệu người.",
     "prompt": "Silhouette of an elderly woman seen from behind with bowed head, holding a small framed picture close to her chest, its surface completely blank and unmarked with no writing at all, poignant graphic novel line art."
+  },
+  {
+    "name": "t27_a4_09b_two_worn_old_hands_clasped_on_bare_wooden_bench",
+    "act": 4,
+    "sentences": "4.08#5",
+    "desc": "Đôi bàn tay già nua chắp vào nhau trên ghế gỗ trống — nỗi đau của bậc sinh thành ở cả hai phía.",
+    "prompt": "Two worn old hands clasped together on a bare wooden bench, a faint tear stain on the wood, parental grief spilling over both families, soft cold light, no faces, no writing."
   },
   {
     "name": "t27_a4_10_public_indignation_outrage_faces",
@@ -814,9 +954,16 @@
   {
     "name": "t27_a4_21_grieving_relatives_leaving_graves",
     "act": 4,
-    "sentences": "4.09#6,4.09#7,4.09#8",
+    "sentences": "4.09#6",
     "desc": "Gia đình nạn nhân lặng lẽ mang di ảnh trở về căn biệt thự ven Quốc lộ 13, công lý đã thực thi nhưng mất mát là không gì bù đắp được.",
     "prompt": "Family members in mourning headbands walking slowly down a rural road holding memorial portraits, long melancholy evening shadows."
+  },
+  {
+    "name": "t27_a4_21b_young_saplings_tied_to_stakes_in_courtyard_at_dawn",
+    "act": 4,
+    "sentences": "4.09#7,4.09#8",
+    "desc": "Hàng cây non buộc vào cọc chống giữa sân lúc rạng đông — kiềm chế bản thân và uốn nắn từ sớm.",
+    "prompt": "Row of young saplings tied gently to wooden stakes in a plain courtyard at dawn, guidance and restraint protecting what grows, warm soft light, no people, no signs, no writing."
   },
   {
     "name": "t27_a4_22_six_white_tombstones_cemetery",
@@ -842,16 +989,30 @@
   {
     "name": "t27_a4_25_legal_code_book_open_scales",
     "act": 4,
-    "sentences": "4.06#5,4.06#6,4.06#7",
+    "sentences": "4.06#5",
     "desc": "Cuốn Bộ luật Hình sự mở ra trang trọng trên bàn làm việc bên cạnh cán cân công lý, biểu tượng cho tính tối thượng của pháp luật.",
     "prompt": "Open leather volume with blank aged pages resting beside gleaming brass scales of justice, dignified academic crime dossier illustration."
   },
   {
+    "name": "t27_a4_25b_wooden_gavel_on_block_with_six_candles_in_a_row",
+    "act": 4,
+    "sentences": "4.06#6,4.06#7",
+    "desc": "Chiếc búa gỗ trên đế dưới đèn rọi, sáu ngọn nến thẳng hàng bên cạnh — không lý do nào biện minh.",
+    "prompt": "Heavy wooden gavel resting on its block beneath a stern spotlight with six small candles burning in a row beside it, no justification possible, no people, no writing."
+  },
+  {
     "name": "t27_a4_26_sociological_reflection_broken_bonds",
     "act": 4,
-    "sentences": "4.09#2,4.09#3",
+    "sentences": "4.09#2",
     "desc": "Bức tranh xã hội thu nhỏ: sự chênh lệch giàu nghèo, mối quan hệ tình cảm độc hại và lỗ hổng kỹ năng sống của một bộ phận giới trẻ.",
     "prompt": "Conceptual graphic collage of modern urban sprawl contrasting with impoverished suburbs, broken chains and entangled roots in dark noir."
+  },
+  {
+    "name": "t27_a4_26b_young_men_silhouettes_in_dock_from_behind_heads_lowered",
+    "act": 4,
+    "sentences": "4.09#3",
+    "desc": "Các bóng thanh niên trong vành móng ngựa nhìn từ phía sau, đầu cúi thấp — tuổi trẻ bị phung phí.",
+    "prompt": "Row of young men silhouettes standing in a courtroom dock seen strictly from behind with heads lowered, one thin window light across them, youth wasted, no faces, no signs, no writing."
   },
   {
     "name": "t27_a4_27_appeal_hearing_supreme_court",
@@ -896,9 +1057,16 @@
     "prompt": "A symbolic silhouette of an overbearing figure casting a giant clutching hand shadow over a delicate bird cage, stark visual metaphor."
   },
   {
+    "name": "t27_a5_04a_silhouette_observing_lit_villa_through_dark_rubber_trees_dusk",
+    "act": 5,
+    "sentences": "5.05#5,5.05#6",
+    "desc": "Bóng người đứng sau hàng cao su tối quan sát ngôi biệt thự sáng đèn lúc chạng vạng.",
+    "prompt": "Silhouette standing at the edge of a dark rubber plantation at dusk quietly observing a distant lit villa through the trees, patient and hidden, face hidden, no signs, no writing."
+  },
+  {
     "name": "t27_a5_04_possessive_surveillance_phone_tap",
     "act": 5,
-    "sentences": "5.05#5,5.05#6,5.05#7",
+    "sentences": "5.05#7",
     "desc": "Hành vi kiểm soát bệnh hoạn: theo dõi định vị, đọc trộm tin nhắn và cô lập bạn đời khỏi các mối quan hệ xã hội lành mạnh.",
     "prompt": "Smartphone lying face-down on a dark glass table, eerie cold green glow leaking from its edges, all surfaces completely blank and unmarked with no writing at all."
   },

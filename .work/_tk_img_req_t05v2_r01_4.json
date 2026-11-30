@@ -1,0 +1,32 @@
+{
+ "requests": [
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, two identical dark silhouettes of the same man standing face to face in a cold empty hallway, one in a fedora and coat seen from behind, one bare-headed seen from the front but with his face entirely in shadow, a shaft of light between them; no facial features, no eyes, no expression, NO frame, NO border, NO split screen, ONE continuous scene, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F48bf3aba-9ab7-44be-b8c5-897be6ba34a9.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T052233Z&x-oss-expires=3600&x-oss-signature=ee63664e3e6e9b8f7e30905dfb54feab75c66e8733190f80e4761e3ede30a8cf&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_two_faces_silhouette"
+  },
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, a modest suburban two-storey house in a quiet mountain town at blue dusk, a picket fence, a parked sedan in the driveway, bare trees, snow patches, one warm lit window with a figure's silhouette behind the curtain; no house numbers, no signs, no lettering, no text anywhere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F2d23183a-8331-4e4a-aac4-90278fde6294.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T052233Z&x-oss-expires=3600&x-oss-signature=2444c3a3158f7e01a86b797f256b4ab1611a87c762d00a2389a3e9bfa00ecabf&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_rader_house_park_city"
+  }
+ ]
+}

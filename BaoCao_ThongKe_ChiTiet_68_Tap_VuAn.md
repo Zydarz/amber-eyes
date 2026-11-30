@@ -1,10 +1,10 @@
 # BÁO CÁO TOÀN DIỆN KHO NỘI DUNG VÀ DỰ ÁN AMBER EYES
-> **Thời điểm cập nhật:** 27/11/2026 10:30 (đo đạc lại toàn bộ kho ảnh · đợt sinh ảnh Tập 41/42/43 · sản xuất Tập 24/25 · series 140 tập · **hoán đổi Tập 31 ↔ Tập 69**)  
+> **Thời điểm cập nhật:** 30/11/2026 10:30 (đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
 > **Kênh:** Amber eyes — Phân tích tâm lý học tội phạm qua những hồ sơ có thật & Chuyên đề giải mã hành vi.  
 > **Tình trạng nghiệm thu hệ thống:**
 > - **Cấu trúc thư mục chuẩn hóa:** Đã chuyển 100% các tập hồ sơ vào `01_KICH_BAN/Ho_So_Toi_Pham/` (**246 thư mục** — thêm Tập 69 ngày 27/11) và `02_SAN_XUAT/Ho_So_Toi_Pham/` (**245 thư mục**: Tap01–Tap68 × VI/EN/JA/KO theo bộ đã dựng). Gốc `01_KICH_BAN` và `02_SAN_XUAT` hoàn toàn sạch sẽ, 0 thư mục rác/lạc vị trí.
 > - **Sắp xếp xen kẽ 69 tập vụ án:** Hoàn tất hoán vị vị trí, đồng bộ tên tập chính xác theo hồ sơ án thật, quốc gia thực tế, mã tiền tố ảnh (`assets/bg/`), bảng shot kỹ thuật và sổ kiểm định `provenance.json`. **Ngày 27/11/2026: thêm hồ sơ Đoàn Văn Sáng (Lạng Sơn) và hoán đổi vị trí Tập 31 ↔ Tập 69 (Đoàn Văn Sáng xuống Tập 31, Chris Watts lên Tập 69).**
-> - **Kho tài sản ảnh Graphic Novel Noir:** Đo lại 27/11/2026 — **4.622 file ảnh ở gốc `assets/bg/`** (4.389 ảnh theo tiền tố tập + 233 ảnh tên cũ không theo tập); tính cả thư mục con (`_raw/` 590 file · `outputs/` 150 · `_gemini_backup/` 3) là **5.365 file**. **27/69 tập đã đủ ảnh dùng được** (Tập 10–30, 36–41); **Tập 42 có đủ 210 file nhưng là bộ mẫu chung ⇒ phải sinh lại**; Tập 43 mới có 2/159. **Còn 4.463 ảnh cần sinh cho 29 tập.**
+> - **Kho tài sản ảnh Graphic Novel Noir:** Đo lại **30/11/2026 (sau đợt Tập 27 & 28)** — **5.059 file ảnh ở gốc `assets/bg/`**; tính cả thư mục con (`_raw/` 590 file · `outputs/` 150 · `_gemini_backup/` 3) là **5.802 file**. **30/69 tập đã đủ ảnh theo tên chuẩn** (Tập 10–34, 36, 38–41 — gồm **Tập 31 = 170/170** và **Tập 32 = 143/143** vừa sinh xong); **Tập 27 và Tập 28 đã tăng lên 176/176 ảnh và Tập 33 lên 152/152 ảnh (mục XIII)**; **Tập 42 có 210 file mẫu chung đã xoá ⇒ 0/151**; Tập 37 còn 58 ảnh. **Còn 4.479 ảnh / 34 tập thiếu theo tên chuẩn**, trong đó 7 tập (T02–T06, T08, T09 = 400 ảnh) là ảnh cũ đặt tên không theo tập (xem VI.6/VII.8) ⇒ **thực cần sinh mới: 27 tập / 4.079 ảnh**.
 > - **Series mới bổ sung:** Thêm series **"Bảy Tâm Lý Và Hành Vi" — 140 tập / 14 chuyên đề / 3.897 phần tử thoại / 26.912 câu / 765.276 từ** tại `01_KICH_BAN/BayTamLyVaHanhVi/` (140/140 tập có `kichban_tapXX.md` + `REVIEW_kichban_tapXX.md`); bên cạnh series 45 tập `TamLyHocToiPham` (**10.545 câu · 229.559 từ · 4.295 job ảnh nền**, 14/45 tập đạt ngưỡng H25/H27).
 > - **Sản xuất video:** Tập 24 (VI/EN/JA) và Tập 25 (VI/JA) đã có `*_master.mp4` trong `xuat_ban/`; **Tập 25 EN đang dựng** (bắt đầu 27/11 08:00, 4 worker).
 
@@ -55,50 +55,50 @@
 | **Tap 23** | Hồ Sơ Richard Ramirez (Night Stalker) — Ám Ảnh Bệnh Hoạn & Hội Chứng Say Mê Tội Phạm | Mỹ | **245** | **150** | **136** | Bảng shot timeline đã neo audio master |
 | **Tap 24** | Hồ Sơ Lee Choon-jae — Ký Ức Kẻ Sát Nhân Hwaseong & Sự Thật 33 Năm Dưới Lớp Sương Mù | Hàn Quốc | **246** | **155** | **265** | Bảng shot timeline đã neo audio master |
 | **Tap 25** | Hồ Sơ Yoo Young-chul — Sát Nhân Áo Mưa & Cơn Cuồng Nộ Thù Hận Xã Hội | Hàn Quốc | **230** | **140** | **235** | Quy tắc chuẩn (230 câu + 5 thẻ chuyển/kết) |
-| **Tap 26** | Hồ Sơ Miyuki Ishikawa — Nữ Hộ Sinh Kotobuki & Tội Ác Dưới Vỏ Bọc Từ Thiện | Nhật Bản | **240** | **176** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 25/11/2026: 167 → 176 ảnh (xem mục VI) |
-| **Tap 27** | Hồ Sơ Nguyễn Hải Dương — Thảm Án Bình Phước, Tổn Thương Ái Kỷ & Thao Túng Đồng Phạm | Việt Nam | **240** | **152** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) |
-| **Tap 28** | Hồ Sơ Lê Văn Luyện — Cơn Cuồng Loạn Trong Đêm Mưa Bão & Bi Kịch Vị Thành Niên | Việt Nam | **240** | **152** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) |
-| **Tap 29** | Hồ Sơ Jeffrey Dahmer — Nỗi Sợ Bị Bỏ Rơi Bệnh Lý & Ảo Tưởng Kiểm Soát Tuyệt Đối | Mỹ | **240** | **152** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) |
-| **Tap 30** | Hồ Sơ Nguyễn Đức Nghĩa — Vỏ Bọc Thư Sinh & Cạm Bẫy Của Sự Quen Thuộc | Việt Nam | **240** | **204** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) |
-| **Tap 31** | Hồ Sơ Đoàn Văn Sáng — Vỏ Bọc Công Quyền, Hội Nhóm Kín & Mười Tháng Sống Hai Mặt Tại Lạng Sơn | Việt Nam | **234** | **0** | **165** | Hoán đổi từ Tập 69 (27/11/2026) · 4 ngôn ngữ (VI/EN/JA/KO) · đã có `bg_jobs_tap31.json` + `Bang_Shot_Anh_Tap31.md` (165 shot, H28 ĐẠT) · còn thiếu 165 ảnh |
-| **Tap 32** | Hồ Sơ Trương Tử Cường — Tướng Cướp Thế Kỷ & Tâm Lý Con Bạc Bệnh Lý Hồng Kông | Hồng Kông | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 143 ảnh|
-| **Tap 33** | Hồ Sơ Natascha Kampusch — 3.096 Ngày Dưới Lòng Đất & Ý Chí Sinh Tồn Đánh Bại Thao Túng | Áo | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 136 ảnh|
-| **Tap 34** | Hồ Sơ Ted Kaczynski (Unabomber) — Cơn Cuồng Nộ Trí Thức & Bước Đột Phá Ngôn Ngữ Học Pháp Y | Mỹ | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 148 ảnh|
-| **Tap 35** | Vụ Án Hello Kitty — Tâm Lý Nhóm Băng Đảng & Bước Thang Phi Nhân Hóa Hồng Kông | Hồng Kông | **238** | **0** | **243** | Quy tắc chuẩn (238 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 150 ảnh|
-| **Tap 36** | Hồ Sơ Quái Vật Florence — Cơn Ác Mộng Đồi Tuscany & Phân Tích Địa Lý Hành Vi | Ý | **240** | **157** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) |
-| **Tap 37** | Hồ Sơ Nguyễn Đức Anh — Tâm Lý Cuồng Yêu Hóa Sát Nhân & Hành Vi Tàn Sát Overkill Đồng Nai | Việt Nam | **221** | **122** | **226** | Quy tắc chuẩn (221 câu + 5 thẻ chuyển/kết) · 26/11/2026: đã đủ ảnh (Cloudflare FLUX)|
-| **Tap 38** | Hồ Sơ Aileen Wuornos — Nữ Sát Nhân Xa Lộ & Bi Kịch Thù Ghét Đàn Ông Tột Cùng | Mỹ | **240** | **188** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11/2026: đã đủ ảnh (Cloudflare FLUX)|
-| **Tap 39** | Hồ Sơ Lao Vinh Chi & Pháp Tử Anh — Tâm Lý Đồng Phạm & Mặt Nạ Nạn Nhân Suốt 20 Năm | Trung Quốc | **240** | **135** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11/2026: đã đủ ảnh (Cloudflare FLUX)|
-| **Tap 40** | Hồ Sơ Ted Bundy — Chiếc Bẫy Của Lòng Trắc Ẩn & Ảo Tưởng Kiểm Soát Tuyệt Đối | Mỹ | **238** | **154** | **243** | Quy tắc chuẩn (238 câu + 5 thẻ chuyển/kết) · 25/11/2026: 145 → 154 ảnh (xem mục VII) |
-| **Tap 41** | Hồ Sơ Dr. Harold Shipman — Thiên Thần Tử Thần & Phức Cảm Thượng Đế Y Khoa | Anh | **240** | **157** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · **27/11: đã đủ 157/157 ảnh** (Cloudflare FLUX 26/11 — xem mục IX.1) |
-| **Tap 42** | Hồ Sơ Tsutomu Miyazaki — Căn Phòng 5.000 Cuốn Băng & Vực Thẳm Tách Rời Thực Tại | Nhật Bản | **240** | **210** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · **27/11: có 210 file ảnh NHƯNG cổng H27 TRƯỢT** — `bg_jobs_tap42.json` là bộ mẫu chung chưa viết lại ⇒ **chưa dùng được cho dựng** (xem mục IX.1) |
-| **Tap 43** | Hồ Sơ Suzane von Richthofen — Nghịch Tử Dinh Thự Sao Paulo & Màn Kịch Đẫm Nước Mắt | Brazil | **240** | **2** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · **27/11: mới sinh 2/159 ảnh, còn thiếu 157** (đợt Cloudflare 26/11 bị dừng) |
-| **Tap 44** | Hồ Sơ Kip Kinkel — Tiếng Nói Trong Tâm Trí, Khởi Phát Tâm Thần Phân Liệt & Xả Súng Học Đường | Mỹ | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 175 ảnh|
-| **Tap 45** | Hồ Sơ Lâm Quá Vân — Đồ Tể Đêm Mưa & Phức Cảm Bái Vật Giáo Hồng Kông | Hồng Kông | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 174 ảnh|
-| **Tap 46** | Hồ Sơ Marc Dutroux — Ngôi Nhà Nỗi Sợ Marcinelle & Sự Phản Kháng Của Lương Tri Xã Hội | Bỉ | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 151 ảnh|
-| **Tap 47** | Hồ Sơ Thùng Xi Măng Tân Trang — Nấm Mồ Bê Tông Trong Phòng Ngủ & 15 Năm Thù Hận | Đài Loan | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 152 ảnh|
-| **Tap 48** | Hồ Sơ David Bain — Giai Điệu Buổi Bình Minh Đẫm Máu & Cuộc Chiến Pháp Đình Lịch Sử | New Zealand | **61** | **0** | **66** | Quy tắc chuẩn (61 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 135 ảnh|
-| **Tap 49** | Hồ Sơ Charles Sobhraj — Bóng Ma Tuyến Đường Hippie Trail & Bậc Thầy Thao Túng | Pháp / Thái Lan | **61** | **0** | **66** | Quy tắc chuẩn (61 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 190 ảnh|
-| **Tap 50** | Hồ Sơ Joanna Dennehy — Nữ Sát Nhân Peterborough & Cơn Nghiện Bạo Lực Thuần Túy | Anh | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 190 ảnh|
-| **Tap 51** | Hồ Sơ Ngô Tạ Vũ — Thảm Án Đại Học Bắc Kinh & Sự Sụp Đổ Của Chiếc Mặt Nạ Hoàn Hảo | Trung Quốc | **55** | **0** | **60** | Quy tắc chuẩn (55 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 133 ảnh|
-| **Tap 52** | Hồ Sơ Gia Đình Setagaya — Bí Ẩn Đêm Giao Thừa & Hành Vi Kỳ Dị Của Kẻ Xâm Nhập | Nhật Bản | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 153 ảnh|
-| **Tap 53** | Hồ Sơ Rosemary Ndlovu — Nữ Cảnh Sát Lòng Tham & Bản Hợp Đồng Bảo Hiểm Đẫm Máu | Nam Phi | **242** | **0** | **247** | Quy tắc chuẩn (242 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 145 ảnh|
-| **Tap 54** | Kỳ Án Điêu Ái Thanh — Bí Ẩn Đại Học Nam Kinh & Tâm Lý Hủy Hoại Chứng Cứ Cực Đoan | Trung Quốc | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 158 ảnh|
-| **Tap 55** | Hồ Sơ Peter Kürten — Ma Cà Rồng Düsseldorf & Nguồn Cội Phân Tâm Học Tội Phạm | Đức | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 193 ảnh|
-| **Tap 56** | Hồ Sơ Bộ Ba Garanhuns — Ảo Tưởng Tẩy Rửa Dân Số & Thảm Kịch Cuồng Giáo Gia Đình | Brazil | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 116 ảnh|
-| **Tap 57** | Hồ Sơ Patrice Alègre — Bóng Đen Toulouse & Cuộc Cách Mạng Hồ Sơ Hành Vi Tại Pháp | Pháp | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 150 ảnh|
-| **Tap 58** | Hồ Sơ Thảm Án Snowtown — Những Chiếc Thùng Axit & Kẻ Thao Túng Lòng Thù Hận | Úc | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 150 ảnh|
-| **Tap 59** | Hồ Sơ Pedro López — Quái Vật Dãy Andes & Sự Thao Túng Biên Giới Nam Mỹ | Colombia | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 138 ảnh|
-| **Tap 60** | Hồ Sơ Sát Nhân Bạch Ngân — Bóng Ma 28 Năm & Bước Ngoặt Phả Hệ ADN | Trung Quốc | **60** | **0** | **65** | Quy tắc chuẩn (60 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 169 ảnh|
-| **Tap 61** | Hồ Sơ Bóng Ma Heilbronn — Hồ Sơ Sát Nhân Vô Hình & Bài Học Về Ô Nhiễm Mẫu ADN | Đức | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 149 ảnh|
-| **Tap 62** | Hồ Sơ Adrian Lim — Gã Thầy Pháp Toa Payoh & Vi Mô Cuồng Giáo Giữa Chung Cư HDB | Singapore | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 130 ảnh|
-| **Tap 63** | Hồ Sơ Moses Sithole — Kẻ Sát Nhân ABC & Cái Bẫy Tuyển Dụng Hậu Apartheid | Nam Phi | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 144 ảnh|
-| **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **48** | **0** | **53** | Quy tắc chuẩn (48 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23)|
-| **Tap 65** | Hồ Sơ Juana Barraza — Kẻ Giết Các Cụ Bà & Nữ Đấu Sĩ Lucha Libre Phục Thù Người Mẹ | Mexico | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 134 ảnh|
-| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **61** | **0** | **66** | Quy tắc chuẩn (61 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23)|
-| **Tap 67** | Hồ Sơ Cedric Maake — Kẻ Giết Người Wemmer Pan & Hội Chứng Tắc Kè Hoa | Nam Phi | **240** | **0** | **245** | Quy tắc chuẩn (240 câu + 5 thẻ chuyển/kết) · 26/11: còn thiếu 127 ảnh|
-| **Tap 68** | Hồ Sơ Chu Khải Lượng — Màn Kịch Tìm Cha Mẹ Trước Ống Kính & Tổn Thương Ái Kỷ Hồng Kông | Hồng Kông | **46** | **0** | **51** | Quy tắc chuẩn (46 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23)|
-| **Tap 69** | Hồ Sơ Chris Watts — Chiếc Mặt Nạ Người Chồng Mẫu Mực & Hội Chứng Hủy Diệt Gia Đình | Mỹ | **240** | **0** | **163** | Hoán đổi từ Tập 31 (27/11/2026) · 4 ngôn ngữ (VI/EN/JA/KO) · đã có `bg_jobs_tap69.json` + `Bang_Shot_Anh_Tap69.md` (163 shot, H28 ĐẠT) · còn thiếu 163 ảnh |
+| **Tap 26** | Hồ Sơ Miyuki Ishikawa — Nữ Hộ Sinh Kotobuki & Tội Ác Dưới Vỏ Bọc Từ Thiện | Nhật Bản | **240** | **176** | **176** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 27** | Hồ Sơ Nguyễn Hải Dương — Thảm Án Bình Phước, Tổn Thương Ái Kỷ & Thao Túng Đồng Phạm | Việt Nam | **240** | **176** | **176** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh · tăng 152→176 ngày 30/11/2026 (tách 24 shot, sinh 24 ảnh Cloudflare; bản cũ `.work/_cu/bg_jobs_tap27_truoc_176_20261130.json`), chờ QC mắt 24 ảnh mới |
+| **Tap 28** | Hồ Sơ Lê Văn Luyện — Cơn Cuồng Loạn Trong Đêm Mưa Bão & Bi Kịch Vị Thành Niên | Việt Nam | **240** | **176** | **176** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh · tăng 152→176 ngày 30/11/2026 (tách 24 shot, sinh 24 ảnh Cloudflare; bản cũ `.work/_cu/bg_jobs_tap28_truoc_176_20261130.json`), chờ QC mắt 24 ảnh mới |
+| **Tap 29** | Hồ Sơ Jeffrey Dahmer — Nỗi Sợ Bị Bỏ Rơi Bệnh Lý & Ảo Tưởng Kiểm Soát Tuyệt Đối | Mỹ | **240** | **152** | **152** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 30** | Hồ Sơ Nguyễn Đức Nghĩa — Vỏ Bọc Thư Sinh & Cạm Bẫy Của Sự Quen Thuộc | Việt Nam | **240** | **204** | **204** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 31** | Hồ Sơ Đoàn Văn Sáng — Vỏ Bọc Công Quyền, Hội Nhóm Kín & Mười Tháng Sống Hai Mặt Tại Lạng Sơn | Việt Nam | **242** | **170** | **170** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 32** | Hồ Sơ Trương Tử Cường — Tướng Cướp Thế Kỷ & Tâm Lý Con Bạc Bệnh Lý Hồng Kông | Hồng Kông | **240** | **143** | **143** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 33** | Hồ Sơ Natascha Kampusch — 3.096 Ngày Dưới Lòng Đất & Ý Chí Sinh Tồn Đánh Bại Thao Túng | Áo | **240** | **152** | **152** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh · tăng 136→152 ngày 30/11/2026 (tách 16 shot, sinh 16 ảnh Cloudflare; bản cũ `.work/_cu/bg_jobs_tap33_truoc_152_20261130.json`), chờ QC mắt 16 ảnh mới |
+| **Tap 34** | Hồ Sơ Ted Kaczynski (Unabomber) — Cơn Cuồng Nộ Trí Thức & Bước Đột Phá Ngôn Ngữ Học Pháp Y | Mỹ | **210** | **148** | **148** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 35** | Vụ Án Hello Kitty — Tâm Lý Nhóm Băng Đảng & Bước Thang Phi Nhân Hóa Hồng Kông | Hồng Kông | **238** | **0** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 150 ảnh |
+| **Tap 36** | Hồ Sơ Quái Vật Florence — Cơn Ác Mộng Đồi Tuscany & Phân Tích Địa Lý Hành Vi | Ý | **237** | **157** | **157** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 37** | Hồ Sơ Nguyễn Đức Anh — Tâm Lý Cuồng Yêu Hóa Sát Nhân & Hành Vi Tàn Sát Overkill Đồng Nai | Việt Nam | **221** | **107** | **165** | Số shot = số ảnh trong bảng mapping H28, đo 30/11/2026 · **30/11: mở rộng 122→165 job; rà 122 ảnh: giữ 107, loại 15 (chữ/mặt lộ/thòng lọng/lệch lời); còn 58 ảnh cần sinh (43 mới + 15 sinh lại)** — xem `90_LUU_TRU/BaoCao_Tap37_RaSoatAnh_165_20261130.md` |
+| **Tap 38** | Hồ Sơ Aileen Wuornos — Nữ Sát Nhân Xa Lộ & Bi Kịch Thù Ghét Đàn Ông Tột Cùng | Mỹ | **218** | **188** | **188** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 39** | Hồ Sơ Lao Vinh Chi & Pháp Tử Anh — Tâm Lý Đồng Phạm & Mặt Nạ Nạn Nhân Suốt 20 Năm | Trung Quốc | **240** | **135** | **135** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 40** | Hồ Sơ Ted Bundy — Chiếc Bẫy Của Lòng Trắc Ẩn & Ảo Tưởng Kiểm Soát Tuyệt Đối | Mỹ | **238** | **154** | **154** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 41** | Hồ Sơ Dr. Harold Shipman — Thiên Thần Tử Thần & Phức Cảm Thượng Đế Y Khoa | Anh | **227** | **157** | **157** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · đủ ảnh |
+| **Tap 42** | Hồ Sơ Tsutomu Miyazaki — Căn Phòng 5.000 Cuốn Băng & Vực Thẳm Tách Rời Thực Tại | Nhật Bản | **215** | **0** | **151** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **30/11: `bg_jobs` viết lại đúng kịch bản, cổng mapping ĐẠT, CHƯA sinh ảnh** · **30/11: ĐÃ XOÁ 210 ảnh cũ (bộ mẫu chung, sai nội dung) — Tập 42 hiện 0 có ảnh, người dùng sẽ tạo lại** |
+| **Tap 43** | Hồ Sơ Suzane von Richthofen — Nghịch Tử Dinh Thự Sao Paulo & Màn Kịch Đẫm Nước Mắt | Brazil | **240** | **2** | **159** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 157 ảnh |
+| **Tap 44** | Hồ Sơ Kip Kinkel — Tiếng Nói Trong Tâm Trí, Khởi Phát Tâm Thần Phân Liệt & Xả Súng Học Đường | Mỹ | **240** | **0** | **231** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **30/11: `bg_jobs` viết lại đúng kịch bản, cổng mapping ĐẠT, CHƯA sinh ảnh** |
+| **Tap 45** | Hồ Sơ Lâm Quá Vân — Đồ Tể Đêm Mưa & Phức Cảm Bái Vật Giáo Hồng Kông | Hồng Kông | **240** | **0** | **162** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **30/11: `bg_jobs` viết lại đúng kịch bản, cổng mapping ĐẠT, CHƯA sinh ảnh** |
+| **Tap 46** | Hồ Sơ Marc Dutroux — Ngôi Nhà Nỗi Sợ Marcinelle & Sự Phản Kháng Của Lương Tri Xã Hội | Bỉ | **241** | **0** | **151** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 151 ảnh |
+| **Tap 47** | Hồ Sơ Thùng Xi Măng Tân Trang — Nấm Mồ Bê Tông Trong Phòng Ngủ & 15 Năm Thù Hận | Đài Loan | **240** | **0** | **152** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 152 ảnh |
+| **Tap 48** | Hồ Sơ David Bain — Giai Điệu Buổi Bình Minh Đẫm Máu & Cuộc Chiến Pháp Đình Lịch Sử | New Zealand | **240** | **0** | **135** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 135 ảnh |
+| **Tap 49** | Hồ Sơ Charles Sobhraj — Bóng Ma Tuyến Đường Hippie Trail & Bậc Thầy Thao Túng | Pháp / Thái Lan | **243** | **0** | **190** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 190 ảnh |
+| **Tap 50** | Hồ Sơ Joanna Dennehy — Nữ Sát Nhân Peterborough & Cơn Nghiện Bạo Lực Thuần Túy | Anh | **240** | **0** | **190** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 190 ảnh |
+| **Tap 51** | Hồ Sơ Ngô Tạ Vũ — Thảm Án Đại Học Bắc Kinh & Sự Sụp Đổ Của Chiếc Mặt Nạ Hoàn Hảo | Trung Quốc | **240** | **0** | **133** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 133 ảnh |
+| **Tap 52** | Hồ Sơ Gia Đình Setagaya — Bí Ẩn Đêm Giao Thừa & Hành Vi Kỳ Dị Của Kẻ Xâm Nhập | Nhật Bản | **221** | **0** | **153** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 153 ảnh |
+| **Tap 53** | Hồ Sơ Rosemary Ndlovu — Nữ Cảnh Sát Lòng Tham & Bản Hợp Đồng Bảo Hiểm Đẫm Máu | Nam Phi | **242** | **0** | **145** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 145 ảnh |
+| **Tap 54** | Kỳ Án Điêu Ái Thanh — Bí Ẩn Đại Học Nam Kinh & Tâm Lý Hủy Hoại Chứng Cứ Cực Đoan | Trung Quốc | **240** | **0** | **158** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 158 ảnh |
+| **Tap 55** | Hồ Sơ Peter Kürten — Ma Cà Rồng Düsseldorf & Nguồn Cội Phân Tâm Học Tội Phạm | Đức | **242** | **0** | **193** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 193 ảnh |
+| **Tap 56** | Hồ Sơ Bộ Ba Garanhuns — Ảo Tưởng Tẩy Rửa Dân Số & Thảm Kịch Cuồng Giáo Gia Đình | Brazil | **221** | **0** | **116** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 116 ảnh |
+| **Tap 57** | Hồ Sơ Patrice Alègre — Bóng Đen Toulouse & Cuộc Cách Mạng Hồ Sơ Hành Vi Tại Pháp | Pháp | **227** | **0** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 150 ảnh |
+| **Tap 58** | Hồ Sơ Thảm Án Snowtown — Những Chiếc Thùng Axit & Kẻ Thao Túng Lòng Thù Hận | Úc | **240** | **0** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 150 ảnh |
+| **Tap 59** | Hồ Sơ Pedro López — Quái Vật Dãy Andes & Sự Thao Túng Biên Giới Nam Mỹ | Colombia | **216** | **0** | **138** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 138 ảnh |
+| **Tap 60** | Hồ Sơ Sát Nhân Bạch Ngân — Bóng Ma 28 Năm & Bước Ngoặt Phả Hệ ADN | Trung Quốc | **240** | **0** | **169** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 169 ảnh |
+| **Tap 61** | Hồ Sơ Bóng Ma Heilbronn — Hồ Sơ Sát Nhân Vô Hình & Bài Học Về Ô Nhiễm Mẫu ADN | Đức | **240** | **0** | **149** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 149 ảnh |
+| **Tap 62** | Hồ Sơ Adrian Lim — Gã Thầy Pháp Toa Payoh & Vi Mô Cuồng Giáo Giữa Chung Cư HDB | Singapore | **207** | **0** | **130** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 130 ảnh |
+| **Tap 63** | Hồ Sơ Moses Sithole — Kẻ Sát Nhân ABC & Cái Bẫy Tuyển Dụng Hậu Apartheid | Nam Phi | **231** | **0** | **144** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 144 ảnh |
+| **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **52** | **0** | **57** | Quy tắc chuẩn (48 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
+| **Tap 65** | Hồ Sơ Juana Barraza — Kẻ Giết Các Cụ Bà & Nữ Đấu Sĩ Lucha Libre Phục Thù Người Mẹ | Mexico | **211** | **0** | **134** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 134 ảnh |
+| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **61** | **0** | **66** | Quy tắc chuẩn (61 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
+| **Tap 67** | Hồ Sơ Cedric Maake — Kẻ Giết Người Wemmer Pan & Hội Chứng Tắc Kè Hoa | Nam Phi | **220** | **0** | **127** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 127 ảnh |
+| **Tap 68** | Hồ Sơ Chu Khải Lượng — Màn Kịch Tìm Cha Mẹ Trước Ống Kính & Tổn Thương Ái Kỷ Hồng Kông | Hồng Kông | **49** | **0** | **54** | Quy tắc chuẩn (46 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
+| **Tap 69** | Hồ Sơ Chris Watts — Chiếc Mặt Nạ Người Chồng Mẫu Mực & Hội Chứng Hủy Diệt Gia Đình | Mỹ | **240** | **0** | **163** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 163 ảnh |
 
 ---
 
@@ -295,8 +295,8 @@ Prompt đã ghi sẵn trong `.work/bg_jobs_tap40.json` (154 job; hiện có 144 
 |---|---|---|---|
 | 31 | 163 | 0 | cũ trước xáo (sai vụ án), không dùng lại |
 | 32 | 143 | 0 | cũ trước xáo (sai vụ án), không dùng lại |
-| 33 | 136 | 0 | cũ trước xáo (sai vụ án), không dùng lại |
-| 34 | 148 | 0 | cũ trước xáo (sai vụ án), không dùng lại |
+| 33 | 136 | **136/136** | ✅ Đã sinh 30/11/2026 (Cloudflare FLUX) — cổng H28 ĐẠT |
+| 34 | 148 | **148/148** | ✅ Đã sinh 30/11/2026 (Cloudflare FLUX) — cổng H28 ĐẠT |
 | 35 | 150 | 0 | cũ trước xáo (sai vụ án), không dùng lại |
 | 36 | 157 | 157 | ✔ đã đủ ảnh (26/11) |
 | 37 | 122 | 122 | ✔ đã đủ ảnh (26/11) |
@@ -617,3 +617,171 @@ Hai ảnh MỚI đã ghi cảnh báo ⚠ vào `Bang_Shot_Anh_Tap26.md` và `Bang
 | **Tổng toàn kho** | **5.365 file** | +369 so với 26/11 (4.996) |
 | `provenance.json` | **7.078 bản ghi** | +369 so với 26/11 (6.709) |
 | **Cần sinh thêm** | **4.463 ảnh / 29 tập** | 31–35, 42–63, 65, 67 |
+
+---
+
+## X. CẬP NHẬT 30/11/2026 — SINH ẢNH NỀN TẬP 33 & TẬP 34 (CLOUDFLARE FLUX)
+
+### X.1. Kết quả
+
+| Tập | Hồ sơ (theo kịch bản trên đĩa) | Câu | Shot = ảnh | Ảnh sinh | Cổng `map_shot_anh.py --check` | Shot dài nhất (ước) |
+|---|---|---:|---:|---:|---|---:|
+| 33 | Natascha Kampusch & Wolfgang Priklopil | 240 | 136 | **136/136**, 0 lỗi (13,7 phút) | **ĐẠT** — lỗi mapping 0 · lặp ảnh 0 · ảnh thiếu 0 | 25 s |
+| 34 | Ted Kaczynski (Unabomber) | 210 | 148 | **148/148**, 0 lỗi (13,9 phút) | **ĐẠT** — lỗi mapping 0 · lặp ảnh 0 · ảnh thiếu 0 | 23 s |
+| **Tổng** | | 450 | **284** | **284** | **ĐẠT** | — |
+
+- Lệnh: `py -3 .work/gen_images_cf_tap3739.py 33 34` · `@cf/black-forest-labs/flux-1-schnell`, steps=4, 2112×1188 PNG, hậu kỳ Deep Noir (H21). Log: `.work/_gen_cf_t3334.log`. Pool Cloudflare: 2 tài khoản hết quota (HTTP 429) giữa chừng, tự chuyển tài khoản, không ảnh nào lỗi.
+- Trước khi sinh: `qc_bg_mapping.py 33` và `34` **ĐẠT** (M1 mã sai 0 · M5 câu chưa phủ 0 · M4 prompt riêng 100%). `scan_bg_content.py`: không từ V9 / không từ gợi chữ nghiêm trọng; 1 job nhắc "child/chain" (T34 `a2_03_child_silhouette_playground_fence`) là bóng người không mặt — giữ.
+- H22 (≤ 30 s/shot): 0 vi phạm. Số shot > 15 s (ước): T33 = 77, T34 = 39 — **thời lượng thật phải kiểm lại khi có `timeline_s` (H14).**
+- Provenance: gộp 284 dòng vào `provenance.json` → **7.711 dòng**. Lưu ý: shard T34 còn **145 dòng cũ** của bộ ảnh trước khi xáo tập (file không còn trên đĩa) cần dọn riêng.
+- Kho ảnh sau lượt này: `assets/bg/` = **5.219 PNG** (4.986 file theo tiền tố tập).
+
+### X.2. Đính chính (30/11/2026)
+- **Lần sửa đầu trong ngày bị NHẦM BẢNG:** hai dòng "Andrea Yates / Heysel" ở mục III là của **Series 2 (45 tập chuyên đề, `TamLyHocToiPham`)** và **đúng** — đã **hoàn tác**. Tập 33/34 của **Series 1 (vụ án, `Ho_So_Toi_Pham`)** = Kampusch / Kaczynski, cũng đúng. Hai series trùng số tập nên dễ lẫn.
+- Đã sửa ở bảng Series 1: Tập 33 ảnh 0→136, shot 245→136; Tập 34 câu 240→**210**, ảnh 0→148, shot 245→148.
+- Đối chiếu toàn bộ 69 + 45 tập: xem `90_LUU_TRU/BaoCao_DoiChieu_DanhSachTap_20261130.md`.
+- Bản sao trước khi sửa: `.work/_cu/BaoCao_ThongKe_68_truoc_t3334_20261130.md`.
+
+### X.3. Việc còn lại
+1. **QC hình ảnh 284 ảnh** (người dùng): chữ AI vẽ, mặt lộ nét, khớp lời. Ưu tiên ảnh có màn hình/giấy/biển/bảng tên: T33 `blank_craft_paper_school_desk`, `closed_case_folder_dark_desk`; T34 nhóm bưu kiện, bàn làm việc, văn bản. Ảnh hỏng ⇒ sinh lại **cùng tên**.
+2. Xác nhận kịch bản chốt T33/T34 (X.2).
+
+---
+
+## XI. CẬP NHẬT 30/11/2026 (đợt 2) — ĐỐI CHIẾU DANH SÁCH TẬP & VIẾT LẠI `bg_jobs` TẬP 42 / 44 / 45
+
+Chi tiết đối chiếu: `90_LUU_TRU/BaoCao_DoiChieu_DanhSachTap_20261130.md`. Nguồn danh sách tập: `01_KICH_BAN/Ho_So_Toi_Pham` (69 thư mục, đủ).
+
+### XI.1. Bảng Series 1 (mục II) đã cập nhật hàng loạt
+- **Cột Số câu** = đếm bằng `parse_kichban.py` trên bản kịch bản chuẩn của từng tập (file không hậu tố `_cu/_ban_goc/_truoc_review/_backup`, ngày mới nhất): sửa **21 tập** (31, 36, 38, 41, 42, 46, 48, 49, 51, 52, 55, 56, 57, 59, 60, 62, 63, 64, 65, 67, 68; Tập 34 đã sửa trước).
+- **Cột Số shot** Tập 26–67 = số ảnh trong `shot_map` (bảng mapping H28) thay cho con số công thức 245. **Tập 64, 68** chưa có `shot_map` ⇒ giữ công thức *câu + 5* (57, 54).
+- **Cột Số ảnh** = số job có file trong `assets/bg/`. Tập 31 (170/170), 32 (143/143), 33 (136/136), 34 (148/148) đủ; Tập 42 ghi 0: 210 file cũ (bộ mẫu chung) **đã xoá 30/11/2026 theo yêu cầu người dùng** (xem XI.3).
+- Bản sao báo cáo trước khi sửa: `.work/_cu/BaoCao_ThongKe_68_truoc_capnhat_hangloat_20261130.md`.
+
+### XI.2. `bg_jobs` viết lại đúng kịch bản (bản cũ lưu `.work/_cu/bg_jobs_old_20261130/`)
+
+| Tập | Hồ sơ | Câu | Job = shot = ảnh cần sinh | Câu/job | Shot dài nhất (ước) | Cổng `qc_bg_mapping` | `map_shot_anh --check` (trừ "thiếu file") | `scan_bg_content` |
+|---|---|---:|---:|---:|---:|---|---|---|
+| 42 | Tsutomu Miyazaki | 215 | **151** | 1,42 | 22 s | **ĐẠT** (M1 0 · M5 0 · M4 151/151) | lỗi mapping 0 · lặp ảnh 0 · >30 s: 0 | 0 / 0 / 0 |
+| 44 | Kipland Kinkel | 240 | **231** | 1,04 | 19 s | **ĐẠT** (M1 0 · M5 0 · M4 231/231) | lỗi mapping 0 · lặp ảnh 0 · >30 s: 0 | 0 / 0 / 0 |
+| 45 | Lâm Quá Vân | 240 | **162** | 1,48 | 22 s | **ĐẠT** (M1 0 · M5 0 · M4 162/162) | lỗi mapping 0 · lặp ảnh 0 · >30 s: 0 | 0 / 0 / 0 |
+| **Tổng** | | 695 | **544** ảnh cần sinh | | | | | |
+
+- Mỗi câu thuộc đúng 1 job, các câu trong job liên tiếp (H27e). Câu thẻ `[NGHI]` (`T44 2.11#4`) gộp vào job liền trước.
+- **Cảnh nhạy cảm đã dời ẩn dụ (H4/K4):** T42 (án mạng trẻ em: tro cốt/thi thể → hộp trơn, căn phòng trống, nến; cái chết người cha → dòng sông đêm, đèn lồng giấy); T44 (xả súng, giết cha mẹ, bom, dao → hành lang/căn tin vắng, kính vỡ, đồ vật trơn; không hình súng); T45 (giết người, bình formol, cưa, dây điện, treo cổ → taxi đỏ nhìn xa trong mưa, phòng trống, đồ vật trơn; không biển neon/chữ Hán).
+- **Lưu ý Tập 44:** 231 ảnh (≈ 1 câu/ảnh) cao hơn mặt bằng 1,4–1,6 câu/ảnh của các tập khác — chọn mỗi câu một cảnh riêng để ảnh khớp lời; có thể gộp bớt nếu muốn giảm số ảnh.
+- **Chưa kiểm bằng mắt** nội dung từng prompt ngoài tự rà của người viết (H27 yêu cầu rà tay: `py -3 .work/review_bg_ep.py XX`).
+
+### XI.3. Việc còn lại
+1. **Tập 42 — ĐÃ XOÁ 210 ảnh cũ (30/11/2026, theo yêu cầu người dùng):** 210 file `assets/bg/t42_a?_?_xx.png` thuộc bộ prompt mẫu chung (cảnh đền Artemis, phòng tin tức, hành lang trường… — **sai nội dung**, không liên quan Miyazaki) đã chuyển vào Thùng rác (khôi phục được nếu chưa dọn). Kiểm sau xoá: `assets/bg/t42_*` = **0 file**; `map_shot_anh --check 42`: 151 shot · 0 có file · lỗi mapping 0 (chỉ "ảnh thiếu file 151"). **Tập 42 = 0 có ảnh, người dùng sẽ tạo lại.** Provenance còn ~210 dòng của ảnh cũ chưa dọn (giữ làm hồ sơ).
+2. Người dùng đánh giá prompt 3 tập theo **`90_LUU_TRU/BaoCao_DanhGia_Prompt_Tap42_44_45_20261130.md`** (544 mục: mã câu · lời đọc · cảnh · prompt; ghi quyết định theo mã ảnh) rồi quyết định **sinh ảnh** (544 ảnh Cloudflare ≈ 60 phút; tốn quota — L4).
+3. Tập 02–04 và các tập có kịch bản nhiều bản: số câu đã theo bản chuẩn; cần người dùng xác nhận bản chốt nếu khác.
+4. Các số tổng toàn cục "cần sinh 4.463 ảnh" ở mục V/VII/IX chưa tính lại — dùng số từ bảng mục II cột Số ảnh/Số shot.
+
+### XI.4. Tập 37 — rà soát 122 ảnh & mở rộng lên 165 ảnh (30/11/2026, chưa sinh ảnh)
+- Kết quả: **giữ 107 ảnh, loại 15 ảnh** (chuyển vào `.work/_cu/bg_old_20261130/t37_rejected/`), **thêm 43 job** ⇒ **165 job**; còn **58 ảnh cần sinh** (43 mới + 15 sinh lại cùng tên với prompt đã viết lại).
+- Cổng: `qc_bg_mapping 37` ĐẠT (165/165, phủ 221/221 câu); `map_shot_anh --check 37`: lỗi mapping 0, ảnh lặp 0, chỉ thiếu 58 file; 0 shot > 30 s (trước đây 2); `scan_bg_content` 0/0/0.
+- Chi tiết từng ảnh loại (lý do), 43 prompt mới, 15 prompt viết lại kèm lời đọc: `90_LUU_TRU/BaoCao_Tap37_RaSoatAnh_165_20261130.md`.
+
+---
+
+## XII. CẬP NHẬT 30/11/2026 (đợt 3) — SINH ẢNH NỀN TẬP 31 & TẬP 32 (CLOUDFLARE FLUX)
+
+### XII.1. Kết quả
+
+| Tập | Hồ sơ | Câu | Shot = ảnh | Ảnh sinh | Cổng `map_shot_anh.py --check` | Shot dài nhất (ước) |
+|---|---|---:|---:|---:|---|---:|
+| 31 | Đoàn Văn Sáng (Lạng Sơn) | **242** | **170** | **170/170**, 0 lỗi | **ĐẠT** — lỗi mapping 0 · lặp ảnh 0 · ảnh thiếu 0 | 26 s |
+| 32 | Trương Tử Cường (Hồng Kông) | 240 | **143** | **143/143**, 0 lỗi | **ĐẠT** — lỗi mapping 0 · lặp ảnh 0 · ảnh thiếu 0 | 28 s |
+| **Tổng** | | 482 | **313** | **313** | **ĐẠT (exit 0)** | — |
+
+- Lệnh: `py -3 .work/gen_images_cf_tap3739.py 31 32` · `@cf/black-forest-labs/flux-1-schnell`, steps=4, 2112×1188 PNG, hậu kỳ Deep Noir (H21/H25/H26).
+- Pool Cloudflare 7 tài khoản, tự failover khi 429. Ngày 27/11 cả 7 tài khoản cạn quota giữa chừng (HTTP 429 code 4006 *"used up your daily free allocation of 10,000 neurons"*) ⇒ **dừng và báo người dùng, không chuyển sang Kaggle** (quy tắc 25/11: chỉ Cloudflare). Reset 00:00 UTC = **07:00 VN**.
+- **27/11:** sinh được 159/165 ảnh T31 trước khi cạn quota. **28/11 (lịch 07:05):** +9 ảnh T31 (đủ 168/168) + 19 ảnh T32, tiến trình bị hệ thống ngắt. **30/11:** sinh nốt hết.
+- H22 (≤ 30 s/shot): **0 vi phạm**. Số shot > 15 s (ước): T31 = 66, T32 = 90 — **thời lượng thật phải kiểm lại khi có `timeline_s` (H14).**
+- Provenance: gộp 313 dòng (T31: 170 · T32: 143) ⇒ `provenance.json` **7.427 dòng** (sau đó cộng thêm từ T33/T34 của phiên khác ⇒ **7.711 dòng** lúc 10:30).
+
+### XII.2. Tập 31 — kịch bản thay đổi, đã bổ sung ảnh cho 8 câu thoại mới
+
+Kịch bản chốt `01_KICH_BAN/Ho_So_Toi_Pham/Tap31/kichban_tap31_27112026.md` (cập nhật 27/11 22:22) có **242 câu**; element `2.05` dài **16 câu** thay vì 8. 8 câu mới nằm trong chuỗi "bốn tầng cơ chế" của đoạn nạn nhân học:
+
+| Câu | Nội dung | Ảnh đã gán |
+|---|---|---|
+| #9–#10 | Hiệu ứng buồng vang của hội nhóm ẩn danh; ý nghĩ lệch lạc được cổ súy và bình thường hóa | `t31_a2_09_echo_chamber_dark_room` (đổi vai trò) |
+| #11 | Hiện tượng khớp khóa bệnh lý giữa hai tâm trí lệch lạc | `t31_a2_10c_pathological_lock_and_key` |
+| #12–#13 | Đa số dừng lại vì ranh giới đạo đức; chỉ một người đồng ý | `t31_a2_07b_rejected_messages_dark_screen` |
+| #14 | Tự huyễn rằng mình chỉ đáp ứng yêu cầu có sẵn để triệt tiêu tội lỗi | **`t31_a2_10d_moral_neutralization_self_deception` (ảnh MỚI)** |
+| #15–#16 | Sinh mạng bất khả xâm phạm, không thể thỏa thuận | **`t31_a2_10e_inviolable_life_no_bargain` (ảnh MỚI)** |
+
+**Ba lỗi tìm được khi đọc kỹ và sửa ngay:**
+
+1. **3 ảnh phiên trước thêm vào thiếu metadata** (`act`/`sentences`/`desc`): `a2_07b`, `a2_08b`, `a2_10c` chỉ có `name` + `prompt` ⇒ mapping không gắn được câu nào ⇒ báo "3 ảnh không shot nào dùng" và **8 câu mới bị dồn vào ảnh trước thành một shot dài 95 s**. Đã gán lại mã câu + mô tả.
+2. **LẶP ẢNH (vi phạm H28):** `a2_10c` bị gán cho 2 shot rời nhau (2-049, 2-051) ⇒ đã gán lại theo đoạn câu liên tiếp: `a2_10c` = #11, `a2_07b` = #12–#13.
+3. **Trùng tiền tố tên ảnh:** 2 job mới tạo tên `a2_11`/`a2_12` trùng với nhóm element 2.07 (`a2_11_calendar_pages…`, `a2_12_escalation_spiral_staircase`) ⇒ đổi thành `a2_10d` / `a2_10e` (tiếp nối `a2_10b`, `a2_10c` của cùng nhóm element 2.05) và đổi tên file + sửa shard provenance.
+
+**Ngoài ra:** viết lại prompt `a2_07b` — bỏ "smartphone screens" (màn hình là cơ hội vẽ chữ, bài học T37–39) → hàng bóng người giơ tay từ chối, một bóng tách ra phía trước; **xoá file cũ và sinh lại cùng tên**. 2 ảnh mới viết prompt theo đúng chuẩn chống chữ (bề mặt trơn, không vật mang chữ).
+
+**Rà phủ câu sau khi vá:** `242/242 câu có ảnh` · 0 job thiếu metadata · 0 câu bị nhiều ảnh · 0 job không gắc được câu nào.
+
+### XII.3. Kho ảnh sau đợt này (đo lại 30/11/2026 10:30)
+
+| Vùng | Số lượng | Ghi chú |
+|---|---:|---|
+| `assets/bg/` gốc | **4.995 file** | +373 so với đo 27/11 (4.622) |
+| `assets/bg/_raw/` | 590 file | ảnh gốc Tập 01–09 chưa đổi tên |
+| `assets/bg/outputs/` | 150 PNG | toàn `t15_*` |
+| `assets/bg/_gemini_backup/` | 3 PNG | — |
+| **Tổng toàn kho** | **5.738 file** | +373 so với 27/11 (5.365) |
+| `provenance.json` | **7.711 dòng** | +633 so với 27/11 (7.078) |
+| **Tập đủ ảnh (tên chuẩn)** | **30/69 tập** | T10–T34, T36, T38–T41 (gồm T31, T32, T33, T34) |
+| **Còn thiếu (tên chuẩn)** | **4.479 ảnh / 34 tập** | trong đó 400 ảnh của T02–T06/T08/T09 là ảnh cũ tên không chuẩn ⇒ **thực cần sinh mới 4.079 ảnh / 27 tập** |
+
+### XII.4. Ghi chú vận hành
+
+- **Backup trong `.work/_cu/` bị dọn mất** trong đêm 27/11 (chỉ còn 2 file) ⇒ 2 file backup `bg_jobs_tap31/32_*_before_rewrite.json` không còn. Bản sao còn nằm trong script `.work/_rewrite_prompts_t31_32.py` (99 prompt đã viết lại) và `.work/_cu_20261130/` cho các lần vá 30/11. **Nên sao lưu ra thư mục riêng, không dồn tất cả vào `_cu/`.**
+- **Đổi tên ảnh = phải sửa cả shard provenance** (`.work/_prov_shard_tXX.json`), nếu không sẽ còn dòng trỏ tới file không tồn tại.
+- Media ảnh nền **không commit** git (L10).
+
+## XIII. CẬP NHẬT 30/11/2026 (đợt 4) — TẬP 27 & TẬP 28 TĂNG LÊN 176 ẢNH (CLOUDFLARE FLUX)
+
+### XIII.1. Kết quả
+
+| Tập | Hồ sơ | Câu | Trước | Sau | Ảnh sinh mới | Cổng kiểm |
+|---|---|---:|---:|---:|---:|---|
+| **27** | Nguyễn Hải Dương — Thảm án Bình Phước | 240 | 152 job / 152 ảnh | **176 job / 176 ảnh** | **24** | `qc_bg_mapping 27` ĐẠT (M5 240/240) · `map_shot_anh --check 27` ĐẠT: 0 lỗi mapping, 0 ảnh lặp, 0 thiếu file |
+| **28** | Lê Văn Luyện — Thảm án tiệm vàng Ngọc Bích | 240 | 152 job / 152 ảnh | **176 job / 176 ảnh** | **24** | `qc_bg_mapping 28` ĐẠT (M5 240/240) · `map_shot_anh --check 28` ĐẠT: 0 lỗi mapping, 0 ảnh lặp, 0 thiếu file |
+
+- **Cách làm:** tách 24 shot dài có nội dung đổi ý giữa chừng; ảnh cũ giữ cho nửa hợp nhất, nửa còn lại có prompt mới (hậu tố `a`/`b`/`c` sau số thứ tự cũ, vd `t27_a1_06b_…`). Không đổi/xoá ảnh cũ nào. Cảnh mới dùng hình ẩn dụ đúng chỗ lời nói về bạo lực (H1/V9).
+- **Shot dài nhất (ước):** 23 s ở cả hai tập; 0 shot > 30 s (H22). Tập 27: 52 shot > 15 s; Tập 28: 45 shot > 15 s.
+- **Sinh ảnh:** Cloudflare Workers AI FLUX.1 schnell, 2112×1188, Deep Noir (H21); 24/24 + 24/24 thành công, 0 lỗi (2,0 phút và 2,5 phút). Pool tự chuyển từ account 7 → 1 → 2 → 3 → 4; cả 48 ảnh do account 4 sinh.
+- **Backup:** `.work/_cu/bg_jobs_tap27_truoc_176_20261130.json`, `.work/_cu/bg_jobs_tap28_truoc_176_20261130.json`, `.work/_cu/provenance_truoc_t27_20261130.json`, `.work/_cu/provenance_truoc_t28_20261130.json`, `.work/_cu/BaoCao_ThongKe_68_truoc_t2728_20261130.md`. Nhật ký: `.work/_t27_patch_log.json`, `.work/_t28_patch_log.json`.
+- **Provenance:** chỉ ghi 24 dòng/tập cho ảnh mới (script sinh ảnh còn tạo lại dòng cho ảnh có sẵn, đã lọc bỏ để không ghi đè hồ sơ gốc).
+- **Chưa làm:** QC bằng mắt 24 ảnh mới mỗi tập (H2/H19/H26 — chữ AI vẽ, mặt lộ); chưa commit.
+- **Lỗi có từ trước, chưa sửa:** một số mô tả ảnh cũ không khớp lời (T27: `a2_17`, `a3_12`, `a3_21`; T28: `a3_09`, `a3_12`).
+
+### XIII.2. Kho ảnh sau đợt này (đo 30/11/2026)
+
+| Vùng | Số lượng | Ghi chú |
+|---|---:|---|
+| `assets/bg/` gốc | **5.043 file** | +48 so với XII.3 (4.995) |
+| `assets/bg/_raw/` + `outputs/` + `_gemini_backup/` | 590 + 150 + 3 | không đổi |
+| **Tổng toàn kho** | **5.786 file** | +48 |
+| `provenance.json` | **7.760 dòng** | +49 so với XII.3 (7.711): +48 ảnh mới, còn lại do các đợt sinh khác |
+| **Tập đủ ảnh (tên chuẩn)** | **30/69 tập** | không đổi — T27, T28 vốn đã đủ, nay đủ ở mức 176 |
+| **Còn thiếu (tên chuẩn)** | **4.479 ảnh / 34 tập** | không đổi (đo lại bằng `bg_jobs` ↔ file: 8.739 job, 4.260 có file); thực cần sinh mới 4.079 ảnh / 27 tập |
+
+### XIII.3. Việc còn lại
+
+1. Người dùng QC mắt 24 ảnh mới của T27 và 24 ảnh của T28 (đưa mã ảnh hỏng để sinh lại cùng tên).
+2. Sinh ảnh còn thiếu: T37 (58), T42 (151), T44 (231), T45 (162), T35 (150), T43 (157) và các tập 46–69 — tốn quota Cloudflare, cần lệnh người dùng (L4). Account 1, 2, 3, 7 hết quota, reset 07:00 giờ Việt Nam.
+3. Hồ sơ T27/T28 sau khi tăng ảnh: dựng bảng shot bằng `map_shot_anh.py --shots XX` khi có timeline thật (H28).
+
+### XIII.4. Bổ sung — Tập 33 tăng 136 → 152 ảnh (30/11/2026)
+
+| Tập | Hồ sơ | Câu | Trước | Sau | Ảnh sinh mới | Cổng kiểm |
+|---|---|---:|---:|---:|---:|---|
+| **33** | Natascha Kampusch — 3.096 ngày dưới lòng đất | 240 | 136 job / 136 ảnh | **152 job / 152 ảnh** | **16** | `qc_bg_mapping 33` ĐẠT (M5 240/240) · `map_shot_anh --check 33` ĐẠT: 0 lỗi mapping, 0 ảnh lặp, 0 thiếu file |
+
+- Tách 16 shot dài (2–3 câu, ước 18–25 s); shot dài nhất sau tách ước 18 s, 0 shot > 30 s. Không vẽ nạn nhân hay trẻ em (H1/V9): cảnh mới dùng đồ vật và ánh sáng ẩn dụ.
+- Sinh 16/16 thành công, 0 lỗi, 5,9 phút. Backup: `.work/_cu/bg_jobs_tap33_truoc_152_20261130.json`, `.work/_cu/provenance_truoc_t33_152_20261130.json`; nhật ký `.work/_t33_patch_log.json`. Provenance +16 dòng (tổng 7.776).
+- Kho: `assets/bg/` gốc **5.059 file** (+16), tổng toàn kho **5.802 file**. Chưa QC mắt 16 ảnh mới; chưa commit.

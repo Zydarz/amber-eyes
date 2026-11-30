@@ -1,0 +1,32 @@
+{
+ "requests": [
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, a rigid empty corridor of identical closed doors and identical metal filing cabinets, perfect symmetry, one flickering fluorescent tube, cold green light, oppressive repetition; every door and cabinet is completely blank and unmarked, no labels, no numbers, no text anywhere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2Fa80dfd3d-2394-4e47-a7cc-44a4552da51e.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T054200Z&x-oss-expires=3600&x-oss-signature=da6b255e86100376ce6ce26b6302ce146ff38700875c8e01720b6523140d8534&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_redflag_rule_control"
+  },
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, a bright smiling theatrical mask on a dark stage floor lit by a single harsh spotlight, the rest of the stage in blackness, dust in the beam; the mask surface is completely plain and unmarked, no lettering, no symbols, no text anywhere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F539471ab-eadf-4079-a0fd-8c6f011c8c9c.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T054200Z&x-oss-expires=3600&x-oss-signature=8be5c45dc21acb0b1878dee2a40febb08ac1728aed727225b1ceb94e9b72b76d&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_redflag_shallow_affect"
+  }
+ ]
+}

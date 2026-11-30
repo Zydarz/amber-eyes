@@ -1,0 +1,32 @@
+{
+ "requests": [
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, a cracked white theatrical mask lying in pieces on a dark wooden floor, shards catching a hard light, a pair of shoes standing beside it, deep shadow; the mask fragments are completely plain and unmarked, no lettering, no symbols, no text anywhere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F0d9a5a0c-39e8-414b-88e9-141f0046162a.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T053408Z&x-oss-expires=3600&x-oss-signature=a96389da3fdb290fd54dd77dac9ea0d6ff92c9c72bafb0ea83f40a453afcc49f&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_shattered_mask_confession"
+  },
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, an ornate empty high-backed throne in a cold dark hall, heavy drapes, a single shaft of light from a high window, dust in the air; the throne fabric and the walls are completely blank and unmarked, no crest, no emblem, no text anywhere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, strictly no text, no letters, no words, no numbers, no signs, no labels, no logos, no watermark, no captions, no subtitles, no title, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F02f59a71-8bff-4eaf-8a20-57805a16dc4b.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T053408Z&x-oss-expires=3600&x-oss-signature=3e255b4d83c70b57dddf9240890bfcfb6f3dd6e39096584876d4113aa5d2fd8a&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk05_narcissistic_throne"
+  }
+ ]
+}

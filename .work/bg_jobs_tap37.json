@@ -2,16 +2,30 @@
   {
     "name": "t37_a1_01_dark_village_lane_windows",
     "act": 1,
-    "sentences": "1.02#1,1.02#2",
+    "sentences": "1.02#1",
     "desc": "Ngõ làng tối với những ô cửa sổ im lìm, nơi vết nứt vô hình ẩn náu.",
     "prompt": "Rural lane in Dong Nai province, Vietnam at night, rows of shuttered village houses with dark windows, faint mist, one distant dim lamp, ominous stillness."
   },
   {
+    "name": "t37_a1_01b_closed_blank_dossier_on_dark_desk",
+    "act": 1,
+    "sentences": "1.02#2",
+    "desc": "Hồ sơ vụ án khép kín trên bàn tối dưới ngọn đèn đơn.",
+    "prompt": "Thick closed case dossier with a completely blank cover resting on a dark desk beneath a single lamp, thin dust in the light, a plain wall behind, no writing, no people."
+  },
+  {
     "name": "t37_a1_02_crowd_turning_away_from_warning",
     "act": 1,
-    "sentences": "1.02#3,1.02#4",
+    "sentences": "1.02#3",
     "desc": "Đám đông bóng đen quay lưng với ánh đèn cảnh báo xa xa.",
     "prompt": "Village crossroads at dusk, small group of faceless silhouettes with their backs turned, ignoring a faint flickering red lamp far down the road, Dong Nai countryside."
+  },
+  {
+    "name": "t37_a1_02b_dark_roots_creeping_under_sunlit_lawn",
+    "act": 1,
+    "sentences": "1.02#4",
+    "desc": "Mặt cắt đất: rễ đen âm thầm bén dưới bãi cỏ nắng yên bình.",
+    "prompt": "Cutaway of a calm sunlit village lawn with dark thick roots creeping silently through the soil beneath it, a cool contrast between the bright surface and the black underground, no people, no writing."
   },
   {
     "name": "t37_a1_03_villagers_gather_aftermath_dawn",
@@ -42,9 +56,16 @@
     "prompt": "Heavy velvet curtain drifting softly at an open village window, calm lane glowing beyond, drowsy sense of false security, late night."
   },
   {
+    "name": "t37_a1_07a_dark_yard_corner_beyond_reach_of_light",
+    "act": 1,
+    "sentences": "1.02#11",
+    "desc": "Góc sân tối nằm ngoài tầm ánh sáng — điểm mù an ninh thôn dã.",
+    "prompt": "Dark back corner of a village yard beyond the reach of any lamp, a bare plaster wall and a gap in the wooden fence, cold mist, an unguarded blind spot, no people, no signs, no writing."
+  },
+  {
     "name": "t37_a1_07_front_door_wide_open_quiet_yard",
     "act": 1,
-    "sentences": "1.02#11,1.02#12",
+    "sentences": "1.02#12",
     "desc": "Cổng và cửa nhà để ngỏ, tin vào sự quen thuộc.",
     "prompt": "Front door of a modest Vietnamese village house standing wide open onto a quiet yard at dusk, warm lamp inside, no one visible, trusting calm."
   },
@@ -56,9 +77,16 @@
     "prompt": "Dark rose bush with long thorns and one red bloom growing in an otherwise peaceful village garden at night, roots twisting through soil, symbolic of possessive love."
   },
   {
+    "name": "t37_a1_09a_flashlight_beam_tracing_wet_ground_dawn",
+    "act": 1,
+    "sentences": "1.04#1",
+    "desc": "Chùm đèn pin lần theo dấu vết trên nền đất ướt lúc rạng sáng.",
+    "prompt": "Narrow flashlight beam tracing marks on damp ground at dawn, scattered pale leaves and puddles, long shadows, the first honest clues of a scene, no people, no writing."
+  },
+  {
     "name": "t37_a1_09_emergency_lights_wet_lane_dawn",
     "act": 1,
-    "sentences": "1.04#1,1.04#2",
+    "sentences": "1.04#2",
     "desc": "Rạng sáng, ánh đèn khẩn cấp loang trên con ngõ ướt.",
     "prompt": "Pre-dawn rural lane in Dong Nai, flashing red and blue emergency lights reflecting on wet pavement, vehicles far away and unmarked, empty street."
   },
@@ -79,9 +107,16 @@
   {
     "name": "t37_a1_12_motorbike_rider_back_ho_nai_night",
     "act": 1,
-    "sentences": "1.04#7,1.04#8",
+    "sentences": "1.04#7",
     "desc": "Bóng thanh niên trên xe máy rời phường Hố Nai trong đêm.",
     "prompt": "Silhouette of a young man riding a motorbike seen from far behind on a dark street at the edge of Ho Nai ward, Bien Hoa, Dong Nai, faceless, single streetlamp ahead."
+  },
+  {
+    "name": "t37_a1_12b_silhouette_watching_lit_house_through_fence_slats",
+    "act": 1,
+    "sentences": "1.04#8",
+    "desc": "Bóng người rình quan sát ngôi nhà sáng đèn qua khe hàng rào.",
+    "prompt": "Faceless silhouette watching a lit village house through the gaps of a wooden fence at night, patient stillness, one warm window across a dark lane, no signs, no writing."
   },
   {
     "name": "t37_a1_13_footprints_alley_banana_grove",
@@ -98,11 +133,18 @@
     "prompt": "Deserted village lane with a single weak lamp creating a small circle of light, deep black shadow beyond it, nobody in frame, night."
   },
   {
+    "name": "t37_a1_15a_sleeping_village_lane_still_midnight",
+    "act": 1,
+    "sentences": "1.05#1",
+    "desc": "Con ngõ làng say ngủ trong im lặng trước tai họa.",
+    "prompt": "Peaceful sleeping village lane at midnight, every house dark except one faint porch lamp, cool mist, utterly ordinary and still, no people, no signs, no writing."
+  },
+  {
     "name": "t37_a1_15_village_alley_predawn_windows_lighting",
     "act": 1,
-    "sentences": "1.05#1,1.05#2",
+    "sentences": "1.05#2",
     "desc": "Cả con hẻm bừng tỉnh, ô cửa sáng đèn dần.",
-    "prompt": "Village alley before sunrise, windows lighting up one by one, neighbors as silhouettes in doorways waking, Binh Minh commune."
+    "prompt": "Village alley before sunrise with windows lighting up one by one along both sides of a narrow lane, tiny neighbor silhouettes in doorways waking, dim blue dawn, plain unmarked walls, no shop fronts, no signs, no writing."
   },
   {
     "name": "t37_a1_16_ordinary_morning_laundry_line_unease",
@@ -114,9 +156,16 @@
   {
     "name": "t37_a1_17_neighbors_running_down_lane_backs",
     "act": 1,
-    "sentences": "1.05#5,1.05#6",
+    "sentences": "1.05#5",
     "desc": "Hàng xóm chạy dọc ngõ, quay lưng, đèn nhà bật sáng.",
     "prompt": "Faceless silhouettes of neighbors running down a narrow lane away from camera toward a house, lights switching on in nearby windows, tense dawn."
+  },
+  {
+    "name": "t37_a1_17b_gate_with_flowerpot_and_childs_bicycle_peaceful",
+    "act": 1,
+    "sentences": "1.05#6",
+    "desc": "Cổng nhà hiền lành với chậu hoa và chiếc xe đạp trẻ con.",
+    "prompt": "Modest village house gate with a flowerpot and a small child's bicycle leaning on the fence in soft afternoon light, a peaceful household that never raised its voice, no people, no signs, no writing."
   },
   {
     "name": "t37_a1_18_chapel_night_all_lights_on_doorways",
@@ -128,14 +177,28 @@
   {
     "name": "t37_a1_19_psychologist_silhouette_frosted_glass_desk",
     "act": 1,
-    "sentences": "1.06#1,1.06#2",
+    "sentences": "1.06#1",
     "desc": "Bóng chuyên gia sau cửa kính mờ, ngọn đèn bàn và sổ trắng.",
-    "prompt": "A psychologist's silhouette standing behind a frosted glass desk in a dim consulting room, a closed hardcover book and an open notebook whose pages are completely blank, a desk lamp glow, an empty chair on the other side, bare walls, no documents, no writing, no text."
+    "prompt": "Psychologist silhouette seated at a bare desk beside a window in a dim consulting room, a single lamp, an empty chair opposite, plain walls, nothing on the desk, no books, no documents, no writing."
+  },
+  {
+    "name": "t37_a1_19b_glass_of_water_filled_to_the_brim_under_lamp",
+    "act": 1,
+    "sentences": "1.06#2",
+    "desc": "Ly nước đầy tới miệng — xung động tích lũy qua tháng năm.",
+    "prompt": "Clear glass of water filled exactly to the brim on a dark table beneath a lamp with a single drop about to fall, slow accumulation, no writing, no people."
+  },
+  {
+    "name": "t37_a1_20a_tall_chair_throne_casting_huge_shadow",
+    "act": 1,
+    "sentences": "1.06#3",
+    "desc": "Chiếc ghế cao như ngai in bóng khổng lồ lên tường — ảo tưởng quyền lực.",
+    "prompt": "Tall plain chair standing alone in a dim room casting an enormous shadow on the wall behind it like a throne, a bruised ego craving power, no people, no writing."
   },
   {
     "name": "t37_a1_20_two_cups_empty_chair_cafe_table",
     "act": 1,
-    "sentences": "1.06#3,1.06#4",
+    "sentences": "1.06#4",
     "desc": "Chiếc ghế trống và hai ly nước, mối quan hệ chiếm hữu.",
     "prompt": "Intimate cafe table in dim light with two cups and one empty chair pushed back, moody noir, symbol of a controlling relationship."
   },
@@ -156,16 +219,30 @@
   {
     "name": "t37_a1_23_cracked_mirror_dim_bedroom_july",
     "act": 1,
-    "sentences": "1.06#8,1.06#9",
+    "sentences": "1.06#8",
     "desc": "Chiếc gương vỡ vụn của bản ngã sau lời chia tay tháng bảy.",
     "prompt": "Large mirror with spiderweb cracks on a dim bedroom wall, silhouette of a young man standing before it with face lost in shadow, summer night in Vietnam."
   },
   {
+    "name": "t37_a1_23b_small_cracked_crown_on_dark_table",
+    "act": 1,
+    "sentences": "1.06#9",
+    "desc": "Chiếc vương miện nhỏ nứt vỡ trên bàn tối — tổn thương ái kỷ.",
+    "prompt": "Small cracked golden crown lying on a dark table beside shattered glass fragments, narcissistic injury, soft rim light, no people, no writing."
+  },
+  {
     "name": "t37_a1_24_slammed_door_light_beam_floor",
     "act": 1,
-    "sentences": "1.06#10,1.06#11",
+    "sentences": "1.06#10",
     "desc": "Cánh cửa khép sập, vệt sáng trên sàn, bóng người quay lưng.",
     "prompt": "Half-open door in a dark corridor with a single beam of light on the floor, silhouette from behind staring at the door, humiliation and fury."
+  },
+  {
+    "name": "t37_a1_24b_empty_central_chair_in_spotlight_dethroned",
+    "act": 1,
+    "sentences": "1.06#11",
+    "desc": "Chiếc ghế trung tâm bỏ trống dưới đèn rọi — bị phế truất.",
+    "prompt": "Empty chair at the center of a dark room under a harsh spotlight with a ring of shadowy lesser chairs around it, dethroned from the center of the world, no people, no writing."
   },
   {
     "name": "t37_a1_25_dominoes_mid_fall_dim_room",
@@ -200,7 +277,7 @@
     "act": 2,
     "sentences": "2.02#6",
     "desc": "Chiều tối ngày nghỉ lễ náo nức, cờ đỏ treo dọc phố.",
-    "prompt": "Vietnamese town street at dusk on a national holiday, plain red flags hanging from houses, families on motorbikes in the distance, festive but fading light."
+    "prompt": "Vietnamese town street at dusk on a national holiday, plain red cloth flags with a single star hanging from the houses, a few distant motorbikes as tiny dark silhouettes seen from behind, warm fading light, no shops, no banners, no lanterns, no signs, no faces, no writing."
   },
   {
     "name": "t37_a2_05_ho_nai_beer_eatery_plastic_stools_night",
@@ -219,30 +296,58 @@
   {
     "name": "t37_a2_07_head_down_on_table_overturned_chair",
     "act": 2,
-    "sentences": "2.02#10,2.02#11",
+    "sentences": "2.02#10",
     "desc": "Bóng người gục đầu đập bàn, ghế đổ, hơi rượu.",
     "prompt": "A young man slumped forward with his head down on a dim table in a quiet room, an overturned chair beside him, a plain ashtray and an empty glass, bare stained walls, no papers, no labels, no text."
   },
   {
+    "name": "t37_a2_07b_storm_swirling_inside_glass_bottle_amber",
+    "act": 2,
+    "sentences": "2.02#11",
+    "desc": "Cơn bão xoáy trong chai thủy tinh — oán hận biến thành ảo tưởng bạo lực.",
+    "prompt": "Dark storm swirling violently inside a clear glass bottle on a bar table with a few tiny lightning flashes, resentment turning violent in the mind, amber backlight, no people, no label, no writing."
+  },
+  {
     "name": "t37_a2_08_standing_silhouette_looming_shadow_wall",
     "act": 2,
-    "sentences": "2.02#12,2.02#13",
+    "sentences": "2.02#12",
     "desc": "Bóng người đứng dậy tuyên bố, cái bóng khổng lồ trên tường.",
     "prompt": "One silhouette standing at a table of seated friends, enormous looming shadow cast on the wall behind, tense hush."
   },
   {
+    "name": "t37_a2_08b_dark_road_out_of_town_single_red_taillight",
+    "act": 2,
+    "sentences": "2.02#13",
+    "desc": "Con đường rời thị trấn tối, một đèn hậu đỏ xa dần — lời đe dọa tìm tới tận nhà.",
+    "prompt": "Long dark road leading out of a small town at night with a single red taillight shrinking in the distance, a threat to go to her door, wet asphalt, no plates, no people, no signs."
+  },
+  {
+    "name": "t37_a2_09a_sleepless_silhouette_staring_at_ceiling_night",
+    "act": 2,
+    "sentences": "2.03#1",
+    "desc": "Bóng người trằn trọc nhìn trần nhà — ký ức cắn rứt từng đêm.",
+    "prompt": "Silhouette of a young man lying awake in bed at night staring at the ceiling, a thin stripe of streetlight across the blanket, haunted regret, face hidden, no writing."
+  },
+  {
     "name": "t37_a2_09_friend_slumped_at_end_of_table",
     "act": 2,
-    "sentences": "2.03#1,2.03#2",
+    "sentences": "2.03#2",
     "desc": "Người bạn gục ở cuối bàn, mắt mờ, men say.",
     "prompt": "Table at night with two glasses and a slumped silhouette at the far end, warm bar light, confession atmosphere."
   },
   {
     "name": "t37_a2_10_silhouette_pointing_down_dark_road_doorway",
     "act": 2,
-    "sentences": "2.03#3,2.03#4",
+    "sentences": "2.03#3",
     "desc": "Bóng người chỉ tay ra con đường tối qua ngưỡng cửa quán.",
-    "prompt": "Silhouette in the open doorway of an eatery pointing toward a dark road outside, thin mist, threatening intent implied."
+    "prompt": "Silhouette standing in the open doorway of a small eatery at night, one arm stretched toward a dark road outside, thin mist, plain unmarked walls and shutters, a threat implied, no signs, no shelves, no bottles, no writing."
+  },
+  {
+    "name": "t37_a2_10b_far_dark_village_one_lit_house_from_porch",
+    "act": 2,
+    "sentences": "2.03#4",
+    "desc": "Xóm tối ở xa, một ngôi nhà sáng đèn nhìn từ hiên quán.",
+    "prompt": "Dark village seen far down a road from a porch at night with a single lit house in the distance, an intent to arrive at her door, thin mist, no people, no signs, no writing."
   },
   {
     "name": "t37_a2_11_friends_patting_shoulder_at_table",
@@ -252,11 +357,18 @@
     "prompt": "Group of faceless friend silhouettes patting the shoulder of one slumped friend at a bar table, comforting but careless."
   },
   {
+    "name": "t37_a2_12a_insistent_silhouette_gesturing_to_friend_beside_parked_bike",
+    "act": 2,
+    "sentences": "2.03#7",
+    "desc": "Bóng người nằng nặc đòi bạn chở đi bên chiếc xe máy đỗ.",
+    "prompt": "Silhouette gesturing insistently toward a friend beside a parked motorbike outside a late-night eatery, warm light behind them, faces hidden, the bike's rear in shadow, no plates, no signs, no writing."
+  },
+  {
     "name": "t37_a2_12_two_riders_motorbike_alley_mouth_night",
     "act": 2,
-    "sentences": "2.03#7,2.03#8",
+    "sentences": "2.03#8",
     "desc": "Hai bóng trên xe máy dừng ở đầu hẻm tối.",
-    "prompt": "Two silhouettes on a motorbike stopped at the mouth of a dark alley at night in Dong Nai, one looking in, hesitant, tall banana plants."
+    "prompt": "Two silhouettes on a motorbike stopped at the mouth of a dark alley at night, seen from the side, one turning to look in, tall banana plants, a single streetlamp, the rear of the bike hidden in deep shadow, no number plate visible, no signs, no writing."
   },
   {
     "name": "t37_a2_13_boarding_house_corridor_door_ajar",
@@ -275,9 +387,16 @@
   {
     "name": "t37_a2_15_friend_alone_on_porch_phone_dark",
     "act": 2,
-    "sentences": "2.03#12,2.03#13",
+    "sentences": "2.03#12",
     "desc": "Người bạn ngồi một mình ở hiên, điện thoại tối, ân hận.",
-    "prompt": "Silhouette of a young man sitting alone on a porch step at night holding a dark phone, head bowed, regret."
+    "prompt": "Silhouette of a young man sitting alone on a porch step at night, head bowed, a dark phone faintly lit in his hands, a low wall and porch light behind him, shoulders and bowed head clearly visible, deep regret, no writing."
+  },
+  {
+    "name": "t37_a2_15b_bent_figure_carrying_huge_stone_through_fog",
+    "act": 2,
+    "sentences": "2.03#13",
+    "desc": "Bóng người còng lưng vác tảng đá khổng lồ qua sương — bản án lương tâm.",
+    "prompt": "Bent faceless figure carrying a huge stone on his back through dense fog along an empty road, a sentence of conscience, heavy posture, no writing."
   },
   {
     "name": "t37_a2_16_circle_of_silhouettes_diffused_responsibility",
@@ -303,23 +422,51 @@
   {
     "name": "t37_a2_19_head_profile_silhouette_smoky_frontal_lobe",
     "act": 2,
-    "sentences": "2.04#7,2.04#8",
+    "sentences": "2.04#7",
     "desc": "Chân dung bóng đầu người, vùng trán mờ tan như khói.",
-    "prompt": "Human head profile silhouette with the forehead region dissolving into dark smoke, concept of impaired impulse control, black background."
+    "prompt": "Clear side-profile silhouette of a human head in light grey against a dark background, the forehead region dissolving into drifting dark smoke, the profile outline clearly visible, impaired impulse control, no text."
+  },
+  {
+    "name": "t37_a2_19b_two_shadows_merged_on_wall_large_swallowing_small",
+    "act": 2,
+    "sentences": "2.04#8",
+    "desc": "Hai cái bóng hòa vào nhau, bóng lớn nuốt bóng nhỏ — người yêu là phần mở rộng của bản ngã.",
+    "prompt": "Two shadows merged on a bare wall, a large dark one swallowing a small one beside it, lit by one lamp, a possessive extension of the self, no figures, no writing."
   },
   {
     "name": "t37_a2_20_lone_silhouette_unlatched_door_spiral_shadows",
     "act": 2,
-    "sentences": "2.04#9,2.04#10,2.04#11",
+    "sentences": "2.04#9",
     "desc": "Bóng người một mình, cánh cửa khép hờ, bóng xoáy trên tường.",
     "prompt": "Lone silhouette in a dark room, spiraling shadows on the wall, an unlatched door behind, sense of countdown and danger."
   },
   {
+    "name": "t37_a2_20b_friends_walking_away_into_fog_leaving_empty_chair",
+    "act": 2,
+    "sentences": "2.04#10",
+    "desc": "Những người bạn quay lưng đi vào sương, bỏ lại chiếc ghế trống.",
+    "prompt": "Group of friend silhouettes walking away into fog leaving an empty chair by a lit doorway, a thin gap left behind, faces hidden, no signs, no writing."
+  },
+  {
+    "name": "t37_a2_20c_taut_rope_fraying_strands_under_tension",
+    "act": 2,
+    "sentences": "2.04#11",
+    "desc": "Sợi dây căng đứt dần từng tao — quả bom tâm lý đếm ngược.",
+    "prompt": "Thick rope pulled taut with its strands fraying one by one near the breaking point in dim light, a psychological countdown, no figures, no writing."
+  },
+  {
     "name": "t37_a2_21_empty_rumpled_bed_open_window_night",
     "act": 2,
-    "sentences": "2.05#1,2.05#2",
+    "sentences": "2.05#1",
     "desc": "Giường nhà trọ trống nhàu nhĩ, cửa sổ mở ra đêm.",
     "prompt": "Rented room in Ho Nai with an empty rumpled bed and an open window onto the night, curtain blowing, nobody inside."
+  },
+  {
+    "name": "t37_a2_21b_figure_sitting_up_in_bed_wide_awake_night_window",
+    "act": 2,
+    "sentences": "2.05#2",
+    "desc": "Bóng người bật dậy ngồi trên giường, tỉnh táo giữa đêm.",
+    "prompt": "Silhouette abruptly sitting up on the edge of a rumpled bed at night, wide awake, a pale window behind him, face hidden, sharp purposeful posture, no writing."
   },
   {
     "name": "t37_a2_22_backpack_flashlight_gloves_on_bed",
@@ -338,9 +485,16 @@
   {
     "name": "t37_a2_24_rubber_trees_wind_rider_from_behind",
     "act": 2,
-    "sentences": "2.05#7,2.05#8",
+    "sentences": "2.05#7",
     "desc": "Rừng cao su trong gió đêm, bóng người lái xe nhìn từ sau.",
     "prompt": "Silhouette of a motorbike rider from behind passing between rows of rubber trees in night wind, leaves blowing."
+  },
+  {
+    "name": "t37_a2_24b_motorbike_wheel_spinning_blur_closeup_night",
+    "act": 2,
+    "sentences": "2.05#8",
+    "desc": "Bánh xe máy quay mờ cận cảnh — từng vòng bánh củng cố quyết tâm.",
+    "prompt": "Close-up of a motorbike wheel spinning in a motion blur on wet asphalt at night with a smear of red light, determination in every rotation, no plates, no people."
   },
   {
     "name": "t37_a2_25_motorbike_parked_far_silhouette_enters_alley",
@@ -357,9 +511,16 @@
     "prompt": "Long silhouette shadow cast along a deserted alley wall by a distant lamp, nobody in frame, predator-like patience."
   },
   {
+    "name": "t37_a3_01a_thick_fog_over_sleeping_village_rooftops_4am",
+    "act": 3,
+    "sentences": "3.02#1",
+    "desc": "Màn sương đặc phủ mái nhà xóm đạo say ngủ lúc rạng sáng.",
+    "prompt": "Thick still fog over the rooftops of a sleeping village in the small hours, a few tiled roofs emerging from white, deep silence, no people, no lights, no signs."
+  },
+  {
     "name": "t37_a3_01_village_three_am_dark_house_approach",
     "act": 3,
-    "sentences": "3.02#1,3.02#2",
+    "sentences": "3.02#2",
     "desc": "Ba giờ sáng im lìm, bóng người tiến sát một ngôi nhà tối.",
     "prompt": "Village in the small hours, a modest two-storey house with dark windows and a silhouette approaching it across a small yard, deep silence, Binh Minh commune."
   },
@@ -385,9 +546,16 @@
     "prompt": "Interior hallway with a heavy metal bolt sliding shut on a wooden door, cold light, no people, safety."
   },
   {
+    "name": "t37_a3_05a_firm_closed_door_seen_from_outside_untouched",
+    "act": 3,
+    "sentences": "3.02#7",
+    "desc": "Cánh cửa chắc chắn đóng kín nhìn từ ngoài — mục tiêu bất khả xâm phạm.",
+    "prompt": "Sturdy closed wooden door with a strong frame seen from outside at night, untouched and unyielding, a cold stripe of moonlight across its surface, no people, no writing."
+  },
+  {
     "name": "t37_a3_05_rooftop_silhouette_heavy_breath_mist",
     "act": 3,
-    "sentences": "3.02#7,3.02#8",
+    "sentences": "3.02#8",
     "desc": "Bóng người đứng chôn chân trên mái, hơi thở dồn dập thành sương.",
     "prompt": "Silhouette standing frozen on a rooftop under dark clouds, visible breath mist, shoulders heaving, frustrated."
   },
@@ -429,9 +597,16 @@
   {
     "name": "t37_a3_11_lone_silhouette_empty_rural_lane_slumped",
     "act": 3,
-    "sentences": "3.03#5,3.03#6,3.03#7",
+    "sentences": "3.03#5",
     "desc": "Bóng người một mình giữa ngõ quê vắng, vai chùng xuống.",
     "prompt": "Wide shot of a lone silhouette standing in an empty rural lane at night, shoulders slumped, row of dark houses."
+  },
+  {
+    "name": "t37_a3_11b_silhouette_frozen_at_crossroads_between_two_roads_one_lamp",
+    "act": 3,
+    "sentences": "3.03#6,3.03#7",
+    "desc": "Bóng người đứng sững ở ngã tư hai con đường dưới một ngọn đèn — không thể quay về tay trắng.",
+    "prompt": "Silhouette frozen at a crossroads lit by a single lamp between two dark roads, unable to go back empty-handed, thin mist, face hidden, no signs, no writing."
   },
   {
     "name": "t37_a3_12_faceless_house_blocks_dark_void",
@@ -441,18 +616,32 @@
     "prompt": "Row of dimly lit faceless houses seen as stacked geometric blocks in a black void, one lone silhouette before them."
   },
   {
+    "name": "t37_a3_13a_row_of_plain_pawns_on_dark_board_looming_hand_shadow",
+    "act": 3,
+    "sentences": "3.03#10,3.03#11",
+    "desc": "Hàng quân cờ trơn trên bàn tối, bóng bàn tay trùm lên — người khác chỉ là vật thể thay thế.",
+    "prompt": "Row of plain wooden pawn pieces on a dark board with the shadow of a large hand looming over them, people reduced to objects in a distorted mind, no figures, no writing."
+  },
+  {
     "name": "t37_a3_13_psychiatric_evaluation_room_empty_chair",
     "act": 3,
-    "sentences": "3.03#10,3.03#11,3.03#12",
+    "sentences": "3.03#12",
     "desc": "Phòng giám định tâm thần: ghế trống, đèn bàn, hồ sơ trắng.",
     "prompt": "Forensic psychiatric evaluation room, empty chair across a desk, desk lamp, closed folder completely blank and unmarked with no writing at all."
   },
   {
     "name": "t37_a3_14_silhouette_climbing_boundary_wall_moon",
     "act": 3,
-    "sentences": "3.04#1,3.04#2",
+    "sentences": "3.04#1",
     "desc": "Bóng người trèo qua bờ tường giữa hai căn nhà dưới trăng.",
     "prompt": "Silhouette climbing over a low boundary wall between two village houses under a pale moon, tin roof beyond."
+  },
+  {
+    "name": "t37_a3_14b_corrugated_tin_roof_between_two_houses_crouching_silhouette_moon",
+    "act": 3,
+    "sentences": "3.04#2",
+    "desc": "Mái tôn giữa hai ngôi nhà, bóng người khom mình dưới trăng.",
+    "prompt": "Corrugated tin roof sloping between two village houses under a pale moon with a crouching silhouette moving along it, wet sheen, face hidden, no signs, no writing."
   },
   {
     "name": "t37_a3_15_dark_hallway_light_under_bedroom_door",
@@ -508,7 +697,7 @@
     "act": 3,
     "sentences": "3.05#2",
     "desc": "Bàn thợ với dụng cụ cũ, đôi ủng mòn nơi cửa.",
-    "prompt": "Craftsman workbench with worn hand tools and a pair of work boots at the door of a modest home, warm lamp, nobody present."
+    "prompt": "Craftsman workbench with worn hand tools and a pair of work boots at the door of a modest home, a warm lamp on the bench, wooden fence and a small house behind, plain bare door and walls, nothing hanging from the ceiling or walls, no ropes, no cords, no writing, nobody present."
   },
   {
     "name": "t37_a3_23_kitchen_school_backpack_toddler_push_toy",
@@ -529,7 +718,7 @@
     "act": 3,
     "sentences": "3.05#6",
     "desc": "Xe cấp cứu trong sương ngõ, đèn quay, dân làng đứng xa.",
-    "prompt": "Rear of a plain white van with red warning lamps glowing in heavy morning mist on a narrow wet lane, completely plain bodywork, bare trees fading into fog, cold blue-grey light, cinematic still, film grain"
+    "prompt": "Rear of a plain pale van parked in heavy morning mist on a narrow wet lane with red lamps glowing, the whole rear door and bumper completely smooth and blank with no emblem, no lettering, no plate, bare trees fading into fog, cold blue-grey light, no people."
   },
   {
     "name": "t37_a3_26_elderly_woman_porch_step_head_bowed",
@@ -567,9 +756,23 @@
     "prompt": "Soundproof interrogation room with foam panels, bare table, two chairs and a single hanging lamp, empty."
   },
   {
+    "name": "t37_a4_04a_magnifier_over_blank_folder_interrogation_lamp",
+    "act": 4,
+    "sentences": "4.02#5",
+    "desc": "Kính lúp trên tập hồ sơ trắng trong phòng thẩm vấn — cuộc giải phẫu tâm lý.",
+    "prompt": "Magnifying glass resting over a completely blank case folder on a metal interrogation table beneath a hanging lamp, a psychological analysis, cold light, no people, no writing."
+  },
+  {
+    "name": "t37_a4_04b_crowd_silhouettes_in_rain_looking_up_at_lit_window",
+    "act": 4,
+    "sentences": "4.02#6",
+    "desc": "Đám đông bóng đen dưới mưa ngước nhìn ô cửa sáng — dư luận day dứt.",
+    "prompt": "Crowd of faceless silhouettes standing in the rain on a dark street looking up at a single lit window, a public weighed down by unanswered questions, backs to the camera, no signs, no writing."
+  },
+  {
     "name": "t37_a4_04_pale_mask_on_interrogation_table_water_glass",
     "act": 4,
-    "sentences": "4.02#5,4.02#6,4.02#7",
+    "sentences": "4.02#7",
     "desc": "Mặt nạ nhợt nhạt cạnh ly nước trên bàn thẩm vấn.",
     "prompt": "Pale blank mask beside a glass of water on a metal interrogation table, harsh top light, symbol of remorse as a mask."
   },
@@ -602,9 +805,16 @@
     "prompt": "Silhouette of a hand sliding a face-down photograph across a metal table, harsh shadows."
   },
   {
+    "name": "t37_a4_09a_slumped_silhouette_head_on_table_shoulders_shaking_lamp",
+    "act": 4,
+    "sentences": "4.03#9,4.03#10",
+    "desc": "Bóng người gục đầu xuống bàn, đôi vai run lên dưới ngọn đèn.",
+    "prompt": "Slumped silhouette with his head down on a bare table under a single lamp, shoulders shaking, arrogance gone, face hidden, plain walls, no writing, no papers."
+  },
+  {
     "name": "t37_a4_09_trembling_hands_pen_blank_form",
     "act": 4,
-    "sentences": "4.03#9,4.03#10,4.03#11",
+    "sentences": "4.03#11",
     "desc": "Đôi tay run lẩy bẩy, cây bút trên tờ khai trắng.",
     "prompt": "Extreme close-up of two trembling hands holding a pen above a completely blank unmarked sheet of paper on a scratched wooden desk, hands filling the frame, plain dark wall behind, single hard side light, cinematic still"
   },
@@ -616,9 +826,16 @@
     "prompt": "Dim empty lecture hall with a single lectern under a spotlight, rows of empty seats, contemplative."
   },
   {
+    "name": "t37_a4_11a_empty_courtroom_dock_hard_spotlight_on_floor",
+    "act": 4,
+    "sentences": "4.04#2",
+    "desc": "Chỗ bị cáo trống trong phòng xử dưới ánh đèn rọi gắt.",
+    "prompt": "Empty courtroom dock under a hard spotlight on the floor, wooden rail, dark benches behind, a solemn moment before a bold statement, no people, no signs, no writing."
+  },
+  {
     "name": "t37_a4_11_courtroom_witness_microphone_hush",
     "act": 4,
-    "sentences": "4.04#2,4.04#3",
+    "sentences": "4.04#3",
     "desc": "Micro nơi bục khai trong phòng xử án lặng ngắt.",
     "prompt": "Courtroom interior with a microphone on a wooden stand, hushed light, empty benches, solemn."
   },
@@ -644,9 +861,16 @@
     "prompt": "A bare wooden desk by a barred window, a blank unmarked sheet of paper and a pen lying on it, cold grey daylight through the bars, empty bare room, cinematic still, desaturated teal palette, film grain"
   },
   {
+    "name": "t37_a4_15a_hand_gripping_rope_over_dark_water_white_knuckles",
+    "act": 4,
+    "sentences": "4.04#10",
+    "desc": "Bàn tay bám sợi dây trên mặt nước đen — bản năng sinh tồn ích kỷ.",
+    "prompt": "Close view of a hand gripping a rope above black water with white knuckles, a selfish instinct to survive, cold light, no face, no writing."
+  },
+  {
     "name": "t37_a4_15_three_friends_curb_night_heads_bowed",
     "act": 4,
-    "sentences": "4.04#10,4.04#11",
+    "sentences": "4.04#11",
     "desc": "Ba bóng bạn trẻ ngồi vỉa hè đêm, cúi đầu dằn vặt.",
     "prompt": "Three young male silhouettes sitting on a curb at night with heads bowed, empty street."
   },
@@ -660,9 +884,16 @@
   {
     "name": "t37_a4_17_young_silhouette_rain_window_survivor_guilt",
     "act": 4,
-    "sentences": "4.04#14,4.04#15",
+    "sentences": "4.04#14",
     "desc": "Bóng người trẻ bên cửa sổ mưa, nỗi ám ảnh người sống sót.",
-    "prompt": "Small young silhouette at a rain-streaked window looking out at night, heavy trauma, cold light."
+    "prompt": "Silhouette of a young woman seen from behind standing at a rain-streaked window at night, long hair, shoulders drawn in, face never visible, cold light, heavy survivor's guilt, no child, no writing."
+  },
+  {
+    "name": "t37_a4_17b_long_hallway_of_identical_doors_fading_in_mist",
+    "act": 4,
+    "sentences": "4.04#15",
+    "desc": "Hành lang dài với những cánh cửa giống hệt chìm trong sương — ác mộng dai dẳng, rối loạn căng thẳng sau sang chấn.",
+    "prompt": "Long hallway lined with identical closed doors fading into mist, a recurring nightmare, cold blue light, no people, no numbers, no writing."
   },
   {
     "name": "t37_a4_18_single_candle_dark_room",
@@ -674,16 +905,30 @@
   {
     "name": "t37_a4_19_courthouse_exterior_morning_crowd_steps",
     "act": 4,
-    "sentences": "4.05#1,4.05#2",
+    "sentences": "4.05#1",
     "desc": "Tòa án tỉnh buổi sáng, đám đông bóng người trên bậc thềm.",
-    "prompt": "Crowd of people in dark coats climbing wide stone steps in morning haze, tight framing on steps and shoulders only, upper facade cropped out of picture, cold overcast light, cinematic still, film grain"
+    "prompt": "Wide stone courthouse steps empty in morning haze, tall columns cropped at the top of the frame, cold overcast light, no people, no signs, no writing."
+  },
+  {
+    "name": "t37_a4_19b_packed_courtroom_benches_seen_from_behind_dark_silhouettes",
+    "act": 4,
+    "sentences": "4.05#2",
+    "desc": "Khán phòng chật kín, các bóng đen nhìn từ phía sau, không thấy mặt.",
+    "prompt": "Courtroom packed with rows of dark silhouettes seen strictly from behind, heads bowed under cold overhead light, solemn grief, no faces visible, no signs, no writing."
   },
   {
     "name": "t37_a4_20_dock_railing_silhouette_empty_wheelchair",
     "act": 4,
-    "sentences": "4.05#3,4.05#4",
+    "sentences": "4.05#3",
     "desc": "Lan can bị cáo với bóng cúi đầu, xe lăn trống ở hàng ghế cuối.",
     "prompt": "Courtroom wooden dock railing with a silhouette bowing head, an empty wheelchair in dim light at the far back row."
+  },
+  {
+    "name": "t37_a4_20b_empty_wheelchair_by_window_folded_blanket_morning_light",
+    "act": 4,
+    "sentences": "4.05#4",
+    "desc": "Chiếc xe lăn trống bên cửa sổ, tấm chăn gấp, ánh sáng ban mai — nỗi mất mát của người cha.",
+    "prompt": "Empty wheelchair standing by a window with a folded blanket on its seat in pale morning light, a bare room, absent presence, no people, no writing."
   },
   {
     "name": "t37_a4_21_trembling_silhouette_mic_empty_stand",
@@ -707,9 +952,16 @@
     "prompt": "Courtroom judges bench with three high chairs, robed silhouettes standing, wood panelling, solemn light."
   },
   {
+    "name": "t37_a5_02a_three_empty_chairs_in_a_row_silent_room_window_light",
+    "act": 5,
+    "sentences": "5.02#3",
+    "desc": "Ba chiếc ghế trống xếp hàng trong căn phòng lặng — ba sinh mạng vô tội.",
+    "prompt": "Three empty chairs in a row in a silent bare room lit by a pale window, three lives lost, no people, no objects, no writing."
+  },
+  {
     "name": "t37_a5_02_statue_of_justice_scales_dim",
     "act": 5,
-    "sentences": "5.02#3,5.02#4",
+    "sentences": "5.02#4",
     "desc": "Cán cân công lý trong ánh sáng mờ.",
     "prompt": "Statue of justice with scales in a dim courtroom, spotlight from above, dramatic shadows."
   },
@@ -730,9 +982,16 @@
   {
     "name": "t37_a5_05_crowd_outside_courthouse_dusk_relief",
     "act": 5,
-    "sentences": "5.02#8,5.02#9",
+    "sentences": "5.02#8",
     "desc": "Đám đông bóng người ngoài tòa, nhẹ nhõm trong hoàng hôn.",
-    "prompt": "Dense crowd of people gathered outside a plain stone building at dusk, tight framing on heads and shoulders, featureless stone wall behind, shaft of light between them, cinematic still, film grain"
+    "prompt": "Stone building at dusk with a narrow shaft of warm light from its doorway falling across empty steps, a few tiny dark silhouettes far away seen strictly from behind, relief and weariness, tight cinematic framing, no faces, no signs, no writing."
+  },
+  {
+    "name": "t37_a5_05b_tip_of_iceberg_above_dark_water",
+    "act": 5,
+    "sentences": "5.02#9",
+    "desc": "Đỉnh tảng băng nhô trên mặt nước tối — công lý chỉ là giải pháp ở phần ngọn.",
+    "prompt": "Tip of an iceberg above dark water with the vast mass hidden beneath, justice only the visible tip, cold dawn light, no figures, no writing."
   },
   {
     "name": "t37_a5_06_old_village_wall_single_lamp_lessons",
@@ -758,23 +1017,44 @@
   {
     "name": "t37_a5_09_teenager_room_half_open_drawer_lamp",
     "act": 5,
-    "sentences": "5.03#5,5.03#6",
+    "sentences": "5.03#5",
     "desc": "Phòng thiếu niên: ngăn kéo hé, giường chưa dọn, đèn bàn.",
     "prompt": "Teenager bedroom with a half-open drawer, unmade bed and a desk lamp, nobody present, warning mood."
   },
   {
+    "name": "t37_a5_09b_two_empty_chairs_facing_across_school_desk_dusk",
+    "act": 5,
+    "sentences": "5.03#6",
+    "desc": "Hai chiếc ghế trống đối diện nhau qua bàn học lúc chạng vạng — đừng coi là chuyện trẻ con.",
+    "prompt": "Two empty chairs facing each other across a plain wooden school desk at dusk, a quarrel never resolved by itself, soft window light, no people, no writing."
+  },
+  {
     "name": "t37_a5_10_local_police_post_gate_warm_light_dusk",
     "act": 5,
-    "sentences": "5.03#7,5.03#8",
+    "sentences": "5.03#7",
     "desc": "Cổng đồn công an địa phương, ánh đèn ấm lúc chiều.",
-    "prompt": "Gate and entrance of a small local police post at dusk with warm lamplight, plain facade with no markings, empty yard."
+    "prompt": "Small plain stone gatehouse with a double door and a warm lantern at dusk, iron fence on both sides, bare trees, completely unmarked facade with no signs, no lettering, no writing, empty yard."
+  },
+  {
+    "name": "t37_a5_10b_hand_stopping_rolling_stone_on_slope_last_moment",
+    "act": 5,
+    "sentences": "5.03#8",
+    "desc": "Bàn tay chặn viên đá đang lăn trên dốc vào phút cuối — can thiệp sớm trước khi quá muộn.",
+    "prompt": "A hand stopping a rolling stone on a slope at the last moment before it tumbles into a dark ravine, early intervention, cold light, no face, no writing."
   },
   {
     "name": "t37_a5_11_three_stone_steps_each_lit_lamp",
     "act": 5,
-    "sentences": "5.04#1,5.04#2",
+    "sentences": "5.04#1",
     "desc": "Ba bậc đá, mỗi bậc một ngọn đèn: ba nguyên tắc sinh tồn.",
     "prompt": "Three rising stone steps in the dark each lit by a single lamp, symbolizing three survival principles."
+  },
+  {
+    "name": "t37_a5_11b_bird_flying_free_from_open_cage_under_lit_porch",
+    "act": 5,
+    "sentences": "5.04#2",
+    "desc": "Con chim bay tự do khỏi chiếc lồng mở dưới hiên sáng — tình yêu lành mạnh tôn trọng tự do.",
+    "prompt": "Bird flying free out of an open cage hanging beneath a warmly lit porch at dusk, respect for freedom in love, soft mist, no people, no writing."
   },
   {
     "name": "t37_a5_12_fork_warm_garden_path_vs_thorn_tunnel",
@@ -793,21 +1073,42 @@
   {
     "name": "t37_a5_14_abandoned_bottle_glass_table_late_night",
     "act": 5,
-    "sentences": "5.04#6,5.04#7",
+    "sentences": "5.04#6",
     "desc": "Chai và ly bỏ lại trên bàn khuya, lời nói trong cơn say.",
-    "prompt": "Abandoned bottle and glass on a table late at night, empty room, amber lamp, ominous."
+    "prompt": "Plain dark glass bottle with a completely smooth unlabeled glass surface and an empty glass on a wooden table beside a warm lamp late at night, bare room, a window of dark clouds behind, no label, no markings, no writing."
+  },
+  {
+    "name": "t37_a5_14b_dark_swirling_liquid_spilling_shadow_in_clear_glass",
+    "act": 5,
+    "sentences": "5.04#7",
+    "desc": "Chất lỏng xoáy tối trong ly trong suốt tỏa bóng — xung động đen bộc lộ trong cơn say.",
+    "prompt": "Clear glass with dark liquid swirling inside and a long shadow spilling across the table, buried impulses revealed, amber backlight, no label, no people, no writing."
   },
   {
     "name": "t37_a5_15_keys_on_table_silhouettes_guiding_friend",
     "act": 5,
-    "sentences": "5.04#8,5.04#9",
+    "sentences": "5.04#8",
     "desc": "Chùm chìa khóa xe trên bàn, bóng bạn dìu người sang ghế.",
-    "prompt": "Motorbike keys on a table, two silhouettes gently guiding a third silhouette to a sofa, prevention and care."
+    "prompt": "Motorbike keys lying on a table while one silhouette gently takes them away and a second silhouette sits slumped on a sofa, both seen from the side with faces hidden, a friend taken away from danger, warm lamp, no couple pose, no writing."
+  },
+  {
+    "name": "t37_a5_15b_lit_phone_held_in_dark_room_calling_family_blank_screen",
+    "act": 5,
+    "sentences": "5.04#9",
+    "desc": "Bóng người cầm điện thoại sáng trong phòng tối, gọi báo cho gia đình — phòng ngừa.",
+    "prompt": "Silhouette holding a glowing phone with a completely blank screen in a dark room, calling to warn a family, tense and urgent, face hidden, no writing."
+  },
+  {
+    "name": "t37_a5_16a_farmer_silhouette_closing_gate_latch_at_dusk",
+    "act": 5,
+    "sentences": "5.04#10",
+    "desc": "Bóng người nông dân cài then cổng lúc chạng vạng — loại bỏ tâm lý chủ quan.",
+    "prompt": "Farmer silhouette closing a wooden gate latch at dusk, village behind in warm lamplight, a habit of proactive security, face hidden, no signs, no writing."
   },
   {
     "name": "t37_a5_16_bolted_front_door_warm_light_dusk",
     "act": 5,
-    "sentences": "5.04#10,5.04#11",
+    "sentences": "5.04#11",
     "desc": "Cửa chính chốt kỹ trong ánh chiều ấm, then khóa chắc.",
     "prompt": "Sturdy bolted front door of a rural house in warm dusk light, window latches closed, secure and calm."
   },

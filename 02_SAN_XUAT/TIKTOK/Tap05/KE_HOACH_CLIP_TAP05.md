@@ -118,8 +118,8 @@
 | Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
 |---|---|---|---|---|---|---|---|---|
 | `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk05_solitary_confinement_cell` | push | Với một kẻ nghiện được cả thế giới sợ hãi, hình phạt nào đáng sợ hơn cả cái chết? | `hook` |
-| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_shattered_mask_confession` | pan | Ngày 18 tháng 8 năm 2005, tại tòa án thành phố Wichita. | `5.01#1` |
-| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_narcissistic_throne` | still | Dennis Rader nhận 10 bản án tù chung thân liên tiếp, tối thiểu 175 năm không ân xá. | `5.01#2` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | pan | Ngày 18 tháng 8 năm 2005, tại tòa án thành phố Wichita. | `5.01#1` |
+| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | still | Dennis Rader nhận 10 bản án tù chung thân liên tiếp, tối thiểu 175 năm không ân xá. | `5.01#2` |
 | `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk05_projection_mask` | push | Trước vành móng ngựa, hắn không hề ăn năn mà chỉ liên tục tự thương hại bản thân. | `5.01#4` |
 | `TK5.01#5` | H | neutral | -0.02 | 0.5 | `tk05_solitary_confinement_cell` | pull | Hiện tại, ở tuổi ngoài tám mươi, hắn bị giam trong buồng biệt lập tại nhà tù El Dorado. | `5.02#1` |
 | `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk05_darkened_house_exterior` | still | Không còn báo chí, không còn ánh đèn sân khấu, bị cách ly hoàn toàn với thế giới. | `5.02#2` |

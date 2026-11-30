@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468779606311060",
+   "file_name": "tk05_newspaper_classified_494 (1).jpg"
+  },
+  {
+   "node_id": "468778492125307",
+   "file_name": "tk05_metadata_screen (1).jpg"
+  },
+  {
+   "node_id": "468779195818091",
+   "file_name": "tk05_church_website_search (1).jpg"
+  }
+ ],
+ "failed_items": []
+}
