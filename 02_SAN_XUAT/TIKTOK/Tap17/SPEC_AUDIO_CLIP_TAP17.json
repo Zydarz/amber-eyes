@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP17.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 17 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "17",
+  "_title": "13 ĐỨA TRẺ TRONG NGỤC TÙ NGOẠI Ô (6 TK)",
+  "_measured_rates": {
+    "H": 0.3169,
+    "N1": 0.273,
+    "D": 0.2702,
+    "C": 0.2414,
+    "N2": 0.3012
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Cuộc gọi 911 rạng sáng từ 'ngôi nhà kinh hoàng'",
+      "lines_count": 9,
+      "est_dur_s": 58.3
+    },
+    "TK2": {
+      "name": "Vỏ bọc 'gia đình kiểu mẫu' & Hiệu ứng Hào quang",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "Lệch pha thời gian & Những món đồ chơi chưa từng bóc",
+      "lines_count": 8,
+      "est_dur_s": 49.9
+    },
+    "TK4": {
+      "name": "Hội chứng Điên cuồng đôi & Sự ấu trĩ hóa có chủ đích",
+      "lines_count": 9,
+      "est_dur_s": 54.8
+    },
+    "TK5": {
+      "name": "Kế hoạch hai năm & Cú nhảy sinh tồn của Jordan",
+      "lines_count": 9,
+      "est_dur_s": 63.7
+    },
+    "TK6": {
+      "name": "Bản án chung thân & Khép lại ngục tù ngoại ô",
+      "lines_count": 8,
+      "est_dur_s": 53.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "Cuộc gọi 911 rạng sáng từ 'ngôi nhà kinh hoàng'",
+      "total_est_duration_s": 58.3,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "17 TUỔI · GIỌNG NÓI NHƯ TRẺ LÊN 10",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "PERRIS, CALIFORNIA · RẠNG SÁNG 14/01/2018",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "12 ANH CHỊ EM BỊ GIAM TRONG BÓNG TỐI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "7 NẠN NHÂN ĐÃ TRƯỞNG THÀNH (18–29 TUỔI)",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "Mười bảy tuổi nhưng giọng nói non nớt như trẻ lên mười, cô gái trèo qua cửa sổ lúc rạng sáng để gọi 911.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_perris_suburban_mist_dawn",
+          "cam": "push",
+          "text": "Rạng sáng ngày 14 tháng 1 năm 2018, tại thành phố Perris, bang California, Jordan Turpin ôm chiếc điện thoại cũ đã ngắt mạng.",
+          "source": "1.02#1, 1.02#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_headset_trembling_desk",
+          "cam": "still",
+          "text": "Khi đầu dây bên kia trả lời, cô nói rất khó khăn và không biết cả địa chỉ chính xác của ngôi nhà mình.",
+          "source": "1.06#3, 1.07#3",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_lifeline_monitor_night",
+          "cam": "pan",
+          "text": "Nhưng cô tiết lộ mình có mười hai anh chị em đang bị cha mẹ giam giữ, một số người còn bị xích vào giường.",
+          "source": "1.04#6, 1.06#5",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deputy_campos_cruiser_fog_arrival",
+          "cam": "push",
+          "text": "Cảnh sát hạt Riverside lập tức ập đến ngôi nhà trên đường Muir Woods Road.",
+          "source": "1.09#3",
+          "est_dur_s": 5.25
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_house_of_horrors_dark_hallway",
+          "cam": "pan",
+          "text": "Bên trong tối đen như mực, nồng nặc mùi chất thải và ngập tràn rác rưởi dù ngoài trời đã sáng.",
+          "source": "1.10#2",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_stunted_adult_victims_tragedy",
+          "cam": "pull",
+          "text": "Ban đầu cảnh sát tưởng tất cả đều là trẻ em vì thể trạng quá nhỏ bé và suy kiệt.",
+          "source": "1.10#4",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_dark_house_twelve_siblings_void",
+          "cam": "still",
+          "text": "Nhưng bảy người trong số đó thực chất đã trưởng thành, từ mười tám đến hai mươi chín tuổi.",
+          "source": "1.10#5",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Vỏ bọc 'gia đình kiểu mẫu' & Hiệu ứng Hào quang",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "VỎ BỌC GIA ĐÌNH KIỂU MẪU",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "NỢ KHỔNG LỒ & HAI LẦN PHÁ SẢN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "TRƯỜNG TƯ THỤC TẠI GIA: SANDCASTLE DAY SCHOOL",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "HIỆU ỨNG HÀO QUANG CHE MẮT CỘNG ĐỒNG",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_disneyland_identical_shirts_facade",
+          "cam": "pull",
+          "text": "Đăng ảnh đưa con đi Disneyland rạng rỡ trên mạng xã hội, nhưng phía sau cánh cửa lại là một ngục tù.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_computer_engineer_desk_blueprints",
+          "cam": "push",
+          "text": "Người cha David Turpin, năm mươi sáu tuổi, từng là kỹ sư máy tính làm việc cho các tập đoàn quốc phòng.",
+          "source": "2.02#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_financial_collapse_bankruptcy_notices",
+          "cam": "still",
+          "text": "Phía sau mức thu nhập cao là những khoản nợ tín dụng khổng lồ và hai lần nộp đơn xin phá sản.",
+          "source": "2.02#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_sandcastle_day_school_sign_closed",
+          "cam": "pan",
+          "text": "Để qua mặt cơ quan giáo dục, David đăng ký căn nhà thành trường tư thục tại gia mang tên Sandcastle Day School.",
+          "source": "2.04#1",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_las_vegas_vow_renewal_glitz_shadow",
+          "cam": "push",
+          "text": "Họ còn ba lần tổ chức lễ làm mới lời thề hôn nhân tại Las Vegas, cho các con mặc đồ giống hệt nhau.",
+          "source": "2.04#4, 2.04#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_complete_social_blindspot_concept",
+          "cam": "pull",
+          "text": "Hiệu ứng Hào quang của một gia đình đông con, nề nếp đã tạo ra điểm mù nhận thức che mắt cả cộng đồng.",
+          "source": "2.04#6",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_suburban_facade_curtain_drawn",
+          "cam": "still",
+          "text": "Thói quen đóng kín cửa ở vùng ngoại ô vô tình dựng lên bức tường che chắn cho tội ác suốt nhiều năm.",
+          "source": "2.04#8",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Lệch pha thời gian & Những món đồ chơi chưa từng bóc",
+      "total_est_duration_s": 49.9,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "ĐỒ CHƠI NGUYÊN HỘP NHƯNG CẤM CHẠM VÀO",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "NGỦ BAN NGÀY · THỨC BAN ĐÊM",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "LEO THANG TỪ DÂY THỪNG ĐẾN XÍCH SẮT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "HỆ THỐNG KIỂM SOÁT CƯỠNG CHẾ",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_hoarded_unopened_toys_boxes",
+          "cam": "pull",
+          "text": "Mua hàng trăm món đồ chơi chất đống trong nhà, nhưng tuyệt đối cấm các con được chạm tay vào.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "still",
+          "text": "Trong ngôi nhà trên đường Muir Woods Road, vợ chồng Turpin áp đặt một nhịp sống đảo lộn hoàn toàn.",
+          "source": "Tổng hợp Hồi 2",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "push",
+          "text": "Mười ba người con bị ép ngủ vào ban ngày và thức trắng vào ban đêm để tránh tiếp xúc với hàng xóm.",
+          "source": "2.06#5",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_escalation_ropes_to_iron_chains",
+          "cam": "pan",
+          "text": "Hình phạt leo thang dần từ mắng mỏ, trói bằng dây thừng cho đến khóa chặt bằng xích sắt vào khung giường.",
+          "source": "2.06#2, 2.06#4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "Những món đồ chơi còn nguyên hộp là biểu tượng của quyền lực tuyệt đối: cha mẹ có quyền cho và tước đoạt mọi thứ.",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "pull",
+          "text": "Khi mọi nhu cầu cơ bản như ăn uống, tắm rửa đều bị siết chặt, nạn nhân mất dần ý chí phản kháng.",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_iron_chains_and_bedpost_shadows",
+          "cam": "still",
+          "text": "Đó không chỉ là sự bạo hành bột phát, mà là một hệ thống kiểm soát cưỡng chế được vận hành lạnh lùng.",
+          "source": "Chốt Hồi 2",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Hội chứng Điên cuồng đôi & Sự ấu trĩ hóa có chủ đích",
+      "total_est_duration_s": 54.8,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "29 TUỔI VẪN KHÔNG BIẾT BÁC SĨ LÀ GÌ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "HỘI CHỨNG ĐIÊN CUỒNG ĐÔI (FOLIE À DEUX)",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "CHIẾN THUẬT ẤU TRĨ HÓA CÓ CHỦ ĐÍCH",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#7",
+          "text": "TƯỚC ĐOẠT QUYỀN TỰ CHỦ & NHẬN THỨC",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "Hai mươi chín tuổi nhưng vẫn không biết bác sĩ hay thuốc men là gì. Điều gì đã xảy ra với tâm trí họ?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_folie_a_deux_entwined_shadows",
+          "cam": "still",
+          "text": "Tâm lý học gọi sự cộng hưởng lệch lạc giữa David và Louise là Hội chứng Điên cuồng đôi.",
+          "source": "3.02",
+          "est_dur_s": 5.09
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_compartmentalization_two_drawers_void",
+          "cam": "pan",
+          "text": "Hai người tự củng cố ảo tưởng quyền lực cho nhau, tách biệt hoàn toàn khỏi chuẩn mực đạo đức bên ngoài.",
+          "source": "3.02",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "Với các con, họ áp dụng chiến thuật ấu trĩ hóa có chủ đích: giữ nạn nhân mãi ở trạng thái phụ thuộc như trẻ nhỏ.",
+          "source": "3.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "push",
+          "text": "Khi được đưa vào bệnh viện, nhiều người con trưởng thành vẫn ngơ ngác trước những khái niệm đời thường nhất.",
+          "source": "4.05",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "Khi không được học hành, không được giao tiếp, thế giới của họ bị thu hẹp đúng bằng bốn bức tường.",
+          "source": "3.04",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "still",
+          "text": "Cặp đôi này không coi con cái là những cá thể độc lập, mà như những món đồ trang trí thuộc quyền sở hữu.",
+          "source": "3.06",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_child_dignity_open_park_swing",
+          "cam": "still",
+          "text": "Đó là cách kiểm soát cưỡng chế tước đoạt cả tương lai lẫn nhận thức về bản thân của nạn nhân.",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 5.67
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Kế hoạch hai năm & Cú nhảy sinh tồn của Jordan",
+      "total_est_duration_s": 63.7,
+      "bgm": "bgm_turpin_hope.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "KẾ HOẠCH THOÁT THÂN ÂM THẦM SUỐT 2 NĂM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "CHIẾC ĐIỆN THOẠI CŨ & CỬA SỔ RA THẾ GIỚI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "MANG THEO ẢNH BẰNG CHỨNG KHI BỎ TRỐN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#8",
+          "text": "CÚ NHẢY CỨU SỐNG 13 ANH CHỊ EM",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_two_year_escape_plan_secret_corner",
+          "cam": "pull",
+          "text": "Âm thầm lên kế hoạch suốt hai năm, cô gái mười bảy tuổi biết mình chỉ có một cơ hội duy nhất để thoát thân.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_clandestine_wifi_glow_wardrobe",
+          "cam": "still",
+          "text": "Jordan Turpin giấu được một chiếc điện thoại cũ và lén kết nối mạng để nhìn thấy thế giới bên ngoài.",
+          "source": "4.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_imminent_relocation_cardboard_threat",
+          "cam": "pan",
+          "text": "Đầu năm 2018, khi thấy cha mẹ chuẩn bị dọn đồ chuyển nhà, Jordan nhận ra nếu không đi ngay thì sẽ muộn.",
+          "source": "4.02",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "Rạng sáng ngày 14 tháng 1, cô cùng một người em trèo qua cửa sổ, nhưng người em quá sợ hãi nên quay lại.",
+          "source": "1.02, 4.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deactivated_cellphone_clutched_hand",
+          "cam": "push",
+          "text": "Một mình giữa trời đông lạnh giá, Jordan chạy dọc con phố tối và bấm số khẩn cấp 911.",
+          "source": "1.04#4",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_evidence_photos_polaroid_clutch",
+          "cam": "still",
+          "text": "Cô thậm chí còn mang theo những bức ảnh chụp trong nhà để làm bằng chứng thuyết phục cảnh sát.",
+          "source": "1.06#6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_gift_of_fear_protective_instinct",
+          "cam": "push",
+          "text": "Trong tâm lý học sinh tồn, khoảnh khắc ấy là chiến thắng của bản năng tự vệ trước nỗi sợ bị trừng phạt.",
+          "source": "Phân tích Hồi 4",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_jordan_turpin_spark_of_survival",
+          "cam": "still",
+          "text": "Một cú nhảy qua bậu cửa sổ đã cứu sống cả mười ba anh chị em khỏi ngục tù kéo dài hàng thập kỷ.",
+          "source": "Chốt Hồi 4",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Bản án chung thân & Khép lại ngục tù ngoại ô",
+      "total_est_duration_s": 53.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "14 TỘI DANH · ÁN TÙ CHUNG THÂN",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "TỐI THIỂU 25 NĂM MỚI ĐƯỢC XÉT ÂN XÁ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "SỰ QUAN TÂM CỦA CỘNG ĐỒNG CÓ THỂ CỨU NGƯỜI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "KHÉP LẠI NGỤC TÙ NGOẠI Ô",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_courthouse_steps_shadow_justice",
+          "cam": "pull",
+          "text": "Mười bốn tội danh trọng tội và bản án chung thân dành cho cặp vợ chồng từng dựng vỏ bọc hoàn hảo.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_fourteen_felony_guilty_plea_docs",
+          "cam": "push",
+          "text": "Năm 2019, David và Louise Turpin đồng loạt nhận tội với mười bốn cáo buộc giam giữ và ngược đãi con cái.",
+          "source": "4.08",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_district_attorney_indictment_press",
+          "cam": "still",
+          "text": "Tòa án tuyên phạt cả hai mức án tù chung thân, với thời hạn tối thiểu hai mươi lăm năm mới được xét ân xá.",
+          "source": "4.08",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "pan",
+          "text": "Trong phiên tòa, nhiều người con đã dũng cảm đứng lên đối diện cha mẹ để khép lại quá khứ tăm tối.",
+          "source": "4.08",
+          "est_dur_s": 7.13
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_forgiveness_as_liberation_concept",
+          "cam": "pan",
+          "text": "Quá trình hồi phục sau kiểm soát cưỡng chế kéo dài nhiều năm, đòi hỏi sự đồng hành kiên nhẫn của xã hội.",
+          "source": "5.02",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_community_vigilance_neighborhood_dawn",
+          "cam": "still",
+          "text": "Vụ án Turpin là lời nhắc nhở rằng sự quan tâm đúng lúc của hàng xóm có thể cứu cả một gia đình.",
+          "source": "5.04",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_broadcast_interview_studio_hope",
+          "cam": "pull",
+          "text": "Từ bóng tối của đường Muir Woods Road, mười ba đứa trẻ ngày nào nay đã có quyền tự viết tiếp cuộc đời mình.",
+          "source": "Chốt Hồi 5",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Tập mười bảy của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

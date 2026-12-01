@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP16.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 16 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "16",
+  "_title": "KẺ TƯỚC ĐOẠT MẠNG SỐNG CẢ GIA ĐÌNH ĐỂ 'ĐƯA HỌ LÊN THIÊN ĐÀNG' (6 TK)",
+  "_measured_rates": {
+    "H": 0.3169,
+    "N1": 0.273,
+    "D": 0.2702,
+    "C": 0.2414,
+    "N2": 0.3012
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Ngôi nhà sáng đèn suốt một tháng & thảm kịch Breeze Knoll",
+      "lines_count": 9,
+      "est_dur_s": 63.2
+    },
+    "TK2": {
+      "name": "Chiếc kéo cắt mặt trong album ảnh & kịch bản đào tẩu",
+      "lines_count": 8,
+      "est_dur_s": 56.4
+    },
+    "TK3": {
+      "name": "Cơn ác mộng tài chính & Bức thư thú tội 5 trang",
+      "lines_count": 8,
+      "est_dur_s": 59.2
+    },
+    "TK4": {
+      "name": "Bẫy tâm lý OCPD & Ngụy biện đạo đức",
+      "lines_count": 9,
+      "est_dur_s": 57.3
+    },
+    "TK5": {
+      "name": "Bức tượng sáp lão hóa 18 năm của Frank Bender",
+      "lines_count": 9,
+      "est_dur_s": 64.5
+    },
+    "TK6": {
+      "name": "Cuộc gọi định mệnh từ hàng xóm & 5 án chung thân",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "Ngôi nhà sáng đèn suốt một tháng & thảm kịch Breeze Knoll",
+      "total_est_duration_s": 63.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "BIỆT THỰ SÁNG ĐÈN SUỐT 1 THÁNG KHÔNG MỘT BÓNG NGƯỜI",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "ĐÊM 7/12/1971 · CẢNH SÁT PHÁ CỬA TẦNG HẦM",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "5 THÀNH VIÊN GIA ĐÌNH JOHN LIST ĐÃ MẤT TỪ 9/11",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "GẦN 1 THÁNG DẪN TRƯỚC ĐỂ BIẾN MẤT",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c01_breeze_knoll_victorian_facade",
+          "cam": "pull",
+          "text": "Đèn trong biệt thự rực sáng suốt một tháng, nhạc thánh ca vang vọng, nhưng tuyệt nhiên không một ai bước ra.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_westfield_residential_avenue_spring",
+          "cam": "push",
+          "text": "Cuối năm 1971, tại thị trấn giàu có Westfield thuộc bang New Jersey, sự tĩnh lặng bất thường bao trùm lên biệt thự Breeze Knoll.",
+          "source": "1.02#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c07_snow_covered_porch_unread_mail",
+          "cam": "still",
+          "text": "Thư từ và báo giao hàng ngày dần chất đống trước thềm hiên phủ đầy tuyết trắng.",
+          "source": "1.02#5",
+          "est_dur_s": 5.89
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c08_police_flashlight_entering_window",
+          "cam": "pan",
+          "text": "Tối ngày 7 tháng 12 năm 1971, cảnh sát quyết định cạy mở một ô cửa sổ tầng hầm để tiến vào bên trong.",
+          "source": "1.09#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c09_freezing_corridor_silent_mansion",
+          "cam": "pull",
+          "text": "Hệ thống lò sưởi đã bị tắt ngấm từ nhiều tuần trước, khiến cả ngôi nhà lạnh buốt như băng.",
+          "source": "1.09#3",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c10_ballroom_sleeping_bags_tiffany_skylight",
+          "cam": "push",
+          "text": "Trong phòng khiêu vũ lớn, người vợ Helen cùng ba người con nằm ngay ngắn cạnh nhau trên những tấm túi ngủ.",
+          "source": "1.09#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_breeze_knoll_grand_ballroom_empty",
+          "cam": "still",
+          "text": "Trên căn phòng gác mái tầng ba, người mẹ già Alma tám mươi tư tuổi cũng đã trút hơi thở cuối cùng.",
+          "source": "1.10#3",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a1_c12_chevrolet_impala_abandoned_airport",
+          "cam": "pan",
+          "text": "Toàn bộ năm người thân đã bị tước đoạt mạng sống từ ngày 9 tháng 11, cho hung thủ gần một tháng dẫn trước để biến mất.",
+          "source": "1.10#1 & 1.11#3",
+          "est_dur_s": 7.9
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Chiếc kéo cắt mặt trong album ảnh & kịch bản đào tẩu",
+      "total_est_duration_s": 56.4,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "CẮT SẠCH KHUÔN MẶT MÌNH KHỎI ALBUM ẢNH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "KHAI TỬ DANH TÍNH CŨ ĐỂ TÁI SINH",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#5",
+          "text": "XIN NGHỈ HỌC · NGỪNG BÁO · BẬT ĐÀI LIÊN TỤC",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "BỎ XE Ở SÂN BAY · BIẾN MẤT 18 NĂM",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c02_family_album_cutout_faces",
+          "cam": "pull",
+          "text": "Hắn dùng kéo cắt sạch khuôn mặt của chính mình khỏi mọi bức ảnh gia đình trước khi biến mất.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c01_detectives_dusting_empty_frames",
+          "cam": "push",
+          "text": "Khi rà soát biệt thự mười chín phòng để tìm ảnh nhận dạng, các thám tử rùng mình trước cảnh tượng kỳ quái.",
+          "source": "2.02#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c03_sharp_scissors_cut_photos_floor",
+          "cam": "still",
+          "text": "Mọi cuốn album, chân dung treo tường và giấy tờ lưu niệm đều bị xới tung, không còn một tấm ảnh nào của John List.",
+          "source": "2.02#3-4",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_carved_family_album_empty_silhouettes",
+          "cam": "pan",
+          "text": "Đó là hành động chủ động khai tử danh tính cũ để chuẩn bị tái sinh trong một hình hài xã hội hoàn toàn mới.",
+          "source": "2.04#2",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c06_vintage_radio_humming_hymns",
+          "cam": "push",
+          "text": "Trước khi khóa cửa rời đi, List gửi đơn xin cho ba đứa trẻ nghỉ học, ngừng giao báo và bật đài phát thanh liên tục.",
+          "source": "2.04#4-6",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c07_thermostat_cranked_freezing_cold",
+          "cam": "pull",
+          "text": "Hắn hạ nhiệt độ lò sưởi xuống mức thấp nhất nhằm kéo dài thời gian che giấu hiện trường.",
+          "source": "2.04#7",
+          "est_dur_s": 5.63
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_chevrolet_impala_airport_parking_snow",
+          "cam": "still",
+          "text": "Chiếc xe gia đình được bỏ lại ở sân bay New York như một màn nghi binh hoàn hảo, rồi bóng ma ấy bặt vô âm tín suốt mười tám năm.",
+          "source": "2.04#8 & 1.11#5",
+          "est_dur_s": 8.98
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Cơn ác mộng tài chính & Bức thư thú tội 5 trang",
+      "total_est_duration_s": 59.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "THẤT NGHIỆP NHƯNG SÁNG NÀO VẪN MẶC VEST ĐI LÀM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "RÚT CẠN 200.000 USD CỦA MẸ GIÀ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "CON GÁI 16 TUỔI TỪNG KÊU CỨU TRONG NƯỚC MẮT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "BỨC THƯ 5 TRANG: ĐƯA GIA ĐÌNH LÊN THIÊN ĐÀNG",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c05_john_pretending_train_commute",
+          "cam": "pull",
+          "text": "Bị ngân hàng sa thải, nhưng sáng nào ông ta vẫn mặc vest xách cặp rời nhà như đi làm, rồi ngồi suốt ngày ở bến tàu.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.96
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c04_unemployment_bank_deficit_letters",
+          "cam": "push",
+          "text": "Mùa hè năm 1971, John List mất việc, đánh sập nguồn thu nhập duy nhất để gánh vác dinh thự mười chín phòng.",
+          "source": "1.06#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_accountant_ledger_red_deficit_ink",
+          "cam": "still",
+          "text": "Để giữ vỏ bọc danh giá, hắn lén rút cạn hai trăm nghìn đô la từ tài khoản tiết kiệm của mẹ già.",
+          "source": "1.06#5",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c06_patricia_theater_script_bedroom",
+          "cam": "pan",
+          "text": "Vài tuần trước thảm kịch, cô con gái mười sáu tuổi Patricia từng khóc với tôi rằng em sợ bố sẽ làm điều kinh khủng với cả nhà.",
+          "source": "1.07#4-5",
+          "est_dur_s": 8.14
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c11_confession_letter_five_pages_pastor",
+          "cam": "push",
+          "text": "Trên bàn làm việc tại hiện trường, cảnh sát thu giữ bức thư dài năm trang gửi cho Mục sư giáo xứ.",
+          "source": "1.10#5",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_lutheran_cross_austere_study_wall",
+          "cam": "pull",
+          "text": "John List lạnh lùng viết rằng ông ta làm vậy để đưa linh hồn gia đình lên Thiên đàng trước khi họ rơi vào cảnh bần cùng.",
+          "source": "1.10#6",
+          "est_dur_s": 7.8
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "Đáng sợ hơn, hắn khẳng định bản thân phải tiếp tục sống để xưng tội với Thượng đế trước khi qua đời.",
+          "source": "1.10#7",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Bẫy tâm lý OCPD & Ngụy biện đạo đức",
+      "total_est_duration_s": 57.3,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "GÂY ÁN NHƯNG TIN MÌNH ĐANG CỨU RỖI",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "RỐI LOẠN NHÂN CÁCH ÁM ẢNH CƯỠNG CHẾ (OCPD)",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "CƠ CHẾ NGỤY BIỆN ĐẠO ĐỨC",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "BẢO VỆ SĨ DIỆN DƯỚI VỎ BỌC ĐỨC TIN",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c13_cognitive_dissonance_moral_trap",
+          "cam": "pull",
+          "text": "Tước đoạt mạng sống của cả gia đình, nhưng kẻ thủ ác lại tin rằng mình đang làm điều đúng đắn.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c11_detectives_studying_ocpd_profile",
+          "cam": "push",
+          "text": "Trong tâm lý học tội phạm, John List mang đặc điểm điển hình của Rối loạn nhân cách ám ảnh cưỡng chế, gọi tắt là OCPD.",
+          "source": "3.02",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c02_ocpd_versus_ocd_distorted_mirror",
+          "cam": "still",
+          "text": "Người mang nét OCPD bị ám ảnh cực độ bởi trật tự, danh dự và sự hoàn hảo cứng nhắc, không chấp nhận bất kỳ sai lệch nào.",
+          "source": "3.02",
+          "est_dur_s": 7.26
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c04_chasm_between_perfection_ruin",
+          "cam": "pan",
+          "text": "Khi phá sản và đối mặt nguy cơ mất biệt thự, cái tôi hoàn hảo của hắn đứng trước bờ vực sụp đổ hoàn toàn.",
+          "source": "3.04",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c07_moral_disengagement_scales_sin",
+          "cam": "pull",
+          "text": "Để giải tỏa mâu thuẫn nội tâm, cơ chế ngụy biện đạo đức lập tức kích hoạt.",
+          "source": "3.07",
+          "est_dur_s": 4.6
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c09_cognitive_compartmentalization_cabinet",
+          "cam": "push",
+          "text": "Hắn tự thuyết phục mình rằng giữ gia đình sống trong nghèo khó và mất đức tin còn tồi tệ hơn cái chết.",
+          "source": "3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c02_john_list_conservative_suit_silhouette",
+          "cam": "still",
+          "text": "Nhờ chiếc mặt nạ đạo mạo của Hiệu ứng Hào quang, xã hội đã lờ đi mọi dấu hiệu bất thường suốt nhiều năm.",
+          "source": "1.04#6-8",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "Thực chất, thứ hắn bảo vệ không phải linh hồn người thân, mà là sĩ diện ích kỷ của chính bản thân mình.",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Bức tượng sáp lão hóa 18 năm của Frank Bender",
+      "total_est_duration_s": 64.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "BỨC TƯỢNG SÁP LẬT TẨY KẺ TRỐN NÃ 18 NĂM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "FRANK BENDER · NHÀ ĐIÊU KHẮC PHÁP Y",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "DỰ ĐOÁN CHÍNH XÁC TỪNG NẾP NHĂN & GỌNG KÍNH",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "21/5/1989 · PHÁT SÓNG TRÊN TOÀN NƯỚC MỸ",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "pull",
+          "text": "Một bức tượng sáp nặn theo trí tưởng tượng đã lật tẩy kẻ trốn nã suốt mười tám năm trời.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c01_yellowed_mugshot_challenge",
+          "cam": "still",
+          "text": "Suốt gần hai thập kỷ, hồ sơ John List đóng bụi vì cảnh sát chỉ có những tấm ảnh chụp từ thập niên 60.",
+          "source": "4.01",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c02_frank_bender_sculpting_studio",
+          "cam": "push",
+          "text": "Năm 1989, chương trình Truy nã gắt gao nhất nước Mỹ tìm đến nhà điêu khắc pháp y Frank Bender.",
+          "source": "4.02",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_frank_bender_sculpting_clay_tools",
+          "cam": "pan",
+          "text": "Dựa trên cấu trúc xương sọ và hồ sơ tâm lý từ chuyên gia, Bender bắt đầu nặn khuôn mặt John List ở tuổi sáu mươi ba.",
+          "source": "4.03-4.04",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c03_richard_walter_profiler_notes",
+          "cam": "pull",
+          "text": "Họ dự đoán với tính cách bảo thủ của một kế toán viên, hắn sẽ không thay đổi phong cách ăn mặc hay kiểu kính mắt.",
+          "source": "4.03-4.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "push",
+          "text": "Bender đặt lên bức tượng một cặp kính gọng sừng dày cộp, mô phỏng chính xác nếp nhăn và đường hói trán theo tuổi tác.",
+          "source": "4.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_vintage_crt_television_broadcast_amw",
+          "cam": "still",
+          "text": "Đêm ngày 21 tháng 5 năm 1989, bức tượng sáp được phát sóng trực tiếp trước hàng chục triệu khán giả cả nước.",
+          "source": "4.05",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a4_c05_americas_most_wanted_broadcast_screen",
+          "cam": "still",
+          "text": "Không ai ngờ rằng, phép màu từ đất sét và tâm lý học sắp giật tung chiếc mặt nạ mười tám năm của bóng ma Breeze Knoll.",
+          "source": "Chốt đoạn",
+          "est_dur_s": 9.16
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Cuộc gọi định mệnh từ hàng xóm & 5 án chung thân",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "BỨC TƯỢNG SÁP GIỐNG HỆT HÀNG XÓM CŨ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "1/6/1989 · BẮT GIỮ ROBERT CLARK TẠI VIRGINIA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "5 BẢN ÁN TÙ CHUNG THÂN LIÊN TIẾP",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "KHÔNG MỘT LẦN HỐI HẬN ĐẾN LÚC QUA ĐỜI",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c06_wanda_flannery_watching_tv_shock",
+          "cam": "pull",
+          "text": "Đang xem tivi, người phụ nữ bỗng sững sờ khi thấy bức tượng sáp giống hệt ông hàng xóm cũ của mình.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "N2",
+          "emotion": "surprised",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_colorado_neighbor_whispering_telephone",
+          "cam": "push",
+          "text": "Tôi nhìn chằm chằm vào màn hình và thốt lên với con gái rằng khuôn mặt đó chính là Bob Clark, người hàng xóm cũ ở Colorado.",
+          "source": "4.06",
+          "est_dur_s": 8.63
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c09_telephone_call_hotline_tip",
+          "cam": "still",
+          "text": "Chỉ mười một ngày sau buổi phát sóng, từ cuộc gọi báo tin của gia đình Wanda Flanery, FBI lần ra dấu vết tại bang Virginia.",
+          "source": "4.09-4.10",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_richmond_accounting_office_desk_arrest",
+          "cam": "pan",
+          "text": "Ngày 1 tháng 6 năm 1989, John List bị bắt ngay tại bàn làm việc kế toán dưới cái tên giả Robert Clark.",
+          "source": "4.10",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c11_fingerprint_card_matching_records",
+          "cam": "push",
+          "text": "Dù hắn một mực chối cãi, bản đối chiếu dấu vân tay đã chấm dứt hoàn toàn màn kịch kéo dài gần hai thập kỷ.",
+          "source": "4.11",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a5_c01_sentencing_five_life_terms",
+          "cam": "pull",
+          "text": "Tòa án tuyên phạt John List năm bản án tù chung thân liên tiếp, không bao giờ có cơ hội ân xá.",
+          "source": "5.01",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a5_c03_trenton_prison_cemetery_tombstone",
+          "cam": "still",
+          "text": "Cho đến khi qua đời trong tù năm 2008, hắn vẫn không một lần hối hận, phơi bày sự lạnh lẽo tột cùng của một tâm trí cuồng kiểm soát.",
+          "source": "5.02-5.03",
+          "est_dur_s": 7.84
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Tập mười sáu của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

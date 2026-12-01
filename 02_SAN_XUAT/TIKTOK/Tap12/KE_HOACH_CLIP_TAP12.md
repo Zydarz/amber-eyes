@@ -1,142 +1,168 @@
-# KẾ HOẠCH CLIP TIKTOK — TẬP 12 · "THẢM KỊCH JONESTOWN (JIM JONES & PEOPLES TEMPLE)"
+# KẾ HOẠCH CLIP TIKTOK — TẬP 12 · "THẢM KỊCH JONESTOWN" (BẢN 6 CLIP)
 
-*Ngôn ngữ: **VI** · Nguồn dữ liệu: master Tập 12 · Tỷ lệ đọc ASR thật.*
-*Kế hoạch cha: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md`.*
+*Trạng thái: **kịch bản 6 TK đã hoàn thành, sẵn sàng duyệt trước khi đọc giọng** (L4)*
+*Nguồn duy nhất của mọi dữ kiện: `02_SAN_XUAT/Ho_So_Toi_Pham/Tap12/KeHoach_Video_Tap12.md` · master Tập 12*
+---
+
+## 0. Tóm tắt chốt
+
+| Hạng mục | Giá trị |
+|---|---|
+| Số clip | **6 clip** (gọn, súc tích, nhịp nhanh, **đã bỏ phần 4 dấu hiệu cảnh báo**) |
+| Tổng câu thoại | **49 câu** đọc giọng (TK1: 8, TK2: 8, TK3: 8, TK4: 8, TK5: 9, TK6: 8) |
+| Ngôn ngữ | Tiếng Việt · vai Host (H), Điều tra viên (D), Chuyên gia (C), Tín đồ (N1) |
+| Engine giọng | **Higgs Audio v3 + giọng mẫu VoxCPM2** (đúng cast chuẩn Tập 12) |
+| Hình ảnh | Nền dọc 9:16 crop/pad từ nền 16:9 gốc của Tập 12 (`t12_*`) |
+| Độ dài ước lượng | Gọn 48–54 s/clip (tối ưu giữ chân người xem TikTok) |
+---
+
+## 1. Danh sách 6 clip
+
+| Clip | Chủ đề | Hook trên hình (0–3 s) | Ước lượng |
+|---|---|---|---|
+| **TK1** | Gia đình Cầu vồng & Điểm mù Chính trị | *"Mở bếp ăn từ thiện, nhận nuôi trẻ đa chủng tộc. Sao cả xã hội bị ru ngủ?"* | ~50 s · 8 câu |
+| **TK2** | Thiên đường rừng sâu hóa trại giam không lối thoát | *"Bán hết nhà cửa, giao nộp hộ chiếu. Thiên đường hóa thành lồng giam..."* | ~50 s · 8 câu |
+| **TK3** | Bẫy tâm lý Milgram: Tại sao 918 người phục tùng? | *"Tại sao hàng trăm người cùng bước vào chỗ chết mà không phản kháng?"* | ~50 s · 8 câu |
+| **TK4** | Tư duy Tập thể (Groupthink): Điểm mù khổng lồ | *"Khi lòng trung thành mù quáng vượt lên sự thật, cả tập thể lao vào vực thẳm..."* | ~50 s · 8 câu |
+| **TK5** | Cuộn băng tử thần Q 042: 44 phút định mệnh | *"Cuộn băng cassette 44 phút giải mật của FBI ghi lại buổi chiều định mệnh..."* | ~54 s · 9 câu |
+| **TK6** | Bà Christine Miller: Tiếng nói lương tri đơn độc | *"Người phụ nữ 60 tuổi duy nhất dám đứng lên chất vấn giáo chủ..."* | ~50 s · 8 câu |
+
+**Thứ tự đăng đề xuất:** TK5 → TK1 → TK2 → TK3 → TK4 → TK6 (TK5 mở màn bằng cuộn băng giải mật 44 phút của FBI cực hút; TK1–TK2 dựng bối cảnh; TK3–TK4–TK6 đi sâu tâm lý phục tùng, tư duy tập thể và tiếng nói lương tri).
+---
+
+## 2. Diễn xuất chi tiết từng clip (Lời đọc + Hình ảnh + Âm thanh)
+
+### 2.1 CLIP TK1 — "Gia đình Cầu vồng & Điểm mù Chính trị"
+
+*BGM `bgm_cello_sad.mp3` · SFX: `amb_wind_cold.wav` (nền), `fx_crowd_applause.wav`, `fx_stinger.wav`*
+
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
+|---|---|---|---|---|---|---|---|
+| `TK1.01#1` | H | neutral | -0.02 | 0.4 s | `t12_racial_harmony_facade`, `pull` | Mở bếp ăn từ thiện, nhận nuôi trẻ em đa chủng tộc. Tại sao cả xã hội lại bị ru ngủ? | `Hook mở đầu` |
+| `TK1.01#2` | H | neutral | -0.02 | 0.5 s | `t12_charity_soup_kitchen_bread`, `push` | Jim Jones xây dựng hình ảnh nhà từ thiện nhiệt huyết và gọi gia đình mình là “Gia đình Cầu vồng”. | `1.04#3-4` |
+| `TK1.01#3` | H | neutral | -0.02 | 0.5 s | `t12_city_hall_political_alliances`, `still` | Nhờ vỏ bọc đạo đức hoàn hảo, hắn kết thân với các chính khách và trở thành Chủ tịch Ủy ban Nhà ở San Francisco. | `1.04#6` |
+| `TK1.01#4` | C | neutral | -0.02 | 0.5 s | `t12_san_francisco_temple_expansion`, `pan` | Hiệu ứng Hào quang kết hợp với Điểm mù Chính trị đã tạo nên tấm khiên che chắn vô hình cho tổ chức. | `1.04#7` |
+| `TK1.01#5` | H | neutral | -0.02 | 0.5 s | `t12_san_francisco_temple_expansion`, `push` | Các chính khách cần biểu tượng hòa hợp chủng tộc và khối phiếu bầu kỷ luật của hàng ngàn tín đồ. | `1.04#8` |
+| `TK1.01#6` | D | neutral | -0.03 | 0.5 s | `t12_city_hall_political_alliances`, `pull` | Sức ép dư luận làm tê liệt sự giám sát, khiến mọi dấu hiệu bất thường bị bỏ qua suốt nhiều năm. | `1.04#10` |
+| `TK1.01#7` | H | neutral | -0.02 | 0.6 s | `t12_iron_fist_behind_velvet_curtain`, `still` | Đằng sau bức rèm từ thiện hoa mỹ ấy là một đế chế độc tài khép kín vận hành bằng bạo lực. | `1.06#1` |
+| `TK1.01#8` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
+
+**Thẻ chữ trên hình:**
+- `TK1.01#1` → *"PEOPLES TEMPLE · VỎ BỌC BÁC ÁI HOÀN HẢO"* (2.8 s)
+- `TK1.01#3` → *"CHỦ TỊCH ỦY BAN NHÀ Ở SAN FRANCISCO"* (2.5 s)
+- `TK1.01#4` → *"HIỆU ỨNG HÀO QUANG & ĐIỂM MÙ CHÍNH TRỊ"* (2.5 s)
+- `TK1.01#7` → *"ĐẾ CHẾ ĐỘC TÀI SAU BỨC RÈM TỪ THIỆN"* (2.5 s)
 
 ---
 
-## 0. Tóm tắt 5 clip và thời lượng đo lường
+### 2.2 CLIP TK2 — "Thiên đường rừng sâu hóa trại giam không lối thoát"
 
-| Clip | Chỉ dấu (K10) | Chủ đề | Hook mở đầu (0–3 s) | Ước lượng thời lượng |
-|---|---|---|---|---|
-| **TK1** | #1 · #9 | Hiệu ứng Hào quang (Halo Effect) & Điểm mù Chính trị (Political Blind Spot) | *"Nhận nuôi trẻ em đa chủng tộc, mở bếp ăn từ thiện. Tại sao cả xã hội bị ru ngủ?"* | **74.8 s** (7 câu) |
-| **TK2** | #2 · #3 | Cơ chế Tách rời Thực tại & Phá hủy Liên kết Thân tộc (Social Isolation & Family Severing) | *"Bán hết nhà cửa, giao nộp hộ chiếu. Khi thiên đường hóa thành chiếc lồng giam không lối thoát."* | **63.5 s** (8 câu) |
-| **TK3** | #6 · #8 | Sự Phục tùng Quyền lực (Milgram Paradigm) & Tư duy Tập thể (Groupthink - Irving Janis) | *"Tại sao 918 con người cùng bước vào chỗ chết mà không phản kháng? Bí ẩn tâm lý học bầy đàn."* | **64.1 s** (8 câu) |
-| **TK4** | #4 · #5 | Hệ thống Tự bào chữa (Sykes & Matza) & Lương tri Độc lập (Independent Conscience) | *"Băng cassette giải mật 44 phút của FBI. Người phụ nữ duy nhất dám đứng lên chất vấn giáo chủ."* | **76.2 s** (8 câu) |
-| **TK5** | #10 | Nạn nhân học (Victimology) & 4 Dấu hiệu Cảnh báo Đỏ Sinh tồn (The Gift of Fear) | *"Bốn tín hiệu cảnh báo đỏ để không bao giờ rơi vào chiếc bẫy thao túng tâm lý cực đoan."* | **82.6 s** (10 câu) |
+*BGM `bgm_ambient_deep.mp3` · SFX: `amb_jungle_insects.wav` (nền), `fx_trunk_lock.wav`, `fx_stinger.wav`*
+
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
+|---|---|---|---|---|---|---|---|
+| `TK2.01#1` | H | neutral | -0.02 | 0.4 s | `t12_property_surrender_passbooks`, `pull` | Bán hết nhà cửa, giao nộp hộ chiếu. Khi thiên đường hứa hẹn hóa thành chiếc lồng giam không lối thoát. | `Hook mở đầu` |
+| `TK2.01#2` | H | neutral | -0.02 | 0.5 s | `t12_catharsis_session_interrogation`, `push` | Jim Jones tổ chức các buổi “Thanh lọc tâm trí”, phá hủy liên kết gia đình và ép tín đồ nộp toàn bộ tài sản. | `1.06#2-5` |
+| `TK2.01#3` | N1 | neutral | -0.02 | 0.5 s | `t12_utopian_promise_mirage`, `still` | Khi đặt chân đến Jonestown ở Guyana, toàn bộ hộ chiếu và tiền bạc của chúng tôi bị thu giữ ngay tại cổng. | `1.07#1-3` |
+| `TK2.01#4` | N1 | neutral | -0.02 | 0.5 s | `t12_confiscated_passports_trunk`, `pan` | Mỗi ngày phải lao động khổ sai mười một tiếng dưới nắng gắt, khẩu phần ăn chỉ có cơm trắng chan nước loãng. | `1.07#4` |
+| `TK2.01#5` | N1 | neutral | -0.02 | 0.5 s | `t12_equatorial_forced_labor_fields`, `still` | Xung quanh khu định cư luôn có những tay súng an ninh tuần tra cẩn mật ngày đêm. | `1.07#5` |
+| `TK2.01#6` | N1 | sad | -0.04 | 0.5 s | `t12_inescapable_labor_camp_cage`, `push` | Trực giác người mẹ mách bảo tôi rằng một tai họa khủng khiếp đang lơ lửng trên đầu con mình. | `1.07#8` |
+| `TK2.01#7` | D | neutral | -0.03 | 0.6 s | `t12_inescapable_labor_camp_cage`, `pull` | Thiên đường trong mơ đã biến thành trại giam tâm lý khép kín giữa rừng sâu xích đạo. | `Tổng hợp Hồi 1` |
+| `TK2.01#8` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
+
+**Thẻ chữ trên hình:**
+- `TK2.01#1` → *"BÁN NHÀ CỬA · GIAO NỘP HỘ CHIẾU"* (2.8 s)
+- `TK2.01#3` → *"THU GIỮ GIẤY TỜ NGAY TẠI CỔNG JONESTOWN"* (2.5 s)
+- `TK2.01#4` → *"LAO ĐỘNG 11 TIẾNG/NGÀY · CƠM CHAN NƯỚC LÕANG"* (2.5 s)
+- `TK2.01#5` → *"HỌNG SÚNG AN NINH BAO VÂY 24/7"* (2.5 s)
 
 ---
 
-## 1. Chi tiết kịch bản và dàn dựng từng clip
+### 2.3 CLIP TK3 — "Bẫy tâm lý Milgram: Tại sao 918 người phục tùng?"
 
-### TK1 — Vỏ bọc Bác ái và Điểm mù Chính trị của Peoples Temple
-- **Chủ đề**: Hiệu ứng Hào quang (Halo Effect) & Điểm mù Chính trị (Political Blind Spot)
-- **Thời lượng dự kiến**: 74.8 giây (7 câu)
-- **BGM**: Hồi 1 — bed tập: bgm_cello_sad.mp3
-- **SFX**: amb_wind_cold.wav (nền), fx_crowd_applause.wav, fx_stinger.wav
+*BGM `bgm_piano_minimal.mp3` · SFX: `amb_room_tone.wav` (nền), `fx_clock_ticking.wav`, `fx_stinger.wav`*
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
 |---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.6s | `t12_racial_harmony_facade` (still) | Người sáng lập tổ chức, James Warren Jones, được biết đến với hình ảnh một nhà hoạt động từ thiện nhiệt huyết khi mở các bếp ăn từ thiện, trại dưỡng lão và trung tâm cai nghiện cho những người yếu thế. | `1.04#3` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.6s | `t12_racial_harmony_facade` (pan) | Hắn nhận nuôi nhiều trẻ em thuộc các chủng tộc khác nhau và tự hào gọi gia đình mình là “Gia đình Cầu vồng” để làm bình phong quảng bá lý tưởng bác ái. | `1.04#4` |
-| `TK1.01#3` | H | neutral | -0.02 | 0.6s | `t12_charity_soup_kitchen_bread` (push) | Nhờ vỏ bọc đạo đức hoàn hảo, hắn kết thân với nhiều chính khách hàng đầu bang California và được bổ nhiệm làm Chủ tịch Ủy ban Nhà ở của thành phố San Francisco. | `1.04#6` |
-| `TK1.01#4` | H | neutral | -0.02 | 0.6s | `t12_san_francisco_temple_expansion` (still) | “Hiệu ứng Hào quang” kết hợp với một “Điểm mù chính trị” khổng lồ thời bấy giờ đã tạo nên một tấm khiên che chắn vô hình cho tổ chức. | `1.04#7` |
-| `TK1.01#5` | H | neutral | -0.02 | 0.6s | `t12_san_francisco_temple_expansion` (pan) | Vào thời kỳ hậu biến động dân quyền, các chính khách khao khát một biểu tượng hòa hợp chủng tộc và rất cần khối phiếu bầu kỷ luật của hàng ngàn tín đồ trung thành. | `1.04#8` |
-| `TK1.01#6` | H | neutral | -0.02 | 0.6s | `t12_city_hall_political_alliances` (push) | Nỗi sợ hãi dư luận xã hội đã làm tê liệt chức năng giám sát của các cơ quan bảo vệ pháp luật, khiến những dấu hiệu bất thường bị cố tình bỏ qua suốt nhiều năm. | `1.04#10` |
-| `TK1.01#7` | H | neutral | -0.02 | 0.0s | `t12_iron_fist_behind_velvet_curtain` (still) | Thế nhưng, đằng sau bức rèm từ thiện hoa mỹ ấy là một đế chế độc tài khép kín được vận hành bằng bạo lực và sự kiểm soát tinh vi. | `1.06#1` |
+| `TK3.01#1` | H | neutral | -0.02 | 0.4 s | `t12_unanswered_question_diorama`, `pull` | Tại sao hàng trăm con người lại cùng bước vào chỗ chết mà không hề phản kháng? | `Hook mở đầu` |
+| `TK3.01#2` | H | neutral | -0.02 | 0.5 s | `t12_unanswered_question_diorama`, `pan` | Nhìn lại thảm kịch Jonestown, câu hỏi lớn nhất dằn vặt nhân loại suốt nhiều thập kỷ qua là: Tại sao? | `3.02#1` |
+| `TK3.01#3` | C | neutral | -0.02 | 0.5 s | `t12_milgram_experiment_shock_generator`, `push` | Nền tảng cốt lõi chi phối thảm kịch này là “Sự phục tùng quyền lực” qua thí nghiệm của Stanley Milgram. | `3.03#1` |
+| `TK3.01#4` | C | neutral | -0.02 | 0.5 s | `t12_milgram_experiment_shock_generator`, `still` | Khi đối diện nhân vật quyền lực hợp pháp, con người có xu hướng chuyển giao trách nhiệm đạo đức sang kẻ ra lệnh. | `3.03#2` |
+| `TK3.01#5` | C | neutral | -0.02 | 0.5 s | `t12_closed_circle_of_stools`, `pan` | Cơ chế này được củng cố bằng kỹ thuật tâm lý “Leo thang cam kết”, hay Foot-in-the-Door. | `3.05#4` |
+| `TK3.01#6` | C | neutral | -0.02 | 0.5 s | `t12_staircase_into_blackness`, `pull` | Từ những nhượng bộ nhỏ ban đầu, họ dần đánh mất hoàn toàn quyền tự chủ của bản thân. | `3.05#13` |
+| `TK3.01#7` | C | neutral | -0.02 | 0.6 s | `t12_staircase_into_blackness`, `still` | Đó là cái bẫy tâm lý leo thang hoàn hảo giam cầm con người trong sự tự nguyện mù quáng. | `3.05#13` |
+| `TK3.01#8` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK1.01#1` → *"HỒ SƠ PEOPLES TEMPLE · SAN FRANCISCO THẬP NIÊN 1970"* (3.0s)
-- `TK1.01#3` → *"CHỦ TỊCH ỦY BAN NHÀ Ở SAN FRANCISCO"* (2.5s)
-- `TK1.01#4` → *"HIỆU ỨNG HÀO QUANG & ĐIỂM MÙ CHÍNH TRỊ"* (2.5s)
-- `TK1.01#6` → *"TÊ LIỆT GIÁM SÁT TRƯỚC SỨC ÉP DƯ LUẬN"* (2.5s)
-- `TK1.01#7` → *"BỨC RÈM TỪ THIỆN CHE GIẤU ĐẾ CHẾ ĐỘC TÀI"* (3.0s)
+**Thẻ chữ trên hình:**
+- `TK3.01#1` → *"CÂU HỎI LỚN NHẤT: TẠI SAO?"* (2.8 s)
+- `TK3.01#3` → *"THÍ NGHIỆM MILGRAM: SỰ PHỤC TÙNG QUYỀN LỰC"* (2.5 s)
+- `TK3.01#5` → *"KỸ THUẬT LEO THANG CAM KẾT (FOOT-IN-THE-DOOR)"* (2.5 s)
+- `TK3.01#7` → *"CÁI BẪY TỰ NGUYỆN MÙ QUÁNG HOÀN HẢO"* (2.5 s)
 
-### TK2 — Thiên đường Rừng sâu hay Trại giam Tâm lý Khép kín?
-- **Chủ đề**: Cơ chế Tách rời Thực tại & Phá hủy Liên kết Thân tộc (Social Isolation & Family Severing)
-- **Thời lượng dự kiến**: 63.5 giây (8 câu)
-- **BGM**: Hồi 1 — bed tập: bgm_ambient_deep.mp3
-- **SFX**: amb_jungle_insects.wav (nền), fx_trunk_lock.wav, fx_stinger.wav
+---
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
+### 2.4 CLIP TK4 — "Tư duy Tập thể (Groupthink): Điểm mù khổng lồ"
+
+*BGM `bgm_piano_minimal.mp3` · SFX: `amb_room_tone.wav` (nền), `fx_clock_ticking.wav`, `fx_stinger.wav`*
+
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
 |---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.6s | `t12_iron_fist_behind_velvet_curtain` (pan) | Jim Jones bí mật tổ chức các buổi phê bình tập thể mang tên “Thanh lọc tâm trí”. | `1.06#2` |
-| `TK2.01#2` | H | neutral | -0.02 | 0.6s | `t12_catharsis_session_interrogation` (push) | Hắn khéo léo phá hủy các liên kết gia đình ruột thịt và ép mọi người phải xem hắn là người cha duy nhất nắm giữ chân lý tối thượng. | `1.06#4` |
-| `TK2.01#3` | H | neutral | -0.02 | 0.6s | `t12_property_surrender_passbooks` (still) | Hắn thuyết phục các tín đồ bán toàn bộ nhà cửa, giao nộp toàn bộ tiền tiết kiệm và trợ cấp xã hội cho tổ chức để phục vụ lý tưởng chung. | `1.06#5` |
-| `TK2.01#4` | N1 | neutral | -0.02 | 0.6s | `t12_utopian_promise_mirage` (still) | Hãy hình dung tâm trạng của một tín đồ khi lần đầu tiên đặt chân lên vùng đất Guyana heo hút. | `1.07#1` |
-| `TK2.01#5` | N1 | neutral | -0.02 | 0.6s | `t12_confiscated_passports_trunk` (pull) | Nhưng khi đến Jonestown, toàn bộ hộ chiếu và tiền bạc của chúng tôi đều bị ban quản lý thu giữ ngay tại cổng vào. | `1.07#3` |
-| `TK2.01#6` | N1 | neutral | -0.02 | 0.6s | `t12_confiscated_passports_trunk` (push) | Mỗi ngày, chúng tôi phải lao động khổ sai ngoài đồng ruộng mười một tiếng dưới cái nắng gay gắt của miền xích đạo trong khi khẩu phần ăn chỉ có cơm trắng chan nước dùng loãng. | `1.07#4` |
-| `TK2.01#7` | N1 | neutral | -0.02 | 0.6s | `t12_equatorial_forced_labor_fields` (still) | Chung quanh khu định cư luôn có những tay súng thuộc đội an ninh tuần tra cẩn mật ngày đêm. | `1.07#5` |
-| `TK2.01#8` | N1 | sad | -0.04 | 0.0s | `t12_inescapable_labor_camp_cage` (push) | Trực giác người mẹ mách bảo tôi rằng một tai họa khủng khiếp đang lơ lửng trên đầu con mình, và tôi phải tìm cách chạy trốn bằng mọi giá. | `1.07#8` |
+| `TK4.01#1` | H | neutral | -0.02 | 0.4 s | `t12_groupthink_hostile_mob_shadows`, `pull` | Khi lòng trung thành mù quáng quan trọng hơn sự thật, cả một tập thể sẽ tự bước vào vực thẳm. | `Hook mở đầu` |
+| `TK4.01#2` | H | neutral | -0.02 | 0.5 s | `t12_groupthink_hostile_mob_shadows`, `still` | Jim Jones tận dụng triệt để sức ép của tập thể để bóp nghẹt mọi suy nghĩ độc lập. | `3.04#1` |
+| `TK4.01#3` | C | neutral | -0.02 | 0.5 s | `t12_cognitive_dissonance_scales`, `push` | Nhà tâm lý học Irving Janis gọi đây là hiện tượng “Tư duy tập thể”, hay Groupthink. | `3.05#1` |
+| `TK4.01#4` | C | neutral | -0.02 | 0.5 s | `t12_cognitive_dissonance_scales`, `pan` | Nó giải thích cách một nhóm người đưa ra những quyết định hoàn toàn phi lý và tự hủy diệt. | `3.05#1` |
+| `TK4.01#5` | C | neutral | -0.02 | 0.5 s | `t12_closed_circle_of_stools`, `still` | Khi nhu cầu giữ sự hòa thuận nội bộ vượt lên trên việc đánh giá hiện thực, nhóm tự tạo ra điểm mù khổng lồ. | `3.05#2` |
+| `TK4.01#6` | D | neutral | -0.03 | 0.5 s | `t12_groupthink_hostile_mob_shadows`, `pull` | Bất kỳ ai dám lên tiếng nghi ngờ lập tức bị cô lập và gán nhãn là kẻ phản bội. | `Tổng hợp Hồi 3` |
+| `TK4.01#7` | C | neutral | -0.02 | 0.6 s | `t12_staircase_into_blackness`, `still` | Tiếng nói lý trí bị dập tắt, nhường chỗ cho cơn cuồng tín tập thể không thể đảo ngược. | `Chốt tâm lý` |
+| `TK4.01#8` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK2.01#1` → *"THANH LỌC TÂM TRÍ: CƯỠNG BỨC SỈ NHỤC CÔNG KHAI"* (2.5s)
-- `TK2.01#3` → *"TƯỚC ĐOẠT TÀI SẢN · CẮT ĐỨT HỖ TRỢ THÂN TỘC"* (2.5s)
-- `TK2.01#5` → *"THU GIỮ TOÀN BỘ HỘ CHIẾU VÀ TIỀN BẠC TẠI CỔNG VÀO"* (3.0s)
-- `TK2.01#7` → *"HỌNG SÚNG AN NINH BAO VÂY 24/7"* (2.5s)
-- `TK2.01#8` → *"TRỰC GIÁC BÁO ĐỘNG CỦA NGƯỜI MẸ TRẺ"* (3.0s)
+**Thẻ chữ trên hình:**
+- `TK4.01#1` → *"SỨC ÉP TẬP THỂ BÓP NGHẸT LÝ TRÍ"* (2.8 s)
+- `TK4.01#3` → *"IRVING JANIS: TƯ DUY TẬP THỂ (GROUPTHINK)"* (2.5 s)
+- `TK4.01#5` → *"ĐIỂM MÙ NHẬN THỨC KHỔNG LỒ"* (2.5 s)
 
-### TK3 — Tư duy Tập thể (Groupthink) & Bẫy Tâm lý Milgram
-- **Chủ đề**: Sự Phục tùng Quyền lực (Milgram Paradigm) & Tư duy Tập thể (Groupthink - Irving Janis)
-- **Thời lượng dự kiến**: 64.1 giây (8 câu)
-- **BGM**: Hồi 3 — bed tập: bgm_piano_minimal.mp3
-- **SFX**: amb_room_tone.wav (nền), fx_clock_ticking.wav, fx_stinger.wav
+---
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
+### 2.5 CLIP TK5 — "Cuộn băng tử thần Q 042: 44 phút định mệnh"
+
+*BGM `bgm_violin_heart.mp3` · SFX: `amb_tape_hiss.wav` (nền), `fx_cassette_play.wav`, `fx_stinger.wav`*
+
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
 |---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.5s | `t12_unanswered_question_diorama` (pan) | Nhìn lại thảm kịch Jonestown, câu hỏi lớn nhất luôn dằn vặt nhân loại suốt nhiều thập kỷ qua là: Tại sao? | `3.02#1` |
-| `TK3.01#2` | C | neutral | -0.02 | 0.5s | `t12_milgram_experiment_shock_generator` (push) | Hiện tượng đầu tiên và cũng là nền tảng cốt lõi chi phối thảm kịch Jonestown chính là “Sự phục tùng quyền lực”, được chứng minh qua thí nghiệm kinh điển của nhà tâm lý học Stanley Milgram. | `3.03#1` |
-| `TK3.01#3` | C | neutral | -0.02 | 0.5s | `t12_milgram_experiment_shock_generator` (still) | Thí nghiệm của Milgram chỉ ra rằng khi con người đối diện với một nhân vật được coi là quyền lực hợp pháp, họ có xu hướng chuyển giao trách nhiệm đạo đức cá nhân sang cho kẻ ra lệnh. | `3.03#2` |
-| `TK3.01#4` | H | neutral | -0.02 | 0.5s | `t12_groupthink_hostile_mob_shadows` (still) | Không chỉ dừng lại ở sự phục tùng quyền lực cá nhân, Jim Jones còn tận dụng triệt để sức ép của tập thể để bóp nghẹt mọi suy nghĩ độc lập. | `3.04#1` |
-| `TK3.01#5` | C | neutral | -0.02 | 0.5s | `t12_cognitive_dissonance_scales` (pull) | Khái niệm “Tư duy tập thể”, hay Groupthink, do nhà tâm lý học Irving Janis phát triển, giải thích cách một nhóm người đưa ra những quyết định hoàn toàn phi lý và hủy diệt. | `3.05#1` |
-| `TK3.01#6` | C | neutral | -0.02 | 0.5s | `t12_cognitive_dissonance_scales` (push) | Khi nhu cầu duy trì sự hòa thuận và lòng trung thành nội bộ vượt lên trên việc đánh giá hiện thực một cách khách quan, nhóm sẽ tự hình thành các điểm mù nhận thức khổng lồ. | `3.05#2` |
-| `TK3.01#7` | C | neutral | -0.02 | 0.5s | `t12_closed_circle_of_stools` (pan) | Cơ chế này được củng cố bằng kỹ thuật tâm lý “Leo thang cam kết”, hay kỹ thuật Foot-in-the-Door. | `3.05#4` |
-| `TK3.01#8` | C | neutral | -0.02 | 0.0s | `t12_staircase_into_blackness` (pull) | Đây là một cái bẫy tâm lý leo thang hoàn hảo giam cầm con người trong sự tự nguyện mù quáng. | `3.05#13` |
+| `TK5.01#1` | H | neutral | -0.02 | 0.4 s | `t12_old_radio_receiver_dark`, `pull` | Cuộn băng cassette dài 44 phút giải mật của FBI ghi lại toàn bộ buổi chiều định mệnh tại Jonestown. | `Hook mở đầu` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 s | `t12_knife_attack_scuffle_pavilion`, `still` | Hồ sơ lưu trữ Hoa Kỳ gọi đây là một trong những bằng chứng ám ảnh nhất lịch sử: “Cuộn băng tử thần Q 042”. | `2.11#1` |
+| `TK5.01#3` | D | neutral | -0.02 | 0.5 s | `t12_knife_attack_scuffle_pavilion`, `push` | Cuộn băng ghi lại diễn biến âm thanh trung thực tại ngôi nhà chung chiều ngày 18 tháng 11 năm 1978. | `2.11#2` |
+| `TK5.01#4` | D | neutral | -0.02 | 0.5 s | `t12_old_radio_receiver_dark`, `pan` | Trong băng, Jim Jones thông báo phái đoàn Nghị sĩ Leo Ryan đã bị phục kích tại đường băng. | `2.11#3` |
+| `TK5.01#5` | D | neutral | -0.03 | 0.5 s | `t12_raised_fist_behind_microphone`, `still` | Hắn tuyên bố máy bay sắp rơi xuống rừng và không còn đường quay lại cho bất kỳ ai. | `2.11#3` |
+| `TK5.01#6` | H | fearful | -0.03 | 0.5 s | `t12_raised_fist_behind_microphone`, `push` | Ngay sau đó, kẻ cầm đầu ra lệnh thực hiện kế hoạch chấm dứt sự sống tập thể. | `4.04#2` |
+| `TK5.01#7` | D | sad | -0.03 | 0.5 s | `t12_empty_microphone_after_crowd`, `pull` | Không khí hoảng loạn và tuyệt vọng bao trùm cả khu định cư giữa rừng sâu Guyana. | `Tổng hợp Hồi 2` |
+| `TK5.01#8` | D | neutral | -0.03 | 0.6 s | `t12_empty_microphone_after_crowd`, `still` | Tưởng chừng tất cả đều im lặng phục tùng, nhưng vẫn có một tiếng nói dám cất lên. | `Chuyển tiếp TK6` |
+| `TK5.01#9` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK3.01#1` → *"CÂU HỎI LỚN NHẤT CỦA THẢM KỊCH: TẠI SAO?"* (2.5s)
-- `TK3.01#3` → *"THÍ NGHIỆM MILGRAM: CHUYỂN GIAO TRÁCH NHIỆM ĐẠO ĐỨC"* (3.0s)
-- `TK3.01#5` → *"IRVING JANIS: HIỆN TƯỢNG TƯ DUY TẬP THỂ (GROUPTHINK)"* (3.0s)
-- `TK3.01#7` → *"KỸ THUẬT LEO THANG CAM KẾT (FOOT-IN-THE-DOOR)"* (2.5s)
-- `TK3.01#8` → *"CHIẾC BẪY TỰ NGUYỆN MÙ QUÁNG HOÀN HẢO"* (3.0s)
+**Thẻ chữ trên hình:**
+- `TK5.01#1` → *"CUỘN BĂNG TỬ THẦN Q 042 · GIẢI MẬT FBI"* (2.8 s)
+- `TK5.01#3` → *"44 PHÚT GHI ÂM CHIỀU 18/11/1978"* (2.5 s)
+- `TK5.01#4` → *"PHÁI ĐOÀN NGHỊ SĨ LEO RYAN BỊ PHỤC KÍCH"* (2.5 s)
+- `TK5.01#8` → *"MỘT TIẾNG NÓI DÁM CẤT LÊN PHẢN KHÁNG"* (2.5 s)
 
-### TK4 — Cuộn băng Tử thần Q 042 & Tiếng nói Phản kháng Đơn độc
-- **Chủ đề**: Hệ thống Tự bào chữa (Sykes & Matza) & Lương tri Độc lập (Independent Conscience)
-- **Thời lượng dự kiến**: 76.2 giây (8 câu)
-- **BGM**: Hồi 4 — bed tập: bgm_violin_heart.mp3
-- **SFX**: amb_tape_hiss.wav (nền), fx_cassette_play.wav, fx_stinger.wav
+---
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
+### 2.6 CLIP TK6 — "Bà Christine Miller: Tiếng nói lương tri đơn độc"
+
+*BGM `bgm_violin_heart.mp3` · SFX: `amb_tape_hiss.wav` (nền), `fx_cassette_play.wav`, `fx_stinger.wav`*
+
+| Mã câu | Vai | Emotion | Tốc độ | Nghỉ | Nền & Chuyển động | Lời đọc kịch bản | Nguồn câu |
 |---|---|---|---|---|---|---|---|
-| `TK4.01#1` | D | neutral | -0.02 | 0.6s | `t12_knife_attack_scuffle_pavilion` (pull) | Hồ sơ lưu trữ của chính phủ Hoa Kỳ sau này đã giải mật một trong những bằng chứng chấn động và ám ảnh nhất lịch sử: “Cuộn băng tử thần Q 042”. | `2.11#1` |
-| `TK4.01#2` | D | neutral | -0.02 | 0.6s | `t12_knife_attack_scuffle_pavilion` (push) | Đây là cuộn băng cassette dài bốn mươi tư phút ghi lại toàn bộ diễn biến âm thanh trung thực diễn ra tại ngôi nhà chung trong buổi chiều định mệnh ngày 18 tháng 11 năm 1978. | `2.11#2` |
-| `TK4.01#3` | D | neutral | -0.02 | 0.6s | `t12_old_radio_receiver_dark` (still) | Trong cuộn băng, Jim Jones thông báo với đám đông rằng phái đoàn của Nghị sĩ Leo Ryan đã bị phục kích tại đường băng và máy bay sắp rơi xuống rừng. | `2.11#3` |
-| `TK4.01#4` | H | neutral | -0.02 | 0.6s | `t12_miller_silhouette_at_microphone` (pull) | Người phụ nữ dũng cảm ấy tên là Christine Miller, một nữ tín đồ da màu khoảng sáu mươi tuổi đã gắn bó nhiều năm với tổ chức. | `4.04#1` |
-| `TK4.01#5` | H | neutral | -0.02 | 0.6s | `t12_miller_silhouette_at_microphone` (push) | Khi nghe Jones tuyên bố kế hoạch chấm dứt sự sống tập thể, bà đã không ngần ngại đứng lên chất vấn kẻ cầm đầu ngay trước mặt toàn thể cộng đồng. | `4.04#2` |
-| `TK4.01#6` | H | fearful | -0.03 | 0.6s | `t12_empty_microphone_after_crowd` (still) | Giọng bà vang lên rành rọt và kiên định được lưu giữ nguyên vẹn trong cuộn băng: “Tôi cảm thấy chừng nào còn có sự sống, con người vẫn còn có hy vọng.” | `4.04#3` |
-| `TK4.01#7` | H | neutral | -0.02 | 0.6s | `t12_raised_fist_behind_microphone` (still) | Thế nhưng, trước sự chất vấn đầy lý lẽ của Christine Miller, Jim Jones chỉ đáp lại bằng sự tức giận và thái độ xua đuổi gay gắt. | `4.06#1` |
-| `TK4.01#8` | C | neutral | -0.02 | 0.0s | `t12_brass_compass_on_bare_table` (still) | Hành động phản kháng của bà Christine Miller thể hiện sức mạnh của “Lương tri Độc lập”, dám vượt qua ranh giới sợ hãi để bảo vệ sinh mạng trẻ thơ. | `4.07#5` |
+| `TK6.01#1` | H | neutral | -0.02 | 0.4 s | `t12_miller_silhouette_at_microphone`, `pull` | Giữa đám đông phục tùng mù quáng, người phụ nữ 60 tuổi duy nhất dám đứng lên chất vấn giáo chủ. | `Hook mở đầu` |
+| `TK6.01#2` | H | neutral | -0.02 | 0.5 s | `t12_miller_silhouette_at_microphone`, `push` | Bà là Christine Miller, một nữ tín đồ da màu đã gắn bó nhiều năm với tổ chức. | `4.04#1` |
+| `TK6.01#3` | H | neutral | -0.02 | 0.5 s | `t12_empty_microphone_after_crowd`, `still` | Khi nghe Jones tuyên bố kế hoạch tự sát tập thể, bà không ngần ngại đứng lên phản đối trước toàn thể cộng đồng. | `4.04#2` |
+| `TK6.01#4` | H | fearful | -0.03 | 0.5 s | `t12_empty_microphone_after_crowd`, `pan` | Giọng bà vang lên rành rọt trong cuộn băng: “Tôi cảm thấy chừng nào còn có sự sống, con người vẫn còn có hy vọng.” | `4.04#3` |
+| `TK6.01#5` | H | neutral | -0.02 | 0.5 s | `t12_raised_fist_behind_microphone`, `still` | Thế nhưng, trước sự chất vấn đầy lý lẽ ấy, Jim Jones chỉ đáp lại bằng sự tức giận và xua đuổi gay gắt. | `4.06#1` |
+| `TK6.01#6` | C | neutral | -0.02 | 0.5 s | `t12_brass_compass_on_bare_table`, `push` | Hành động của bà Christine Miller là biểu tượng rực sáng của “Lương tri Độc lập”. | `4.07#5` |
+| `TK6.01#7` | C | neutral | -0.02 | 0.6 s | `t12_brass_compass_on_bare_table`, `still` | Bà đã dám vượt qua ranh giới sợ hãi để bảo vệ sinh mạng trẻ thơ đến giây phút cuối cùng. | `4.07#5` |
+| `TK6.01#8` | H | neutral | -0.02 | 0.0 s | `t12_amber_eyes_closing_dossier`, `still` | Tập mười hai của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio. | `CTA` |
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK4.01#1` → *"CUỘN BĂNG TỬ THẦN Q 042 · TƯ LIỆU GIẢI MẬT FBI"* (3.0s)
-- `TK4.01#2` → *"44 PHÚT GHI ÂM BUỔI CHIỀU ĐỊNH MỆNH 18/11/1978"* (2.5s)
-- `TK4.01#4` → *"BÀ CHRISTINE MILLER (60 TUỔI): ĐỨNG LÊN CHẤT VẤN"* (3.0s)
-- `TK4.01#6` → *"“CHỪNG NÀO CÒN CÓ SỰ SỐNG, CHÚNG TA VẪN CÒN HY VỌNG”"* (2.5s)
-- `TK4.01#8` → *"LƯƠNG TRI ĐỘC LẬP BẢO VỆ MẦM SỐNG"* (3.0s)
-
-### TK5 — Nạn nhân học & 4 Cảnh báo Đỏ Sinh tồn
-- **Chủ đề**: Nạn nhân học (Victimology) & 4 Dấu hiệu Cảnh báo Đỏ Sinh tồn (The Gift of Fear)
-- **Thời lượng dự kiến**: 82.6 giây (10 câu)
-- **BGM**: Hồi 5 — bed tập: bgm_piano_warm.mp3
-- **SFX**: amb_room_tone.wav (nền), fx_page_turn.wav, fx_stinger.wav
-
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.5s | `t12_amber_eyes_closing_dossier_jonestown` (pan) | Để giúp quý vị và những người thân yêu nhận diện và phòng tránh những cạm bẫy thao túng tâm lý độc hại trong cuộc sống hiện đại, kênh Amber eyes xin đúc kết bốn dấu hiệu cảnh báo đỏ sinh tồn rút ra từ thảm kịch Jonestown. | `5.05#1` |
-| `TK5.01#2` | H | neutral | -0.02 | 0.4s | `t12_redflag1_total_social_isolation` (pull) | Cảnh báo đỏ thứ nhất: Chiến thuật cô lập hoàn toàn khỏi mạng lưới hỗ trợ xã hội. | `5.05#2` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.5s | `t12_redflag2_silenced_critical_thinking` (still) | Họ cố tình tách bạn ra khỏi thực tại để biến tổ chức thành điểm tựa duy nhất chi phối toàn bộ thế giới quan của bạn. | `5.05#4` |
-| `TK5.01#4` | H | neutral | -0.02 | 0.4s | `t12_redflag3_escalating_commitment_trap` (pan) | Cảnh báo đỏ thứ hai: Sự kiểm soát tài chính và tước đoạt phương tiện độc lập cá nhân. | `5.05#5` |
-| `TK5.01#5` | H | neutral | -0.02 | 0.5s | `t12_empty_trunk_open_padlock` (push) | Khi mất đi quyền tự chủ về kinh tế và phương tiện di chuyển, bạn sẽ mất luôn khả năng tự giải thoát khi nhận ra sự bất thường. | `5.05#7` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.4s | `t12_exhausted_worker_hut_wall` (still) | Cảnh báo đỏ thứ ba: Làm suy kiệt thể chất nhằm triệt tiêu năng lực tư duy phản biện. | `5.05#8` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.5s | `t12_sleep_deprived_bare_bunk` (pull) | Khi cơ thể mệt mỏi cùng cực, khả năng nghi ngờ và phản kháng của não bộ sẽ bị tê liệt hoàn toàn. | `5.05#10` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.4s | `t12_redflag4_fortress_paranoia_wall` (push) | Cảnh báo đỏ thứ tư: Thần thánh hóa người lãnh đạo và trừng phạt mọi tiếng nói hoài nghi. | `5.05#11` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.5s | `t12_paranoia_wall_coiled_wire` (pan) | Ngược lại, nếu một nơi xem người đứng đầu là đấng toàn năng không thể sai lầm và coi sự thắc mắc là tội lỗi cần bị trừng phạt, đó chắc chắn là một cái bẫy độc tài. | `5.05#13` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.0s | `t12_instinct_bent_branch_path` (push) | Hãy luôn nhớ cuốn sách “The Gift of Fear” của Gavin de Becker: “Trực giác bất an là món quà sinh tồn quý giá nhất của con người.” | `5.05#15` |
-
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK5.01#1` → *"4 CẢNH BÁO ĐỎ SINH TỒN · THE GIFT OF FEAR"* (2.5s)
-- `TK5.01#2` → *"CẢNH BÁO 1: CÔ LẬP KHỎI MẠNG LƯỚI XÃ HỘI"* (2.5s)
-- `TK5.01#4` → *"CẢNH BÁO 2: TƯỚC ĐOẠT TÀI CHÍNH & TỰ CHỦ"* (2.5s)
-- `TK5.01#6` → *"CẢNH BÁO 3: LÀM SUY KIỆT THỂ CHẤT ĐỂ TRIỆT TIÊU PHẢN BIỆN"* (2.5s)
-- `TK5.01#8` → *"CẢNH BÁO 4: THẦN THÁNH HÓA THỦ LĨNH & CẤM HOÀI NGHI"* (2.5s)
-- `TK5.01#10` → *"TRỰC GIÁC BẤT AN LÀ MÓN QUÀ SINH TỒN QUÝ GIÁ NHẤT"* (3.0s)
+**Thẻ chữ trên hình:**
+- `TK6.01#1` → *"BÀ CHRISTINE MILLER (60 TUỔI)"* (2.8 s)
+- `TK6.01#4` → *"“CHỪNG NÀO CÒN SỰ SỐNG, VẪN CÒN HY VỌNG”"* (2.5 s)
+- `TK6.01#6` → *"BIỂU TƯỢNG CỦA LƯƠNG TRI ĐỘC LẬP"* (2.5 s)

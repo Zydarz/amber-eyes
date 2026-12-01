@@ -1,0 +1,843 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP19.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 19 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "19",
+  "_title": "MÀN KỊCH 'CON QUỶ TRONG ĐẦU' (6 TK)",
+  "_measured_rates": {
+    "H": 0.3169,
+    "N1": 0.273,
+    "D": 0.2702,
+    "C": 0.2414,
+    "N2": 0.3012
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Màn kịch 'con quỷ trong đầu' trong phòng hỏi cung",
+      "lines_count": 9,
+      "est_dur_s": 62.8
+    },
+    "TK2": {
+      "name": "Phép thử bánh kẹp & cái bẫy logic của thám tử",
+      "lines_count": 8,
+      "est_dur_s": 54.4
+    },
+    "TK3": {
+      "name": "Ba đoạn video tự quay đập tan lời bào chữa",
+      "lines_count": 8,
+      "est_dur_s": 55.2
+    },
+    "TK4": {
+      "name": "Giải mã Malingering: Giả bệnh tâm thần để né án",
+      "lines_count": 9,
+      "est_dur_s": 61.3
+    },
+    "TK5": {
+      "name": "Thoát án tử nhờ một lá phiếu & 34 án chung thân",
+      "lines_count": 9,
+      "est_dur_s": 61.4
+    },
+    "TK6": {
+      "name": "Lỗ hổng thông tin & Cái kết sau cánh cửa xe tù",
+      "lines_count": 8,
+      "est_dur_s": 57.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "Màn kịch 'con quỷ trong đầu' trong phòng hỏi cung",
+      "total_est_duration_s": 62.8,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "ĐÓNG VAI BỊ QUỶ SAI KHIẾN TRONG PHÒNG HỎI CUNG",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "PARKLAND, FLORIDA · 14/02/2018",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "NIKOLAS CRUZ (19 TUỔI) & THÁM TỬ JOHN CURCIO",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#7",
+          "text": "CHIẾC CAMERA GHI HÌNH BÍ MẬT TRÊN TRẦN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "MÀN ĐỘC DIỄN KHI CỬA PHÒNG KHÉP LẠI",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a1_06_cruz_hospital_gown_hunched_shadow",
+          "cam": "pull",
+          "text": "Ngồi trong phòng hỏi cung, hắn liên tục ôm đầu và khẳng định có một con quỷ đang sai khiến mình.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_01_parkland_suburban_mist_dusk",
+          "cam": "push",
+          "text": "Chiều ngày 14 tháng 2 năm 2018, thảm kịch giáng xuống Trường Trung học Marjory Stoneman Douglas tại Parkland, Florida.",
+          "source": "1.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_10_student_witness_hiding_classroom_shadows",
+          "cam": "still",
+          "text": "Tiếng chuông báo cháy bất ngờ vang lên dồn dập, kéo theo sự hỗn loạn và nỗi sợ hãi tột cùng trong các lớp học.",
+          "source": "1.07#2",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_05_interrogation_room_two_chairs_table",
+          "cam": "pan",
+          "text": "Vài giờ sau, nghi phạm mười chín tuổi Nikolas Cruz ngồi đối diện Thám tử kỳ cựu John Curcio trong bộ áo choàng bệnh viện.",
+          "source": "1.04#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_12_rejection_of_demon_excuse_broken_mask",
+          "cam": "still",
+          "text": "Hắn cúi gằm mặt, nói lí nhí và cố tình tạo ra những quãng ngắt giọng để đóng vai nạn nhân bị thao túng.",
+          "source": "1.04#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_13_curcio_calm_piercing_gaze_shadow",
+          "cam": "push",
+          "text": "Trong nghiệp vụ thẩm vấn, nguyên tắc là không bao giờ tranh cãi trực diện về ảo giác mà đối tượng tự vẽ ra.",
+          "source": "1.10#1",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_16_detective_leaves_room_closed_door",
+          "cam": "pan",
+          "text": "Thám tử Curcio tạm thời rời khỏi phòng, để nghi phạm lại một mình trước ống kính máy quay ghi hình bí mật.",
+          "source": "1.11#2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a1_17_ceiling_surveillance_camera_red_light",
+          "cam": "pull",
+          "text": "Khi cánh cửa vừa khép lại, toàn bộ màn độc diễn của kẻ thủ ác lập tức bắt đầu.",
+          "source": "1.11#3 & 2.02#1",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Phép thử bánh kẹp & cái bẫy logic của thám tử",
+      "total_est_duration_s": 54.4,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "PHÉP THỬ BÁNH KẸP LẬT TẨY MÀN KỊCH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "LIẾC GƯƠNG MỘT CHIỀU TRƯỚC KHI ĐỘC DIỄN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "CÁI BẪY LOGIC CỦA THÁM TỬ CURCIO",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "KHÓA CHẶT ĐƯỜNG LUI PHÁP LÝ",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_04_fast_food_paper_bag_and_water",
+          "cam": "pull",
+          "text": "Chỉ bằng một chiếc bánh kẹp và cốc nước ngọt, thám tử đã lật tẩy hoàn toàn màn kịch tâm thần.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_03_peeking_at_mirror_calculating_eyes",
+          "cam": "push",
+          "text": "Khi ở một mình, Cruz liếc nhìn gương một chiều rồi ôm đầu độc diễn trước không gian tĩnh lặng.",
+          "source": "2.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_05_eating_greedily_instinct_over_delusion",
+          "cam": "still",
+          "text": "Nhưng khi Thám tử Curcio mang đồ ăn vào, hắn lập tức ăn uống ngấu nghiến với bản năng hoàn toàn tỉnh táo.",
+          "source": "2.04#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_06_verbal_trap_contradiction_question",
+          "cam": "pan",
+          "text": "Tôi hỏi thẳng Cruz rằng nếu giọng nói đó ra lệnh mọi lúc, tại sao hắn lại phớt lờ nó khi làm việc mình thích.",
+          "source": "2.06#1",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_07_curcio_direct_question_crossroads",
+          "cam": "push",
+          "text": "Cụ thể, khi muốn mua khẩu súng trường bán tự động, hắn vẫn tự mình quyết định mọi thứ mà không hề bị ngăn cản.",
+          "source": "2.06#2",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_08_cruz_looking_down_flustered_defeat",
+          "cam": "pull",
+          "text": "Câu hỏi đánh thẳng vào mâu thuẫn khiến Cruz lúng túng, cúi gằm mặt và không thể tiếp tục ngụy biện.",
+          "source": "2.06-2.07",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_09_acknowledgment_of_free_will_legal_lock",
+          "cam": "still",
+          "text": "Sự thừa nhận ý chí tự do ngay tại bàn hỏi cung đã khóa chặt đường lui pháp lý của hắn.",
+          "source": "2.07 & 2.09",
+          "est_dur_s": 6.27
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Ba đoạn video tự quay đập tan lời bào chữa",
+      "total_est_duration_s": 55.2,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "3 ĐOẠN VIDEO TỰ QUAY TRONG ĐIỆN THOẠI",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "NƯỚC MẮT TỰ THƯƠNG HẠI BỆNH LÝ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "TỈNH TÁO & MẠCH LẠC TRƯỚC KHI GÂY ÁN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "ĐẬP TAN MÀN KỊCH CON QUỶ TRONG ĐẦU",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_13_smartphone_forensic_evidence_extraction",
+          "cam": "pull",
+          "text": "Khóc lóc nhận mình mất kiểm soát, nhưng dữ liệu trong điện thoại của hắn lại nói lên sự thật ngược lại.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_10_two_brothers_embracing_interrogation_room",
+          "cam": "still",
+          "text": "Khi em trai Zachary Cruz được đưa vào phòng gặp mặt, nghi phạm lập tức bật khóc nức nở.",
+          "source": "2.08#1-2",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_12_crocodile_tears_instrumental_self_pity",
+          "cam": "push",
+          "text": "Đó là những giọt nước mắt tự thương hại cho bản thân, trái ngược hẳn với sự vô cảm trước mười bảy nạn nhân.",
+          "source": "2.08#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_14_self_recorded_manifesto_video_playback",
+          "cam": "pan",
+          "text": "Khi khám xét điện thoại cá nhân, lực lượng phá án thu giữ được ba đoạn video ngắn do chính Cruz tự quay.",
+          "source": "2.09#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_b2_cold_cellphone_video_recording_setup",
+          "cam": "pan",
+          "text": "Trong các đoạn phim này, hắn nói năng mạch lạc, tỉnh táo và trình bày rõ ràng kế hoạch tấn công trường học.",
+          "source": "2.09#2-3",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_16_tactical_gear_left_behind_stairwell",
+          "cam": "pull",
+          "text": "Hắn chuẩn bị áo vest chiến thuật, giấu súng trong bao đàn guitar và tính toán cả đường thoát thân lẫn đám đông.",
+          "source": "2.10#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_17_falling_mask_true_predator_revealed",
+          "cam": "still",
+          "text": "Mọi chi tiết đều chứng minh sự tính toán lạnh lùng, đập tan hoàn toàn màn kịch con quỷ trong đầu.",
+          "source": "2.10#3",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Giải mã Malingering: Giả bệnh tâm thần để né án",
+      "total_est_duration_s": 61.3,
+      "bgm": "bgm_forensic_analysis.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "TIẾN SĨ CHARLES SCOTT GIẢI MÃ TÂM LÝ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "MALINGERING: GIẢ BỆNH TÂM THẦN ĐỂ NÉ ÁN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "RỐI LOẠN NHÂN CÁCH CHỐNG ĐỐI XÃ HỘI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "THÁO DỠ HOÀN TOÀN BỨC TƯỜNG NGỤY BIỆN",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a3_03_malingering_diagnostic_manual_dsm5",
+          "cam": "pull",
+          "text": "Vì sao các chuyên gia tâm thần học pháp y khẳng định Nikolas Cruz hoàn toàn tỉnh táo khi gây án?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_01_forensic_psychiatrist_dossier_analysis",
+          "cam": "still",
+          "text": "Trước phiên tòa, cơ quan công tố mời Tiến sĩ Charles Scott, chuyên gia hàng đầu về tâm thần học pháp y tại Mỹ.",
+          "source": "3.02#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_04_genuine_psychosis_vs_movie_stereotype",
+          "cam": "pan",
+          "text": "Trong pháp y, thuật ngữ Malingering chỉ hành vi cố tình tạo ra hoặc thổi phồng triệu chứng để né tránh hình phạt.",
+          "source": "3.03#1-2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_05_clinical_inconsistency_proof_chart",
+          "cam": "pull",
+          "text": "Người loạn thần thật có triệu chứng liên tục, không thể bật tắt tiện lợi như cách Cruz chỉ đóng kịch trước điều tra viên.",
+          "source": "3.03#3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_07_aspd_callous_unemotional_iceberg",
+          "cam": "push",
+          "text": "Hồ sơ của hắn bộc lộ đặc điểm Rối loạn nhân cách chống đối xã hội, coi thường chuẩn mực và thiếu hụt thấu cảm.",
+          "source": "3.04#1-2",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_11_notoriety_seeking_spotlight_obsession",
+          "cam": "pan",
+          "text": "Kết hợp với tổn thương ái kỷ, hắn khao khát danh tiếng tiêu cực và muốn trở thành tâm điểm chú ý của cả nước Mỹ.",
+          "source": "3.05 & 4.11",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_13_escalation_cycle_diagram_chalkboard",
+          "cam": "still",
+          "text": "Quá trình trượt dài này leo thang từ thời niên thiếu qua hành vi ngược đãi động vật đến bạo lực học đường.",
+          "source": "3.06-3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a3_17_scientific_verdict_demolished_excuse",
+          "cam": "still",
+          "text": "Phân tích khoa học của Tiến sĩ Charles Scott đã tháo dỡ hoàn toàn bức tường ngụy biện của phía bào chữa.",
+          "source": "3.08#1-2",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Thoát án tử nhờ một lá phiếu & 34 án chung thân",
+      "total_est_duration_s": 61.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "VÌ SAO THOÁT ÁN TỬ DÙ 17 NGƯỜI THIỆT MẠNG?",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "QUY ĐỊNH ĐỒNG THUẬN 12/12 PHIẾU TẠI FLORIDA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#5",
+          "text": "34 BẢN ÁN TÙ CHUNG THÂN KHÔNG ÂN XÁ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "BANG FLORIDA SỬA LUẬT SAU PHIÊN TÒA",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a4_05_florida_unanimous_jury_ballot_box",
+          "cam": "pull",
+          "text": "Gây ra thảm kịch cướp đi mười bảy sinh mạng, nhưng vì sao Nikolas Cruz vẫn thoát án tử hình?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_01_broward_county_courthouse_exterior_steps",
+          "cam": "still",
+          "text": "Mùa thu năm 2022, phiên tòa luận tội bước vào giai đoạn quyết định tại Tòa án Hạt Broward, bang Florida.",
+          "source": "4.02#1",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_06_divided_jury_deliberation_shadows",
+          "cam": "pan",
+          "text": "Luật bang Florida khi đó đòi hỏi bồi thẩm đoàn phải đồng thuận tuyệt đối mười hai trên mười hai phiếu cho án tử.",
+          "source": "4.04#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_12_juror_reflection_heavy_burden_justice",
+          "cam": "pull",
+          "text": "Chúng tôi đã đối diện với những bằng chứng đau thương nhất, nhưng không đạt được sự đồng thuận tuyệt đối.",
+          "source": "4.09#2",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_10_judge_scherer_formal_sentencing_gavel",
+          "cam": "push",
+          "text": "Ngày 2 tháng 11 năm 2022, Thẩm phán Elizabeth Scherer tuyên phạt Cruz ba mươi tư bản án tù chung thân liên tiếp.",
+          "source": "4.08#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_11_cruz_sentencing_collapse_of_grandeur",
+          "cam": "still",
+          "text": "Toàn bộ ba mươi tư bản án này đều không có bất kỳ cơ hội nào được xem xét ân xá.",
+          "source": "4.08#2",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_14_florida_legislature_statute_reform_book",
+          "cam": "push",
+          "text": "Ngay sau phiên tòa lịch sử này, bang Florida đã sửa luật, bãi bỏ quy định đồng thuận tuyệt đối mười hai phiếu.",
+          "source": "4.10#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a4_15_total_collapse_of_dark_narcissism",
+          "cam": "still",
+          "text": "Với kẻ cuồng danh tiếng như Cruz, án chung thân vĩnh viễn là sự sụp đổ hoàn toàn của bản ngã ái kỷ.",
+          "source": "4.11#1",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Lỗ hổng thông tin & Cái kết sau cánh cửa xe tù",
+      "total_est_duration_s": 57.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "NHỮNG LỜI CẢNH BÁO BỊ BỎ QUA TRƯỚC THẢM KỊCH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "MÔ HÌNH ĐÁNH GIÁ NGUY CƠ ĐE DỌA HÀNH VI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#5",
+          "text": "THỤ ÁN CHUNG THÂN VĨNH VIỄN TẠI FLORIDA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "TỈNH TÁO ĐỂ BẢO VỆ CỘNG ĐỒNG",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a5_03_missed_red_flags_timeline_investigation",
+          "cam": "pull",
+          "text": "Nhiều năm trước thảm kịch Parkland, hàng loạt lời cảnh báo đã được gửi đi nhưng đều bị bỏ qua.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_09_deputy_peterson_moral_injury_frozen",
+          "cam": "push",
+          "text": "Cơ quan chức năng buộc phải thừa nhận những thiếu sót đau lòng trong khâu tiếp nhận và xử lý thông tin.",
+          "source": "5.03#1-2",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_05_behavioral_threat_assessment_btam_manual",
+          "cam": "still",
+          "text": "Từ bài học đắt giá này, mô hình Đánh giá Nguy cơ Đe dọa Hành vi được đẩy mạnh để chặn đứng bạo lực từ sớm.",
+          "source": "5.04#1-2",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_01_heroic_teacher_sacrifice_memorial_shadow",
+          "cam": "pan",
+          "text": "Đọng lại sâu sắc nhất sau phiên tòa vẫn là ký ức về mười bảy cuộc đời vô tội cùng sự hy sinh của các thầy cô.",
+          "source": "5.02#1-2",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_16_armored_prison_van_departing_twilight",
+          "cam": "pan",
+          "text": "Cánh cửa xe tù bọc thép đóng sập lại, đưa Nikolas Cruz về Nhà tù Bang Florida để thụ án vĩnh viễn.",
+          "source": "4.12#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_08_maximum_security_prison_cell_void",
+          "cam": "still",
+          "text": "Cuộc đời của kẻ thủ ác xem như chấm dứt về mặt xã hội từ khoảnh khắc chiếc còng số tám khóa chặt.",
+          "source": "4.12#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a5_06_community_vigilance_chain_of_protection",
+          "cam": "pull",
+          "text": "Công lý đã được thực thi, nhưng trách nhiệm bảo vệ cộng đồng đòi hỏi sự tỉnh táo trước mọi dấu hiệu bất thường.",
+          "source": "Chốt Tập 19",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Tập mười chín của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

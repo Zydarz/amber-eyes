@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP18.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 18 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "18",
+  "_title": "CUỒNG TÍN TẬN THẾ & THUYẾT ZOMBIE (6 TK)",
+  "_measured_rates": {
+    "H": 0.3169,
+    "N1": 0.273,
+    "D": 0.2702,
+    "C": 0.2414,
+    "N2": 0.3012
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Đám cưới Hawaii khi hai đứa con mất tích",
+      "lines_count": 9,
+      "est_dur_s": 63.5
+    },
+    "TK2": {
+      "name": "Bí mật dưới mảnh đất trang trại Salem",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "Cỗ máy cuồng tín đôi Folie à Deux",
+      "lines_count": 8,
+      "est_dur_s": 56.6
+    },
+    "TK4": {
+      "name": "Thuyết Zombie & Cái bẫy phi nhân tính hóa",
+      "lines_count": 9,
+      "est_dur_s": 60.9
+    },
+    "TK5": {
+      "name": "Hai bản án lịch sử cho cặp đôi tận thế",
+      "lines_count": 9,
+      "est_dur_s": 58.4
+    },
+    "TK6": {
+      "name": "Đức tin chân chính hay tà thuyết hủy diệt?",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "Đám cưới Hawaii khi hai đứa con mất tích",
+      "total_est_duration_s": 63.5,
+      "bgm": "bgm_tension_pulse.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "ĐÁM CƯỚI HAWAII KHI HAI CON MẤT TÍCH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "ĐẢO KAUAI · THÁNG 11/2019",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#3",
+          "text": "LINH CẢM CỦA BÀ NỘI KAY WOODCOCK",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "CĂN HỘ REXBURG KHÔNG PHẢI VỤ MẤT TÍCH THƯỜNG",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "pull",
+          "text": "Đám cưới lộng lẫy trên bãi biển Hawaii, nhưng hai đứa con ruột của cô dâu đã biến mất không dấu vết.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "push",
+          "text": "Đầu tháng 11 năm 2019, trên hòn đảo Kauai ngập tràn ánh nắng, Lori Vallow và Chad Daybell tổ chức hôn lễ.",
+          "source": "1.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_missing_children_flyers_wet_pole",
+          "cam": "still",
+          "text": "Nghi vấn bùng nổ khi bà nội của bé JJ là bà Kay Woodcock nhận thấy những dấu hiệu bất thường không thể làm ngơ.",
+          "source": "1.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_empty_swing_and_family_house_shadow",
+          "cam": "pan",
+          "text": "Hãy hình dung nỗi đau đớn của một người bà khi linh cảm mách bảo đứa cháu ruột thịt đang gặp hiểm nguy.",
+          "source": "1.07",
+          "est_dur_s": 6.94
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_taskforce_map_multistate_flight",
+          "cam": "push",
+          "text": "Sự đào tẩu của cặp đôi sang thiên đường nghỉ dưỡng Hawaii đã thổi bùng làn sóng phẫn nộ trong dư luận.",
+          "source": "1.09",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_rexburg_townhome_empty_lock_police_door",
+          "cam": "pan",
+          "text": "Ngay từ những ngày đầu tiếp cận căn hộ tại Rexburg, chúng tôi nhận thấy đây không phải một vụ mất tích thông thường.",
+          "source": "1.10",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salem_rural_farm_gate_distant_ominous",
+          "cam": "pull",
+          "text": "Mảnh đất nông thôn yên ả tại Salem thoạt nhìn chỉ là nơi cư ngụ của một tác giả viết sách tôn giáo địa phương.",
+          "source": "1.11",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b1_chalk_timeline_blackboard_dark",
+          "cam": "still",
+          "text": "Nhưng đằng sau vẻ ngoài bình lặng ấy là một mạng lưới dối trá được che đậy kỹ lưỡng.",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Bí mật dưới mảnh đất trang trại Salem",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_dark_investigation.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "FBI PHONG TỎA TRANG TRẠI CHAD DAYBELL",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "NGÀY 9/6/2020 · SALEM, IDAHO",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "SỰ THẬT VỀ JJ VALLOW & TYLEE RYAN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "CHU KỲ LEO THANG TỘI ÁC TỪNG NẤC",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "pull",
+          "text": "Sáng sớm tại vùng nông thôn Idaho, hàng chục xe cảnh sát và FBI bất ngờ phong tỏa một trang trại yên ả.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "push",
+          "text": "Ngày 9 tháng 6 năm 2020, lực lượng chức năng tiến hành khám xét khu đất của Chad Daybell tại Salem.",
+          "source": "2.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_pet_cemetery_excavation_trench",
+          "cam": "still",
+          "text": "Đội ngũ pháp y đã tìm thấy dấu vết của cả hai đứa trẻ vô tội, JJ Vallow và Tylee Ryan, ngay trong khu đất ấy.",
+          "source": "2.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b2_forensic_evidence_boxes_stacked",
+          "cam": "pan",
+          "text": "Phân tích hiện trường cho phép chúng tôi bóc tách rạch ròi giữa thủ đoạn gây án và chữ ký tâm lý của nhóm hung thủ.",
+          "source": "2.06",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_springville_cemetery_tammy_exhumation",
+          "cam": "push",
+          "text": "Thảm kịch không dừng lại ở hai đứa trẻ, khi cái chết bất thường trước đó của bà Tammy Daybell cũng bị lật lại.",
+          "source": "2.08",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_three_tiered_staircase_escalation_trap",
+          "cam": "pull",
+          "text": "Hồ sơ vụ án cho thấy một chu kỳ leo thang tội ác theo từng nấc thang bạo lực rõ rệt.",
+          "source": "2.09",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b2_shattered_family_tree_sketch",
+          "cam": "still",
+          "text": "Từ những xung đột hôn nhân ban đầu, chúng đã trượt dài đến những hành vi không thể quay đầu.",
+          "source": "2.09",
+          "est_dur_s": 6.0
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Cỗ máy cuồng tín đôi Folie à Deux",
+      "total_est_duration_s": 56.6,
+      "bgm": "bgm_psychological_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "TỪ NGƯỜI MẸ TẬN TỤY ĐẾN BI KỊCH GIA ĐÌNH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "FOLIE À DEUX · RỐI LOẠN HOANG TƯỞNG CHIA SẺ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "THANG ĐO ÁNH SÁNG VÀ BÓNG TỐI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "ẢO TƯỞNG 144.000 LINH HỒN ĐƯỢC CHỌN",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_shattered_maternal_identity_mirror",
+          "cam": "pull",
+          "text": "Làm sao một người mẹ từng được xem là duyên dáng, tận tụy lại có thể nhúng tay vào bi kịch của chính con mình?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salt_lake_hotel_conference_podium",
+          "cam": "still",
+          "text": "Chuỗi bi kịch bắt đầu từ mùa thu năm 2018, khi Lori Vallow và Chad Daybell gặp nhau tại một hội nghị tôn giáo.",
+          "source": "3.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_folie_a_deux_entangled_threads",
+          "cam": "push",
+          "text": "Trong tâm lý học tội phạm, sự tương tác giữa hai người này là điển hình của Rối loạn hoang tưởng chia sẻ, hay Folie à Deux.",
+          "source": "3.03",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_toxic_narcissistic_embrace_shadows",
+          "cam": "pan",
+          "text": "Hai cái tôi lệch lạc cộng hưởng với nhau, biến ảo tưởng cá nhân thành một hệ thống niềm tin khép kín.",
+          "source": "3.03",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_light_dark_matrix_ledger_scales",
+          "cam": "push",
+          "text": "Để vận hành hệ thống cuồng tín ấy, Chad Daybell sáng chế ra thước đo tâm linh gọi là Thang đo Ánh sáng và Bóng tối.",
+          "source": "3.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_one_hundred_forty_four_thousand_scroll",
+          "cam": "pull",
+          "text": "Hắn tự phong mình và Lori là những người được chọn để dẫn dắt một trăm bốn mươi bốn nghìn linh hồn.",
+          "source": "3.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_distorted_reflection_dark_mirror",
+          "cam": "still",
+          "text": "Khi cả hai tự đặt mình lên vị trí tối thượng, mọi quy chuẩn đạo đức thông thường đều bị gạt sang một bên.",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.39
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Thuyết Zombie & Cái bẫy phi nhân tính hóa",
+      "total_est_duration_s": 60.9,
+      "bgm": "bgm_acid_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "THUYẾT ZOMBIE XÓA SỔ RANH GIỚI ĐẠO ĐỨC",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "CƠ CHẾ PHI NHÂN TÍNH HÓA (DEHUMANIZATION)",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "SỰ CHIA NGĂN NHẬN THỨC",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "ĐỘNG CƠ TRẦN TRỤI: TIỀN BẢO HIỂM & TRỢ CẤP",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_zombie_doctrine_shattered_clay_mask",
+          "cam": "pull",
+          "text": "Khi con người bị gắn nhãn là zombie, mọi ranh giới đạo đức trong tâm trí kẻ gây án lập tức bị xóa sổ.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.19
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_dehumanization_abyss_doll_in_dark",
+          "cam": "still",
+          "text": "Bước ngoặt tàn bạo nhất trong hồ sơ này chính là việc áp dụng Thuyết Zombie và cơ chế Phi nhân tính hóa.",
+          "source": "3.05",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b3_broken_clay_mask_fragments_floor",
+          "cam": "push",
+          "text": "Chúng tin rằng linh hồn thật của nạn nhân đã rời đi, chỉ còn lại thể xác bị thế lực hắc ám chiếm giữ.",
+          "source": "3.05",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_compartmentalized_mind_divided_cabinet",
+          "cam": "pan",
+          "text": "Song song đó là cơ chế Sự chia ngăn nhận thức, giúp Lori Vallow tách biệt hoàn toàn giữa tình mẫu tử và hành vi tàn nhẫn.",
+          "source": "3.08",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_life_insurance_policy_payout_checks",
+          "cam": "push",
+          "text": "Thế nhưng, nếu gạt bỏ lớp vỏ bọc tâm linh huyền bí ấy ra, bản chất thật sự lại phơi bày động cơ vô cùng trần trụi.",
+          "source": "3.07",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_social_security_bank_statements_fraud",
+          "cam": "pull",
+          "text": "Đó là những khoản tiền bảo hiểm nhân thọ và tiền trợ cấp xã hội bị chiếm đoạt ngay sau khi các nạn nhân biến mất.",
+          "source": "3.07",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_wiretap_log_dual_motive_dossier",
+          "cam": "pan",
+          "text": "Giáo lý tận thế thực chất chỉ là bức bình phong che đậy lòng tham và sự ích kỷ tuyệt đối.",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_unmarked_ledger_closed_vault",
+          "cam": "still",
+          "text": "Nhưng những ảo tưởng thần thánh ấy cuối cùng cũng không thể ngăn cản bước tiến của công lý.",
+          "source": "3.09",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Hai bản án lịch sử cho cặp đôi tận thế",
+      "total_est_duration_s": 58.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "HAI BẢN ÁN LỊCH SỬ CHO CẶP ĐÔI TẬN THẾ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "12/5/2023 · LORI VALLOW PHẠM TẤT CẢ TỘI DANH",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "30/5/2024 · PHÁN QUYẾT CHO CHAD DAYBELL",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "SỰ SỤP ĐỔ CÁI TÔI ÁI KỶ (NARCISSISTIC COLLAPSE)",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_boise_ada_county_courthouse_exterior",
+          "cam": "pull",
+          "text": "Sau sáu tuần xét xử căng thẳng, cái giá phải trả cho những ảo tưởng thần thánh cuối cùng đã được định đoạt.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_ada_courtroom_prosecution_evidence_stacks",
+          "cam": "still",
+          "text": "Ngày 12 tháng 5 năm 2023, bồi thẩm đoàn tuyên bố Lori Vallow phạm tất cả các tội danh bị truy tố.",
+          "source": "4.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_judge_gavel_triple_life_verdict",
+          "cam": "push",
+          "text": "Thẩm phán Steven Boyce không giấu nổi sự phẫn nộ trước thái độ ngoan cố đến phút chót của bị cáo.",
+          "source": "4.06",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_chad_daybell_trial_death_penalty_notice",
+          "cam": "pan",
+          "text": "Một năm sau, đến ngày 30 tháng 5 năm 2024, phiên tòa xét xử kẻ chủ mưu Chad Daybell cũng khép lại.",
+          "source": "4.08–4.10",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_death_row_order_fremont_seal",
+          "cam": "push",
+          "text": "Bồi thẩm đoàn nhất trí tuyên bố Chad Daybell phạm tất cả các tội danh giết người cấp độ một.",
+          "source": "4.10",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_narcissistic_collapse_crumbling_statue",
+          "cam": "pull",
+          "text": "Thái độ của cả hai tại tòa phơi bày hiện tượng Sự sụp đổ cái tôi ái kỷ, hay Narcissistic Collapse.",
+          "source": "4.11",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_podium_microphone_remorseless_statement",
+          "cam": "still",
+          "text": "Khi lớp vỏ bọc đấng cứu thế vỡ vụn, họ vẫn từ chối nhìn thẳng vào nỗi đau mình đã gây ra.",
+          "source": "4.11",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_iron_prison_gates_closing_clang",
+          "cam": "still",
+          "text": "Cánh cửa sắt của trại giam và khu tử tù đã vĩnh viễn khép lại phía sau Lori Vallow và Chad Daybell.",
+          "source": "4.12",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Đức tin chân chính hay tà thuyết hủy diệt?",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_reflective_outro.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "ĐỨC TIN CHÂN CHÍNH HAY TÀ THUYẾT HỦY DIỆT?",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "CỘT MỐC ĐIỀU TRA TỘI PHẠM TÀ GIÁO TẠI HOA KỲ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "PHÂN ĐỊNH ĐỨC TIN VÀ TÀ THUYẾT ĐỘC HẠI",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "TỈNH TÁO LÀ LÁ CHẮN BẢO VỆ GIA ĐÌNH",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_rexburg_memorial_park_spring_blossom",
+          "cam": "pull",
+          "text": "Cánh cửa trại giam đã khép lại, nhưng ranh giới giữa đức tin chân chính và tà thuyết độc hại vẫn là bài học đắt giá.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.64
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_community_solidarity_lanterns_dusk",
+          "cam": "still",
+          "text": "Nhiều năm sau ngày sự thật được đưa ra ánh sáng, cộng đồng Rexburg vẫn chưa nguôi ngoai nỗi đau mất mát.",
+          "source": "5.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_idaho_state_capitol_dome_legislative_reform",
+          "cam": "push",
+          "text": "Đại án Lori Vallow và Chad Daybell đã trở thành cột mốc lịch sử trong công tác điều tra tội phạm tà giáo tại Hoa Kỳ.",
+          "source": "5.03",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_shield_of_critical_thinking_ancient_marble",
+          "cam": "pan",
+          "text": "Bài học sâu sắc nhất đọng lại là sự phân định rạch ròi giữa đức tin lành mạnh và một tà thuyết hủy diệt.",
+          "source": "5.04",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b5_broken_golden_scepter_stone",
+          "cam": "pull",
+          "text": "Đức tin chân chính luôn nâng đỡ con người, không bao giờ đòi hỏi sự cô lập hay xóa bỏ nhân tính của người khác.",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_tylee_and_jj_memorial_bronze_plaque",
+          "cam": "still",
+          "text": "Ký ức về JJ Vallow và Tylee Ryan vẫn còn đó, như lời nhắc nhở về trách nhiệm bảo vệ những đứa trẻ vô tội.",
+          "source": "Tưởng niệm",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_golden_rule_child_safety_crest",
+          "cam": "still",
+          "text": "Tỉnh táo trước những lời hứa hẹn siêu nhiên chính là lá chắn đầu tiên để bảo vệ bản thân và gia đình.",
+          "source": "Chốt kết",
+          "est_dur_s": 7.89
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Tập mười tám của Amber Eyes. Xem hồ sơ đầy đủ ở link trong bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}
