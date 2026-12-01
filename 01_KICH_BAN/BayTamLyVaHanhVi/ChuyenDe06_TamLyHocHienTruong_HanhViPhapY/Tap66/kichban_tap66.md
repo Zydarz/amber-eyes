@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 66: TÂM LÝ HỌC VẬT LƯU NIỆM & CHIẾN TÍCH TỘI ÁC (SOUVENIRS & TROPHIES)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 66:** Tâm Lý Học Vật Lưu Niệm & Chiến Tích Tội Ác (Souvenirs & Trophies)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Jeffrey Dahmer (Milwaukee, Wisconsin 1978–1991) & Dennis Rader "BTK" (Wichita, Kansas 1974–1991)  
 **Tài liệu tham chiếu:** Robert Ressler & John Douglas (Sexual Homicide: Patterns and Motives), Hazelwood & Burgess (Practical Aspects of Rape Investigation), FBI Behavioral Analysis Unit.
 
@@ -119,6 +119,11 @@ Nhưng theo thời gian, tác dụng của Souvenir cũng lạt dần, buộc h�
 Thậm chí, hai tháng trước khi bị bắt, một nạn nhân 14 tuổi tên là Konerak Sinthasomphone đã từng chạy thoát ra ngoài hành lang trong tình trạng mê man.
 Nhưng khi cảnh sát đến nơi, Dahmer đã bình tĩnh giải thích rằng đó chỉ là "mâu thuẫn tình cảm của người say rượu" và cảnh sát đã tin lời hắn, thậm chí còn dìu nạn nhân quay trở lại căn hộ địa ngục!
 Đó là một bài học đắt giá về sự tắc trách và cái giá phải trả khi không kiểm tra kỹ lưỡng hiện trường khi có dấu hiệu nghi vấn rõ rệt.
+Dưới góc độ tâm lý học hiện trường, các chuyên gia FBI nhận định rằng động cơ cốt lõi khiến Jeffrey Dahmer giữ lại xương sọ và chụp hàng loạt ảnh Polaroid không phải là sự tàn bạo ngẫu nhiên, mà là nỗi sợ bị bỏ rơi đến cực độ.
+Hắn muốn đóng băng thời gian, biến những con người sống động thành những món đồ vật thuộc quyền sở hữu vĩnh viễn của riêng mình để họ không bao giờ có thể rời bỏ hắn.
+Những bức ảnh Polaroid giúp hắn tua lại ảo giác kiểm soát mỗi khi cảm giác cô độc ập đến trong căn hộ 213.
+Thế nhưng, chính sự tích trữ quá mức đó đã biến căn hộ của hắn thành một quả bom hẹn giờ không thể che giấu mãi mãi.
+Vào đêm ngày hai mươi hai tháng Bảy năm 1991, khi nạn nhân Tracy Edwards vùng chạy thoát ra đường với chiếc còng tay vẫn còn trên cổ tay và dẫn cảnh sát quay lại căn hộ, toàn bộ "bảo tàng ký ức" kinh hoàng của Dahmer đã bị phơi bày ra ánh sáng.
 
 ---
 
@@ -174,6 +179,11 @@ Ban chuyên án Wichita và các chuyên gia FBI đã rất thông minh khi nắ
 Họ biết rằng hắn thích giao tiếp và thích được ca ngợi, nên trong các cuộc họp báo, cảnh sát luôn dùng những từ ngữ tỏ vẻ kính trọng "trí tuệ" của BTK để dụ dỗ hắn tiếp tục gửi thư.
 Và khi hắn hỏi qua thư rằng: "Nếu tôi gửi đĩa mềm, cảnh sát có lần ra máy tính của tôi không?", cảnh sát đã đăng báo trả lời khéo léo: "Không, đĩa mềm rất an toàn".
 Đó là một đòn tâm lý chiến hoàn hảo, đánh trúng vào sự ngây thơ về công nghệ nhưng lại thừa mứa sự tự mãn của kẻ thủ ác.
+Chỉ vài ngày sau, vào tháng Hai năm 2005, Dennis Rader gửi một chiếc đĩa mềm màu tím đến đài truyền hình địa phương.
+Hắn không hề biết rằng các chuyên gia pháp y kỹ thuật số của cảnh sát đã phục hồi lại dữ liệu đã xóa trên chiếc đĩa mềm đó.
+Dòng siêu dữ liệu ẩn bên trong tập tin văn bản ghi rõ tên người chỉnh sửa cuối cùng là "Dennis" tại Nhà thờ Christ Lutheran ở Wichita.
+Khi cảnh sát kiểm tra danh sách nhân sự của nhà thờ, họ phát hiện Dennis Rader chính là chủ tịch hội đồng giáo xứ, một người đàn ông bề ngoài mẫu mực và từng làm nhân viên giám sát trật tự đô thị suốt nhiều năm.
+Chính những chiến tích lưu niệm mà hắn cất giữ cẩn thận trong tủ khóa tại văn phòng đã trở thành bằng chứng không thể chối cãi kết thúc hành trình tội ác kéo dài hơn ba thập kỷ của tên sát nhân BTK.
 
 ---
 

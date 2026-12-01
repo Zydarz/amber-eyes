@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP17.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 17 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "17",
+  "_title": "13 ĐỨA TRẺ TRONG NGỤC TÙ NGOẠI Ô (6 TK)",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Cuộc gọi 911 rạng sáng từ 'ngôi nhà kinh hoàng'",
+      "lines_count": 9,
+      "est_dur_s": 58.3
+    },
+    "TK2": {
+      "name": "Vỏ bọc 'gia đình kiểu mẫu' & Hiệu ứng Hào quang",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "Lệch pha thời gian & Những món đồ chơi chưa từng bóc",
+      "lines_count": 8,
+      "est_dur_s": 49.9
+    },
+    "TK4": {
+      "name": "Hội chứng Điên cuồng đôi & Sự ấu trĩ hóa có chủ đích",
+      "lines_count": 9,
+      "est_dur_s": 54.8
+    },
+    "TK5": {
+      "name": "Kế hoạch hai năm & Cú nhảy sinh tồn của Jordan",
+      "lines_count": 9,
+      "est_dur_s": 63.7
+    },
+    "TK6": {
+      "name": "Bản án chung thân & Khép lại ngục tù ngoại ô",
+      "lines_count": 8,
+      "est_dur_s": 53.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "「恐怖の館」から明け方にかけられた911通報",
+      "total_est_duration_s": 58.3,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "17歳 · 10歳児のような幼い声",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "カリフォルニア州ペリス · 2018年1月14日未明",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "暗闇に監禁された12人のきょうだい",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "被害者のうち7人はすでに成人（18〜29歳）",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "17歳でありながら10歳児のように幼い声で、その少女は明け方に窓を乗り越え、911番へ通報しました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_perris_suburban_mist_dawn",
+          "cam": "push",
+          "text": "2018年1月14日未明、カリフォルニア州ペリスで、ジョーダン・ターピンは回線の切れた古い携帯電話を握りしめていました。",
+          "source": "1.02#1, 1.02#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_headset_trembling_desk",
+          "cam": "still",
+          "text": "指令室の担当者が電話に出ると、彼女は言葉に詰まり、自分の家の正確な住所さえ知りませんでした。",
+          "source": "1.06#3, 1.07#3",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_lifeline_monitor_night",
+          "cam": "pan",
+          "text": "それでも彼女は、12人のきょうだいが両親に監禁されており、そのうち何人かはベッドに鎖でつながれていると打ち明けたのです。",
+          "source": "1.04#6, 1.06#5",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deputy_campos_cruiser_fog_arrival",
+          "cam": "push",
+          "text": "リバーサイド郡の警察官たちは、ただちにミュアー・ウッズ・ロードのその家へ急行しました。",
+          "source": "1.09#3",
+          "est_dur_s": 5.25
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_house_of_horrors_dark_hallway",
+          "cam": "pan",
+          "text": "外はすでに明るくなり始めていたにもかかわらず、家の中は真っ暗で、排泄物の悪臭が立ち込め、ゴミが溢れかえっていました。",
+          "source": "1.10#2",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_stunted_adult_victims_tragedy",
+          "cam": "pull",
+          "text": "当初、警察官は体格があまりにも小さく衰弱していたため、全員が子どもだと思い込みました。",
+          "source": "1.10#4",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_dark_house_twelve_siblings_void",
+          "cam": "still",
+          "text": "しかし実際には、そのうちの7人が18歳から29歳までの成人だったのです。",
+          "source": "1.10#5",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "「模範的家族」の仮面とハロー効果",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "模範的家族という偽りの仮面",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "巨額の負債と2度の破産",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "自宅私立学校：サンドキャッスル・デイ・スクール",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "地域社会の目を欺いたハロー効果",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_disneyland_identical_shirts_facade",
+          "cam": "pull",
+          "text": "SNSにはディズニーランドへ出かけた笑顔の家族写真を投稿しながら、扉の向こう側は監獄でした。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_computer_engineer_desk_blueprints",
+          "cam": "push",
+          "text": "父親のデヴィッド・ターピン（56歳）は、かつて防衛関連企業で働くコンピューター技師でした。",
+          "source": "2.02#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_financial_collapse_bankruptcy_notices",
+          "cam": "still",
+          "text": "しかし高い収入の裏では、巨額のクレジットカード負債と2度の破産申請を抱えていました。",
+          "source": "2.02#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_sandcastle_day_school_sign_closed",
+          "cam": "pan",
+          "text": "教育当局の監視をかわすため、デヴィッドは自宅を「サンドキャッスル・デイ・スクール」という私立学校として登録しました。",
+          "source": "2.04#1",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_las_vegas_vow_renewal_glitz_shadow",
+          "cam": "push",
+          "text": "さらにラスベガスで3度も結婚の誓いを更新する式を挙げ、子どもたち全員にお揃いの服を着せていました。",
+          "source": "2.04#4, 2.04#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_complete_social_blindspot_concept",
+          "cam": "pull",
+          "text": "子だくさんで規律正しい家族というハロー効果が認知の死角を生み、地域社会全体の目を欺いたのです。",
+          "source": "2.04#6",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_suburban_facade_curtain_drawn",
+          "cam": "still",
+          "text": "郊外ならではの「扉を固く閉ざす習慣」が、結果として何年もの間、犯罪を覆い隠す壁となってしまいました。",
+          "source": "2.04#8",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "昼夜逆転の生活と未開封のおもちゃ",
+      "total_est_duration_s": 49.9,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "箱に入ったまま触ることを禁じられたおもちゃ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "昼に眠り · 夜に起きる生活",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "ロープから鉄の鎖へとエスカレート",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "冷酷な強制的支配システム",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_hoarded_unopened_toys_boxes",
+          "cam": "pull",
+          "text": "家の中に何百個ものおもちゃを買い込んで積み上げながら、子どもたちが手に取ることは絶対に許されませんでした。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "still",
+          "text": "ミュアー・ウッズ・ロードの家で、ターピン夫妻は完全に昼夜が逆転した生活を強要していました。",
+          "source": "Tổng hợp Hồi 2",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "push",
+          "text": "13人の子どもたちは近隣住民との接触を避けるため、昼間に眠り、夜通し起きていなければなりませんでした。",
+          "source": "2.06#5",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_escalation_ropes_to_iron_chains",
+          "cam": "pan",
+          "text": "罰は叱責からロープでの拘束へとエスカレートし、やがてベッドの枠に鉄の鎖でつなぐまでになりました。",
+          "source": "2.06#2, 2.06#4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "未開封のおもちゃは絶対的権力の象徴でした。親がすべてを与え、すべてを奪う権利を持つという誇示だったのです。",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "pull",
+          "text": "食事や入浴といった基本的な欲求まで厳しく制限されると、被害者は次第に抵抗する気力を失っていきます。",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_iron_chains_and_bedpost_shadows",
+          "cam": "still",
+          "text": "それは単なる衝動的な虐待ではなく、冷酷に運用された強制的支配のシステムでした。",
+          "source": "Chốt Hồi 2",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "感応精神病（フォリー・ア・ドゥ）と意図的な幼児化",
+      "total_est_duration_s": 54.8,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "29歳になっても「医者」が何かを知らない",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "感応精神病（フォリー・ア・ドゥ）",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "意図的な幼児化（インファンティライゼーション）",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#7",
+          "text": "自律性と自己認識の剥奪",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "29歳になっても、医者や薬が何であるかさえ知らない。彼らの心には一体何が起きていたのでしょうか。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_folie_a_deux_entwined_shadows",
+          "cam": "still",
+          "text": "心理学では、デヴィッドとルイーズの間に生じた歪んだ共鳴を「感応精神病（フォリー・ア・ドゥ）」と呼びます。",
+          "source": "3.02",
+          "est_dur_s": 5.09
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_compartmentalization_two_drawers_void",
+          "cam": "pan",
+          "text": "二人は外部の道徳規範から完全に隔絶された状態で、互いの絶対的権力という妄想を強化し合っていました。",
+          "source": "3.02",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "子どもたちに対しては、被害者をいつまでも幼い子どものような依存状態に留める「意図的な幼児化」を用いました。",
+          "source": "3.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "push",
+          "text": "病院へ搬送された際、成人したきょうだいの多くが、ごくありふれた日常の言葉に戸惑っていたのです。",
+          "source": "4.05",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "教育も外部との交流も奪われ、彼らの世界は文字通り四方の壁の内側だけに狭められていました。",
+          "source": "3.04",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "still",
+          "text": "この夫婦は子どもたちを独立した個人ではなく、自分たちが所有する装飾品のように扱っていたのです。",
+          "source": "3.06",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_child_dignity_open_park_swing",
+          "cam": "still",
+          "text": "それは被害者から未来だけでなく、自分自身に対する認識までも奪い去る強制的支配でした。",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 5.67
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "2年間の脱出計画とジョーダンの決死の跳躍",
+      "total_est_duration_s": 63.7,
+      "bgm": "bgm_turpin_hope.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "2年間ひそかに練られた脱出計画",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "古い携帯電話と外の世界への窓",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "証拠写真を携えての逃走",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#8",
+          "text": "13人のきょうだいを救った一跳び",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_two_year_escape_plan_secret_corner",
+          "cam": "pull",
+          "text": "2年間もの間ひそかに計画を練り続け、17歳の少女は脱出の機会が一度きりしかないことを悟っていました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_clandestine_wifi_glow_wardrobe",
+          "cam": "still",
+          "text": "ジョーダン・ターピンは古い携帯電話を隠し持ち、密かにWi-Fiにつないで外の世界を覗き見ていました。",
+          "source": "4.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_imminent_relocation_cardboard_threat",
+          "cam": "pan",
+          "text": "2018年初め、両親が引っ越しの荷造りを始めたのを見て、ジョーダンは今行かなければ手遅れになると気づきます。",
+          "source": "4.02",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "1月14日未明、彼女はきょうだいの一人と窓から抜け出しましたが、そのきょうだいは恐怖のあまり引き返してしまいました。",
+          "source": "1.02, 4.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deactivated_cellphone_clutched_hand",
+          "cam": "push",
+          "text": "凍てつく冬の夜明けにただ一人、ジョーダンは暗い通りを走りながら緊急通報番号911を押しました。",
+          "source": "1.04#4",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_evidence_photos_polaroid_clutch",
+          "cam": "still",
+          "text": "彼女は警察を納得させる決定的な証拠として、家の中で撮った写真まで持ち出していたのです。",
+          "source": "1.06#6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_gift_of_fear_protective_instinct",
+          "cam": "push",
+          "text": "サバイバル心理学において、その瞬間は罰への恐怖を打ち破った自己防衛本能の勝利でした。",
+          "source": "Phân tích Hồi 4",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_jordan_turpin_spark_of_survival",
+          "cam": "still",
+          "text": "窓枠を乗り越えた一跳びが、何十年も続いた監獄から13人のきょうだい全員を救い出したのです。",
+          "source": "Chốt Hồi 4",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "終身刑の判決と郊外の監獄の終焉",
+      "total_est_duration_s": 53.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "14の重罪 · 終身刑の判決",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "仮釈放審査まで最低25年",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "地域社会の関心が人を救う",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "郊外の監獄の終焉",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_courthouse_steps_shadow_justice",
+          "cam": "pull",
+          "text": "14の重罪と終身刑が、完璧な家族という仮面を作り上げた夫婦に言い渡されました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_fourteen_felony_guilty_plea_docs",
+          "cam": "push",
+          "text": "2019年、デヴィッドとルイーズ・ターピンは監禁および児童虐待など14の罪状すべてを認めました。",
+          "source": "4.08",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_district_attorney_indictment_press",
+          "cam": "still",
+          "text": "裁判所は両名に対し、仮釈放の審査まで最低25年を要する終身刑を言い渡しました。",
+          "source": "4.08",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "pan",
+          "text": "法廷では、多くの子どもたちが勇気を出して両親と向き合い、暗い過去への決別を宣言しました。",
+          "source": "4.08",
+          "est_dur_s": 7.13
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_forgiveness_as_liberation_concept",
+          "cam": "pan",
+          "text": "強制的支配からの回復には何年もの歳月がかかり、社会による辛抱強い寄り添いが不可欠です。",
+          "source": "5.02",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_community_vigilance_neighborhood_dawn",
+          "cam": "still",
+          "text": "ターピン事件は、隣人の適切な関心が家族全員を救い得るという教訓を残しました。",
+          "source": "5.04",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_broadcast_interview_studio_hope",
+          "cam": "pull",
+          "text": "ミュアー・ウッズ・ロードの闇を抜け出し、かつての13人の子どもたちは今、自らの手で人生を書き継ぐ権利を手にしたのです。",
+          "source": "Chốt Hồi 5",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

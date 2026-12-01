@@ -246,6 +246,75 @@ Bạn không phải lo sợ việc bị người khác bắt bẻ hay phán xét
 Chính sự chân thực và mộc mạc đó sẽ tự động tạo nên sức mạnh thuyết phục lớn nhất mà không một kịch bản trau chuốt nào có thể sánh được.
 Sống thật và nói thật là cách sống nhẹ nhõm và tự do nhất trên đời.
 
+**HOST** *(Mở rộng phân tích về ngôn từ và tâm lý tự bào chữa)*:
+Trước khi khép lại tập phim, hãy cùng nhìn sâu hơn vào cách những kẻ nói dối bệnh lý sử dụng ngôn từ như một bức bình phong che đậy lương tâm.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu cơ chế ngôn ngữ xa cách và hệ thống tự bào chữa)*:
+Trong tâm lý học ngôn ngữ pháp y, khi một người cố tình bịa đặt một câu chuyện để trốn tránh tội lỗi như Casey Anthony hay Susan Smith, não bộ của họ sẽ tự động tạo ra khoảng cách tâm lý với nạn nhân.
+Họ rất ít khi gọi tên thân mật của nạn nhân, hoặc chuyển sang dùng những đại từ lạnh lẽo, xa cách để giảm bớt cảm giác tội lỗi trong tiềm thức.
+Đồng thời, hệ thống tự bào chữa của họ luôn hướng sự chú ý ra bên ngoài: tạo ra một kẻ bắt cóc vô hình hoặc một bảo mẫu không có thật để đóng vai nạn nhân của hoàn cảnh.
+Nhưng chính sự trơn tru quá mức và thiếu vắng các chi tiết thừa tự nhiên lại là dấu hiệu tố cáo rõ nhất trước bộ lọc 19 tiêu chí CBCA.
+Một ký ức có thật luôn giống như một bức ảnh chụp vội với nhiều chi tiết lộn xộn ở phông nền, còn một lời nói dối lại giống như một bức tranh vẽ chỉ tập trung vào nhân vật chính.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ ứng dụng thực tế của CBCA trong ghi chép và thẩm vấn)*:
+Trong phòng thẩm vấn, để áp dụng hiệu quả kỹ thuật phân tích nội dung CBCA, điều tra viên tuyệt đối không được ngắt lời nghi phạm quá sớm.
+Chúng tôi phải để họ tự do trình bày toàn bộ câu chuyện từ đầu đến cuối, đồng thời ghi âm và chép lại nguyên văn từng chữ, kể cả những khoảng ngập ngừng hay những câu tự sửa lời.
+Sau đó, tổ phân tích mới đối chiếu bản ghi chép này với 19 tiêu chí khoa học và Bảng kiểm định tính hợp lệ.
+Nếu một lời khai đạt điểm rất thấp ở nhóm chi tiết đặc thù và nhóm động cơ tự sửa lỗi, nhưng lại có động cơ trục lợi hoặc che giấu tội ác rõ ràng, chúng tôi biết ngay mình đang đối mặt với một kịch bản dàn dựng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học lắng nghe trong đời sống)*:
+Nghe xong phần phân tích này, tôi thấy kỹ năng lắng nghe sâu thực sự rất quan trọng.
+Đôi khi sự thật không nằm ở những lời thề thốt to tiếng, mà nằm ở chính những chi tiết nhỏ nhặt và cấu trúc tự nhiên trong câu chuyện của người đối diện.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết giá trị của khoa học ngôn ngữ)*:
+Khoa học phân tích lời khai đã biến từng câu chữ tưởng chừng vô hình thành những bằng chứng biết nói, giúp công lý soi rọi vào những góc khuất tối tăm nhất của sự dối trá.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về ứng dụng CBCA trong đánh giá độ tin cậy)*:
+Một điểm rất đáng quý của CBCA là nó không đi tìm "dấu hiệu nói dối" một cách chủ quan, mà đi tìm "dấu hiệu của sự thật".
+Bởi vì trí nhớ thật luôn để lại những dấu vân tay ngôn ngữ tự nhiên mà người bịa chuyện không thể nào mô phỏng trọn vẹn.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Từ vụ án Casey Anthony cho đến màn kịch nước mắt của Susan Smith, chúng ta thấy rằng ngôn từ của con người luôn phản ánh trung thực cấu trúc ký ức bên trong não bộ.
+Khi một người nói thật, lời kể của họ sống động, lộn xộn một cách tự nhiên và chứa đựng những chi tiết nhỏ nhặt không thể đoán trước.
+Ngược lại, khi một người bịa chuyện, câu chuyện của họ thường khô cứng, tuyến tính và né tránh những cảm xúc chân thật.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về ứng dụng đời thường)*:
+Thưa Chuyên gia, liệu một người bình thường như tôi có thể áp dụng một vài nguyên tắc đơn giản của CBCA để nhận biết khi ai đó đang nói dối mình trong công việc hay cuộc sống không ạ?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn 3 dấu hiệu ngôn từ dễ nhận biết)*:
+Hoàn toàn có thể. Bạn không cần phải thuộc lòng cả 19 tiêu chí, chỉ cần chú ý ba dấu hiệu rất dễ nhận biết sau:
+Thứ nhất, hãy để ý xem họ có tự sửa lời mình hoặc thừa nhận "tôi không nhớ rõ chi tiết này" hay không — người nói thật rất thoải mái thừa nhận khoảng trống trí nhớ.
+Thứ hai, hãy nghe xem câu chuyện của họ có những chi tiết thừa, những sự cố bất ngờ nhỏ nhặt hay chỉ là một kịch bản trơn tru từ đầu đến cuối.
+Thứ ba, hãy quan sát cách họ dùng đại từ: người đang che giấu sự thật thường có xu hướng dùng ngôn từ xa cách, né tránh nhắc trực tiếp đến tên người hoặc vật liên quan.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết)*:
+Những gợi ý này thực sự rất hữu ích và dễ nhớ, giúp chúng ta giao tiếp tỉnh táo hơn mà không cần phải đa nghi thái quá.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Và trong môi trường pháp lý, sự kết hợp giữa phân tích nội dung CBCA với chứng cứ vật chất luôn là thước đo chuẩn xác nhất để bảo vệ công lý.
+Hãy cùng bước vào Hồi 5 để đúc kết những bài học cốt lõi từ khoa học phân tích nội dung CBCA.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung thêm về giới hạn của CBCA)*:
+Tuy nhiên, chúng ta cũng cần khách quan nhìn nhận rằng CBCA không phải là chiếc đũa thần vạn năng.
+Độ chính xác của phương pháp này phụ thuộc rất lớn vào kỹ năng đặt câu hỏi mở của điều tra viên và việc ghi chép nguyên văn không chỉnh sửa.
+Nếu điều tra viên vô tình ngắt lời hoặc gợi ý chi tiết, cấu trúc tự nhiên của lời khai sẽ bị phá vỡ và kết quả phân tích CBCA không còn chuẩn xác nữa.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ghi nhận)*:
+Như vậy, ngay cả một công cụ khoa học tốt đến đâu cũng đòi hỏi người sử dụng phải có kỷ luật và sự khách quan tuyệt đối.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đúng vậy, sự kết hợp giữa công cụ khoa học chuẩn mực và đạo đức nghề nghiệp trong sáng mới tạo nên một nền tư pháp đáng tin cậy.
+
+**HOST** *(Nhấn mạnh thêm trước khi vào Hồi 5)*:
+Ngôn từ là tấm gương phản chiếu tâm trí con người, dù ta có cố gắng che đậy đến đâu.
+Khi hiểu được cách vận hành của trí nhớ và ngôn ngữ, chúng ta sẽ có thêm một góc nhìn sắc bén hơn trước mọi lời kể.
+Hãy cùng bước vào Hồi 5 để tổng kết những bài học giá trị nhất của Tập 56.
+Chúng ta sẽ cùng nhau hệ thống lại những dấu hiệu nhận biết lời khai chân thực và lời khai giả tạo.
+Đây là những kiến thức thực tiễn giúp bạn nâng cao khả năng quan sát và lắng nghe trong cuộc sống.
+Mỗi câu chuyện đều mang một thông điệp sâu sắc về sự trung thực.
+Sự thật luôn có sức mạnh tự thân không gì lay chuyển được.
+Hãy cùng bước vào phần kết của tập phim.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN NHẬN DIỆN LỜI NÓI DỐI QUA NGÔN TỪ

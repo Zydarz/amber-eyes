@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP17.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 17 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "17",
+  "_title": "13 ĐỨA TRẺ TRONG NGỤC TÙ NGOẠI Ô (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Cuộc gọi 911 rạng sáng từ 'ngôi nhà kinh hoàng'",
+      "lines_count": 9,
+      "est_dur_s": 58.3
+    },
+    "TK2": {
+      "name": "Vỏ bọc 'gia đình kiểu mẫu' & Hiệu ứng Hào quang",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "Lệch pha thời gian & Những món đồ chơi chưa từng bóc",
+      "lines_count": 8,
+      "est_dur_s": 49.9
+    },
+    "TK4": {
+      "name": "Hội chứng Điên cuồng đôi & Sự ấu trĩ hóa có chủ đích",
+      "lines_count": 9,
+      "est_dur_s": 54.8
+    },
+    "TK5": {
+      "name": "Kế hoạch hai năm & Cú nhảy sinh tồn của Jordan",
+      "lines_count": 9,
+      "est_dur_s": 63.7
+    },
+    "TK6": {
+      "name": "Bản án chung thân & Khép lại ngục tù ngoại ô",
+      "lines_count": 8,
+      "est_dur_s": 53.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "The Dawn 911 Call from the 'House of Horrors'",
+      "total_est_duration_s": 58.3,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "17 YEARS OLD · VOICE LIKE A 10-YEAR-OLD",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "PERRIS, CALIFORNIA · DAWN OF JAN 14, 2018",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "12 SIBLINGS HELD CAPTIVE IN THE DARK",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "7 VICTIMS WERE ALREADY ADULTS (18–29)",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "Seventeen years old yet speaking with the fragile voice of a ten-year-old, the girl climbed out a window at dawn to call nine-one-one.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_perris_suburban_mist_dawn",
+          "cam": "push",
+          "text": "At dawn on January fourteenth, two thousand eighteen, in Perris, California, Jordan Turpin clutched an old disconnected cell phone.",
+          "source": "1.02#1, 1.02#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_headset_trembling_desk",
+          "cam": "still",
+          "text": "When the dispatcher answered, she struggled to speak and didn't even know the exact address of her own house.",
+          "source": "1.06#3, 1.07#3",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dispatcher_lifeline_monitor_night",
+          "cam": "pan",
+          "text": "Yet she revealed that her twelve brothers and sisters were being held captive by their parents, some of them chained to their beds.",
+          "source": "1.04#6, 1.06#5",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deputy_campos_cruiser_fog_arrival",
+          "cam": "push",
+          "text": "Riverside County deputies immediately descended on the house on Muir Woods Road.",
+          "source": "1.09#3",
+          "est_dur_s": 5.25
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_house_of_horrors_dark_hallway",
+          "cam": "pan",
+          "text": "Inside, it was pitch black, reeking of waste and overflowing with trash even though daylight had broken outside.",
+          "source": "1.10#2",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_stunted_adult_victims_tragedy",
+          "cam": "pull",
+          "text": "At first, officers thought everyone inside was a child because their bodies were so small and severely malnourished.",
+          "source": "1.10#4",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_dark_house_twelve_siblings_void",
+          "cam": "still",
+          "text": "Yet seven of them were actually adults, ranging from eighteen to twenty-nine years old.",
+          "source": "1.10#5",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "The 'Model Family' Facade & the Halo Effect",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_turpin_ambient.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "THE 'MODEL FAMILY' FACADE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "MASSIVE DEBT & TWO BANKRUPTCIES",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "HOMESCHOOL PRIVATE ACADEMY: SANDCASTLE DAY SCHOOL",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "THE HALO EFFECT BLINDING THE COMMUNITY",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_disneyland_identical_shirts_facade",
+          "cam": "pull",
+          "text": "Posting bright photos of family trips to Disneyland on social media, while behind closed doors lay a prison.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_computer_engineer_desk_blueprints",
+          "cam": "push",
+          "text": "The father, fifty-six-year-old David Turpin, had once been a computer engineer working for defense contractors.",
+          "source": "2.02#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_financial_collapse_bankruptcy_notices",
+          "cam": "still",
+          "text": "Behind his high salary lurked massive credit card debt and two bankruptcy filings.",
+          "source": "2.02#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_sandcastle_day_school_sign_closed",
+          "cam": "pan",
+          "text": "To bypass education authorities, David registered their home as a private school named Sandcastle Day School.",
+          "source": "2.04#1",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_las_vegas_vow_renewal_glitz_shadow",
+          "cam": "push",
+          "text": "They even renewed their wedding vows three times in Las Vegas, dressing all the children in matching outfits.",
+          "source": "2.04#4, 2.04#5",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_complete_social_blindspot_concept",
+          "cam": "pull",
+          "text": "The Halo Effect of a large, seemingly orderly family created a cognitive blind spot that fooled the entire community.",
+          "source": "2.04#6",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_suburban_facade_curtain_drawn",
+          "cam": "still",
+          "text": "The suburban habit of keeping doors shut unwittingly built a wall shielding their crimes for years.",
+          "source": "2.04#8",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Inverted Time & Toys Never Unboxed",
+      "total_est_duration_s": 49.9,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "TOYS IN ORIGINAL BOXES, FORBIDDEN TO TOUCH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "SLEEP BY DAY · AWAKE BY NIGHT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "ESCALATING FROM ROPES TO IRON CHAINS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "A SYSTEM OF COERCIVE CONTROL",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_hoarded_unopened_toys_boxes",
+          "cam": "pull",
+          "text": "Buying hundreds of toys stacked inside the house, yet strictly forbidding the children from ever touching them.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "still",
+          "text": "Inside the house on Muir Woods Road, the Turpins imposed a completely inverted schedule of life.",
+          "source": "Tổng hợp Hồi 2",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_inverted_day_night_clock_blinds",
+          "cam": "push",
+          "text": "All thirteen children were forced to sleep during the day and stay awake all night to avoid any contact with neighbors.",
+          "source": "2.06#5",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_escalation_ropes_to_iron_chains",
+          "cam": "pan",
+          "text": "Punishments escalated from verbal scolding to tying them with ropes, and finally locking them to bedframes with iron chains.",
+          "source": "2.06#2, 2.06#4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "The unopened toys were a symbol of absolute power: the parents held the right to give and strip away everything.",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "pull",
+          "text": "When basic needs like eating and bathing are tightly restricted, victims gradually lose the will to resist.",
+          "source": "Phân tích Hồi 3",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_iron_chains_and_bedpost_shadows",
+          "cam": "still",
+          "text": "It was not merely impulsive abuse, but a coldly operated system of coercive control.",
+          "source": "Chốt Hồi 2",
+          "est_dur_s": 6.81
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Folie à Deux & Deliberate Infantilization",
+      "total_est_duration_s": 54.8,
+      "bgm": "bgm_turpin_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "29 YEARS OLD AND DIDN'T KNOW WHAT A DOCTOR WAS",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "SHARED DELUSIONAL DISORDER (FOLIE À DEUX)",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "DELIBERATE INFANTILIZATION TACTICS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#7",
+          "text": "STRIPPING AWAY AUTONOMY & IDENTITY",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "Twenty-nine years old, yet still having no idea what a doctor or medicine was. What had happened to their minds?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.01
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_folie_a_deux_entwined_shadows",
+          "cam": "still",
+          "text": "Psychology calls the warped resonance between David and Louise Folie à Deux—shared delusional disorder.",
+          "source": "3.02",
+          "est_dur_s": 5.09
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_compartmentalization_two_drawers_void",
+          "cam": "pan",
+          "text": "The two reinforced each other's delusions of absolute authority, completely detached from outside moral norms.",
+          "source": "3.02",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_infantilization_concept_baby_crib_shadow",
+          "cam": "pull",
+          "text": "With their children, they applied deliberate infantilization: keeping victims perpetually dependent like small children.",
+          "source": "3.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "push",
+          "text": "When brought to the hospital, several adult siblings were baffled by the most ordinary everyday concepts.",
+          "source": "4.05",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_dehumanization_living_props_shelf",
+          "cam": "pan",
+          "text": "Denied schooling and denied human contact, their entire world shrank to the size of four walls.",
+          "source": "3.04",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_coercive_control_matrix_diagram",
+          "cam": "still",
+          "text": "The couple did not see their children as independent individuals, but as decorative possessions they owned.",
+          "source": "3.06",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_child_dignity_open_park_swing",
+          "cam": "still",
+          "text": "It was a form of coercive control that robbed the victims of both their future and their sense of self.",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 5.67
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "A Two-Year Plan & Jordan's Leap for Survival",
+      "total_est_duration_s": 63.7,
+      "bgm": "bgm_turpin_hope.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "A SILENT 2-YEAR ESCAPE PLAN",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "AN OLD PHONE & A WINDOW TO THE WORLD",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "CARRYING PHOTO EVIDENCE AS SHE FLED",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#8",
+          "text": "ONE LEAP THAT SAVED 13 SIBLINGS",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_two_year_escape_plan_secret_corner",
+          "cam": "pull",
+          "text": "Quietly planning for two full years, the seventeen-year-old girl knew she would only get one chance to escape.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_clandestine_wifi_glow_wardrobe",
+          "cam": "still",
+          "text": "Jordan Turpin managed to hide an old phone and secretly connected to Wi-Fi to glimpse the outside world.",
+          "source": "4.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_imminent_relocation_cardboard_threat",
+          "cam": "pan",
+          "text": "In early two thousand eighteen, seeing her parents pack up to move, Jordan realized it was now or never.",
+          "source": "4.02",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_window_escape_sill_shadow",
+          "cam": "pull",
+          "text": "At dawn on January fourteenth, she climbed out the window with a younger sibling, who grew too terrified and turned back.",
+          "source": "1.02, 4.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_deactivated_cellphone_clutched_hand",
+          "cam": "push",
+          "text": "Alone in the freezing winter air, Jordan ran down the dark street and dialed nine-one-one.",
+          "source": "1.04#4",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_evidence_photos_polaroid_clutch",
+          "cam": "still",
+          "text": "She even brought along photos taken inside the house as undeniable proof to convince the police.",
+          "source": "1.06#6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_gift_of_fear_protective_instinct",
+          "cam": "push",
+          "text": "In survival psychology, that moment was the triumph of self-preservation over the terror of punishment.",
+          "source": "Phân tích Hồi 4",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_jordan_turpin_spark_of_survival",
+          "cam": "still",
+          "text": "A single leap over a windowsill saved all thirteen siblings from a prison that had lasted decades.",
+          "source": "Chốt Hồi 4",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Life Sentences & Closing the Suburban Prison",
+      "total_est_duration_s": 53.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "14 FELONY COUNTS · LIFE IN PRISON",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "MINIMUM 25 YEARS BEFORE PAROLE ELIGIBILITY",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "COMMUNITY VIGILANCE CAN SAVE LIVES",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "CLOSING THE SUBURBAN PRISON",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t17_courthouse_steps_shadow_justice",
+          "cam": "pull",
+          "text": "Fourteen felony counts and life sentences for the couple who had built a facade of perfection.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_fourteen_felony_guilty_plea_docs",
+          "cam": "push",
+          "text": "In two thousand nineteen, David and Louise Turpin both pleaded guilty to fourteen counts of false imprisonment and child abuse.",
+          "source": "4.08",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_district_attorney_indictment_press",
+          "cam": "still",
+          "text": "The court sentenced both to life in prison, with a minimum of twenty-five years before parole eligibility.",
+          "source": "4.08",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_hospital_warm_meal_healing_bed",
+          "cam": "pan",
+          "text": "In court, several of the children bravely stood up to face their parents and close the door on their dark past.",
+          "source": "4.08",
+          "est_dur_s": 7.13
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_forgiveness_as_liberation_concept",
+          "cam": "pan",
+          "text": "Recovery from coercive control takes many years and demands patient support from society.",
+          "source": "5.02",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t17_community_vigilance_neighborhood_dawn",
+          "cam": "still",
+          "text": "The Turpin case is a reminder that timely concern from neighbors can save an entire family.",
+          "source": "5.04",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t17_broadcast_interview_studio_hope",
+          "cam": "pull",
+          "text": "From the darkness of Muir Woods Road, those thirteen children now finally hold the right to write their own futures.",
+          "source": "Chốt Hồi 5",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t17_amber_eyes_closing_dossier_turpin",
+          "cam": "still",
+          "text": "Episode seventeen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

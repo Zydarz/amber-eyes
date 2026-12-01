@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 64: ĐỊNH VỊ KHÔNG GIAN TỘI PHẠM (GEOGRAPHIC PROFILING)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 64:** Định Vị Không Gian Tội Phạm (Geographic Profiling)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Peter Sutcliffe "Yorkshire Ripper" (Anh Quốc 1975–1980) & Derrick Todd Lee "Baton Rouge Serial Killer" (Louisiana, Mỹ 1998–2003)  
 **Tài liệu tham chiếu:** Kim Rossmo (Geographic Profiling & Rigel System), David Canter (Criminal Shadows & Circle Theory), Brantingham & Brantingham (Environmental Criminology).
 
@@ -114,6 +114,14 @@ Thảm họa điều tra Peter Sutcliffe đã dẫn đến Báo cáo Byford năm
 Báo cáo này chỉ trích gay gắt sự phân mảnh thông tin giữa các sở cảnh sát địa phương và tình trạng quá tải hồ sơ giấy.
 Nó thúc đẩy việc ra đời hệ thống máy tính hóa điều tra HOLMES (Home Office Large Major Enquiry System).
 Và quan trọng hơn cả, nó mở đường cho việc áp dụng chính thức tâm lý học hành vi và định vị không gian vào quy trình điều tra trọng án tại Anh Quốc.
+Nhìn lại hồ sơ vụ án Peter Sutcliffe từ năm 1975 đến năm 1980, hắn đã sát hại mười ba phụ nữ và tấn công nhiều người khác tại các thành phố miền Bắc nước Anh như Leeds, Bradford và Manchester.
+Trong suốt năm năm đó, cảnh sát đã tiêu tốn hàng triệu bảng Anh và thực hiện hàng trăm nghìn cuộc thẩm vấn nhưng vẫn hoàn toàn bế tắc.
+Một phần nguyên nhân lớn nhất là vì họ bị đánh lạc hướng bởi những bức thư và băng ghi âm giả mạo mang tên "Wearside Jack", khiến lực lượng điều tra dồn toàn lực sang vùng Sunderland cách đó rất xa.
+Thế nhưng, nhà khoa học pháp y Stuart Kind khi phân tích lại bản đồ các vụ án đã chỉ ra một sự thật toán học phũ phàng:
+Nếu lấy tọa độ của tất cả các vụ tấn công vẽ lên bản đồ và tính trọng tâm không gian, điểm giao nhau nằm ngay tại thành phố Bradford — chính xác là nơi Peter Sutcliffe sinh sống và làm nghề lái xe tải.
+Hắn thường xuyên gây án dọc theo các tuyến đường quen thuộc mà hắn lái xe qua mỗi ngày.
+Cuối cùng, Sutcliffe bị bắt một cách tình cờ vào tháng Một năm 1981 tại Sheffield chỉ vì gắn biển số xe giả, chứ không phải nhờ chiến dịch truy lùng quy mô lớn.
+Vụ án này mãi mãi trở thành bài học xương máu chứng minh rằng: nếu bỏ qua quy luật không gian, cảnh sát có thể tự làm mù mắt mình trước kẻ sát nhân đang sống ngay trước mũi.
 
 ---
 
@@ -168,6 +176,15 @@ Trong một thành phố hàng triệu dân, cảnh sát không thể kiểm tra
 Nhưng nếu máy tính chỉ ra 5% diện tích có xác suất 90% hung thủ cư ngụ, lực lượng điều tra có thể tập trung tổng lực vào khu vực đó, tiết kiệm hàng ngàn giờ công và ngăn chặn những vụ án tiếp theo xảy ra.
 Derrick Todd Lee sau đó bị kết án tử hình và chết trong tù vào năm 2016, khép lại một trong những vụ án được phá bằng sự kết hợp hoàn hảo giữa ADN và Định vị Không gian.
 Vụ án này đã trở thành cột mốc lịch sử, đưa Geographic Profiling trở thành công cụ chính thức trong cẩm nang điều tra của FBI và Interpol.
+Để thấy rõ sức mạnh của công nghệ định vị không gian trong vụ Derrick Todd Lee tại bang Louisiana từ năm 1998 đến năm 2003, chúng ta cần nhớ lại bối cảnh bế tắc lúc bấy giờ:
+Trong giai đoạn đầu, dựa trên những mô hình lập hồ sơ tâm lý truyền thống, cảnh sát tin rằng kẻ sát nhân hàng loạt tại Baton Rouge là một người đàn ông da trắng.
+Họ đã tiến hành lấy mẫu ADN của hàng nghìn nam giới da trắng trong khu vực nhưng đều nhận về kết quả âm tính.
+Sự thiên kiến đó khiến hung thủ thật sự — Derrick Todd Lee, một người đàn ông da đen — tiếp tục lọt lưới và gây thêm nhiều vụ án mạng thương tâm.
+Bước ngoặt chỉ đến khi các chuyên gia đưa toàn bộ tọa độ các điểm tiếp cận, điểm tấn công và nơi vứt xác vào phần mềm Rigel do Tiến sĩ Kim Rossmo phát triển.
+Hệ thống toán học không hề bị chi phối bởi định kiến chủng tộc hay phỏng đoán cảm tính.
+Bản đồ nhiệt của Rigel lập tức khoanh vùng một khu vực dân cư cụ thể tại vùng ngoại ô Baton Rouge và Saint Francisville.
+Khi kết hợp bản đồ nhiệt này với kết quả xét nghiệm ADN từ các vụ án trước đó, cảnh sát nhanh chóng thu hẹp danh sách nghi phạm và bắt giữ thành công Derrick Todd Lee vào tháng Năm năm 2003.
+Đây là minh chứng hùng hồn nhất cho thấy sự kết hợp giữa toán học không gian và khoa học pháp y có thể sửa chữa những sai lầm chủ quan của con người.
 
 ---
 

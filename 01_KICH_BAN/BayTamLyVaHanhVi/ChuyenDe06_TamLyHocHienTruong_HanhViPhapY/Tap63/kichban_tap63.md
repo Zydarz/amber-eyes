@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 63: KỸ THUẬT DÀN DỰNG HIỆN TRƯỜNG GIẢ (CRIME SCENE STAGING)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 63:** Kỹ Thuật Dàn Dựng Hiện Trường Giả (Crime Scene Staging)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Scott Peterson (Modesto, California 2002) & Diane Downs (Springfield, Oregon 1983)  
 **Tài liệu tham chiếu:** Douglas & Munn (Violent Crime Scene Analysis: Staging), Geberth (Practical Homicide Investigation), FBI Behavioral Analysis Unit (BAU).
 
@@ -112,6 +112,15 @@ Thám tử Doug Welch, người trực tiếp thụ lý vụ án, từng chia s�
 Trong khi các bác sĩ đang hoảng loạn cấp cứu cho các cháu bé, Diane Downs lại đứng trước gương chỉnh sửa trang phục và hỏi các phóng viên xem góc quay nào trông cô ta đẹp nhất.
 Khi khám xét nhà của Downs, cảnh sát tìm thấy cuốn nhật ký ghi đầy những lời yêu đương bệnh hoạn gửi cho người tình, cùng những bài hát pop mà cô ta nghe đi nghe lại trong lúc lái xe chở các con đi bắn.
 Chính sự bất tương xứng tuyệt đối giữa thực tế tội ác và hành vi trình diễn đã biến Diane Downs thành một trong những vụ án dàn dựng hiện trường kinh điển nhất trong giáo trình tư pháp Mỹ.
+Hãy nhìn sâu hơn vào những mâu thuẫn vật lý ngay trong đêm mười chín tháng Năm năm 1983 trên con đường vắng Old Mohawk Road ở Springfield, Oregon:
+Downs khai với cảnh sát rằng một người đàn ông lạ mặt tóc xù đã chặn chiếc xe Nissan Pulsar của cô ta lại và nổ súng từ bên ngoài cửa kính.
+Thế nhưng, khi các chuyên gia đạn đạo học kiểm tra quỹ đạo đường đạn và vết máu văng bên trong khoang xe, họ phát hiện một sự thật hoàn toàn trái ngược:
+Không có bất kỳ vết thuốc súng hay mảnh kính vỡ nào bắn từ ngoài vào trong như lời khai.
+Vết thương nhẹ trên cánh tay trái của Diane Downs có góc bắn hoàn toàn khớp với việc chính cô ta tự cầm súng bắn vào tay mình ở cự ly gần ngay trong xe để tạo vỏ bọc nạn nhân.
+Hơn nữa, một nhân chứng lái xe phía sau khẳng định đã nhìn thấy chiếc xe của Downs chạy rất chậm, hoàn toàn không có bóng dáng của bất kỳ kẻ lạ mặt nào trên đoạn đường tối đó.
+Dưới góc độ tâm lý học hành vi, đây là lỗi kinh điển của những kẻ dàn dựng nghiệp dư: chúng quá tập trung vào việc viết nên một kịch bản bi thương để đánh lừa cảm xúc người nghe, nhưng lại quên mất rằng các định luật vật lý và dấu vết sinh học không bao giờ biết nói dối.
+Thậm chí, các điều tra viên còn phát hiện Downs đã bật bài hát "Hungry Like the Wolf" rất lớn trên dàn âm thanh xe hơi trong suốt quá trình thực hiện hành vi tàn nhẫn với chính những đứa con ruột của mình.
+Sự lạnh lùng đến rợn người đó cho thấy mức độ tách rời cảm xúc hoàn toàn của một nhân cách chống đối xã hội.
 
 ---
 
@@ -165,6 +174,15 @@ Hắn bị bồi thẩm đoàn kết tội tử hình, sau đó chuyển thành 
 Thật là lưới trời lồng lộng, tuy thưa mà khó lọt!
 Chính nơi hắn chọn để phi tang và tạo bằng chứng ngoại phạm lại trở thành nơi đưa thi thể hai mẹ con trở về tố cáo hắn.
 Tự nhiên và công lý đã cùng nhau phá vỡ màn kịch đen tối của kẻ sát nhân máu lạnh.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu hơn về sự sụp đổ của màn kịch Scott Peterson)*:
+Vụ án Scott Peterson vào đêm Giáng sinh năm 2002 tại Modesto, California là một ví dụ điển hình cho thấy sự tự tin thái quá của kẻ dàn dựng sẽ tự tố cáo chính hắn.
+Ngay từ ngày đầu tiên báo tin vợ mất tích, Peterson đã tạo ra một bằng chứng ngoại phạm quá chi tiết: hắn nói mình lái xe hơn một trăm bốn mươi kilomet đến bến cảng Berkeley Marina chỉ để câu cá một mình trong thời tiết giá lạnh.
+Trong tâm lý học thẩm vấn, hiện tượng cung cấp quá nhiều chi tiết không cần thiết này được gọi là "khai báo quá mức" nhằm dẫn dắt điều tra viên đi theo hướng có lợi cho hung thủ.
+Thế nhưng, khi cảnh sát bí mật gắn thiết bị định vị GPS lên xe của hắn và theo dõi mọi hành động, họ phát hiện một nghịch lý chấn động:
+Trong khi gia đình Laci đang tuyệt vọng tìm kiếm, Peterson lại lén lút gọi điện cho nhân tình là Amber Frey ngay giữa buổi lễ thắp nến cầu nguyện cho vợ mình, thậm chí còn nói dối cô ta rằng hắn đang ở Paris đón năm mới.
+Sự bình thản đến mức vô cảm, không hề có phản ứng hoảng loạn tự nhiên của một người chồng mất vợ, đã khiến các chuyên gia phân tích hành vi FBI lập tức đưa hắn vào diện nghi phạm số một.
+Khi thi thể Laci và đứa con chưa chào đời dạt vào bờ vịnh San Francisco vào tháng Tư năm 2003 — đúng khu vực hắn từng đến câu cá — toàn bộ bức màn dàn dựng của Peterson chính thức sụp đổ.
 
 ---
 

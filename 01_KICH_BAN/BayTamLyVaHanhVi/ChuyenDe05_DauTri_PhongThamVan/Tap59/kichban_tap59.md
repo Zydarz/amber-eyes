@@ -255,6 +255,63 @@ Dạy con rằng khi gặp bất kỳ rắc rối nào với người lạ hoặ
 Sự đồng hành của gia đình là chiếc áo giáp an toàn nhất bảo vệ con trước mọi sóng gió cuộc đời.
 Cha mẹ phải luôn là bến đỗ an toàn, tin cậy để con cái có thể chia sẻ mọi bí mật mà không sợ bị trừng phạt.
 
+**HOST** *(Mở rộng phân tích về trách nhiệm bảo vệ nhóm đối tượng dễ bị tổn thương)*:
+Những bi kịch như của Brendan Dassey hay Jessie Misskelley Jr. đặt ra một câu hỏi lớn cho toàn bộ hệ thống tư pháp: Làm thế nào để bảo vệ những công dân yếu thế nhất khi họ bước vào phòng thẩm vấn?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu về sự chênh lệch quyền lực và tính dễ bị tổn thương nhận thức)*:
+Đối với trẻ vị thành niên và người có chỉ số IQ thấp, phòng thẩm vấn không phải là một cuộc đấu trí ngang tài ngang sức, mà là một môi trường áp lực một chiều.
+Họ không hiểu hết hậu quả pháp lý của việc từ bỏ quyền im lặng, và thường có xu hướng tin rằng nếu mình làm theo lời người lớn thì sẽ được tha về nhà.
+Khi điều tra viên sử dụng các câu hỏi dẫn dắt hoặc lặp đi lặp lại một giả thuyết có tội, não bộ của đối tượng yếu thế sẽ tự động tiếp nhận thông tin đó như một sự thật hiển nhiên.
+Đó là lý do tại sao các tổ chức tâm lý học pháp y quốc tế đều khuyến cáo: tuyệt đối không được áp dụng kỹ thuật thẩm vấn gây áp lực kiểu Reid đối với trẻ vị thành niên và người khuyết tật trí tuệ.
+
+**ĐIỀU TRA VIÊN** *(Nêu bật 3 rào chắn bắt buộc khi thẩm vấn người vị thành niên)*:
+Trong quy trình tố tụng văn minh ngày nay, khi làm việc với người chưa thành niên hoặc người có hạn chế về nhận thức, cơ quan điều tra bắt buộc phải thực hiện ba rào chắn:
+Thứ nhất, phải có sự hiện diện bắt buộc của cha mẹ, người giám hộ hợp pháp hoặc luật sư bào chữa trong suốt quá trình lấy lời khai.
+Thứ hai, toàn bộ buổi làm việc phải được ghi hình liên tục với góc quay rộng để bảo đảm không có hành vi mớm cung hay đe dọa.
+Thứ ba, phải sử dụng ngôn ngữ đơn giản, câu hỏi mở theo mô hình PEACE và tuyệt đối cấm nói dối về bằng chứng giả.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự đồng cảm và trân trọng giá trị nhân văn)*:
+Một xã hội văn minh được đo bằng cách xã hội đó đối xử với những người yếu thế nhất.
+Việc bảo vệ trẻ em và người khuyết tật trí tuệ trước những cạm bẫy thẩm vấn chính là bảo vệ phần nhân bản đẹp đẽ nhất của công lý.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời nhắc nhở cho các bậc phụ huynh)*:
+Các bậc cha mẹ cũng cần trang bị cho con em mình những kiến thức pháp lý cơ bản nhất để các em biết cách tự bảo vệ mình khi đối mặt với những tình huống phức tạp.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Từ bi kịch của Brendan Dassey đến mười tám năm tù oan của nhóm West Memphis Three, chúng ta thấy một sự thật đau lòng: khi pháp luật thiếu đi sự bảo vệ dành cho người yếu thế, công lý sẽ trở nên tàn nhẫn hơn bao giờ hết.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ cảm xúc)*:
+Tôi thực sự hy vọng rằng những bộ phim tài liệu như *Paradise Lost* hay *Making a Murderer* sẽ giúp xã hội nhận thức sâu sắc hơn về sự mong manh của trẻ vị thành niên trong phòng thẩm vấn.
+Không một đứa trẻ nào đáng phải gánh chịu hậu quả từ những câu hỏi dẫn dắt và áp lực tâm lý của người lớn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Và sự thay đổi luật pháp tại nhiều bang ở Mỹ cấm cảnh sát nói dối về bằng chứng khi hỏi cung trẻ vị thành niên là một bước tiến rất đáng mừng.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh thêm)*:
+Khoa học tâm lý đã chứng minh rõ ràng: não bộ của trẻ vị thành niên và người có chỉ số IQ thấp cần được bảo vệ bằng quy trình phỏng vấn riêng biệt, tuyệt đối không thể áp dụng các đòn tâm lý gây áp lực.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Bảo vệ người yếu thế trong phòng thẩm vấn không làm giảm hiệu quả phá án, mà trái lại giúp cơ quan điều tra tập trung tìm ra đúng hung thủ thực sự.
+Hãy cùng bước vào Hồi 5 để tổng kết những nguyên tắc bảo vệ trẻ vị thành niên và đối tượng dễ bị tổn thương trước pháp luật.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung thêm về vai trò của chuyên gia tâm lý độc lập)*:
+Ngoài sự có mặt của cha mẹ và luật sư, nhiều quốc gia tiên tiến còn quy định bắt buộc phải có chuyên gia tâm lý hoặc người hỗ trợ giao tiếp đi cùng khi lấy lời khai của người khuyết tật trí tuệ.
+Người hỗ trợ này có nhiệm vụ bảo đảm rằng mọi câu hỏi đều được diễn đạt bằng ngôn ngữ đơn giản, dễ hiểu và không mang tính dẫn dắt.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đồng tình)*:
+Đó thực sự là một quy định rất nhân văn, giúp thu hẹp khoảng cách nhận thức trong phòng thẩm vấn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định)*:
+Chỉ khi mọi công dân, bất kể tuổi tác hay năng lực nhận thức, đều được đối xử công bằng trước pháp luật thì công lý mới thực sự trọn vẹn.
+
+**HOST** *(Nhấn mạnh thêm trước khi vào Hồi 5)*:
+Bảo vệ những đối tượng dễ bị tổn thương chính là thước đo nhân bản cao nhất của một hệ thống tư pháp.
+Hãy cùng bước vào Hồi 5 để đúc kết những bài học quan trọng nhất từ Tập 59.
+Chúng ta sẽ cùng nhau nhìn lại những rào chắn pháp lý thiết yếu để bảo vệ người yếu thế.
+Sự thấu cảm và hiểu biết pháp luật của mỗi công dân chính là nền tảng của một xã hội công bằng.
+Hãy cùng bước vào phần tổng kết ngay sau đây.
+Mỗi nguyên tắc được nêu ra đều là bài học xương máu từ thực tiễn tư pháp.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN BẢO VỆ CON EM TRƯỚC PHÁP LÝ

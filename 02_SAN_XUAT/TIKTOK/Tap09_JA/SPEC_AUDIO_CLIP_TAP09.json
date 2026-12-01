@@ -1,7 +1,7 @@
 {
-  "_readme": "SPEC_AUDIO_CLIP_TAP09_JA.json — đặc tả âm thanh để SINH WAV cho 5 clip TikTok của Tập 09 (JA). Tương thích engine Higgs Audio v3 + VoxCPM2 reference voices. Đo tỉ lệ đọc thật trên timeline_s_JA_t09.json.",
+  "_readme": "SPEC_AUDIO_CLIP_TAP09_JA.json — 第09話TikTokクリップ6本（JA）の音声生成仕様。Tap09 (VI) と完全同期。",
   "_episode": "09",
-  "_title": "自我消滅の技術とチャールズ・マンソン事件",
+  "_title": "自我消滅の技術とチャールズ・マンソン事件 (6 TK)",
   "_measured_rates": {
     "H": 0.1412,
     "N1": 0.1541,
@@ -11,952 +11,839 @@
   },
   "_clips_summary": {
     "TK1": {
-      "name": "サマー・オブ・ラブの終焉とロサンゼルス集団被害妄想",
-      "lines_count": 10,
-      "est_dur_s": 77.1,
-      "signs": [
-        1,
-        9
-      ]
+      "name": "10050シエロ・ドライブの運命の夜",
+      "lines_count": 9,
+      "est_dur_s": 50.6
     },
     "TK2": {
-      "name": "行動のエスカレーションと戦慄の夜這い訓練「クリーピー・クロウリング」",
-      "lines_count": 10,
-      "est_dur_s": 86.7,
-      "signs": [
-        6,
-        8
-      ]
+      "name": "常習犯と「ハロー効果」の罠",
+      "lines_count": 8,
+      "est_dur_s": 47.9
     },
     "TK3": {
-      "name": "自我消滅の技術と3段階マインドコントロールの罠",
-      "lines_count": 10,
-      "est_dur_s": 89.9,
-      "signs": [
-        2,
-        5
-      ]
+      "name": "戦慄の夜這いゲーム「クリーピー・クロウリング」",
+      "lines_count": 8,
+      "est_dur_s": 46.8
     },
     "TK4": {
-      "name": "洗脳を破った証言と首謀者処罰の歴史的判例",
-      "lines_count": 10,
-      "est_dur_s": 89.6,
-      "signs": [
-        3,
-        4
-      ]
+      "name": "良家の少女が殺人鬼へ：3段階の洗脳装置",
+      "lines_count": 9,
+      "est_dur_s": 56.3
     },
     "TK5": {
-      "name": "悪質な心理操作を見破る4つの生存警告サイン",
-      "lines_count": 10,
-      "est_dur_s": 65.7,
-      "signs": [
-        10,
-        7
-      ]
+      "name": "若き母リンダ・カサビアンが目を覚ました夜",
+      "lines_count": 9,
+      "est_dur_s": 63.4
+    },
+    "TK6": {
+      "name": "凶器に触れずして最高刑を受けた首謀者",
+      "lines_count": 8,
+      "est_dur_s": 48.1
     }
   },
   "clips": {
     "TK1": {
       "id": "TK1",
-      "title": "サマー・オブ・ラブの終焉とロサンゼルス集団被害妄想",
-      "theme": "社会的衝撃とヒッピー文化の集団的心理盲点",
-      "psychological_signs": [
-        1,
-        9
-      ],
-      "total_est_duration_s": 77.1,
+      "title": "10050シエロ・ドライブの運命の夜",
+      "total_est_duration_s": 50.6,
       "bgm": "bgm_desert_ambient.mp3",
-      "bgm_desc": "第1幕 — 本編BGM: bgm_desert_ambient.mp3",
-      "sfx": [
-        "amb_wind_desert.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
-      ],
       "overlays": [
         {
-          "after_id": "TK1.01#1",
-          "text": "1969年サマー・オブ・ラブの戦慄の終焉",
-          "dur_s": 3.0
+          "sau_cau": "TK1.01#1",
+          "text": "豪邸から一ドルも盗まれず",
+          "dur_s": 2.8
         },
         {
-          "after_id": "TK1.01#2",
-          "text": "シエロ・ドライブ10050番地：未曾有の惨劇",
+          "sau_cau": "TK1.01#2",
+          "text": "10050シエロ・ドライブ · 1969年8月8日夜",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK1.01#4",
-          "text": "ロサンゼルス全土を麻痺させた集団パニック",
+          "sau_cau": "TK1.01#4",
+          "text": "ロサンゼルス全土が恐怖で麻痺",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK1.01#5",
-          "text": "金品には一切手を触れぬ冷酷な破壊",
+          "sau_cau": "TK1.01#6",
+          "text": "不気味な署名：「PIG」＆「HEALTER SKELTER」",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK1.01#7",
-          "text": "現場に残された血文字「PIG」「HEALTER SKELTER」",
+          "sau_cau": "TK1.01#8",
+          "text": "遠隔からの狂信的命令",
           "dur_s": 2.5
-        },
-        {
-          "after_id": "TK1.01#9",
-          "text": "狂信的遠隔指令による冷酷無比な処刑劇",
-          "dur_s": 3.0
         }
       ],
       "lines": [
         {
-          "clip_line_id": "TK1.01#1",
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t9_intact_valuables_diorama",
+          "cam": "pull",
+          "text": "数百万ドルの豪邸に侵入しながら、彼らは現金も宝石も一切盗みませんでした。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK1.01#2",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_withered_flower_on_asphalt",
-          "motion": "pull",
-          "text": "その純真でロマンチックな夢は、ある運命の夏の夜、無残にも砕け散りました。",
-          "est_dur_s": 5.1,
-          "src_script": "Hook mở đầu — tạo tò mò",
-          "characters_spoken": 36
-        },
-        {
-          "clip_line_id": "TK1.01#2",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
           "bg": "t9_cielo_drive_estate_night",
-          "motion": "push",
-          "text": "1969年8月8日の夜から9日の未明にかけて、10050 Cielo Driveに建つ豪華な邸宅に想像を絶する暗黒が襲いかかりました。",
-          "est_dur_s": 9.2,
-          "src_script": "1.04#2",
-          "characters_spoken": 65
+          "cam": "push",
+          "text": "1969年8月8日深夜から9日未明にかけて、10050シエロ・ドライブの邸宅に闇が降り落ちました。",
+          "source": "1.04#2",
+          "est_dur_s": 8.42
         },
         {
-          "clip_line_id": "TK1.01#3",
+          "code": "TK1.01#3",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_cielo_drive_living_room_somber",
-          "motion": "still",
-          "text": "被害者の中には、妊娠ほぼ9ヶ月だった監督の若き妻であり、美しい女優のSharon Tateが含まれていました。",
-          "est_dur_s": 7.6,
-          "src_script": "1.04#6",
-          "characters_spoken": 54
+          "cam": "still",
+          "text": "被害者の中には、当時妊娠9ヶ月近くに達していた女優シャロン・テートも含まれていました。",
+          "source": "1.04#6",
+          "est_dur_s": 6.52
         },
         {
-          "clip_line_id": "TK1.01#4",
+          "code": "TK1.01#4",
           "role": "N1",
           "emotion": "sad",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_retro_radio_broadcast_table",
-          "motion": "pan",
-          "text": "あの朝、ラジオがSharon Tateの邸宅で起きた惨劇を繰り返し報じたとき、ロサンゼルスの街全体が恐怖で麻痺してしまいました。",
-          "est_dur_s": 9.7,
-          "src_script": "1.07#1",
-          "characters_spoken": 63
+          "cam": "pan",
+          "text": "その朝、ラジオが速報を流し続ける中、ロサンゼルス中が恐怖で凍りつきました。",
+          "source": "1.07#1",
+          "est_dur_s": 6.51
         },
         {
-          "clip_line_id": "TK1.01#5",
+          "code": "TK1.01#5",
           "role": "N1",
           "emotion": "sad",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_intact_valuables_diorama",
-          "motion": "pull",
-          "text": "最も恐ろしかったのは、侵入者たちの動機が金品や高価な宝飾品を奪うことではなかったという点です。",
-          "est_dur_s": 7.2,
-          "src_script": "1.07#4",
-          "characters_spoken": 47
-        },
-        {
-          "clip_line_id": "TK1.01#6",
-          "role": "N1",
-          "emotion": "sad",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_withered_flower_on_asphalt",
-          "motion": "still",
-          "text": "私たちの『愛の夏』は、まさにあの夜に息絶えたのです。",
-          "est_dur_s": 4.0,
-          "src_script": "1.07#7",
-          "characters_spoken": 26
+          "cam": "still",
+          "text": "私たちのサマー・オブ・ラブは、まさにその夜に死んだのです。",
+          "source": "1.07#7",
+          "est_dur_s": 4.32
         },
         {
-          "clip_line_id": "TK1.01#7",
+          "code": "TK1.01#6",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_bloody_letters_forensic_wall",
-          "motion": "push",
-          "text": "しかし壁やドアには、犯行グループによって『PIG』、『RISE』、そしてスペルを誤った一文字『HEALTER SKELTER』という不気味な言葉が殴り書きされていたのです。",
-          "est_dur_s": 12.0,
-          "src_script": "1.09#3",
-          "characters_spoken": 85
+          "cam": "push",
+          "text": "壁やドアには、犯人が残した殴り書きがありました。「PIG」「RISE」、そしてスペルミスの「HEALTER SKELTER」。",
+          "source": "1.09#3",
+          "est_dur_s": 8.74
         },
         {
-          "clip_line_id": "TK1.01#8",
+          "code": "TK1.01#7",
           "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_invisible_puppet_master_shadow",
-          "motion": "pan",
-          "text": "彼らは影の黒幕によって遠隔操作された、不気味な劇場の台本を実行しているかのように見えたのです。",
-          "est_dur_s": 7.4,
-          "src_script": "1.10#6",
-          "characters_spoken": 47
+          "cam": "pan",
+          "text": "彼らは金のためではなく、遠隔で操られた不気味な台本に従っていたのです。",
+          "source": "1.10#6",
+          "est_dur_s": 5.9
         },
         {
-          "clip_line_id": "TK1.01#9",
+          "code": "TK1.01#8",
           "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.03,
-          "pause_after_s": 0.7,
+          "pause_after_s": 0.6,
           "bg": "t9_manson_shadow_campfire_desert",
-          "motion": "pull",
-          "text": "狂信的な命令を冷徹に実行した結果だったのです。",
-          "est_dur_s": 3.6,
-          "src_script": "1.10#8",
-          "characters_spoken": 23
+          "cam": "pull",
+          "text": "それは狂信的な命令の冷酷な実行でした。",
+          "source": "1.10#8",
+          "est_dur_s": 4.11
         },
         {
-          "clip_line_id": "TK1.01#10",
+          "code": "TK1.01#9",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.0,
           "bg": "t9_amber_eyes_closing_dossier",
-          "motion": "still",
-          "text": "Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。",
-          "est_dur_s": 5.8,
-          "src_script": "CTA — kêu gọi xem tập đầy đủ",
-          "characters_spoken": 41
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
-      ]
+      ],
+      "sfx": []
     },
     "TK2": {
       "id": "TK2",
-      "title": "行動のエスカレーションと戦慄の夜這い訓練「クリーピー・クロウリング」",
-      "theme": "暴力的支配のエスカレーション軌道と境界侵犯訓練",
-      "psychological_signs": [
-        6,
-        8
-      ],
-      "total_est_duration_s": 86.7,
-      "bgm": "bgm_creepy_crawl.mp3",
-      "bgm_desc": "第2幕 — 本編BGM: bgm_creepy_crawl.mp3",
-      "sfx": [
-        "amb_desert_wind.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
-      ],
+      "title": "常習犯と「ハロー効果」の罠",
+      "total_est_duration_s": 47.9,
+      "bgm": "bgm_desert_ambient.mp3",
       "overlays": [
         {
-          "after_id": "TK2.01#1",
-          "text": "心理的境界侵犯訓練「クリーピー・クロウリング」",
-          "dur_s": 3.0
+          "sau_cau": "TK2.01#1",
+          "text": "囚人から「救世主」へ",
+          "dur_s": 2.8
         },
         {
-          "after_id": "TK2.01#2",
-          "text": "小柄だが催眠術のような眼光を持つ男",
+          "sau_cau": "TK2.01#2",
+          "text": "チャールズ・マンソン · 34歳 · 催眠術のような眼差し",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK2.01#4",
-          "text": "放浪の導師という「ハロー効果」の悪用",
+          "sau_cau": "TK2.01#5",
+          "text": "捕食者の本性を隠す「ハロー効果」",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK2.01#6",
-          "text": "深夜の不法侵入による全能感の疑似体験",
+          "sau_cau": "TK2.01#6",
+          "text": "終末論的教義「ヘルター・スケルター」",
           "dur_s": 2.5
-        },
-        {
-          "after_id": "TK2.01#8",
-          "text": "悪事の許容閾値を一段ずつ麻痺させる手法",
-          "dur_s": 2.5
-        },
-        {
-          "after_id": "TK2.01#9",
-          "text": "肥大化した妄想飢餓が引き起こした象徴的虐殺",
-          "dur_s": 3.0
         }
       ],
       "lines": [
         {
-          "clip_line_id": "TK2.01#1",
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t9_manson_shadow_campfire_desert",
+          "cam": "pull",
+          "text": "人生の半分以上を刑務所で過ごしながら、彼は多くのインテリ層に自分を「救世主」と呼ばせました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_spahn_ranch_dilapidated_porch",
+          "cam": "push",
+          "text": "当時34歳のチャールズ・マンソンは小柄な体格でしたが、催眠術のように鋭く冷たい目をしていました。",
+          "source": "2.04#3",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_spahn_ranch_dilapidated_porch",
+          "cam": "still",
+          "text": "彼は感化院から連邦刑務所までを渡り歩いた常習犯でした。",
+          "source": "2.04#5",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK2.01#4",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_confiscated_clocks_broken_mirror",
-          "motion": "pull",
-          "text": "真夜中に他人の家に忍び込み、金品は盗まず家具だけを配置換えする。",
-          "est_dur_s": 4.5,
-          "src_script": "Hook mở đầu — tạo tò mò",
-          "characters_spoken": 32
-        },
-        {
-          "clip_line_id": "TK2.01#2",
-          "role": "D",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_manson_shadow_campfire_desert",
-          "motion": "push",
-          "text": "彼は小柄な体躯でありながら、まるで催眠術のように鋭く冷徹な眼光を持つ34歳の男でした。",
-          "est_dur_s": 6.8,
-          "src_script": "2.04#3",
-          "characters_spoken": 43
-        },
-        {
-          "clip_line_id": "TK2.01#3",
-          "role": "D",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_spahn_ranch_dilapidated_porch",
-          "motion": "still",
-          "text": "少年院や連邦刑務所の冷たい格子の中で、人生の半分以上を過ごしてきた根っからの常習犯罪者だったのです。",
-          "est_dur_s": 7.9,
-          "src_script": "2.04#5",
-          "characters_spoken": 50
-        },
-        {
-          "clip_line_id": "TK2.01#4",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
           "bg": "t9_haight_ashbury_psychedelic_street",
-          "motion": "pan",
-          "text": "自由な愛と若者の純真さを賛美する反体制文化を目の当たりにしたMansonは、流浪の導師という『ハロー効果』を最大限に利用して捕食者の本性を覆い隠しました。",
-          "est_dur_s": 10.9,
-          "src_script": "2.05#2",
-          "characters_spoken": 77
+          "cam": "pan",
+          "text": "若者たちの無邪気なサマー・オブ・ラブの潮流の中、マンソンは放浪の導師という仮面をかぶりました。",
+          "source": "2.05#2",
+          "est_dur_s": 7.79
         },
         {
-          "clip_line_id": "TK2.01#5",
+          "code": "TK2.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_two_faced_benevolent_mask",
+          "cam": "push",
+          "text": "彼は「ハロー効果」を徹底的に悪用し、哲学的な外見の下に捕食者の本性を隠したのです。",
+          "source": "2.05#2",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK2.01#6",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_apocalyptic_desert_hideout",
-          "motion": "pull",
-          "text": "そこで彼は、『Helter Skelter』と名付けた狂気じみた終末論を、彼らの心へと植え付け始めたのです。",
-          "est_dur_s": 7.5,
-          "src_script": "2.05#5",
-          "characters_spoken": 53
+          "cam": "pull",
+          "text": "スパーン牧場で、彼は「ヘルター・スケルター」という狂気の終末論を植え付け始めました。",
+          "source": "2.05#5",
+          "est_dur_s": 6.84
         },
         {
-          "clip_line_id": "TK2.01#6",
-          "role": "D",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_midnight_convoy_old_ford",
-          "motion": "still",
-          "text": "第3段階: 夜間侵入ゲーム『Creepy Crawling』。",
-          "est_dur_s": 4.6,
-          "src_script": "2.06#6",
-          "characters_spoken": 29
-        },
-        {
-          "clip_line_id": "TK2.01#7",
-          "role": "D",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_confiscated_clocks_broken_mirror",
-          "motion": "push",
-          "text": "Mansonは夜中に信者たちを率いて民家に忍び込ませ、物品を盗むのではなく家具の配置をずらすことで、全能感と不可視の支配力を実験させました。",
-          "est_dur_s": 11.1,
-          "src_script": "2.06#7",
-          "characters_spoken": 70
-        },
-        {
-          "clip_line_id": "TK2.01#8",
-          "role": "D",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_unfreezing_love_bombing_circle",
-          "motion": "pan",
-          "text": "罰せられることのない個人の領域への侵入を重ねるたびに、信者たちの脳内では悪事への許容閾値が一段ずつ引き上げられていったのです。",
-          "est_dur_s": 10.0,
-          "src_script": "2.06#8",
-          "characters_spoken": 63
-        },
-        {
-          "clip_line_id": "TK2.01#9",
+          "code": "TK2.01#7",
           "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.03,
-          "pause_after_s": 0.7,
-          "bg": "t9_cielo_drive_road_sign_shadow",
-          "motion": "pull",
-          "text": "このエスカレーションは、最初の境界侵犯が放置されたとき、飢えた暗黒の妄想が現実世界においてさらなる破滅を貪り求めるようになるという心理的法則を示しています。",
-          "est_dur_s": 12.3,
-          "src_script": "2.06#13",
-          "characters_spoken": 78
+          "pause_after_s": 0.6,
+          "bg": "t9_invisible_puppet_master_shadow",
+          "cam": "still",
+          "text": "無名の男から、彼はカルト全体の絶対的な権力の中枢へと変貌を遂げました。",
+          "source": "Tổng hợp Hồi 2",
+          "est_dur_s": 6.0
         },
         {
-          "clip_line_id": "TK2.01#10",
+          "code": "TK2.01#8",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.0,
           "bg": "t9_amber_eyes_closing_dossier",
-          "motion": "still",
-          "text": "Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。",
-          "est_dur_s": 5.8,
-          "src_script": "CTA — kêu gọi xem tập đầy đủ",
-          "characters_spoken": 41
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
-      ]
+      ],
+      "sfx": []
     },
     "TK3": {
       "id": "TK3",
-      "title": "自我消滅の技術と3段階マインドコントロールの罠",
-      "theme": "クルト・レヴィンの3段階洗脳モデルと人格解体技術",
-      "psychological_signs": [
-        2,
-        5
-      ],
-      "total_est_duration_s": 89.9,
-      "bgm": "bgm_acid_drone.mp3",
-      "bgm_desc": "第3幕 — 本編BGM: bgm_acid_drone.mp3",
-      "sfx": [
-        "amb_desert_night.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
-      ],
+      "title": "戦慄の夜這いゲーム「クリーピー・クロウリング」",
+      "total_est_duration_s": 46.8,
+      "bgm": "bgm_creepy_crawl.mp3",
       "overlays": [
         {
-          "after_id": "TK3.01#1",
-          "text": "良家の子女が無感情な殺人兵器に堕ちた逆説",
-          "dur_s": 3.0
+          "sau_cau": "TK3.01#1",
+          "text": "深夜の侵入ゲーム：クリーピー・クロウリング",
+          "dur_s": 2.8
         },
         {
-          "after_id": "TK3.01#3",
-          "text": "教養ある中流家庭出身の若者たち",
+          "sau_cau": "TK3.01#4",
+          "text": "全能感と見えざる支配の予行演習",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK3.01#4",
-          "text": "クルト・レヴィンの3段階認知的変容モデル",
+          "sau_cau": "TK3.01#5",
+          "text": "脳の「悪への許容限界」を一段ずつ広げる",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK3.01#6",
-          "text": "防壁を溶かす「ラブ・ボミング（愛情の絨毯爆撃）」",
+          "sau_cau": "TK3.01#6",
+          "text": "妄想的飢餓感がエスカレートを加速",
           "dur_s": 2.5
-        },
-        {
-          "after_id": "TK3.01#8",
-          "text": "親族の遮断と偽名の付与：過去の自己の完全消去",
-          "dur_s": 3.0
         }
       ],
       "lines": [
         {
-          "clip_line_id": "TK3.01#1",
+          "code": "TK3.01#1",
           "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t9_confiscated_clocks_broken_mirror",
+          "cam": "pull",
+          "text": "真夜中に他人の家へ忍び込み、何も盗まず、家具の位置だけ動かして立ち去る。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.42
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_yearbook_photos_shadow",
-          "motion": "pull",
-          "text": "教会の聖歌隊員、模範的な高校の元ミス。なぜ彼女らは冷酷な殺人鬼と化したのか？",
-          "est_dur_s": 5.4,
-          "src_script": "Hook mở đầu — tạo tò mò",
-          "characters_spoken": 38
+          "bg": "t9_midnight_convoy_old_ford",
+          "cam": "still",
+          "text": "それはマンソンが「クリーピー・クロウリング」と呼んだ深夜の侵入ゲームでした。",
+          "source": "2.06#6",
+          "est_dur_s": 4.01
         },
         {
-          "clip_line_id": "TK3.01#2",
-          "role": "H",
+          "code": "TK3.01#3",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_runaway_teenager_bus_stop",
-          "motion": "still",
-          "text": "彼に同行していたのは、まともな中流家庭で育った若い女性たちでした。",
-          "est_dur_s": 4.7,
-          "src_script": "3.02#3",
-          "characters_spoken": 33
+          "pause_after_s": 0.5,
+          "bg": "t9_confiscated_clocks_broken_mirror",
+          "cam": "push",
+          "text": "彼は家主が熟睡している間に信者たちを忍び込ませ、家財道具を並べ替えさせたのです。",
+          "source": "2.06#7",
+          "est_dur_s": 6.17
         },
         {
-          "clip_line_id": "TK3.01#3",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_yearbook_photos_shadow",
-          "motion": "push",
-          "text": "Susan Atkinsは教会の聖歌隊で歌い、Patricia Krenwinkelは温厚で知られ、Leslie Van Houtenは高校の元ホームカミングプリンセスでした。",
-          "est_dur_s": 11.9,
-          "src_script": "3.02#4",
-          "characters_spoken": 84
-        },
-        {
-          "clip_line_id": "TK3.01#4",
+          "code": "TK3.01#4",
           "role": "C",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_kurt_lewin_three_stages_diagram",
-          "motion": "pan",
-          "text": "この現象を解明するには、心理学者Kurt Lewinが提唱し、後にEdgar Schein教授がマインドコントロールの解明に応用した認知変化の3段階モデルを用いる必要があります。",
-          "est_dur_s": 13.8,
-          "src_script": "3.03#1",
-          "characters_spoken": 87
+          "pause_after_s": 0.5,
+          "bg": "t9_invisible_puppet_master_shadow",
+          "cam": "pan",
+          "text": "目的は財産ではなく、全能感と見えざる支配の感覚を予行演習することでした。",
+          "source": "2.06#7",
+          "est_dur_s": 5.09
         },
         {
-          "clip_line_id": "TK3.01#5",
-          "role": "C",
+          "code": "TK3.01#5",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_kurt_lewin_three_stages_diagram",
-          "motion": "still",
-          "text": "すなわち、自我の解凍（Unfreezing）、認知的変革（Changing）、そして行動の再凍結（Refreezing）です。",
-          "est_dur_s": 10.0,
-          "src_script": "3.03#2",
-          "characters_spoken": 63
-        },
-        {
-          "clip_line_id": "TK3.01#6",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
+          "pause_after_s": 0.5,
           "bg": "t9_unfreezing_love_bombing_circle",
-          "motion": "pull",
-          "text": "新しい若者がSpahn Ranchに足を踏み入れると、Mansonは即座に『愛の爆撃（Love Bombing）』戦術を展開しました。",
-          "est_dur_s": 9.2,
-          "src_script": "3.05#2",
-          "characters_spoken": 65
+          "cam": "pan",
+          "text": "罰せられることなく境界を侵すたび、脳内の悪への許容限界は一段ずつ広がっていきます。",
+          "source": "2.06#8",
+          "est_dur_s": 7.25
         },
         {
-          "clip_line_id": "TK3.01#7",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_two_faced_benevolent_mask",
-          "motion": "push",
-          "text": "彼は彼らを抱きしめ、瞳をじっと見つめ、完全無欠な存在であると囁きかけました。",
-          "est_dur_s": 5.4,
-          "src_script": "3.05#3",
-          "characters_spoken": 38
-        },
-        {
-          "clip_line_id": "TK3.01#8",
+          "code": "TK3.01#6",
           "role": "C",
           "emotion": "neutral",
           "speed_offset": -0.02,
-          "pause_after_s": 0.6,
-          "bg": "t9_burning_id_cards_ashes",
-          "motion": "pan",
-          "text": "Mansonは信者たちに対し、所持金を捨て、身分証明書を手放し、両親との連絡を完全に断ち切るよう要求しました。",
-          "est_dur_s": 8.7,
-          "src_script": "3.06#2",
-          "characters_spoken": 55
+          "pause_after_s": 0.5,
+          "bg": "t9_cielo_drive_road_sign_shadow",
+          "cam": "pull",
+          "text": "最初の逸脱が止められなければ、妄想的な飢餓感が彼らをさらなる大罪へと駆り立てます。",
+          "source": "2.06#13",
+          "est_dur_s": 6.54
         },
         {
-          "clip_line_id": "TK3.01#9",
-          "role": "C",
+          "code": "TK3.01#7",
+          "role": "D",
           "emotion": "neutral",
-          "speed_offset": -0.02,
+          "speed_offset": -0.03,
           "pause_after_s": 0.6,
-          "bg": "t9_vacant_eyes_doll_shadow",
-          "motion": "still",
-          "text": "彼らの本名を奪い、Sadie、Katie、Luluといった奇妙な偽名を与えることで、過去のアイデンティティを消去したのです。",
-          "est_dur_s": 9.8,
-          "src_script": "3.06#3",
-          "characters_spoken": 62
+          "bg": "t9_cielo_drive_estate_night",
+          "cam": "still",
+          "text": "闇夜の忍び足から、シエロ・ドライブの悲劇までは紙一重の距離だったのです。",
+          "source": "Chuyển tiếp Hồi 2",
+          "est_dur_s": 6.27
         },
         {
-          "clip_line_id": "TK3.01#10",
+          "code": "TK3.01#8",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.0,
           "bg": "t9_amber_eyes_closing_dossier",
-          "motion": "still",
-          "text": "Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。",
-          "est_dur_s": 5.8,
-          "src_script": "CTA — kêu gọi xem tập đầy đủ",
-          "characters_spoken": 41
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
-      ]
+      ],
+      "sfx": []
     },
     "TK4": {
       "id": "TK4",
-      "title": "洗脳を破った証言と首謀者処罰の歴史的判例",
-      "theme": "遠隔心理操作に対する首謀者責任理論と母性の目覚め",
-      "psychological_signs": [
-        3,
-        4
-      ],
-      "total_est_duration_s": 89.6,
-      "bgm": "bgm_courtroom_tension.mp3",
-      "bgm_desc": "第4幕 — 本編BGM: bgm_courtroom_tension.mp3",
-      "sfx": [
-        "amb_courtroom.wav（環境音）",
-        "fx_gavel_triple.wav",
-        "fx_stinger.wav"
-      ],
+      "title": "良家の少女が殺人鬼へ：3段階の洗脳装置",
+      "total_est_duration_s": 56.3,
+      "bgm": "bgm_acid_drone.mp3",
       "overlays": [
         {
-          "after_id": "TK4.01#1",
-          "text": "首謀者の刑事責任を確立した歴史的判例",
-          "dur_s": 3.0
+          "sau_cau": "TK4.01#1",
+          "text": "逆説：良家の少女が冷酷な殺人鬼へ",
+          "dur_s": 2.8
         },
         {
-          "after_id": "TK4.01#2",
-          "text": "暴力を拒み脱出した重要証人リンダ・カサビアン",
+          "sau_cau": "TK4.01#3",
+          "text": "クルト・レヴィンの3段階洗脳モデル",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK4.01#3",
-          "text": "法廷でマンソンと対峙した瞬間の悪寒",
+          "sau_cau": "TK4.01#4",
+          "text": "第1段階：ラブ・ボミング（愛情爆撃）",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK4.01#5",
-          "text": "催眠的悪夢を打ち破った母性本能と脱出",
+          "sau_cau": "TK4.01#6",
+          "text": "第2段階：家族との絶縁と偽名の付与",
           "dur_s": 2.5
-        },
-        {
-          "after_id": "TK4.01#7",
-          "text": "共謀共同正犯理論：指令者は直接実行犯と同罪",
-          "dur_s": 2.5
-        },
-        {
-          "after_id": "TK4.01#9",
-          "text": "生涯悔悟することなき悪性ナルシシズムの末路",
-          "dur_s": 3.0
         }
       ],
       "lines": [
         {
-          "clip_line_id": "TK4.01#1",
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t9_yearbook_photos_shadow",
+          "cam": "pull",
+          "text": "教会の聖歌隊、元ミス・ハイスクール。なぜ彼女たちは冷酷な殺人鬼へと変わったのか。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK4.01#2",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_mastermind_conspiracy_law_book",
-          "motion": "pull",
-          "text": "凶器に指一本触れずとも、首謀者に下された死刑判決。",
-          "est_dur_s": 3.5,
-          "src_script": "Hook mở đầu — tạo tò mò",
-          "characters_spoken": 25
+          "bg": "t9_runaway_teenager_bus_stop",
+          "cam": "still",
+          "text": "スーザン・アトキンス、パトリシア・クレンウィンケル、レスリー・ヴァン・ホーテンは皆、良家の中流家庭の出身でした。",
+          "source": "3.02#3-4",
+          "est_dur_s": 6.2
         },
         {
-          "clip_line_id": "TK4.01#2",
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_kurt_lewin_three_stages_diagram",
+          "cam": "pan",
+          "text": "その仕組みはクルト・レヴィンの3段階洗脳モデル、「解凍・変革・再凍結」に一致します。",
+          "source": "3.03#1-2",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_unfreezing_love_bombing_circle",
+          "cam": "pull",
+          "text": "第1段階。新参者がスパーン牧場に来ると、マンソンは即座に「ラブ・ボミング」を仕掛けました。",
+          "source": "3.05#2",
+          "est_dur_s": 6.2
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_two_faced_benevolent_mask",
+          "cam": "push",
+          "text": "彼は彼女たちを抱きしめ、目を真っ直ぐ見つめて「君たちは完璧な存在だ」と囁いたのです。",
+          "source": "3.05#3",
+          "est_dur_s": 6.2
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_burning_id_cards_ashes",
+          "cam": "pan",
+          "text": "第2段階。彼は現金や身分証明書を捨てさせ、両親との連絡を完全に絶たせました。",
+          "source": "3.06#2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_vacant_eyes_doll_shadow",
+          "cam": "still",
+          "text": "本名を奪い、セイディ、ケイティ、ルルといった偽名を与えて過去を消し去ったのです。",
+          "source": "3.06#3",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t9_kurt_lewin_three_stages_diagram",
+          "cam": "still",
+          "text": "古い自我が白紙に戻されたとき、彼女たちは彼の命令を実行するただの道具となりました。",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 5.19
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t9_amber_eyes_closing_dossier",
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
+        }
+      ],
+      "sfx": []
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "若き母リンダ・カサビアンが目を覚ました夜",
+      "total_est_duration_s": 63.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "助けを求める叫びが若き母を覚醒させた",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "リンダ・カサビアン · 20歳 · 重要証人",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "我が子を抱いて闇夜へ逃亡",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "糸で操られる人形のような虚ろな目",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t9_cielo_drive_front_gate_fog",
+          "cam": "pull",
+          "text": "邸宅の門の外で見張りをしていた時、闇夜に響く助けを求める叫びが彼女を悪夢から引き戻しました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.42
+        },
+        {
+          "code": "TK5.01#2",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
           "bg": "t9_linda_kasabian_witness_dossier",
-          "motion": "still",
-          "text": "その人物こそが、当時20歳の若い母親だったLinda Kasabianでした。",
-          "est_dur_s": 5.4,
-          "src_script": "4.04#2",
-          "characters_spoken": 38
+          "cam": "still",
+          "text": "彼女の名はリンダ・カサビアン。スパーン牧場で暮らしていた20歳の若き母親でした。",
+          "source": "4.04#2",
+          "est_dur_s": 5.89
         },
         {
-          "clip_line_id": "TK4.01#3",
-          "role": "N2",
-          "emotion": "sad",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.5,
-          "bg": "t9_courtroom_gavel_bench",
-          "motion": "push",
-          "text": "証言台に立ち、Charles Mansonの目を真正面から見つめたとき、背筋を凍りつかせるような悪寒が走りました。",
-          "est_dur_s": 10.8,
-          "src_script": "4.05#1",
-          "characters_spoken": 56
-        },
-        {
-          "clip_line_id": "TK4.01#4",
-          "role": "N2",
-          "emotion": "sad",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.5,
-          "bg": "t9_vacant_eyes_doll_shadow",
-          "motion": "still",
-          "text": "Spahn Ranchで共に生活していた友人たちは、今や糸の切れた操り人形のように空虚な眼差しでそこに座っていました。",
-          "est_dur_s": 11.2,
-          "src_script": "4.05#2",
-          "characters_spoken": 58
-        },
-        {
-          "clip_line_id": "TK4.01#5",
+          "code": "TK5.01#3",
           "role": "N2",
           "emotion": "sad",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
           "bg": "t9_cielo_drive_front_gate_fog",
-          "motion": "pan",
-          "text": "Cielo Driveの運命の夜、門の外で立ち尽くし暗闇に響く悲鳴を耳にした瞬間、私の中で何かが砕け散りました。",
-          "est_dur_s": 10.6,
-          "src_script": "4.05#5",
-          "characters_spoken": 55
+          "cam": "pan",
+          "text": "シエロ・ドライブの運命の夜、門の外で立ち尽くし、助けを求める声を聞いた瞬間、私の中で何かが砕け散りました。",
+          "source": "4.05#5",
+          "est_dur_s": 8.63
         },
         {
-          "clip_line_id": "TK4.01#6",
+          "code": "TK5.01#4",
           "role": "N2",
           "emotion": "sad",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
           "bg": "t9_kasabian_escape_night_highway",
-          "motion": "pull",
-          "text": "我が子を失う恐怖と惨劇への激しい嫌悪感が、私を悪夢から呼び覚まし、夜の砂漠へと娘を抱えて逃亡させたのです。",
-          "est_dur_s": 10.2,
-          "src_script": "4.05#7",
-          "characters_spoken": 53
+          "cam": "pull",
+          "text": "我が子を失う恐怖と犯罪への嫌悪感が私を目覚めさせ、その夜のうちに子供を抱いて逃げ出しました。",
+          "source": "4.05#7",
+          "est_dur_s": 7.13
         },
         {
-          "clip_line_id": "TK4.01#7",
-          "role": "D",
-          "emotion": "neutral",
+          "code": "TK5.01#5",
+          "role": "N2",
+          "emotion": "sad",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_mastermind_conspiracy_law_book",
-          "motion": "still",
-          "text": "それこそが、共謀および代位責任の法理（Conspiracy and Vicarious Liability）でした。",
-          "est_dur_s": 8.7,
-          "src_script": "4.08#6",
-          "characters_spoken": 55
+          "bg": "t9_courtroom_gavel_bench",
+          "cam": "push",
+          "text": "後に証言台に立ち、マンソンの目を真っ直ぐ見返したとき、凍りつくような寒気を感じました。",
+          "source": "4.05#1",
+          "est_dur_s": 7.13
         },
         {
-          "clip_line_id": "TK4.01#8",
+          "code": "TK5.01#6",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_vacant_eyes_doll_shadow",
+          "cam": "still",
+          "text": "かつて共に暮らした仲間たちは、糸で操られる人形のように虚ろな目をしてそこに座っていました。",
+          "source": "4.05#2",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK5.01#7",
           "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
           "bg": "t9_prosecutor_desk_evidence_files",
-          "motion": "push",
-          "text": "直接手を下さずとも、すべての蛮行は彼の絶対的な命令から生み出されたものだったのです。",
-          "est_dur_s": 6.6,
-          "src_script": "4.08#8",
-          "characters_spoken": 42
+          "cam": "push",
+          "text": "リンダの証言は、カルトの沈黙の壁を打ち破る唯一の鍵となったのです。",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 5.9
         },
         {
-          "clip_line_id": "TK4.01#9",
+          "code": "TK5.01#8",
           "role": "C",
           "emotion": "neutral",
-          "speed_offset": -0.02,
+          "speed_offset": -0.03,
           "pause_after_s": 0.6,
-          "bg": "t9_corcoran_state_prison_watchtower",
-          "motion": "pan",
-          "text": "対照的に、首謀者Charles Mansonは生涯にわたり一度たりとも真の悔恨を示すことはなく、悪性自己愛の牢獄の中で死ぬまで社会の犠牲者を演じ続けました。",
-          "est_dur_s": 12.2,
-          "src_script": "4.09#9",
-          "characters_spoken": 77
+          "bg": "t9_linda_kasabian_witness_dossier",
+          "cam": "still",
+          "text": "母の愛が洗脳装置を打ち破り、闇の中に最後の良心を守り抜きました。",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 5.43
         },
         {
-          "clip_line_id": "TK4.01#10",
+          "code": "TK5.01#9",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.0,
           "bg": "t9_amber_eyes_closing_dossier",
-          "motion": "still",
-          "text": "Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。",
-          "est_dur_s": 5.8,
-          "src_script": "CTA — kêu gọi xem tập đầy đủ",
-          "characters_spoken": 41
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
-      ]
+      ],
+      "sfx": []
     },
-    "TK5": {
-      "id": "TK5",
-      "title": "悪質な心理操作を見破る4つの生存警告サイン",
-      "theme": "被害者学と直感を信じる4つの生存警告サイン",
-      "psychological_signs": [
-        10,
-        7
-      ],
-      "total_est_duration_s": 65.7,
-      "bgm": "bgm_warm_reflection.mp3",
-      "bgm_desc": "第5幕 — 本編BGM: bgm_warm_reflection.mp3",
-      "sfx": [
-        "amb_warm_room.wav（環境音）",
-        "fx_paper_folder.wav",
-        "fx_stinger.wav"
-      ],
+    "TK6": {
+      "id": "TK6",
+      "title": "凶器に触れずして最高刑を受けた首謀者",
+      "total_est_duration_s": 48.1,
+      "bgm": "bgm_courtroom_tension.mp3",
       "overlays": [
         {
-          "after_id": "TK5.01#1",
-          "text": "心理操作から身を守る4つの生存警告サイン",
-          "dur_s": 3.0
+          "sau_cau": "TK6.01#1",
+          "text": "凶器に触れずして最高刑",
+          "dur_s": 2.8
         },
         {
-          "after_id": "TK5.01#2",
-          "text": "第1の警告：過剰な賞賛と急速な親密化要求",
+          "sau_cau": "TK6.01#3",
+          "text": "共謀罪および首謀者責任の法理",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK5.01#4",
-          "text": "第2の警告：家族からの孤立化と財産の差し出し",
+          "sau_cau": "TK6.01#6",
+          "text": "死ぬまで病的自己愛に沈み続けた男",
           "dur_s": 2.5
         },
         {
-          "after_id": "TK5.01#6",
-          "text": "第3の警告：外部を敵視する二元論的思考の強制",
+          "sau_cau": "TK6.01#7",
+          "text": "他人の心を操り殺人を犯させることも大罪",
           "dur_s": 2.5
-        },
-        {
-          "after_id": "TK5.01#7",
-          "text": "第4の警告：自己の良心を他者に絶対に委ねない",
-          "dur_s": 2.5
-        },
-        {
-          "after_id": "TK5.01#9",
-          "text": "かすかな不安と直感こそが命を守る進化のギフト",
-          "dur_s": 3.0
         }
       ],
       "lines": [
         {
-          "clip_line_id": "TK5.01#1",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.5,
-          "bg": "t9_two_faced_benevolent_mask",
-          "motion": "pull",
-          "text": "心理的捕食者は、決して悪魔の角を生やして現れることはない。",
-          "est_dur_s": 4.1,
-          "src_script": "Hook mở đầu — tạo tò mò",
-          "characters_spoken": 29
-        },
-        {
-          "clip_line_id": "TK5.01#2",
+          "code": "TK6.01#1",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.4,
-          "bg": "t9_redflag1_love_bombing_trap",
-          "motion": "still",
-          "text": "レッドフラッグ1: 過剰な愛の爆撃（Love Bombing）への警戒。",
-          "est_dur_s": 4.8,
-          "src_script": "5.07#2",
-          "characters_spoken": 34
+          "bg": "t9_mastermind_conspiracy_law_book",
+          "cam": "pull",
+          "text": "自ら手を下さずとも、首謀者は法の裁きによって重い代償を払わされました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 5.79
         },
         {
-          "clip_line_id": "TK5.01#3",
-          "role": "H",
+          "code": "TK6.01#2",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_redflag1_love_bombing_trap",
-          "motion": "pan",
-          "text": "出会った直後からあなたを過度に絶賛し、急速な親密さを強要してくる個人や集団は、あなたの警戒本能を麻痺させようとしています。",
-          "est_dur_s": 8.6,
-          "src_script": "5.07#3",
-          "characters_spoken": 61
+          "bg": "t9_prosecutor_desk_evidence_files",
+          "cam": "push",
+          "text": "歴史的な裁判で、検察官はマンソンこそがすべての犯罪の黒幕であることを証明しました。",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 5.9
         },
         {
-          "clip_line_id": "TK5.01#4",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.4,
-          "bg": "t9_redflag2_severed_family_photos",
-          "motion": "pull",
-          "text": "レッドフラッグ2: 社会的孤立と境界線の剥奪。",
-          "est_dur_s": 3.1,
-          "src_script": "5.07#4",
-          "characters_spoken": 22
-        },
-        {
-          "clip_line_id": "TK5.01#5",
-          "role": "H",
+          "code": "TK6.01#3",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_redflag2_severed_family_photos",
-          "motion": "still",
-          "text": "家族との関係を絶ち、友人を捨て、アイデンティティを変え、献身の証明として財産を差し出すよう要求されたなら、直ちにその場から立ち去ってください。",
-          "est_dur_s": 10.0,
-          "src_script": "5.07#5",
-          "characters_spoken": 71
+          "bg": "t9_mastermind_conspiracy_law_book",
+          "cam": "still",
+          "text": "それが殺人共謀における「首謀者責任の法理」です。",
+          "source": "4.08#6",
+          "est_dur_s": 4.82
         },
         {
-          "clip_line_id": "TK5.01#6",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.4,
-          "bg": "t9_redflag3_fortress_paranoia_wall",
-          "motion": "push",
-          "text": "レッドフラッグ3: 敵対的な二元論的思考。",
-          "est_dur_s": 2.8,
-          "src_script": "5.07#6",
-          "characters_spoken": 20
-        },
-        {
-          "clip_line_id": "TK5.01#7",
-          "role": "H",
+          "code": "TK6.01#4",
+          "role": "D",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_redflag3_fortress_paranoia_wall",
-          "motion": "pan",
-          "text": "有害な組織は常に外部の世界への恐怖を煽り立て、自らこそが唯一の安全な避難所であると信じ込ませることで、あなたの認知を集団の檻に閉じ込めます。",
-          "est_dur_s": 9.9,
-          "src_script": "5.07#7",
-          "characters_spoken": 70
+          "bg": "t9_invisible_puppet_master_shadow",
+          "cam": "pan",
+          "text": "彼の手は凶器に一度も触れていませんが、すべての残虐行為は彼の絶対的命令から発していたのです。",
+          "source": "4.08#8",
+          "est_dur_s": 6.44
         },
         {
-          "clip_line_id": "TK5.01#8",
-          "role": "H",
-          "emotion": "neutral",
-          "speed_offset": -0.02,
-          "pause_after_s": 0.4,
-          "bg": "t9_redflag4_sacred_conscience_compass",
-          "motion": "still",
-          "text": "レッドフラッグ4: 自身の良心を他者に委ねてはならない。",
-          "est_dur_s": 3.8,
-          "src_script": "5.07#8",
-          "characters_spoken": 27
-        },
-        {
-          "clip_line_id": "TK5.01#9",
-          "role": "H",
+          "code": "TK6.01#5",
+          "role": "C",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.5,
-          "bg": "t9_inverted_cross_moral_confusion",
-          "motion": "push",
-          "text": "自称指導者が崇高な大義を名目に、法律や道徳的良心に反する行為を求めてきたなら、それは破滅へと続く最初の一歩に他なりません。",
-          "est_dur_s": 8.6,
-          "src_script": "5.07#9",
-          "characters_spoken": 61
+          "bg": "t9_corcoran_state_prison_watchtower",
+          "cam": "pan",
+          "text": "目覚めたリンダとは対照的に、チャールズ・マンソンは一度たりとも悔恨の情を見せませんでした。",
+          "source": "4.09#9",
+          "est_dur_s": 4.36
         },
         {
-          "clip_line_id": "TK5.01#10",
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t9_corcoran_state_prison_watchtower",
+          "cam": "still",
+          "text": "悪性自己愛の構造により、彼は獄中で息を引き取るまで自分を社会の被害者だと嘆き続けました。",
+          "source": "4.09#9",
+          "est_dur_s": 7.5
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t9_courtroom_gavel_bench",
+          "cam": "pull",
+          "text": "黒幕に下された判決は、他人の心を操って殺人を犯させることも許されざる大罪であるという証です。",
+          "source": "Chốt pháp lý",
+          "est_dur_s": 9.47
+        },
+        {
+          "code": "TK6.01#8",
           "role": "H",
           "emotion": "neutral",
           "speed_offset": -0.02,
           "pause_after_s": 0.0,
           "bg": "t9_amber_eyes_closing_dossier",
-          "motion": "still",
-          "text": "Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。",
-          "est_dur_s": 5.8,
-          "src_script": "CTA — kêu gọi xem tập đầy đủ",
-          "characters_spoken": 41
+          "cam": "still",
+          "text": "Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
-      ]
+      ],
+      "sfx": []
     }
-  },
-  "_language": "JA"
+  }
 }

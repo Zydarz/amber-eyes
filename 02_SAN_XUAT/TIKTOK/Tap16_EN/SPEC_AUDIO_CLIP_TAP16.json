@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP16.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 16 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "16",
+  "_title": "KẺ TƯỚC ĐOẠT MẠNG SỐNG CẢ GIA ĐÌNH ĐỂ 'ĐƯA HỌ LÊN THIÊN ĐÀNG' (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Ngôi nhà sáng đèn suốt một tháng & thảm kịch Breeze Knoll",
+      "lines_count": 9,
+      "est_dur_s": 63.2
+    },
+    "TK2": {
+      "name": "Chiếc kéo cắt mặt trong album ảnh & kịch bản đào tẩu",
+      "lines_count": 8,
+      "est_dur_s": 56.4
+    },
+    "TK3": {
+      "name": "Cơn ác mộng tài chính & Bức thư thú tội 5 trang",
+      "lines_count": 8,
+      "est_dur_s": 59.2
+    },
+    "TK4": {
+      "name": "Bẫy tâm lý OCPD & Ngụy biện đạo đức",
+      "lines_count": 9,
+      "est_dur_s": 57.3
+    },
+    "TK5": {
+      "name": "Bức tượng sáp lão hóa 18 năm của Frank Bender",
+      "lines_count": 9,
+      "est_dur_s": 64.5
+    },
+    "TK6": {
+      "name": "Cuộc gọi định mệnh từ hàng xóm & 5 án chung thân",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "The House Lit Up for a Month & the Breeze Knoll Tragedy",
+      "total_est_duration_s": 63.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "MANSION LIT UP FOR A MONTH WITHOUT A SOUL IN SIGHT",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "NIGHT OF DEC 7, 1971 · POLICE BREAK INTO BASEMENT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "5 MEMBERS OF JOHN LIST'S FAMILY DEAD SINCE NOV 9",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "NEARLY A 1-MONTH HEAD START TO VANISH",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c01_breeze_knoll_victorian_facade",
+          "cam": "pull",
+          "text": "The lights in the mansion burned bright for a full month, hymns echoed inside, yet not a single person ever stepped out.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_westfield_residential_avenue_spring",
+          "cam": "push",
+          "text": "In late nineteen seventy-one, in the affluent town of Westfield, New Jersey, an eerie silence settled over Breeze Knoll.",
+          "source": "1.02#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c07_snow_covered_porch_unread_mail",
+          "cam": "still",
+          "text": "Daily mail and newspapers gradually piled up on the snow-covered front porch.",
+          "source": "1.02#5",
+          "est_dur_s": 5.89
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c08_police_flashlight_entering_window",
+          "cam": "pan",
+          "text": "On the night of December seventh, nineteen seventy-one, police decided to pry open a basement window to get inside.",
+          "source": "1.09#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c09_freezing_corridor_silent_mansion",
+          "cam": "pull",
+          "text": "The heating system had been shut off weeks earlier, leaving the entire house freezing cold like ice.",
+          "source": "1.09#3",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c10_ballroom_sleeping_bags_tiffany_skylight",
+          "cam": "push",
+          "text": "In the grand ballroom, his wife Helen and three children lay neatly side by side on sleeping bags.",
+          "source": "1.09#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_breeze_knoll_grand_ballroom_empty",
+          "cam": "still",
+          "text": "In the third-floor attic room, his eighty-four-year-old mother Alma had also drawn her last breath.",
+          "source": "1.10#3",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a1_c12_chevrolet_impala_abandoned_airport",
+          "cam": "pan",
+          "text": "All five family members had been killed since November ninth, giving the perpetrator nearly a month's head start to vanish.",
+          "source": "1.10#1 & 1.11#3",
+          "est_dur_s": 7.9
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Scissors Through the Photo Albums & the Escape Script",
+      "total_est_duration_s": 56.4,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "CUT HIS OWN FACE OUT OF EVERY PHOTO ALBUM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "ERASED HIS OLD IDENTITY TO BE REBORN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#5",
+          "text": "EXCUSED KIDS FROM SCHOOL · STOPPED MAIL · RADIO ON",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "ABANDONED CAR AT AIRPORT · VANISHED FOR 18 YEARS",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c02_family_album_cutout_faces",
+          "cam": "pull",
+          "text": "He used scissors to cut his own face out of every family photograph before disappearing.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c01_detectives_dusting_empty_frames",
+          "cam": "push",
+          "text": "When detectives searched the nineteen-room mansion for an identification photo, they shuddered at the bizarre sight.",
+          "source": "2.02#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c03_sharp_scissors_cut_photos_floor",
+          "cam": "still",
+          "text": "Every album, wall portrait, and keepsake had been ransacked, leaving not a single photo of John List behind.",
+          "source": "2.02#3-4",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_carved_family_album_empty_silhouettes",
+          "cam": "pan",
+          "text": "It was a deliberate act of killing off his old identity to prepare for rebirth in a brand-new social persona.",
+          "source": "2.04#2",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c06_vintage_radio_humming_hymns",
+          "cam": "push",
+          "text": "Before locking the doors and leaving, List sent notes excusing the three children from school, stopped newspaper delivery, and left the radio playing nonstop.",
+          "source": "2.04#4-6",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c07_thermostat_cranked_freezing_cold",
+          "cam": "pull",
+          "text": "He turned the thermostat down to its lowest setting to buy more time to conceal the crime scene.",
+          "source": "2.04#7",
+          "est_dur_s": 5.63
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_chevrolet_impala_airport_parking_snow",
+          "cam": "still",
+          "text": "The family car was abandoned at New York's airport as a perfect decoy, and the phantom vanished without a trace for eighteen years.",
+          "source": "2.04#8 & 1.11#5",
+          "est_dur_s": 8.98
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "The Financial Nightmare & the 5-Page Confession Letter",
+      "total_est_duration_s": 59.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "UNEMPLOYED YET STILL WORE A SUIT TO WORK EVERY MORNING",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "DRAINED $200,000 FROM HIS ELDERLY MOTHER",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "16-YEAR-OLD DAUGHTER CRIED FOR HELP IN TEARS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "5-PAGE LETTER: SENDING HIS FAMILY TO HEAVEN",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c05_john_pretending_train_commute",
+          "cam": "pull",
+          "text": "Fired by the bank, he still put on a suit and carried his briefcase out every morning as if going to work, then sat all day at the train station.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.96
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c04_unemployment_bank_deficit_letters",
+          "cam": "push",
+          "text": "In the summer of nineteen seventy-one, John List lost his job, collapsing the sole income supporting the nineteen-room mansion.",
+          "source": "1.06#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_accountant_ledger_red_deficit_ink",
+          "cam": "still",
+          "text": "To preserve his respectable facade, he secretly drained two hundred thousand dollars from his elderly mother's savings account.",
+          "source": "1.06#5",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c06_patricia_theater_script_bedroom",
+          "cam": "pan",
+          "text": "Weeks before the tragedy, his sixteen-year-old daughter Patricia cried to me that she was afraid her father would do something terrible to the whole family.",
+          "source": "1.07#4-5",
+          "est_dur_s": 8.14
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c11_confession_letter_five_pages_pastor",
+          "cam": "push",
+          "text": "On a desk at the scene, police recovered a five-page letter addressed to the parish pastor.",
+          "source": "1.10#5",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_lutheran_cross_austere_study_wall",
+          "cam": "pull",
+          "text": "John List coldly wrote that he did it to send his family's souls to Heaven before they fell into poverty.",
+          "source": "1.10#6",
+          "est_dur_s": 7.8
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "Even more chillingly, he insisted that he himself had to stay alive to confess his sins to God before dying.",
+          "source": "1.10#7",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "The OCPD Trap & Moral Disengagement",
+      "total_est_duration_s": 57.3,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "KILLED HIS FAMILY YET BELIEVED HE WAS SAVING THEM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "OBSESSIVE-COMPULSIVE PERSONALITY DISORDER (OCPD)",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "MORAL DISENGAGEMENT MECHANISM",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "PROTECTING HIS EGO BEHIND A MASK OF FAITH",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c13_cognitive_dissonance_moral_trap",
+          "cam": "pull",
+          "text": "He took the lives of his entire family, yet the perpetrator believed he was doing the right thing.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c11_detectives_studying_ocpd_profile",
+          "cam": "push",
+          "text": "In criminal psychology, John List displayed classic traits of Obsessive-Compulsive Personality Disorder, or OCPD.",
+          "source": "3.02",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c02_ocpd_versus_ocd_distorted_mirror",
+          "cam": "still",
+          "text": "People with OCPD traits are intensely obsessed with order, honor, and rigid perfection, refusing to accept any flaw.",
+          "source": "3.02",
+          "est_dur_s": 7.26
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c04_chasm_between_perfection_ruin",
+          "cam": "pan",
+          "text": "When bankruptcy hit and he faced losing the mansion, his perfected ego stood on the brink of total collapse.",
+          "source": "3.04",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c07_moral_disengagement_scales_sin",
+          "cam": "pull",
+          "text": "To resolve that inner conflict, the mechanism of moral disengagement kicked in immediately.",
+          "source": "3.07",
+          "est_dur_s": 4.6
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c09_cognitive_compartmentalization_cabinet",
+          "cam": "push",
+          "text": "He convinced himself that letting his family live in poverty and lose their faith was worse than death.",
+          "source": "3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c02_john_list_conservative_suit_silhouette",
+          "cam": "still",
+          "text": "Behind the respectable mask of the Halo Effect, society overlooked every warning sign for years.",
+          "source": "1.04#6-8",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "In truth, what he protected was not his family's souls, but his own selfish pride.",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Frank Bender's 18-Year Age-Progressed Bust",
+      "total_est_duration_s": 64.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "A SCULPTED BUST EXPOSED AN 18-YEAR FUGITIVE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "FRANK BENDER · FORENSIC SCULPTOR",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "PREDICTED EVERY WRINKLE & PAIR OF GLASSES",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "MAY 21, 1989 · BROADCAST NATIONWIDE",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "pull",
+          "text": "A sculpted bust shaped from imagination exposed a fugitive who had been on the run for eighteen years.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c01_yellowed_mugshot_challenge",
+          "cam": "still",
+          "text": "For nearly two decades, John List's file gathered dust because police only had photographs from the nineteen-sixties.",
+          "source": "4.01",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c02_frank_bender_sculpting_studio",
+          "cam": "push",
+          "text": "In nineteen eighty-nine, America's Most Wanted turned to forensic sculptor Frank Bender.",
+          "source": "4.02",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_frank_bender_sculpting_clay_tools",
+          "cam": "pan",
+          "text": "Based on skull structure and psychological profiles from experts, Bender began sculpting John List's face at age sixty-three.",
+          "source": "4.03-4.04",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c03_richard_walter_profiler_notes",
+          "cam": "pull",
+          "text": "They predicted that with the rigid personality of an accountant, he would not change his style of dress or eyewear.",
+          "source": "4.03-4.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "push",
+          "text": "Bender placed a pair of thick horn-rimmed glasses on the bust, accurately modeling the wrinkles and receding hairline of age.",
+          "source": "4.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_vintage_crt_television_broadcast_amw",
+          "cam": "still",
+          "text": "On the night of May twenty-first, nineteen eighty-nine, the bust was broadcast live to tens of millions of viewers nationwide.",
+          "source": "4.05",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a4_c05_americas_most_wanted_broadcast_screen",
+          "cam": "still",
+          "text": "No one imagined that a miracle of clay and psychology was about to rip away the eighteen-year mask of the phantom of Breeze Knoll.",
+          "source": "Chốt đoạn",
+          "est_dur_s": 9.16
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "The Fateful Call from a Neighbor & 5 Life Sentences",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "THE BUST LOOKED IDENTICAL TO HER OLD NEIGHBOR",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "JUNE 1, 1989 · ROBERT CLARK ARRESTED IN VIRGINIA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "5 CONSECUTIVE LIFE SENTENCES",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "NOT A SINGLE SIGN OF REMORSE UNTIL DEATH",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c06_wanda_flannery_watching_tv_shock",
+          "cam": "pull",
+          "text": "While watching television, a woman froze when she saw a sculpted bust that looked identical to her former neighbor.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "N2",
+          "emotion": "surprised",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_colorado_neighbor_whispering_telephone",
+          "cam": "push",
+          "text": "I stared at the screen and blurted out to my daughter that the face was Bob Clark, our old neighbor in Colorado.",
+          "source": "4.06",
+          "est_dur_s": 8.63
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c09_telephone_call_hotline_tip",
+          "cam": "still",
+          "text": "Just eleven days after the broadcast, following a tip from Wanda Flanery's family, the FBI tracked him down in Virginia.",
+          "source": "4.09-4.10",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_richmond_accounting_office_desk_arrest",
+          "cam": "pan",
+          "text": "On June first, nineteen eighty-nine, John List was arrested right at his accounting desk under the alias Robert Clark.",
+          "source": "4.10",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c11_fingerprint_card_matching_records",
+          "cam": "push",
+          "text": "Though he flatly denied it, fingerprint matching brought an end to a charade that had lasted nearly two decades.",
+          "source": "4.11",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a5_c01_sentencing_five_life_terms",
+          "cam": "pull",
+          "text": "The court sentenced John List to five consecutive life terms, with no chance of parole.",
+          "source": "5.01",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a5_c03_trenton_prison_cemetery_tombstone",
+          "cam": "still",
+          "text": "Until his death in prison in two thousand eight, he never showed a single ounce of remorse, exposing the utter coldness of a control-obsessed mind.",
+          "source": "5.02-5.03",
+          "est_dur_s": 7.84
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Episode sixteen of Amber Eyes. Watch the full case file via the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

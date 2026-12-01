@@ -1,0 +1,843 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP19.json — audio specification for generating WAVs for 6 TikTok clips of Episode 19 (EN).",
+  "_episode": "19",
+  "_title": "THE 'DEMON IN MY HEAD' ACT (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "The 'Demon in My Head' Act in the Interrogation Room",
+      "lines_count": 9,
+      "est_dur_s": 62.8
+    },
+    "TK2": {
+      "name": "The Sandwich Test & The Detective's Logic Trap",
+      "lines_count": 8,
+      "est_dur_s": 54.4
+    },
+    "TK3": {
+      "name": "Three Self-Recorded Videos Shatter His Excuse",
+      "lines_count": 8,
+      "est_dur_s": 55.2
+    },
+    "TK4": {
+      "name": "Decoding Malingering: Faking Mental Illness to Evade Justice",
+      "lines_count": 9,
+      "est_dur_s": 61.3
+    },
+    "TK5": {
+      "name": "Escaping the Death Penalty by One Vote & 34 Life Sentences",
+      "lines_count": 9,
+      "est_dur_s": 61.4
+    },
+    "TK6": {
+      "name": "Information Gaps & The End Behind Prison Van Doors",
+      "lines_count": 8,
+      "est_dur_s": 57.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "The 'Demon in My Head' Act in the Interrogation Room",
+      "total_est_duration_s": 62.8,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "ACTING POSSESSED IN THE INTERROGATION ROOM",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "PARKLAND, FLORIDA · FEB 14, 2018",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "NIKOLAS CRUZ (19) & DETECTIVE JOHN CURCIO",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#7",
+          "text": "THE HIDDEN CEILING SURVEILLANCE CAMERA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "THE MONOLOGUE ONCE THE DOOR CLOSED",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a1_06_cruz_hospital_gown_hunched_shadow",
+          "cam": "pull",
+          "text": "Sitting in the interrogation room, he kept clutching his head, claiming a demon was commanding him.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_01_parkland_suburban_mist_dusk",
+          "cam": "push",
+          "text": "On the afternoon of February 14, 2018, tragedy struck Marjory Stoneman Douglas High School in Parkland, Florida.",
+          "source": "1.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_10_student_witness_hiding_classroom_shadows",
+          "cam": "still",
+          "text": "The fire alarm suddenly blared, triggering chaos and sheer terror inside the classrooms.",
+          "source": "1.07#2",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_05_interrogation_room_two_chairs_table",
+          "cam": "pan",
+          "text": "Hours later, nineteen-year-old suspect Nikolas Cruz sat across from veteran Detective John Curcio in a hospital gown.",
+          "source": "1.04#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_12_rejection_of_demon_excuse_broken_mask",
+          "cam": "still",
+          "text": "He kept his head down, mumbled, and deliberately paused to play the victim of manipulation.",
+          "source": "1.04#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_13_curcio_calm_piercing_gaze_shadow",
+          "cam": "push",
+          "text": "In interrogation practice, the rule is never to argue directly against hallucinations the subject invents.",
+          "source": "1.10#1",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_16_detective_leaves_room_closed_door",
+          "cam": "pan",
+          "text": "Detective Curcio stepped out of the room, leaving the suspect alone before a hidden surveillance camera.",
+          "source": "1.11#2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a1_17_ceiling_surveillance_camera_red_light",
+          "cam": "pull",
+          "text": "The moment the door closed, the perpetrator's entire solo performance immediately began.",
+          "source": "1.11#3 & 2.02#1",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "The Sandwich Test & The Detective's Logic Trap",
+      "total_est_duration_s": 54.4,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "THE SANDWICH TEST EXPOSES THE ACT",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "GLANCING AT THE ONE-WAY MIRROR BEFORE PERFORMING",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "DETECTIVE CURCIO'S LOGIC TRAP",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "LOCKING DOWN HIS LEGAL ESCAPE ROUTE",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_04_fast_food_paper_bag_and_water",
+          "cam": "pull",
+          "text": "With just a sandwich and a soda, the detective completely exposed the insanity act.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_03_peeking_at_mirror_calculating_eyes",
+          "cam": "push",
+          "text": "When alone, Cruz glanced at the one-way mirror, then clutched his head and performed to an empty room.",
+          "source": "2.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_05_eating_greedily_instinct_over_delusion",
+          "cam": "still",
+          "text": "Yet when Detective Curcio brought in food, he ate greedily with completely lucid instincts.",
+          "source": "2.04#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_06_verbal_trap_contradiction_question",
+          "cam": "pan",
+          "text": "I asked Cruz directly: if that voice gave orders all the time, why did he ignore it when doing what he wanted?",
+          "source": "2.06#1",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_07_curcio_direct_question_crossroads",
+          "cam": "push",
+          "text": "Specifically, when he wanted to buy a semi-automatic rifle, he made every decision himself without interference.",
+          "source": "2.06#2",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_08_cruz_looking_down_flustered_defeat",
+          "cam": "pull",
+          "text": "The question struck straight at the contradiction, leaving Cruz flustered, head down, unable to keep making excuses.",
+          "source": "2.06-2.07",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_09_acknowledgment_of_free_will_legal_lock",
+          "cam": "still",
+          "text": "Admitting free will right at the interrogation table locked down his legal escape route.",
+          "source": "2.07 & 2.09",
+          "est_dur_s": 6.27
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "Three Self-Recorded Videos Shatter His Excuse",
+      "total_est_duration_s": 55.2,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "3 SELF-RECORDED VIDEOS ON HIS PHONE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "PATHOLOGICAL TEARS OF SELF-PITY",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "LUCID & COHERENT BEFORE THE ATTACK",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "SHATTERING THE 'DEMON IN MY HEAD' ACT",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_13_smartphone_forensic_evidence_extraction",
+          "cam": "pull",
+          "text": "Sobbing that he had lost control, yet the data on his phone told the exact opposite story.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_10_two_brothers_embracing_interrogation_room",
+          "cam": "still",
+          "text": "When his younger brother Zachary Cruz was brought into the room, the suspect immediately burst into tears.",
+          "source": "2.08#1-2",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_12_crocodile_tears_instrumental_self_pity",
+          "cam": "push",
+          "text": "Those were tears of self-pity, starkly contrasting with his callousness toward seventeen victims.",
+          "source": "2.08#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_14_self_recorded_manifesto_video_playback",
+          "cam": "pan",
+          "text": "Searching his personal phone, investigators recovered three short videos recorded by Cruz himself.",
+          "source": "2.09#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_b2_cold_cellphone_video_recording_setup",
+          "cam": "pan",
+          "text": "In those clips, he spoke coherently and calmly, clearly laying out his plan to attack the school.",
+          "source": "2.09#2-3",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_16_tactical_gear_left_behind_stairwell",
+          "cam": "pull",
+          "text": "He prepared a tactical vest, hid his rifle in a guitar case, and calculated both his escape route and the crowd.",
+          "source": "2.10#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_17_falling_mask_true_predator_revealed",
+          "cam": "still",
+          "text": "Every detail proved cold calculation, completely shattering the 'demon in my head' act.",
+          "source": "2.10#3",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "Decoding Malingering: Faking Mental Illness to Evade Justice",
+      "total_est_duration_s": 61.3,
+      "bgm": "bgm_forensic_analysis.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "DR. CHARLES SCOTT DECODES THE PSYCHOLOGY",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "MALINGERING: FAKING MENTAL ILLNESS TO EVADE JUSTICE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "ANTISOCIAL PERSONALITY DISORDER",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "COMPLETELY DISMANTLING THE WALL OF EXCUSES",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a3_03_malingering_diagnostic_manual_dsm5",
+          "cam": "pull",
+          "text": "Why did forensic psychiatrists confirm Nikolas Cruz was completely lucid during the attack?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_01_forensic_psychiatrist_dossier_analysis",
+          "cam": "still",
+          "text": "Before the trial, prosecutors called Dr. Charles Scott, a leading forensic psychiatrist in the United States.",
+          "source": "3.02#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_04_genuine_psychosis_vs_movie_stereotype",
+          "cam": "pan",
+          "text": "In forensics, Malingering refers to intentionally fabricating or exaggerating symptoms to evade punishment.",
+          "source": "3.03#1-2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_05_clinical_inconsistency_proof_chart",
+          "cam": "pull",
+          "text": "Truly psychotic patients have continuous symptoms; they cannot switch them on and off only in front of detectives.",
+          "source": "3.03#3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_07_aspd_callous_unemotional_iceberg",
+          "cam": "push",
+          "text": "His profile revealed traits of Antisocial Personality Disorder, disregarding norms and lacking empathy.",
+          "source": "3.04#1-2",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_11_notoriety_seeking_spotlight_obsession",
+          "cam": "pan",
+          "text": "Combined with narcissistic wounds, he craved notoriety and wanted to become the center of America's attention.",
+          "source": "3.05 & 4.11",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_13_escalation_cycle_diagram_chalkboard",
+          "cam": "still",
+          "text": "This downward spiral escalated from adolescence through animal cruelty to school violence.",
+          "source": "3.06-3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a3_17_scientific_verdict_demolished_excuse",
+          "cam": "still",
+          "text": "Dr. Charles Scott's scientific analysis completely dismantled the defense's wall of excuses.",
+          "source": "3.08#1-2",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Escaping the Death Penalty by One Vote & 34 Life Sentences",
+      "total_est_duration_s": 61.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "WHY HE ESCAPED DEATH DESPITE 17 LIVES LOST",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "FLORIDA'S 12/12 UNANIMOUS JURY RULE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#5",
+          "text": "34 CONSECUTIVE LIFE SENTENCES WITHOUT PAROLE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "FLORIDA REFORMS THE LAW AFTER THE TRIAL",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a4_05_florida_unanimous_jury_ballot_box",
+          "cam": "pull",
+          "text": "After taking seventeen lives in a tragedy, how did Nikolas Cruz still escape the death penalty?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_01_broward_county_courthouse_exterior_steps",
+          "cam": "still",
+          "text": "In the fall of 2022, the sentencing trial entered its decisive phase at the Broward County Courthouse in Florida.",
+          "source": "4.02#1",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_06_divided_jury_deliberation_shadows",
+          "cam": "pan",
+          "text": "Florida law at the time required a unanimous twelve-out-of-twelve jury vote for a death sentence.",
+          "source": "4.04#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_12_juror_reflection_heavy_burden_justice",
+          "cam": "pull",
+          "text": "We confronted the most agonizing evidence, yet we could not reach a unanimous decision.",
+          "source": "4.09#2",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_10_judge_scherer_formal_sentencing_gavel",
+          "cam": "push",
+          "text": "On November 2, 2022, Judge Elizabeth Scherer sentenced Cruz to thirty-four consecutive life terms.",
+          "source": "4.08#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_11_cruz_sentencing_collapse_of_grandeur",
+          "cam": "still",
+          "text": "All thirty-four life sentences carry zero possibility of parole.",
+          "source": "4.08#2",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_14_florida_legislature_statute_reform_book",
+          "cam": "push",
+          "text": "Immediately after this historic trial, Florida reformed its law, abolishing the unanimous twelve-vote requirement.",
+          "source": "4.10#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a4_15_total_collapse_of_dark_narcissism",
+          "cam": "still",
+          "text": "For someone obsessed with notoriety like Cruz, permanent life in prison is the total collapse of the narcissistic ego.",
+          "source": "4.11#1",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Information Gaps & The End Behind Prison Van Doors",
+      "total_est_duration_s": 57.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "MISSED WARNINGS BEFORE THE TRAGEDY",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "BEHAVIORAL THREAT ASSESSMENT MODEL",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#5",
+          "text": "SERVING PERMANENT LIFE IN FLORIDA",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "VIGILANCE TO PROTECT THE COMMUNITY",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a5_03_missed_red_flags_timeline_investigation",
+          "cam": "pull",
+          "text": "Years before the Parkland tragedy, numerous warnings were sent, yet all of them were overlooked.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_09_deputy_peterson_moral_injury_frozen",
+          "cam": "push",
+          "text": "Authorities were forced to acknowledge painful failures in receiving and processing information.",
+          "source": "5.03#1-2",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_05_behavioral_threat_assessment_btam_manual",
+          "cam": "still",
+          "text": "From this costly lesson, Behavioral Threat Assessment models were strengthened to stop violence early.",
+          "source": "5.04#1-2",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_01_heroic_teacher_sacrifice_memorial_shadow",
+          "cam": "pan",
+          "text": "What lingers deepest after the trial is the memory of seventeen innocent lives and the teachers' sacrifice.",
+          "source": "5.02#1-2",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_16_armored_prison_van_departing_twilight",
+          "cam": "pan",
+          "text": "The armored prison van doors slammed shut, taking Nikolas Cruz to Florida State Prison for life.",
+          "source": "4.12#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_08_maximum_security_prison_cell_void",
+          "cam": "still",
+          "text": "The perpetrator's social existence effectively ended the moment the handcuffs locked.",
+          "source": "4.12#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a5_06_community_vigilance_chain_of_protection",
+          "cam": "pull",
+          "text": "Justice was served, yet protecting the community demands vigilance toward every warning sign.",
+          "source": "Chốt Tập 19",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Episode nineteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

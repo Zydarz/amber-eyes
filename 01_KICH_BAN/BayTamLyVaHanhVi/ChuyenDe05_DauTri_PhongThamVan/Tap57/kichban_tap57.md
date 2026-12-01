@@ -253,6 +253,69 @@ Bạn phải liên tục gồng mình kiểm soát hàng trăm biến số và l
 Chỉ có sự thật mới mang lại cho bộ não sự thanh thản và tự do tuyệt đối.
 Khi bạn nói thật, bạn không cần phải ghi nhớ bất kỳ kịch bản nào, bởi vì hiện thực khách quan đã là kịch bản vững chắc nhất rồi.
 
+**HOST** *(Mở rộng phân tích về ranh giới giữa trí nhớ tự nhiên và kịch bản dàn dựng)*:
+Kỹ thuật kể ngược dòng thời gian không chỉ là một mẹo hỏi cung, mà là một bài kiểm tra trực diện đối với cấu trúc ký ức của con người.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu về tải trọng nhận thức và sự sụp đổ của kịch bản giả)*:
+Khi một người thực sự trải qua một biến cố, ký ức của họ được lưu trữ đa chiều: gắn với mùi hương, âm thanh, nhiệt độ và vị trí không gian xung quanh.
+Do đó, dù bạn yêu cầu họ kể xuôi từ sáng đến tối hay kể ngược từ tối về sáng, họ vẫn có thể lần theo các mốc cảm giác thực tế đó để tái hiện lại sự việc một cách mạch lạc.
+Ngược lại, kẻ nói dối như Jodi Arias hay Darlie Routier chỉ học thuộc lòng một chuỗi hành động tuyến tính được sắp xếp sẵn trong đầu.
+Khi điều tra viên bất ngờ yêu cầu tua ngược cuốn băng thời gian, vùng Vỏ Não Trước Trán của kẻ nói dối phải làm việc quá tải để tính toán lại trình tự nhân quả.
+Chỉ cần một câu hỏi nhỏ về việc ai đứng ở đâu trước khi tiếng động vang lên, toàn bộ kịch bản giả lập sẽ lập tức đứt gãy và để lộ ra những mâu thuẫn không thể vá víu.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ kinh nghiệm kết hợp kể ngược với sơ đồ không gian)*:
+Trong thực chiến tại phòng thẩm vấn, chúng tôi thường kết hợp kỹ thuật kể ngược dòng thời gian với yêu cầu vẽ sơ đồ hiện trường.
+Khi nghi phạm vừa phải tập trung tua ngược thời gian bằng lời nói, vừa phải dùng tay vẽ lại vị trí đồ vật trên giấy, khả năng kiểm soát biểu cảm và che giấu sự thật của họ gần như bằng không.
+Những kẻ tự tin nhất vào trí thông minh của mình thường bị đánh bại chính bởi sự quá tải nhận thức này.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ấn tượng về sức mạnh của tâm lý học nhận thức)*:
+Thật kỳ diệu khi thấy khoa học không cần dùng đến bất kỳ sự đe dọa nào mà vẫn có thể bẻ gãy những lời nói dối tinh vi nhất chỉ bằng cách thay đổi chiều thời gian của câu hỏi.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về tính trung thực)*:
+Đúng là sự thật luôn có sức sống tự nhiên và bền vững, còn sự dối trá dù được tô vẽ công phu đến đâu cũng sẽ sụp đổ khi bị đặt dưới ánh sáng của logic và thời gian.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Kỹ thuật kể ngược dòng thời gian đã chứng minh một chân lý giản dị nhưng đầy uy lực: trí nhớ thật có thể đi lùi, còn kịch bản giả thì chỉ có thể đi tới.
+Khi bị đặt dưới áp lực phải tua ngược lại từng phút giây của hiện trường, những lỗ hổng trong lời khai của Jodi Arias hay Darlie Routier lập tức hiện nguyên hình.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về cảm giác của người nói thật khi kể ngược)*:
+Thưa Điều tra viên, nếu một người hoàn toàn vô tội bị yêu cầu kể ngược lại sự việc, họ có bị lúng túng hay nhầm lẫn vì căng thẳng không ạ?
+
+**ĐIỀU TRA VIÊN** *(Giải thích sự khác biệt giữa lúng túng tự nhiên và sụp đổ kịch bản)*:
+Câu hỏi rất hay. Người nói thật khi kể ngược có thể sẽ kể chậm lại một chút để nhớ, nhưng các mốc không gian, thời gian và chi tiết cảm giác của họ vẫn khớp nhau hoàn toàn.
+Họ thậm chí còn nhớ thêm được những chi tiết mới mà lúc kể xuôi họ vô tình bỏ sót.
+Ngược lại, kẻ nói dối không chỉ chậm lại mà còn bị "đóng băng" hoặc tự mâu thuẫn với chính những gì mình vừa khai trước đó năm phút.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung góc nhìn khoa học)*:
+Bởi vì người nói thật đang truy xuất dữ liệu từ vùng Hồi Hải Mã — nơi lưu giữ ký ức thật — nên họ không tốn nhiều năng lượng để bịa đặt.
+Trong khi đó, kẻ nói dối phải dùng Vỏ Não Trước Trán để vừa giữ kịch bản cũ, vừa tính toán kịch bản ngược, dẫn đến quá tải nhận thức.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết)*:
+Thật sự khâm phục trí tuệ của các nhà tâm lý học nhận thức khi biến một thao tác đơn giản như kể ngược thời gian thành vũ khí vạch trần sự dối trá.
+
+**HOST** *(Mở màn Hồi 5)*:
+Hãy cùng bước vào Hồi 5 để tổng kết những nguyên tắc vàng của kỹ thuật kể ngược dòng thời gian trong phỏng vấn nhận thức.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung thêm về cách áp dụng linh hoạt trong thực tế)*:
+Trong thực tế, chúng tôi không chỉ yêu cầu nghi phạm kể ngược một lần, mà có thể chọn ngẫu nhiên một mốc thời gian ở giữa câu chuyện và yêu cầu họ lùi lại từ đó.
+Cách làm này khiến những kẻ đã học thuộc lòng kịch bản hoàn toàn mất phương hướng vì chúng không biết phải bắt đầu tua ngược từ điểm nào.
+
+**CHUYÊN GIA TÂM LÝ** *(Đồng tình)*:
+Đó là một biến thể rất thông minh của phỏng vấn nhận thức, giúp tối đa hóa sự khác biệt giữa ký ức trải nghiệm thật và kịch bản bịa đặt.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ)*:
+Nghe xong mới thấy tâm lý học thực sự là một vũ khí sắc bén nhưng đầy nhân văn trong phòng thẩm vấn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định)*:
+Nó giúp tìm ra sự thật mà không cần đến bất kỳ hành vi bức cung hay bạo lực tinh thần nào.
+
+**HOST** *(Nhấn mạnh thêm trước khi vào Hồi 5)*:
+Thời gian luôn là thước đo công bằng nhất đối với mọi lời khai trong phòng thẩm vấn.
+Hãy cùng bước vào Hồi 5 để ghi nhớ những nguyên tắc cốt lõi của kỹ thuật kể ngược dòng thời gian.
+Phần tổng kết sẽ giúp bạn nắm vững cách thức hoạt động của trí nhớ và logic thời gian.
+Những bài học này không chỉ hữu ích trong điều tra mà còn giúp bạn rèn luyện tư duy phản biện sắc bén.
+Hãy cùng lắng nghe những đúc kết cuối cùng của tập phim.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN NHẬN DIỆN SỰ THẬT QUA THỜI GIAN

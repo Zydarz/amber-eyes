@@ -256,6 +256,47 @@ Nhưng nếu không biết kiềm chế, chiếc ngăn tăm tối đó sẽ ngà
 Sự chính trực thực sự là khi bạn hành động đúng đắn ngay cả khi không có ai nhìn thấy.
 Chỉ có sự hợp nhất giữa con người bên ngoài và đạo đức bên trong mới mang lại cho chúng ta sự bình an đích thực.
 
+**HOST** *(Mở rộng phân tích về ranh giới đạo đức và tâm lý học của sự đồng cảm chiến lược)*:
+Cuộc đối đầu kéo dài mười giờ đồng hồ giữa Thám tử Jim Smyth và Đại tá Russell Williams là một minh chứng sống động cho thấy sức mạnh của trí tuệ vượt lên trên bạo lực.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu về cơ chế tự bào chữa và điểm gãy của cái tôi kiêu hãnh)*:
+Những kẻ phạm tội có địa vị xã hội cao như Russell Williams thường sống trong một lớp vỏ bọc hào quang cực kỳ dày đặc.
+Hắn quen được người khác kính trọng, quen ra lệnh và quen kiểm soát mọi tình huống.
+Nếu điều tra viên bước vào phòng với thái độ quát tháo hay sỉ nhục, bản năng phòng vệ của cái tôi kiêu hãnh sẽ lập tức dựng lên một bức tường thép, khiến hắn im lặng tuyệt đối.
+Thay vào đó, Jim Smyth đã dùng chiến thuật giảm nhẹ tính đạo đức để mở một cánh cửa thoát hiểm cho lòng tự trọng của Williams.
+Ông giúp Williams tin rằng việc hợp tác và chỉ nơi giấu thi thể nạn nhân là hành động cuối cùng của một người đàn ông còn chút lương tri để gia đình nạn nhân được an ủi.
+Chính sự dẫn dắt tinh tế đó đã đánh sập hoàn toàn hệ thống tự bào chữa của tên sát nhân, biến một viên chỉ huy lạnh lùng thành một người đàn ông gục đầu nhận tội.
+
+**ĐIỀU TRA VIÊN** *(Nhấn mạnh lại nguyên tắc vàng trong đào tạo điều tra viên)*:
+Tuy nhiên, tôi luôn nhắc nhở các đồng nghiệp trẻ rằng: Giảm nhẹ tính đạo đức là một nghệ thuật đòi hỏi sự chuẩn mực pháp lý tuyệt đối.
+Chúng ta chỉ được phép giảm nhẹ gánh nặng tâm lý để nghi phạm dám đối diện với sự thật, tuyệt đối không bao giờ được hứa hẹn miễn tội hay giảm án thay cho tòa án.
+Sự tôn trọng pháp luật và tôn trọng sự thật khách quan luôn phải là kim chỉ nam trong mọi cuộc thẩm vấn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự khâm phục bản lĩnh của người làm án)*:
+Để giữ được sự điềm tĩnh và tôn trọng trước một kẻ đã gây ra những tội ác kinh hoàng như vậy, bản lĩnh tâm lý của Thám tử Jim Smyth thực sự đáng kinh ngạc.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết bài học về sự tỉnh táo)*:
+Và bài học này cũng nhắc nhở mỗi chúng ta: sức mạnh thực sự không nằm ở sự ồn ào hay áp đặt, mà nằm ở sự kiên nhẫn, trí tuệ và khả năng thấu hiểu tâm lý con người.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Cuộc đối đầu giữa Thám tử Jim Smyth và Đại tá Russell Williams không chỉ là một hồ sơ phá án kinh điển, mà còn là một bài học sâu sắc về bản chất con người.
+Ngay cả những người có học thức cao, địa vị lớn và vẻ ngoài đạo mạo nhất cũng có thể che giấu những góc khuất tăm tối không ai ngờ tới.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về sự sụp đổ của hình tượng)*:
+Điều khiến tôi ám ảnh nhất ở vụ án này là hình ảnh một vị đại tá không quân được cả đất nước kính trọng lại ngồi gục đầu thừa nhận tội ác man rợ.
+Nó cho thấy hiệu ứng hào quang xã hội có thể đánh lừa chúng ta sâu sắc đến mức nào.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đúng vậy, danh tiếng và quyền lực không bao giờ là bảo chứng cho nhân cách.
+Chỉ có sự minh bạch của pháp luật và những bằng chứng khoa học khách quan mới có thể lột bỏ mọi lớp mặt nạ hào nhoáng đó.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh lại)*:
+Và chính sự thấu hiểu tâm lý tinh tế của Thám tử Jim Smyth đã giúp công lý không phải tốn thêm nhiều năm trời tìm kiếm thi thể nạn nhân.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Đó là đỉnh cao của nghệ thuật thẩm vấn: giữ vững nguyên tắc pháp luật, tôn trọng nhân phẩm con người nhưng kiên quyết không thỏa hiệp với cái ác.
+Hãy cùng bước vào Hồi 5 để đúc kết ranh giới đạo đức và nghệ thuật thuyết phục trong phòng thẩm vấn.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN NHẬN DIỆN SỰ THAO TÚNG ĐỒNG CẢM

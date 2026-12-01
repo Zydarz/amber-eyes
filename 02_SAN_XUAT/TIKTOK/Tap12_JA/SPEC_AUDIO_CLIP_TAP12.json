@@ -1,704 +1,572 @@
 {
-  "TK1": {
-    "title": "慈善の仮面と人民寺院の政治的盲点",
-    "theme": "ハロー効果と政治的盲点",
-    "hook": "人種融和の理想郷、慈善活動の英雄。なぜ社会全体が完璧に欺かれたのか？",
-    "total_dur_est": 75.3,
-    "bgm": "bgm_cello_sad.mp3",
-    "sfx": [
-      "amb_wind_cold.wav（環境音）",
-      "fx_crowd_applause.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK1.01#1",
-        "text": "人民寺院ファイル · 1970年代サンフランシスコ",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK1.01#3",
-        "text": "サンフランシスコ住宅局長の公職",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#4",
-        "text": "ハロー効果と政治的盲点の形成",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#6",
-        "text": "社会的反発を恐れて麻痺した法執行機関",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#7",
-        "text": "慈善のヴェールの裏の全体主義的支配",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK1.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "創設者であるジェームズ・ウォーレン・ジョーンズは、恵まれない人々のための無料食堂や養老院、更生施設を開設し、情熱的な社会事業家としての名声を確立しました。",
-        "source": "1.04#3",
-        "bg": "t12_racial_harmony_facade",
-        "camera": "still",
-        "dur_est": 12.06
-      },
-      {
-        "id": "TK1.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼は様々な人種の孤児を養子に迎え入れ、自らの家族を「レインボー・ファミリー」と呼んで博愛の理想を宣伝する看板に仕立て上げました。",
-        "source": "1.04#4",
-        "bg": "t12_racial_harmony_facade",
-        "camera": "pan",
-        "dur_est": 10.02
-      },
-      {
-        "id": "TK1.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "非の打ち所のない道徳的仮面を盾に、彼はカリフォルニア州の有力政治家たちと親密な関係を築き、サンフランシスコ市住宅委員会の委員長にまで任命されたのです。",
-        "source": "1.04#6",
-        "bg": "t12_charity_soup_kitchen_bread",
-        "camera": "push",
-        "dur_est": 11.75
-      },
-      {
-        "id": "TK1.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "この「ハロー効果」と当時の巨大な「政治的盲点」が結びつき、教団を取り巻く不可侵の防壁が築き上げられました。",
-        "source": "1.04#7",
-        "bg": "t12_san_francisco_temple_expansion",
-        "camera": "still",
-        "dur_est": 8.3
-      },
-      {
-        "id": "TK1.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "公民権運動の激動の直後、政治家たちは人種融和の象徴を渇望し、数千人の忠実な信者が組織的にもたらす規律ある票田に深く依存していました。",
-        "source": "1.04#8",
-        "bg": "t12_san_francisco_temple_expansion",
-        "camera": "pan",
-        "dur_est": 10.34
-      },
-      {
-        "id": "TK1.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "世論からの非難を恐れるあまり、捜査機関や法執行機関の監督機能は麻痺し、無数の不吉な兆候が長年にわたって意図的に見過ごされ続けました。",
-        "source": "1.04#10",
-        "bg": "t12_city_hall_political_alliances",
-        "camera": "push",
-        "dur_est": 10.34
-      },
-      {
-        "id": "TK1.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "しかし、その華麗な慈善という緞帳の裏側では、暴力と緻密な統制によって維持される閉鎖的な独裁帝国が作動していました。",
-        "source": "1.06#1",
-        "bg": "t12_iron_fist_behind_velvet_curtain",
-        "camera": "still",
-        "dur_est": 8.93
-      }
-    ]
+  "_readme": "SPEC_AUDIO_CLIP_TAP12.json — 第12話（JA）TikTokクリップ6本の音声生成用仕様書。",
+  "_episode": "12",
+  "_title": "ジョーンズタウンの悲劇 — ジム・ジョーンズと人民寺院 (6 TK)",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
   },
-  "TK2": {
-    "title": "密林の楽園か、それとも閉鎖された心理的監獄か？",
-    "theme": "現実からの隔離と家族解体による絶対支配",
-    "hook": "財産を売り払い、旅券を没収される。約束の地が逃げ場なき牢獄と化した瞬間。",
-    "total_dur_est": 72.8,
-    "bgm": "bgm_ambient_deep.mp3",
-    "sfx": [
-      "amb_jungle_insects.wav（環境音）",
-      "fx_trunk_lock.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK2.01#1",
-        "text": "精神浄化：公衆の面前での強制侮辱",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#3",
-        "text": "全財産の没収と血縁ネットワークの解体",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#5",
-        "text": "到着と同時に没収されたパスポートと所持金",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK2.01#7",
-        "text": "脱走を阻む武装警備隊の24時間警戒",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#8",
-        "text": "母親としての直感と脱出への決意",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK2.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "ジム・ジョーンズは密かに「精神浄化」と呼ばれる集団総括集会を組織していました。",
-        "source": "1.06#2",
-        "bg": "t12_iron_fist_behind_velvet_curtain",
-        "camera": "pan",
-        "dur_est": 6.11
-      },
-      {
-        "id": "TK2.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼は血のつながった家族の絆を巧妙に破壊し、自分こそが絶対的な真理を握る唯一の慈父であると思い込ませました。",
-        "source": "1.06#4",
-        "bg": "t12_catharsis_session_interrogation",
-        "camera": "push",
-        "dur_est": 8.3
-      },
-      {
-        "id": "TK2.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "さらに彼は信者たちを説得し、持ち家を売却させ、全財産や社会保障給付金を教団へ引き渡して共同の理想に捧げるよう迫りました。",
-        "source": "1.06#5",
-        "bg": "t12_property_surrender_passbooks",
-        "camera": "still",
-        "dur_est": 9.4
-      },
-      {
-        "id": "TK2.01#4",
-        "role": "N1",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "ガイアナの人里離れた未開の地に初めて降り立った信者の心境を想像してみてください。",
-        "source": "1.07#1",
-        "bg": "t12_utopian_promise_mirage",
-        "camera": "still",
-        "dur_est": 6.61
-      },
-      {
-        "id": "TK2.01#5",
-        "role": "N1",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "しかしジョーンズタウンに到着した瞬間、私たちのパスポートや所持金はすべて、入り口で教団幹部に没収されてしまったのです。",
-        "source": "1.07#3",
-        "bg": "t12_confiscated_passports_trunk",
-        "camera": "pull",
-        "dur_est": 9.74
-      },
-      {
-        "id": "TK2.01#6",
-        "role": "N1",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "毎日、赤道直下の容赦ない日差しの中、わずかな白米と薄いスープだけの食事で、11時間にも及ぶ過酷な農作業を強いられました。",
-        "source": "1.07#4",
-        "bg": "t12_confiscated_passports_trunk",
-        "camera": "push",
-        "dur_est": 9.91
-      },
-      {
-        "id": "TK2.01#7",
-        "role": "N1",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "居住区の周囲には、銃を携えた警備部隊の男たちが昼夜を問わず厳重に巡回していました。",
-        "source": "1.07#5",
-        "bg": "t12_equatorial_forced_labor_fields",
-        "camera": "still",
-        "dur_est": 6.77
-      },
-      {
-        "id": "TK2.01#8",
-        "role": "N1",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.0,
-        "text": "母親としての直感が、幼い息子の頭上に恐ろしい破滅が迫っていることを告げており、私は何としても脱出する方法を見つけ出さなければなりませんでした。",
-        "source": "1.07#8",
-        "bg": "t12_inescapable_labor_camp_cage",
-        "camera": "push",
-        "dur_est": 11.73
-      }
-    ]
+  "_clips_summary": {
+    "TK1": {
+      "name": "レインボー・ファミリーと政治的盲点",
+      "lines_count": 8,
+      "est_dur_s": 52.7
+    },
+    "TK2": {
+      "name": "ジャングルの楽園から脱出不能の収容所へ",
+      "lines_count": 8,
+      "est_dur_s": 49.5
+    },
+    "TK3": {
+      "name": "ミルグラムの罠：なぜ918人は服従したのか？",
+      "lines_count": 8,
+      "est_dur_s": 43.6
+    },
+    "TK4": {
+      "name": "集団浅慮（グループシンク）：巨大な盲点",
+      "lines_count": 8,
+      "est_dur_s": 45.0
+    },
+    "TK5": {
+      "name": "死のテープ Q 042：運命の44分間",
+      "lines_count": 9,
+      "est_dur_s": 53.2
+    },
+    "TK6": {
+      "name": "クリスティーン・ミラー：孤独な良心の声",
+      "lines_count": 8,
+      "est_dur_s": 50.5
+    }
   },
-  "TK3": {
-    "title": "集団浅慮（グループシンク）とミルグラム服従の罠",
-    "theme": "権威への服従実験と集団浅慮の認知トラップ",
-    "hook": "なぜ918人もの人間が抵抗せず破滅へ向かったのか？ 群集心理の暗黒メカニズム。",
-    "total_dur_est": 85.4,
-    "bgm": "bgm_piano_minimal.mp3",
-    "sfx": [
-      "amb_room_tone.wav（環境音）",
-      "fx_clock_ticking.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK3.01#1",
-        "text": "最大の疑問：なぜ抵抗なく従ったのか？",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#3",
-        "text": "ミルグラム実験：道徳的責任の権威への委譲",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK3.01#5",
-        "text": "アーヴィング・ジャニス：集団浅慮（グループシンク）",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK3.01#7",
-        "text": "フット・イン・ザ・ドア：コミットメントのエスカレーション",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#8",
-        "text": "自発的盲従を生み出す完全な心理的罠",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK3.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "ジョーンズタウンの惨劇を振り返る時、過去数十年にわたり人類を苦しめ続けてきた最大の問いがあります――それは「なぜか」ということです。",
-        "source": "3.02#1",
-        "bg": "t12_unanswered_question_diorama",
-        "camera": "pan",
-        "dur_est": 10.34
-      },
-      {
-        "id": "TK3.01#2",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "ジョーンズタウンを支配していた第一の、そして最も根源的な現象は、心理学者スタンレー・ミルグラムの実験で実証された「権威への服従」です。",
-        "source": "3.03#1",
-        "bg": "t12_milgram_experiment_shock_generator",
-        "camera": "push",
-        "dur_est": 11.64
-      },
-      {
-        "id": "TK3.01#3",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "ミルグラムの実験は、人間が正当な権威者とみなした人物に対峙した時、自らの道徳的責任を命令を下す側へと委譲してしまう傾向があることを示しました。",
-        "source": "3.03#2",
-        "bg": "t12_milgram_experiment_shock_generator",
-        "camera": "still",
-        "dur_est": 12.34
-      },
-      {
-        "id": "TK3.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "個人的な権威への服従にとどまらず、ジム・ジョーンズは集団の同調圧力を徹底的に利用して、あらゆる独立した思考を圧殺しました。",
-        "source": "3.04#1",
-        "bg": "t12_groupthink_hostile_mob_shadows",
-        "camera": "still",
-        "dur_est": 9.55
-      },
-      {
-        "id": "TK3.01#5",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "心理学者アーヴィング・ジャニスが提唱した「集団浅慮」の概念は、凝集性の高い集団がいかにして破滅的で非合理な決定に至るかを鮮やかに説明します。",
-        "source": "3.05#1",
-        "bg": "t12_cognitive_dissonance_scales",
-        "camera": "pull",
-        "dur_est": 12.16
-      },
-      {
-        "id": "TK3.01#6",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "集団内の調和や忠誠心を維持することが客観的な現実評価よりも優先される時、集団には巨大な認知的盲点が形成されます。",
-        "source": "3.05#2",
-        "bg": "t12_cognitive_dissonance_scales",
-        "camera": "push",
-        "dur_est": 9.73
-      },
-      {
-        "id": "TK3.01#7",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "この歪みは、「段階的要請法（フット・イン・ザ・ドア・テクニック）」という心理的技術によって強固に補強されていました。",
-        "source": "3.05#4",
-        "bg": "t12_closed_circle_of_stools",
-        "camera": "pan",
-        "dur_est": 10.08
-      },
-      {
-        "id": "TK3.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "これは、人間を盲目的な自発的服従へと閉じ込める、完璧な心理的罠でした。",
-        "source": "3.05#13",
-        "bg": "t12_staircase_into_blackness",
-        "camera": "pull",
-        "dur_est": 6.08
-      }
-    ]
-  },
-  "TK4": {
-    "title": "死のテープQ042と孤立した抵抗の声",
-    "theme": "中和の技術（自己正当化）と孤立した独立良心の勇気",
-    "hook": "FBI機密解除テープQ042・44分間の肉声。教祖に立ち向かった唯一の女性。",
-    "total_dur_est": 80.3,
-    "bgm": "bgm_violin_heart.mp3",
-    "sfx": [
-      "amb_tape_hiss.wav（環境音）",
-      "fx_cassette_play.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK4.01#1",
-        "text": "FBI機密解除証拠：死のテープQ042",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK4.01#2",
-        "text": "1978年11月18日の真実を刻む44分間の生録音",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#4",
-        "text": "クリスティーン・ミラー（60歳）：たった一人の抵抗",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK4.01#6",
-        "text": "「命がある限り、人間にはまだ希望があるはず」",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#8",
-        "text": "子どもたちの命を守ろうとした独立した良心",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK4.01#1",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "後に米国政府によって機密解除された記録の中に、現代史上最も不気味で衝撃的な物証が存在します――それが「死のテープQ042」です。",
-        "source": "2.11#1",
-        "bg": "t12_knife_attack_scuffle_pavilion",
-        "camera": "pull",
-        "dur_est": 11.17
-      },
-      {
-        "id": "TK4.01#2",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "これは、1978年11月18日の運命の午後に中央集会所で起きた音声の全記録を収めた、44分間のカセットテープです。",
-        "source": "2.11#2",
-        "bg": "t12_knife_attack_scuffle_pavilion",
-        "camera": "push",
-        "dur_est": 9.94
-      },
-      {
-        "id": "TK4.01#3",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "テープの中でジョーンズは、ライアン議員の視察団が滑走路で襲撃され、飛行機が密林に墜落しつつあると群衆に告げています。",
-        "source": "2.11#3",
-        "bg": "t12_old_radio_receiver_dark",
-        "camera": "still",
-        "dur_est": 10.12
-      },
-      {
-        "id": "TK4.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "その勇敢な女性の名はクリスティーン・ミラー、教団に長年身を捧げてきた60歳前後の黒人女性でした。",
-        "source": "4.04#1",
-        "bg": "t12_miller_silhouette_at_microphone",
-        "camera": "pull",
-        "dur_est": 7.52
-      },
-      {
-        "id": "TK4.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "集団の命を終わらせるというジョーンズの計画を聞いた彼女は、ためらうことなく立ち上がり、共同体全体の面前で首謀者を問い詰めたのです。",
-        "source": "4.04#2",
-        "bg": "t12_miller_silhouette_at_microphone",
-        "camera": "push",
-        "dur_est": 10.18
-      },
-      {
-        "id": "TK4.01#6",
-        "role": "H",
-        "emotion": "fearful",
-        "speed": -0.03,
-        "pause_after": 0.6,
-        "text": "彼女の明晰で揺るぎない言葉が、テープの中に鮮明に残されています――「命がある限り、人間には希望があると私は信じます」と。",
-        "source": "4.04#3",
-        "bg": "t12_empty_microphone_after_crowd",
-        "camera": "still",
-        "dur_est": 9.4
-      },
-      {
-        "id": "TK4.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "しかし、クリスティーン・ミラーの筋道の通った異議申し立てに対し、ジョーンズは激しい苛立ちと冷酷な拒絶で応えるのみでした。",
-        "source": "4.06#1",
-        "bg": "t12_raised_fist_behind_microphone",
-        "camera": "still",
-        "dur_est": 9.4
-      },
-      {
-        "id": "TK4.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "ミラー氏の行動は、恐怖の境界を越えて幼い命を守ろうとした「独立した良心」の力強さを示しています。",
-        "source": "4.07#5",
-        "bg": "t12_brass_compass_on_bare_table",
-        "camera": "still",
-        "dur_est": 8.34
-      }
-    ]
-  },
-  "TK5": {
-    "title": "被害者学と生き残るための4つの危険信号",
-    "theme": "被害者学と生存のための4つの警告サイン",
-    "hook": "破壊的カルトや心理操作の罠から命を守る「4つの危険信号」。",
-    "total_dur_est": 81.8,
-    "bgm": "bgm_piano_warm.mp3",
-    "sfx": [
-      "amb_room_tone.wav（環境音）",
-      "fx_page_turn.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK5.01#1",
-        "text": "生き残るための4つの危険信号 · 理性と直感",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#2",
-        "text": "第1の警告：外部社会・親族からの完全な孤立化",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#4",
-        "text": "第2の警告：経済的支配と身分証明書類の没収",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#6",
-        "text": "第3の警告：過労と睡眠遮断による批判的思考の破壊",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#8",
-        "text": "第4の警告：指導者の絶対神格化と疑問の断罪",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#10",
-        "text": "違和感を覚える直感こそ最大の生存能力である",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK5.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "現代を生きる皆様と愛する方々が、有害な心理操作の罠を見抜き回避できるよう、アンバーアイズはジョーンズタウンの教訓から導き出された「生存のための4つのレッドフラッグ」を提示します。",
-        "source": "5.05#1",
-        "bg": "t12_amber_eyes_closing_dossier_jonestown",
-        "camera": "pan",
-        "dur_est": 13.94
-      },
-      {
-        "id": "TK5.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "第一のレッドフラッグ：社会的な支援ネットワークからの完全な孤立化。",
-        "source": "5.05#2",
-        "bg": "t12_redflag1_total_social_isolation",
-        "camera": "pull",
-        "dur_est": 5.17
-      },
-      {
-        "id": "TK5.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "彼らはあなたを現実から切り離し、自分たちの組織だけが唯一の世界観の支えとなるよう仕組んでいるのです。",
-        "source": "5.05#4",
-        "bg": "t12_redflag2_silenced_critical_thinking",
-        "camera": "still",
-        "dur_est": 7.83
-      },
-      {
-        "id": "TK5.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "第二のレッドフラッグ：経済的支配と個人の自立手段の剥奪。",
-        "source": "5.05#5",
-        "bg": "t12_redflag3_escalating_commitment_trap",
-        "camera": "pan",
-        "dur_est": 4.39
-      },
-      {
-        "id": "TK5.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "経済的自立と移動の自由を失った時、異常性に気づいたとしても脱出する現実的な手段を奪われてしまうのです。",
-        "source": "5.05#7",
-        "bg": "t12_empty_trunk_open_padlock",
-        "camera": "push",
-        "dur_est": 7.99
-      },
-      {
-        "id": "TK5.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "第三のレッドフラッグ：批判的思考力を奪うための意図的な身体的消耗。",
-        "source": "5.05#8",
-        "bg": "t12_exhausted_worker_hut_wall",
-        "camera": "still",
-        "dur_est": 5.17
-      },
-      {
-        "id": "TK5.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "肉体が極限まで疲労した時、脳が持つ疑念や抵抗の機能は完全に麻痺してしまうのです。",
-        "source": "5.05#10",
-        "bg": "t12_sleep_deprived_bare_bunk",
-        "camera": "pull",
-        "dur_est": 6.26
-      },
-      {
-        "id": "TK5.01#8",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "第四のレッドフラッグ：指導者の神格化と、あらゆる疑念の声に対する処罰。",
-        "source": "5.05#11",
-        "bg": "t12_redflag4_fortress_paranoia_wall",
-        "camera": "push",
-        "dur_est": 5.48
-      },
-      {
-        "id": "TK5.01#9",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "逆に、指導者を無謬の全能者とみなし、疑問を抱くこと自体を処罰すべき罪とみなす場所は、間違いなく独裁的な罠です。",
-        "source": "5.05#13",
-        "bg": "t12_paranoia_wall_coiled_wire",
-        "camera": "pan",
-        "dur_est": 8.61
-      },
-      {
-        "id": "TK5.01#10",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "ギャヴィン・ド・ベッカーの著書『微かな警告』にある言葉を常に心に留めておいてください――「違和感や不安の直感こそ、人間に与えられた最も貴重な生存の贈り物である」と。",
-        "source": "5.05#15",
-        "bg": "t12_instinct_bent_branch_path",
-        "camera": "push",
-        "dur_est": 12.84
-      }
-    ]
+  "clips": {
+    "TK1": {
+      "title": "レインボー・ファミリーと政治的盲点",
+      "bgm": "bgm_cello_sad.mp3",
+      "lines": [
+        {
+          "id": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_racial_harmony_facade",
+          "motion": "pull",
+          "text": "炊き出しを開き、多民族の子どもたちを養子に迎える。なぜ社会全体が欺かれたのか？"
+        },
+        {
+          "id": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_charity_soup_kitchen_bread",
+          "motion": "push",
+          "text": "ジム・ジョーンズは熱心な慈善家というイメージを築き、自身の家族を「レインボー・ファミリー」と呼んだ。"
+        },
+        {
+          "id": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_city_hall_political_alliances",
+          "motion": "still",
+          "text": "完璧な道徳的仮面のもと、彼は政治家たちと親交を深め、サンフランシスコ住宅局の局長にまで就任した。"
+        },
+        {
+          "id": "TK1.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_san_francisco_temple_expansion",
+          "motion": "pan",
+          "text": "ハロー効果と政治的盲点が結びつき、組織を守る目に見えない盾を作り上げた。"
+        },
+        {
+          "id": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_san_francisco_temple_expansion",
+          "motion": "push",
+          "text": "政治家たちは人種融和の象徴と、数千人の信者による統制された票田を必要としていた。"
+        },
+        {
+          "id": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_city_hall_political_alliances",
+          "motion": "pull",
+          "text": "世論の圧力が監視を麻痺させ、あらゆる異常な兆候が何年も見過ごされ続けた。"
+        },
+        {
+          "id": "TK1.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_iron_fist_behind_velvet_curtain",
+          "motion": "still",
+          "text": "その華やかな慈善のカーテンの裏には、暴力で支配された閉鎖的な独裁帝国があった。"
+        },
+        {
+          "id": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    },
+    "TK2": {
+      "title": "ジャングルの楽園から脱出不能の収容所へ",
+      "bgm": "bgm_ambient_deep.mp3",
+      "lines": [
+        {
+          "id": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_property_surrender_passbooks",
+          "motion": "pull",
+          "text": "家を売り払い、パスポートを差し出す。約束された楽園が、出口のない檻へと変わった時。"
+        },
+        {
+          "id": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_catharsis_session_interrogation",
+          "motion": "push",
+          "text": "ジム・ジョーンズは「心の浄化」集会を開き、家族の絆を破壊して信者に全財産を差し出させた。"
+        },
+        {
+          "id": "TK2.01#3",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_utopian_promise_mirage",
+          "motion": "still",
+          "text": "ガイアナのジョーンズタウンに足を踏み入れた瞬間、私たちのパスポートとお金はすべて入口で没収された。"
+        },
+        {
+          "id": "TK2.01#4",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_confiscated_passports_trunk",
+          "motion": "pan",
+          "text": "毎日が灼熱の太陽の下での11時間の強制労働で、食事は白米と薄いスープだけだった。"
+        },
+        {
+          "id": "TK2.01#5",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_equatorial_forced_labor_fields",
+          "motion": "still",
+          "text": "居留地の周囲では、武装した警備員が昼夜を問わず厳重にパトロールしていた。"
+        },
+        {
+          "id": "TK2.01#6",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_delta": -0.04,
+          "pause_after": 0.5,
+          "bg": "t12_inescapable_labor_camp_cage",
+          "motion": "push",
+          "text": "母親としての直感が、恐ろしい災厄が我が子の頭上に迫っていると告げていた。"
+        },
+        {
+          "id": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.6,
+          "bg": "t12_inescapable_labor_camp_cage",
+          "motion": "pull",
+          "text": "夢の楽園は、赤道直下の密林の奥にある閉鎖された心理的収容所へと変貌していた。"
+        },
+        {
+          "id": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    },
+    "TK3": {
+      "title": "ミルグラムの罠：なぜ918人は服従したのか？",
+      "bgm": "bgm_piano_minimal.mp3",
+      "lines": [
+        {
+          "id": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_unanswered_question_diorama",
+          "motion": "pull",
+          "text": "なぜ何百人もの人々が、一切抵抗することなく共に死へと向かったのか？"
+        },
+        {
+          "id": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_unanswered_question_diorama",
+          "motion": "pan",
+          "text": "ジョーンズタウンの悲劇を振り返り、何十年も人類を苦しめ続ける最大の疑問は「なぜ」だ。"
+        },
+        {
+          "id": "TK3.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_milgram_experiment_shock_generator",
+          "motion": "push",
+          "text": "この悲劇を支配した核心的メカニズムは、スタンレー・ミルグラムの実験で示された「権威への服従」である。"
+        },
+        {
+          "id": "TK3.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_milgram_experiment_shock_generator",
+          "motion": "still",
+          "text": "正当な権威者に直面すると、人は道徳的責任を命令する側へ委ねてしまう傾向がある。"
+        },
+        {
+          "id": "TK3.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_closed_circle_of_stools",
+          "motion": "pan",
+          "text": "この機制は「コミットメントのエスカレーション」、すなわちフット・イン・ザ・ドア技法によって強化される。"
+        },
+        {
+          "id": "TK3.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "pull",
+          "text": "最初の小さな譲歩から始まり、彼らは次第に自分自身の自律性を完全に失っていった。"
+        },
+        {
+          "id": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "still",
+          "text": "それは人々を盲目的な自発的服従に閉じ込める、完璧な段階的心理の罠だった。"
+        },
+        {
+          "id": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    },
+    "TK4": {
+      "title": "集団浅慮（グループシンク）：巨大な盲点",
+      "bgm": "bgm_piano_minimal.mp3",
+      "lines": [
+        {
+          "id": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "pull",
+          "text": "盲目的な忠誠心が真実よりも重んじられる時、集団全体が自ら深淵へと歩み始める。"
+        },
+        {
+          "id": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "still",
+          "text": "ジム・ジョーンズは集団の圧力を徹底的に利用し、あらゆる独立した思考を窒息させた。"
+        },
+        {
+          "id": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_cognitive_dissonance_scales",
+          "motion": "push",
+          "text": "心理学者アーヴィング・ジャニスは、この現象を「集団浅慮（グループシンク）」と名付けた。"
+        },
+        {
+          "id": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_cognitive_dissonance_scales",
+          "motion": "pan",
+          "text": "それは、集団がいかにして完全に非合理的で自己破壊的な決定を下すかを説明している。"
+        },
+        {
+          "id": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_closed_circle_of_stools",
+          "motion": "still",
+          "text": "内部の調和を保つ欲求が現実の評価を上回ると、集団は巨大な盲点を生み出す。"
+        },
+        {
+          "id": "TK4.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "pull",
+          "text": "あえて疑問を口にしようとする者は誰でも即座に孤立させられ、裏切り者の烙印を押された。"
+        },
+        {
+          "id": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "still",
+          "text": "理性の声はかき消され、後戻りできない集団的狂信へと取って代わられた。"
+        },
+        {
+          "id": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    },
+    "TK5": {
+      "title": "死のテープ Q 042：運命の44分間",
+      "bgm": "bgm_violin_heart.mp3",
+      "lines": [
+        {
+          "id": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_old_radio_receiver_dark",
+          "motion": "pull",
+          "text": "FBIが機密解除した44分間のカセットテープには、ジョーンズタウンの運命の午後がすべて記録されている。"
+        },
+        {
+          "id": "TK5.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_knife_attack_scuffle_pavilion",
+          "motion": "still",
+          "text": "アメリカの公文書館はこれを歴史上最も戦慄すべき証拠の一つ、「死のテープ Q 042」と呼んでいる。"
+        },
+        {
+          "id": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_knife_attack_scuffle_pavilion",
+          "motion": "push",
+          "text": "テープには1978年11月18日の午後、パビリオンで起きた出来事の生々しい音声が収められている。"
+        },
+        {
+          "id": "TK5.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_old_radio_receiver_dark",
+          "motion": "pan",
+          "text": "テープの中で、ジム・ジョーンズはレオ・ライアン下院議員の視察団が滑走路で襲撃されたと告げる。"
+        },
+        {
+          "id": "TK5.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "still",
+          "text": "彼は飛行機が密林に墜落する寸前であり、誰にも引き返す道は残されていないと宣言した。"
+        },
+        {
+          "id": "TK5.01#6",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "push",
+          "text": "その直後、教祖は集団自決計画の実行を命じる。"
+        },
+        {
+          "id": "TK5.01#7",
+          "role": "D",
+          "emotion": "sad",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "pull",
+          "text": "パニックと絶望の空気が、ガイアナの密林の奥にある居留地全体を覆い尽くした。"
+        },
+        {
+          "id": "TK5.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.6,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "still",
+          "text": "誰もが黙って服従するかと思われたその時、それでもなお声を上げる一人の人物がいた。"
+        },
+        {
+          "id": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    },
+    "TK6": {
+      "title": "クリスティーン・ミラー：孤独な良心の声",
+      "bgm": "bgm_violin_heart.mp3",
+      "lines": [
+        {
+          "id": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_miller_silhouette_at_microphone",
+          "motion": "pull",
+          "text": "盲目的に服従する群衆の中で、60歳の女性ただ一人が立ち上がり、教祖に異議を唱えた。"
+        },
+        {
+          "id": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_miller_silhouette_at_microphone",
+          "motion": "push",
+          "text": "彼女の名はクリスティーン・ミラー。長年組織に身を置いてきた黒人女性信者だった。"
+        },
+        {
+          "id": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "still",
+          "text": "ジョーンズが集団自決計画を発表するのを聞き、彼女はコミュニティ全員の前でためらわず反対した。"
+        },
+        {
+          "id": "TK6.01#4",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "pan",
+          "text": "彼女の声はテープに明確に残っている。「命がある限り、希望はあると感じます。」"
+        },
+        {
+          "id": "TK6.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "still",
+          "text": "しかし、その理路整然とした問いかけに対し、ジム・ジョーンズは怒りと激しい罵倒で応じるだけだった。"
+        },
+        {
+          "id": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_brass_compass_on_bare_table",
+          "motion": "push",
+          "text": "クリスティーン・ミラーの行動は、「独立した良心」の輝かしい象徴である。"
+        },
+        {
+          "id": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_brass_compass_on_bare_table",
+          "motion": "still",
+          "text": "彼女は恐怖の境界線を越え、最後の瞬間まで子どもたちの命を守ろうとした。"
+        },
+        {
+          "id": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Amber Eyes 第12話。完全な記録はプロフィールのリンクから。"
+        }
+      ]
+    }
   }
 }

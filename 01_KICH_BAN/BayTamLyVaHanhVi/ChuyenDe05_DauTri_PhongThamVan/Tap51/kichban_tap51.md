@@ -276,6 +276,49 @@ Khi mọi thứ đều được thực hiện minh bạch dưới ánh sáng ph�
 Chính xác là như vậy. Công lý không thể được thực thi bằng những thủ đoạn bất công.
 Sự thật đích thực chỉ có thể được tìm thấy khi chúng ta tôn trọng sự thật và tôn trọng con người.
 
+**HOST** *(Mở rộng góc nhìn về 10 chỉ dấu tâm lý trong phòng thẩm vấn)*:
+Trước khi khép lại tập mở màn, hãy cùng nhìn lại bức tranh toàn cảnh về tâm lý học tội phạm trong căn phòng kín này.
+Khi một người bị dồn vào thế đường cùng, hệ thống tự bào chữa của não bộ sẽ hoạt động hết công suất để tìm kiếm sự sống còn.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích điểm gãy tâm lý và hiệu ứng hào quang trong phòng thẩm vấn)*:
+Đúng vậy. Trong bất kỳ cuộc thẩm vấn nào, điều tra viên cũng phải nhận diện rõ đâu là "ngòi nổ và điểm gãy tâm lý" của đối tượng.
+Với kẻ có tội thực sự, điểm gãy thường đến khi lớp mặt nạ hào quang xã hội bị lột bỏ trước bằng chứng không thể chối cãi.
+Hắn vốn quen dùng vẻ ngoài điềm đạm hoặc sự tự tin giả tạo để tạo điểm mù xã hội, khiến những người xung quanh tin rằng hắn vô hại.
+Nhưng khi đối diện với sự thật trần trụi, hệ thống tự bào chữa của hắn lập tức chuyển sang đổ lỗi cho hoàn cảnh, cho nạn nhân hoặc cho một sự bộc phát nhất thời.
+Ngược lại, với người vô tội bị ép cung như năm thiếu niên Central Park Five, điểm gãy lại đến từ sự kiệt quệ sinh học và nỗi sợ hãi bị cô lập.
+Họ không có dấu ấn tội phạm hay động cơ che giấu, mà chỉ đơn giản là muốn thoát khỏi căn phòng ngột ngạt đó càng nhanh càng tốt.
+Chính vì thế, mô hình PEACE ra đời để tách bạch hoàn toàn hai trạng thái này bằng khoa học nhận thức chứ không bằng bạo lực tinh thần.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ kinh nghiệm thực chiến về ranh giới đạo đức)*:
+Từ góc độ người trực tiếp cầm hồ sơ, tôi luôn tâm niệm một nguyên tắc: không bao giờ được để áp lực dư luận hay thành tích phá án làm mờ mắt mình.
+Mỗi khi bước vào phòng thẩm vấn, nếu bạn mang sẵn định kiến rằng người ngồi đối diện chắc chắn là hung thủ, bạn đã tự đóng sập cánh cửa đi tìm sự thật.
+Bạn sẽ chỉ nghe những gì bạn muốn nghe và bỏ qua những chứng cứ ngoại phạm rõ ràng nhất.
+Công việc của điều tra viên là thu thập dữ liệu khách quan, đối chiếu từng chi tiết nhỏ nhất với hiện trường vật lý.
+Khi làm đúng quy trình PEACE, ngay cả khi nghi phạm giữ im lặng hoặc từ chối hợp tác, hồ sơ chứng cứ khoa học vẫn đủ sức nói lên sự thật trước tòa.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đúc kết về sự tỉnh táo)*:
+Nghe đến đây, tôi càng thấm thía rằng sự công bằng của pháp luật không phải là điều tự nhiên mà có.
+Nó được xây dựng từ những bài học xương máu, từ những bản án oan đã phải trả giá bằng cả tuổi trẻ của con người.
+Tôi tin rằng mỗi công dân hiểu biết hơn về quy trình thẩm vấn văn minh chính là đang góp phần bảo vệ nền công lý đó.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - nhấn mạnh giá trị cảnh báo đỏ sinh tồn)*:
+Và quan trọng hơn cả, kiến thức này giúp chúng ta nhận diện sớm các dấu hiệu thao túng tâm lý không chỉ trong phòng hỏi cung, mà cả trong đời sống hàng ngày.
+Biết cách giữ bình tĩnh, biết quyền lợi của mình và không khuất phục trước sự đe dọa vô căn cứ chính là kỹ năng sinh tồn thiết yếu nhất.
+
+**HOST** *(Nhấn mạnh thông điệp chuyển tiếp)*:
+Đừng bao giờ đánh đổi sự thật lấy sự bình yên giả tạo trong khoảnh khắc hoảng loạn.
+Khi bạn hiểu rõ cơ chế vận hành của tâm lý con người và ranh giới pháp luật, bạn đã nắm giữ chiếc chìa khóa bảo vệ chính mình.
+Mỗi câu hỏi trong phòng thẩm vấn đều mang một trọng lượng pháp lý nhất định mà không ai được phép xem nhẹ.
+Sự tỉnh táo của công dân và đạo đức của người làm án chính là hai trụ cột giữ cho cán cân công lý luôn thăng bằng.
+Và bây giờ, hãy cùng bước vào Hồi 5 để ghi nhớ những nguyên tắc sinh tồn pháp lý quan trọng nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ thêm cảm nhận)*:
+Tôi hoàn toàn đồng ý, kiến thức hôm nay thực sự là hành trang quý giá cho bất kỳ ai.
+Nó giúp chúng ta không còn mù mờ trước những quy trình tưởng chừng như chỉ có trong phim ảnh.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định lại)*:
+Đúng vậy, hiểu luật để bảo vệ mình và tôn trọng sự thật là điều cần thiết nhất trong xã hội văn minh.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN PHÁP LÝ TẠI PHÒNG THẨM VẤN

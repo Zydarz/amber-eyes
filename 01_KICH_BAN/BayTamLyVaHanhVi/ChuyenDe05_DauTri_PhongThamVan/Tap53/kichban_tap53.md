@@ -260,6 +260,58 @@ Họ không hiểu rằng sự mệt mỏi và hoảng loạn có thể khiến 
 Tuyệt đối không bao giờ tin vào những lời hứa hẹn "nhận tội đi rồi sẽ được cho về nhà ngủ", vì đó là cái bẫy nguy hiểm nhất có thể chôn vùi cả tương lai của bạn.
 Luôn giữ cái đầu lạnh và tìm kiếm sự hỗ trợ pháp lý chuyên nghiệp là cách tốt nhất để bảo vệ sự thật.
 
+**HOST** *(Mở rộng phân tích về động cơ tâm lý và hệ lụy xã hội của lời thú tội giả)*:
+Trước khi bước sang phần tổng kết, chúng ta cần nhìn sâu hơn vào một câu hỏi nhức nhối: Tại sao xã hội và cả hệ thống truyền thông lại dễ dàng tin vào những lời thú tội giả đến vậy?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích hiệu ứng thiên kiến xác nhận và nhu cầu tìm kiếm câu trả lời nhanh)*:
+Trong tâm lý học xã hội, hiện tượng này được gọi là "Thiên Kiến Xác Nhận" (Confirmation Bias) kết hợp với "Nhu Cầu Khép Lại Nhận Thức" (Need for Cognitive Closure).
+Khi một vụ án mạng kinh hoàng xảy ra gây hoang mang dư luận, công chúng và cả cơ quan điều tra đều chịu áp lực phải nhanh chóng tìm ra một cái tên để trừng phạt.
+Lúc này, một lời thú tội — dù đầy rẫy lỗ hổng như của Henry Lee Lucas hay John Mark Karr — lại giống như một liều thuốc an thần tức thời.
+Nó khiến người ta lầm tưởng rằng hồ sơ đã khép lại và công lý đã được thực thi.
+Đối với những kẻ tự nguyện nhận tội giả vì khao khát nổi tiếng, sự chú ý của truyền thông chính là phần thưởng tâm lý lớn nhất nuôi dưỡng ảo tưởng của chúng.
+Còn đối với những người bị ép cung nhận tội giả, họ lại là nạn nhân của sự mất cân bằng quyền lực tuyệt đối trong phòng kín.
+Khi không có người bảo vệ, bộ não con người sẽ kích hoạt cơ chế sinh tồn nguyên thủy: chấp nhận hy sinh tương lai lâu dài để thoát khỏi nỗi đau đớn và sợ hãi ngay trước mắt.
+
+**ĐIỀU TRA VIÊN** *(Nêu bật trách nhiệm kiểm chứng độc lập của người làm án)*:
+Chính vì vậy, trong đào tạo điều tra viên hiện đại, chúng tôi luôn nhấn mạnh rằng: Lời thú tội không phải là nữ hoàng của chứng cứ, mà chỉ là một giả thuyết cần được kiểm chứng lại từ đầu.
+Nếu một người nhận tội mà không thể dẫn cảnh sát đến tìm thấy hung khí, không thể mô tả chính xác cấu trúc hiện trường chưa từng công bố, và ADN không trùng khớp, thì lời nhận tội đó phải bị loại bỏ ngay lập tức.
+Sự tỉnh táo của các công tố viên tại Boulder trong vụ John Mark Karr là minh chứng rõ ràng nhất cho bản lĩnh nghề nghiệp: không chạy theo cơn sốt truyền thông, chỉ tin vào khoa học pháp y.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học về sự cẩn trọng trước tin tức giật gân)*:
+Nghe phân tích xong, tôi thấy chính bản thân mỗi người xem tin tức cũng cần phải tỉnh táo hơn rất nhiều.
+Đừng vội vàng kết án một ai đó chỉ qua vài dòng tiêu đề giật gân trên mạng xã hội hay một đoạn video cắt ghép.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định giá trị của chứng cứ vật chất)*:
+Công lý thực sự cần thời gian, cần sự kiên nhẫn và cần những bằng chứng khoa học không thể chối cãi để bảo vệ cả người vô tội lẫn sự nghiêm minh của pháp luật.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích thêm về 3 loại lời thú tội giả trong tâm lý học pháp y)*:
+Tóm lại, trong tâm lý học pháp y, chúng ta phân biệt rõ ba nhóm lời thú tội giả:
+Thứ nhất là lời thú tội giả tự nguyện như John Mark Karr, xuất phát từ nhu cầu nổi tiếng hoặc rối loạn nhận thức.
+Thứ hai là lời thú tội giả do tuân phục như ở những người bị ép cung kéo dài, họ nhận tội chỉ để thoát khỏi áp lực trước mắt.
+Thứ ba là lời thú tội giả do tự nhiễm ký ức, khi nghi phạm thực sự bị thuyết phục rằng mình đã gây án dù không hề nhớ.
+Nhận diện đúng ba nhóm này là chìa khóa để tòa án loại bỏ những bản án oan nghiệt.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Câu chuyện về Henry Lee Lucas và John Mark Karr đã để lại một vết sẹo lớn trong lịch sử tư pháp, nhắc nhở chúng ta rằng lời thú tội không bao giờ là đích đến cuối cùng nếu thiếu đi sự kiểm chứng.
+Khi một hệ thống điều tra quá khao khát khép lại hồ sơ hoặc bị dẫn dắt bởi cơn sốt truyền thông, công lý rất dễ bị đánh tráo bởi những kịch bản hoang đường.
+Bảo vệ sự thật đồng nghĩa với việc phải dám nghi ngờ ngay cả những lời nhận tội nghe có vẻ thuyết phục nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm thêm)*:
+Tôi thực sự rùng mình khi nghĩ đến cảnh hàng trăm gia đình nạn nhân của những vụ án chưa có lời giải phải sống trong ảo tưởng rằng hung thủ đã bị trừng phạt, chỉ vì một lời thú tội giả.
+Điều đó không chỉ bất công với người bị kết án oan, mà còn là sự xúc phạm đối với ký ức của các nạn nhân thực sự.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bổ sung góc nhìn)*:
+Và nó cũng cho thấy vai trò không thể thay thế của báo chí điều tra độc lập và khoa học pháp y trong việc phanh phui những sai lầm hệ thống.
+Nếu không có những nhà báo kiên trì lật lại hồ sơ chuyến bay hay hồ sơ tù giam của Lucas, có lẽ sự thật đã bị chôn vùi mãi mãi.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết thêm)*:
+Về mặt tâm lý học, việc phòng ngừa lời thú tội giả đòi hỏi điều tra viên phải luôn giữ một khoảng cách khách quan với giả thuyết ban đầu của chính mình.
+Đừng bao giờ yêu thích giả thuyết của mình đến mức bỏ qua những bằng chứng phản bác nó.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Đó là kỷ luật sắt của người làm án chân chính: sự thật khách quan luôn quan trọng hơn thành tích cá nhân.
+Hãy cùng bước vào Hồi 5 để đúc kết những nguyên tắc bảo vệ sự thật trước cạm bẫy lời thú tội giả.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN BẢO VỆ SỰ THẬT TRONG GIAO TIẾP

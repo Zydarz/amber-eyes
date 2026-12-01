@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 62: DẤU ẤN TÂM LÝ (SIGNATURE) VS. THỦ ĐOẠN GÂY ÁN (MODUS OPERANDI)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 62:** Dấu Ấn Tâm Lý (Signature) vs. Thủ Đoạn Gây Án (Modus Operandi)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Jack the Ripper (London 1888) & Gary Ridgway "Green River Killer" (Washington State, 1980s–1990s)  
 **Tài liệu tham chiếu:** John Douglas & Robert Ressler (Crime Classification Manual), FBI Behavioral Science Unit (BSU), David Canter (Offender Profiling).
 
@@ -96,6 +96,13 @@ Thời điểm đó, Cảnh sát London chưa có khái niệm về phân tích 
 Họ không hiểu rằng chữ ký tâm lý của Jack the Ripper tiết lộ hắn là một kẻ cư ngụ hoặc làm việc ngay trong bán kính đi bộ của Whitechapel.
 Hắn thuộc từng con ngõ, biết rõ lịch tuần tra của từng bốt cảnh sát và có một nơi ẩn náu bí mật để gột rửa dấu vết trước khi bình minh ló dạng.
 Nếu vào năm 1888 cảnh sát đã nắm được kỹ thuật lập hồ sơ hành vi, họ đã có thể khoanh vùng nghi phạm hẹp hơn rất nhiều dựa trên chính những đòi hỏi tâm lý của Signature.
+Hơn một thế kỷ sau, vào năm 1988, chính đặc vụ John Douglas của FBI đã thực hiện một cuộc phân tích hồi cố đối với năm vụ án kinh điển của Jack the Ripper tại khu Whitechapel.
+Bằng cách bóc tách giữa thủ đoạn gây án và chữ ký tâm lý, Douglas nhận ra rằng bốn nạn nhân đầu tiên đều bị tấn công ngoài trời vào lúc rạng sáng, ở những con hẻm tối tăm nhưng rất gần các tuyến phố đông đúc.
+Thủ đoạn của hắn là cắt ngang cổ họng ngay lập tức để nạn nhân không thể kêu cứu — đó là M.O. thuần túy nhằm đảm bảo an toàn cho việc gây án.
+Thế nhưng, ngay sau khi nạn nhân tắt thở, hắn không bỏ chạy mà ở lại hiện trường thực hiện những hành vi cắt xẻo nội tạng mang tính nghi thức và sắp đặt thi thể một cách phô trương.
+Đáng chú ý nhất là nạn nhân thứ năm, Mary Jane Kelly, bị sát hại bên trong căn phòng trọ riêng tư ở khu Miller's Court vào tháng Mười Một năm 1888.
+Khi có không gian kín đáo và thời gian thoải mái hơn, chữ ký tâm lý của hung thủ bộc phát dữ dội gấp nhiều lần so với bốn vụ trước đó.
+Điều này chứng minh một quy luật vàng của tâm lý học hiện trường: M.O. có thể thay đổi từ ngoài đường vào trong nhà để thích nghi với hoàn cảnh, nhưng Signature thì luôn giữ nguyên bản chất và chỉ chờ cơ hội thuận lợi để bùng nổ mạnh mẽ hơn.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đúc rút sự khác biệt rõ nét)*:
 Thật là một bài học đắt giá cho công tác điều tra!
@@ -148,6 +155,14 @@ Trong đời thực, Ridgway chỉ là một thợ sơn xe tải bình thường
 Nhưng tại những hiện trường ẩn giấu nơi rừng sâu, hắn tự cho mình quyền sinh quyền sát, trở thành kẻ phán xét tối cao đối với số phận con người.
 Việc quay trở lại hiện trường chính là liều thuốc tinh thần độc hại giúp hắn bù đắp cho cảm giác thấp kém, bất lực trong cuộc sống hôn nhân và công việc thường nhật.
 Hắn không thể từ bỏ Signature vì nếu từ bỏ nó, ảo tưởng về sự vĩ đại của hắn sẽ sụp đổ hoàn toàn.
+Lịch sử điều tra vụ án Green River Killer tại bang Washington kéo dài suốt gần hai thập kỷ, từ năm 1982 cho đến khi Gary Ridgway bị bắt giữ vào tháng Mười Một năm 2001.
+Trong suốt thời gian đó, M.O. của Ridgway liên tục tiến hóa để đối phó với lực lượng đặc nhiệm cảnh sát:
+Ban đầu hắn vứt thi thể dọc theo bờ sông Green, nhưng khi cảnh sát bắt đầu rà soát khu vực này, hắn chuyển sang các khu rừng rậm xa xôi hơn và thậm chí thay đổi cả cách ngụy trang.
+Hắn còn cố tình đặt thi thể các nạn nhân ở nhiều vị trí khác nhau, đôi khi mang theo cả đồ vật của người khác để đánh lạc hướng điều tra viên về dấu vết địa lý.
+Thế nhưng, có những hành vi thuộc về chữ ký tâm lý mà Ridgway không bao giờ từ bỏ được:
+Hắn thường xuyên để lại những viên đá nhỏ, kẹo cao su hoặc đầu mẩu thuốc lá gần thi thể, và có thói quen quay lại hiện trường nhiều tháng sau đó.
+Chính sự kiên trì bảo lưu dấu vết ADN từ những năm 1980 của cảnh sát bang Washington đã giúp công nghệ xét nghiệm hiện đại khóa chặt Gary Ridgway vào năm 2001.
+Tại tòa án, Ridgway thú nhận đã sát hại ít nhất bốn mươi chín phụ nữ, và khai nhận rằng hắn coi việc vứt xác họ giống như vứt bỏ những món đồ vô giá trị — một minh chứng lạnh người cho tâm lý phi nhân hóa nạn nhân.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự kinh ngạc trước sự chia ngăn tâm lý)*:
 Thật là rùng mình trước sự đối lập giữa vỏ bọc hiền lành ban ngày và sự quái đản ban đêm của hắn!
@@ -208,6 +223,10 @@ Trong điều tra hình sự, chúng tôi có một câu châm ngôn: "Hiện tr
 Trong các mối quan hệ xã hội cũng vậy, đừng nghe những gì người ta hứa hẹn hay giải thích.
 Hãy nhìn vào "hiện trường thực tế" sau mỗi cuộc xung đột: Ai là người luôn phải chịu tổn thương? Ai là người luôn phải nhượng bộ? Ai là người hưởng lợi cuối cùng?
 Những dữ kiện thực tế đó chính là bằng chứng xác thực nhất về bản chất của một mối quan hệ.
+Quay trở lại góc độ pháp y, các nhà nghiên cứu như Robert Keppel cũng lưu ý rằng việc phân biệt M.O. và Signature đòi hỏi sự kiên nhẫn đối chiếu qua nhiều vụ án khác nhau.
+Một hành vi đơn lẻ tại một hiện trường duy nhất đôi khi rất khó phân định là thủ đoạn hay chữ ký.
+Chỉ khi đặt ba hoặc bốn hiện trường cạnh nhau trên cùng một trục thời gian, điều tra viên mới thấy rõ: những thao tác nào thay đổi theo môi trường, và những nghi thức nào lặp đi lặp lại một cách cứng nhắc bất chấp rủi ro.
+Chính những nghi thức lặp lại bất chấp rủi ro đó mới là chiếc chìa khóa mở cánh cửa bước vào thế giới nội tâm của kẻ thủ ác.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự bừng tỉnh nhận thức)*:
 Nghe hai chuyên gia phân tích mà tôi thấy sáng mắt ra rất nhiều!

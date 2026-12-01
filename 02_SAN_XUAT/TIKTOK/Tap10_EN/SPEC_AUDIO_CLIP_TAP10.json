@@ -1,659 +1,781 @@
 {
-  "episode": "10",
-  "lang": "EN",
-  "engine": "Higgs Audio v3 + VoxCPM2 reference voices",
+  "_readme": "SPEC_AUDIO_CLIP_TAP10.json — audio spec to generate WAVs for 6 TikTok clips of Episode 10 (EN). 1:1 synced with VI.",
+  "_episode": "10",
+  "_lang": "EN",
+  "_title": "The Wooden Box Under the Bed (6 TK)",
+  "_clips_summary": {
+    "TK1": {
+      "name": "The Family Van Trap",
+      "lines_count": 8,
+      "est_dur_s": 50.5
+    },
+    "TK2": {
+      "name": "The 9kg Soundproof Box & Under the Bed",
+      "lines_count": 8,
+      "est_dur_s": 48.5
+    },
+    "TK3": {
+      "name": "The Phantom 'The Company' & The Slave Contract",
+      "lines_count": 9,
+      "est_dur_s": 55.1
+    },
+    "TK4": {
+      "name": "The Open Door Paradox & Learned Helplessness",
+      "lines_count": 8,
+      "est_dur_s": 49.0
+    },
+    "TK5": {
+      "name": "Seven Years as an Accomplice & The Breaking Point",
+      "lines_count": 8,
+      "est_dur_s": 47.1
+    },
+    "TK6": {
+      "name": "The Confession That Shattered the Mental Chains",
+      "lines_count": 8,
+      "est_dur_s": 50.3
+    }
+  },
   "clips": {
     "TK1": {
-      "title": "The Family Van Trap & The 9kg Soundproof Headbox",
-      "estimated_duration": 69.3,
+      "id": "TK1",
+      "title": "The Family Van Trap",
+      "total_est_duration_s": 50.5,
       "bgm": "bgm_cello_sad.mp3",
-      "sfx": [
-        "amb_highway_distant.wav (bed)",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "A SMILE IN THE VAN & 7 YEARS OF HELL",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#3",
+          "text": "HARMLESS SHIELD: A YOUNG COUPLE AND A BABY",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "THE HALO EFFECT SHATTERS HER DEFENSES",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK1.01#1",
+          "code": "TK1.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "A young mother smiling with a baby in a van. Who could guess it was the start of a seven-year nightmare?",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
           "bg": "t10_blue_dodge_van_approaching",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "cam": "pull",
+          "text": "A young mother smiling with a baby in a van. Who could guess it was the start of a seven-year nightmare?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
         },
         {
-          "line_id": "TK1.01#2",
+          "code": "TK1.01#2",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Inside the vehicle sat not a solitary suspicious man, but a youthful married couple roughly her own age.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_innocent_family_facade",
-          "motion": "push",
-          "source": "1.06#2"
+          "cam": "push",
+          "text": "Inside the vehicle sat not a suspicious stranger, but a young married couple roughly her own age.",
+          "source": "1.06#2",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK1.01#3",
+          "code": "TK1.01#3",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The young wife smiled warmly, cradling an innocent infant daughter in her arms.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_innocent_family_facade",
-          "motion": "still",
-          "source": "1.06#3"
+          "cam": "still",
+          "text": "The wife smiled warmly, cradling an innocent infant in her arms.",
+          "source": "1.06#3",
+          "est_dur_s": 5.57
         },
         {
-          "line_id": "TK1.01#4",
-          "role": "H",
+          "code": "TK1.01#4",
+          "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "That idyllic and wholesome portrait of domestic life created a flawless “Halo Effect”, completely dismantling the young woman's defenses.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_stepping_into_abyss_trap",
-          "motion": "pan",
-          "source": "1.06#4"
+          "cam": "pan",
+          "text": "That warm family portrait created a flawless “Halo Effect,” completely dismantling her defenses.",
+          "source": "1.06#4",
+          "est_dur_s": 6.05
         },
         {
-          "line_id": "TK1.01#5",
+          "code": "TK1.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Colleen smiled and stepped inside the van, unaware that this single step crossed the threshold into a nightmare lasting more than seven years.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_knife_shadow_ambush",
-          "motion": "push",
-          "source": "1.06#6"
+          "cam": "push",
+          "text": "Colleen smiled and stepped into the van, unaware she was walking straight into a nightmare.",
+          "source": "1.06#6",
+          "est_dur_s": 6.84
         },
         {
-          "line_id": "TK1.01#6",
+          "code": "TK1.01#6",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "He forced a custom-crafted soundproof wooden box lined with thick foam over Colleen's head.",
-          "bg": "t10_soundproof_headbox_forensic",
-          "motion": "pull",
-          "source": "1.10#3"
-        },
-        {
-          "line_id": "TK1.01#7",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "This headbox weighed nearly twenty pounds, entirely severing all visual light and ambient sound from the surrounding world.",
-          "bg": "t10_soundproof_headbox_forensic",
-          "motion": "still",
-          "source": "1.10#4"
-        },
-        {
-          "line_id": "TK1.01#8",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The fact that this box was constructed months in advance proved that this abduction was no impulsive act.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_isolated_red_bluff_cabin",
-          "motion": "pan",
-          "source": "1.10#6"
+          "cam": "pan",
+          "text": "The van did not head toward the city, but turned straight into an isolated cabin deep in the woods.",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 6.44
         },
         {
-          "line_id": "TK1.01#9",
+          "code": "TK1.01#7",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "There, she was locked inside a cramped wooden box concealed beneath the waterbed in the couple's master bedroom.",
-          "bg": "t10_wooden_box_under_bed_shadow",
-          "motion": "push",
-          "source": "1.11#2"
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_stepping_into_abyss_trap",
+          "cam": "still",
+          "text": "The harmless facade of an ordinary family is often the deadliest trap of all.",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.3
         },
         {
-          "line_id": "TK1.01#10",
+          "code": "TK1.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Episode ten of Amber Eyes. Watch the full documentary at the link in bio.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK2": {
-      "title": "The Phantom 'Company' & The Slave Contract",
-      "estimated_duration": 72.0,
-      "bgm": "bgm_ambient_deep.mp3",
-      "sfx": [
-        "amb_dark_drone.wav (bed)",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK2",
+      "title": "The 9kg Soundproof Box & Under the Bed",
+      "total_est_duration_s": 48.5,
+      "bgm": "bgm_cello_sad.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "THE 9KG SOUNDPROOF HEADBOX",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "BUILT MONTHS IN ADVANCE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "LOCKED UNDER THE BED",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK2.01#1",
+          "code": "TK2.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "A syndicate with thousands of agents nationwide, or a monstrous fabricated lie?",
-          "bg": "t10_the_company_shadow_syndicate",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_soundproof_headbox_forensic",
+          "cam": "pull",
+          "text": "He forced a nine-kilogram wooden box over her head, cutting off all light and sound.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
         },
         {
-          "line_id": "TK2.01#2",
+          "code": "TK2.01#2",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Hooker fabricated an elaborate nationwide mythology regarding a clandestine underground criminal syndicate named “The Company”.",
-          "bg": "t10_the_company_shadow_syndicate",
-          "motion": "pan",
-          "source": "2.08#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_soundproof_headbox_forensic",
+          "cam": "still",
+          "text": "The soundproof box was lined with thick foam and carefully built months in advance.",
+          "source": "1.10#3-4",
+          "est_dur_s": 5.36
         },
         {
-          "line_id": "TK2.01#3",
+          "code": "TK2.01#3",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "He asserted to Colleen that this syndicate maintained thousands of covert operatives embedded everywhere, from police departments to California state agencies.",
-          "bg": "t10_family_home_under_surveillance",
-          "motion": "still",
-          "source": "2.08#2"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_isolated_red_bluff_cabin",
+          "cam": "pan",
+          "text": "This proved it was no impulsive act, but a calculated, predatory plan.",
+          "source": "1.10#6",
+          "est_dur_s": 6.17
         },
         {
-          "line_id": "TK2.01#4",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Should she attempt flight or disclose her predicament to anyone, the organization would hunt down and retaliate against her parents and siblings.",
-          "bg": "t10_family_home_under_surveillance",
-          "motion": "push",
-          "source": "2.08#4"
-        },
-        {
-          "line_id": "TK2.01#5",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The document was drafted with quasi-legal terminology, deceptively reframing abduction and captivity into voluntary contractual servitude.",
-          "bg": "t10_written_slave_contract_quill",
-          "motion": "pull",
-          "source": "2.08#6"
-        },
-        {
-          "line_id": "TK2.01#6",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Hooker coerced Colleen into signing a formal written “Slave Contract”, compelling her to surrender all human rights and swear absolute subservience.",
-          "bg": "t10_written_slave_contract_quill",
-          "motion": "still",
-          "source": "2.08#7"
-        },
-        {
-          "line_id": "TK2.01#7",
+          "code": "TK2.01#4",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "To a young woman severed from the outside world, that grotesque document was far more than meaningless paper.",
-          "bg": "t10_darkness_as_false_shelter",
-          "motion": "pan",
-          "source": "2.09#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_wooden_box_under_bed_shadow",
+          "cam": "push",
+          "text": "At the isolated cabin, Colleen was locked inside a narrow wooden box tucked tightly under the bed.",
+          "source": "1.11#2",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK2.01#8",
+          "code": "TK2.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Terror of “The Company” became a reality far more impenetrable than any iron bars or concrete walls.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_coffin_box_claustrophobia",
-          "motion": "push",
-          "source": "2.09#3"
+          "cam": "pull",
+          "text": "She was forced to live in cramped darkness directly beneath where her captors slept and lived.",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK2.01#9",
+          "code": "TK2.01#6",
           "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Within her distorted cognition, the wooden box transformed into the single secure sanctuary that kept her family alive.",
-          "bg": "t10_darkness_as_false_shelter",
-          "motion": "still",
-          "source": "2.10#5"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_coffin_box_claustrophobia",
+          "cam": "still",
+          "text": "Continuous deprivation of light and sound strips a victim of all sense of direction and time.",
+          "source": "Phân tích tâm lý",
+          "est_dur_s": 6.05
         },
         {
-          "line_id": "TK2.01#10",
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_wooden_box_under_bed_shadow",
+          "cam": "still",
+          "text": "Yet that wooden box was still not the strongest prison he built.",
+          "source": "Chuyển tiếp",
+          "est_dur_s": 5.46
+        },
+        {
+          "code": "TK2.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Episode ten of Amber Eyes. Watch the full documentary at the link in bio.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK3": {
-      "title": "The Open Door Paradox & Learned Helplessness",
-      "estimated_duration": 77.7,
-      "bgm": "bgm_piano_minimal.mp3",
-      "sfx": [
-        "amb_room_silence.wav (bed)",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK3",
+      "title": "The Phantom 'The Company' & The Slave Contract",
+      "total_est_duration_s": 55.1,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "THE PHANTOM SYNDICATE 'THE COMPANY'",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "THREATENING HER PARENTS' LIVES",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "THE COERCED SLAVE CONTRACT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "THE BOX BECOMES A 'SAFE SHELL'",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK3.01#1",
+          "code": "TK3.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "Her front door wide open after four years. Why didn't she run, but obediently returned to the box?",
-          "bg": "t10_open_door_paradox_dilemma",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_the_company_shadow_syndicate",
+          "cam": "pull",
+          "text": "An underground crime syndicate with thousands of agents across America, or just a chilling lie?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
         },
         {
-          "line_id": "TK3.01#2",
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_the_company_shadow_syndicate",
+          "cam": "pan",
+          "text": "Cameron Hooker fabricated a shadowy underground organization called “The Company.”",
+          "source": "2.08#1",
+          "est_dur_s": 4.28
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_family_home_under_surveillance",
+          "cam": "still",
+          "text": "He threatened that the syndicate had agents planted everywhere, from local police to California state officials.",
+          "source": "2.08#2",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_family_home_under_surveillance",
+          "cam": "push",
+          "text": "If she fled or spoke out, the organization would immediately hunt down and murder her entire family.",
+          "source": "2.08#4",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_written_slave_contract_quill",
+          "cam": "pull",
+          "text": "He then forced Colleen to sign a “Slave Contract” filled with fake legal clauses.",
+          "source": "2.08#6-7",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK3.01#6",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Why would a human being refrain from fleeing when the cage door stood completely open?",
-          "bg": "t10_open_door_paradox_dilemma",
-          "motion": "still",
-          "source": "3.06#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_darkness_as_false_shelter",
+          "cam": "pan",
+          "text": "The fear of “The Company” became a steel wall stronger than any prison bars.",
+          "source": "2.09#3",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK3.01#3",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Why would a victim willingly return to the very wooden box that had stolen her youth?",
-          "bg": "t10_packed_suitcase_return_car",
-          "motion": "pan",
-          "source": "3.06#2"
-        },
-        {
-          "line_id": "TK3.01#4",
+          "code": "TK3.01#7",
           "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The key to unlocking this paradox lies in the landmark psychological doctrine of “Learned Helplessness”, discovered by Professor Martin Seligman.",
-          "bg": "t10_martin_seligman_learned_helplessness",
-          "motion": "push",
-          "source": "3.07#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_coffin_box_claustrophobia",
+          "cam": "push",
+          "text": "In her manipulated mind, the dark wooden box became the only safe place to protect her family.",
+          "source": "2.10#5",
+          "est_dur_s": 6.29
         },
         {
-          "line_id": "TK3.01#5",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "In his research, Seligman demonstrated that when an organism experiences prolonged suffering where early resistance proves entirely futile, the nervous system learns to surrender.",
-          "bg": "t10_open_cage_motionless_silhouette",
-          "motion": "pull",
-          "source": "3.07#2"
-        },
-        {
-          "line_id": "TK3.01#6",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Once learned helplessness embeds itself into the subconscious, the victim reflexively rejects opportunities to rescue themselves.",
-          "bg": "t10_open_cage_motionless_silhouette",
-          "motion": "still",
-          "source": "3.07#5"
-        },
-        {
-          "line_id": "TK3.01#7",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "For Colleen, the family visit was perceived as a treacherous “Loyalty Test” engineered by “The Company”.",
-          "bg": "t10_window_sniper_paranoia_shadow",
-          "motion": "pan",
-          "source": "3.07#9"
-        },
-        {
-          "line_id": "TK3.01#8",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Silence and obediently returning to the wooden box was seen as the ultimate sacrifice to preserve her family's lives.",
-          "bg": "t10_invisible_timber_prison_mind",
-          "motion": "push",
-          "source": "3.07#11"
-        },
-        {
-          "line_id": "TK3.01#9",
+          "code": "TK3.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Alongside learned helplessness, a second psychological mechanism binding Colleen throughout those years was extreme “Trauma Bonding”.",
-          "bg": "t10_trauma_bonding_bread_and_whip",
-          "motion": "pull",
-          "source": "3.08#1"
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_darkness_as_false_shelter",
+          "cam": "still",
+          "text": "He didn't need to lock the door, because invisible fear locked the victim's mind from within.",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.3
         },
         {
-          "line_id": "TK3.01#10",
+          "code": "TK3.01#9",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "In the absolute abyss of deprivation, those fleeting crumbs of kindness transformed the captor into the sole “Savior” upon whom survival depended.",
-          "bg": "t10_captor_as_sole_savior_complex",
-          "motion": "still",
-          "source": "3.08#8"
-        },
-        {
-          "line_id": "TK3.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Episode ten of Amber Eyes. Watch the full documentary at the link in bio.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK4": {
-      "title": "Janice Hooker's Awakening & The Broken Silence",
-      "estimated_duration": 84.2,
-      "bgm": "bgm_violin_heart.mp3",
-      "sfx": [
-        "amb_wood_creak.wav (bed)",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK4",
+      "title": "The Open Door Paradox & Learned Helplessness",
+      "total_est_duration_s": 49.0,
+      "bgm": "bgm_piano_minimal.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "THE OPEN DOOR PARADOX (1981)",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "LEARNED HELPLESSNESS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "TRAUMA BONDING: CAPTOR AS 'SAVIOR'",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK4.01#1",
+          "code": "TK4.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "Seven years an accomplice above the waterbed. What finally shattered her silence?",
-          "bg": "t10_waterbed_crushing_weight",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_open_door_paradox_dilemma",
+          "cam": "pull",
+          "text": "The front door stood wide open after four years missing. Why didn't she run, and why did she willingly return?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
         },
         {
-          "line_id": "TK4.01#2",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The person who fractured that seemingly impenetrable fortress was none other than Janice Hooker, Cameron's wife and accomplice.",
-          "bg": "t10_janice_hooker_moral_turmoil",
-          "motion": "push",
-          "source": "4.03#1"
-        },
-        {
-          "line_id": "TK4.01#3",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "However, when Cameron began voicing ambitions to kidnap a second young woman to expand his twisted fantasy, Janice was seized by overwhelming panic.",
-          "bg": "t10_second_victim_shadow_threat",
-          "motion": "pan",
-          "source": "4.03#3"
-        },
-        {
-          "line_id": "TK4.01#4",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "She realized his predatory escalation would never cease, and a second captive would permanently transform her home into an inescapable house of horrors.",
-          "bg": "t10_second_victim_shadow_threat",
-          "motion": "still",
-          "source": "4.03#5"
-        },
-        {
-          "line_id": "TK4.01#5",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Janice sought out a local church pastor to unburden her conscience and seek spiritual guidance.",
-          "bg": "t10_church_pastor_confession_shadow",
-          "motion": "push",
-          "source": "4.03#9"
-        },
-        {
-          "line_id": "TK4.01#6",
+          "code": "TK4.01#2",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The pastor urged Janice to confront the truth and immediately terminate her complicity before it was too late.",
-          "bg": "t10_church_pastor_confession_shadow",
-          "motion": "still",
-          "source": "4.04#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_packed_suitcase_return_car",
+          "cam": "pan",
+          "text": "In 1981, when allowed to visit home, Colleen voluntarily returned to the very wooden box that imprisoned her.",
+          "source": "3.06#1-2",
+          "est_dur_s": 7.47
         },
         {
-          "line_id": "TK4.01#7",
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_martin_seligman_learned_helplessness",
+          "cam": "push",
+          "text": "This phenomenon is explained by Professor Martin Seligman's theory of “Learned Helplessness.”",
+          "source": "3.07#1",
+          "est_dur_s": 5.09
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_open_cage_motionless_silhouette",
+          "cam": "pull",
+          "text": "When enduring prolonged pain where every resistance fails, the nervous system automatically learns to give up.",
+          "source": "3.07#2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_window_sniper_paranoia_shadow",
+          "cam": "pan",
+          "text": "Colleen believed the home visit was just a loyalty test by “The Company.”",
+          "source": "3.07#9",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#6",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Janice realized that continuing silence would bury not only Colleen, but the future of her own young daughters in an abyss of criminality.",
-          "bg": "t10_seventh_year_toddler_toys_shadow",
-          "motion": "pull",
-          "source": "4.04#4"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_trauma_bonding_bread_and_whip",
+          "cam": "pull",
+          "text": "Combined with “Trauma Bonding,” tiny mercies turned her captor into her only savior.",
+          "source": "3.08#1-8",
+          "est_dur_s": 7.79
         },
         {
-          "line_id": "TK4.01#8",
-          "role": "N2",
-          "emotion": "fearful",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "But seeing that ravenous predatory hunger in his eyes, watching my two toddler daughters playing innocently on the rug, a cold truth seized me: This monster will never stop.",
-          "bg": "t10_janice_hooker_moral_turmoil",
-          "motion": "pan",
-          "source": "4.05#4"
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_invisible_timber_prison_mind",
+          "cam": "still",
+          "text": "She accepted returning to the box as a sacrifice to keep her loved ones safe.",
+          "source": "3.07#11",
+          "est_dur_s": 5.19
         },
         {
-          "line_id": "TK4.01#9",
-          "role": "N2",
-          "emotion": "sad",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "I held Colleen's hand and spoke the truth: “Cameron does not belong to any Company, it was all his twisted lie to keep you enslaved.”",
-          "bg": "t10_truth_revealed_shattered_phantom",
-          "motion": "push",
-          "source": "4.05#8"
-        },
-        {
-          "line_id": "TK4.01#10",
+          "code": "TK4.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The monolithic terror of “The Company” dissolved in a heartbeat, restoring her innate will to survive.",
-          "bg": "t10_truth_revealed_shattered_phantom",
-          "motion": "still",
-          "source": "4.07#2"
-        },
-        {
-          "line_id": "TK4.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Episode ten of Amber Eyes. Watch the full documentary at the link in bio.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK5": {
-      "title": "4 Survival Red Flags Against Coercive Predators",
-      "estimated_duration": 79.9,
-      "bgm": "bgm_piano_warm.mp3",
-      "sfx": [
-        "amb_morning_breeze.wav (bed)",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK5",
+      "title": "Seven Years as an Accomplice & The Breaking Point",
+      "total_est_duration_s": 47.1,
+      "bgm": "bgm_violin_heart.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "THE ACCOMPLICE'S TRAGEDY ON THE WATERBED",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "THE BREAKING POINT: TARGETING A SECOND VICTIM",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "A MOTHER'S INSTINCT AWAKENS CONSCIENCE",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK5.01#1",
+          "code": "TK5.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "The strongest prison is never made of wood, but the feeling of utter helplessness in your mind.",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_waterbed_crushing_weight",
+          "cam": "pull",
+          "text": "Seven years as an accomplice on that waterbed. What made the wife decide to tear it all down?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
         },
         {
-          "line_id": "TK5.01#2",
-          "role": "H",
+          "code": "TK5.01#2",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "To safeguard ourselves and those we cherish against predatory manipulation, Amber eyes distills four survival red flags from this history, grounded in Gavin de Becker's “The Gift of Fear”.",
-          "bg": "t10_fbi_academy_profiling_archive",
-          "motion": "still",
-          "source": "5.05#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_janice_hooker_moral_turmoil",
+          "cam": "push",
+          "text": "The one who shattered that impenetrable wall was Janice Hooker, Cameron's wife and accomplice.",
+          "source": "4.03#1",
+          "est_dur_s": 5.63
         },
         {
-          "line_id": "TK5.01#3",
-          "role": "H",
+          "code": "TK5.01#3",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "First red flag: Beware the “Halo Effect” and seemingly harmless veneers.",
-          "bg": "t10_redflag1_trojan_innocence_trap",
-          "motion": "pan",
-          "source": "5.05#2"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_second_victim_shadow_threat",
+          "cam": "pan",
+          "text": "When Cameron revealed his ambition to abduct a second girl, Janice fell into sheer panic.",
+          "source": "4.03#3",
+          "est_dur_s": 5.9
         },
         {
-          "line_id": "TK5.01#4",
-          "role": "H",
+          "code": "TK5.01#4",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The most dangerous manipulators rarely project overt hostility, masking themselves behind warm families, innocent children, or excessive courtesy to disarm vigilance.",
-          "bg": "t10_redflag1_trojan_innocence_trap",
-          "motion": "still",
-          "source": "5.05#3"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_church_pastor_confession_shadow",
+          "cam": "push",
+          "text": "She went to a local pastor to confess and was urged to end it immediately.",
+          "source": "4.03#9",
+          "est_dur_s": 6.17
         },
         {
-          "line_id": "TK5.01#5",
+          "code": "TK5.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Second red flag: Recognize tactics of spatial isolation and information starvation.",
-          "bg": "t10_redflag2_spatial_isolation_grid",
-          "motion": "push",
-          "source": "5.05#4"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_seventh_year_toddler_toys_shadow",
+          "cam": "pull",
+          "text": "Janice realized that if she stayed silent, the future of her own two young children would be buried too.",
+          "source": "4.04#4",
+          "est_dur_s": 7.47
         },
         {
-          "line_id": "TK5.01#6",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Every toxic relationship begins by severing connections with loved ones, friends, and outside sources, establishing the manipulator as the sole arbiter of reality.",
-          "bg": "t10_redflag2_spatial_isolation_grid",
-          "motion": "still",
-          "source": "5.05#5"
+          "code": "TK5.01#6",
+          "role": "N2",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_janice_hooker_moral_turmoil",
+          "cam": "pan",
+          "text": "Seeing his eyes burn with a new predatory hunger, and watching my two little ones play, a chill ran through me:",
+          "source": "4.05#4",
+          "est_dur_s": 7.43
         },
         {
-          "line_id": "TK5.01#7",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Third red flag: Maintain clarity when facing “Imaginary Enemies” and fabricated threats.",
-          "bg": "t10_redflag3_phantom_enemy_mirror",
-          "motion": "pull",
-          "source": "5.05#6"
+          "code": "TK5.01#7",
+          "role": "N2",
+          "emotion": "fearful",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_second_victim_shadow_threat",
+          "cam": "still",
+          "text": "That monster would never stop.",
+          "source": "4.05#4",
+          "est_dur_s": 3.31
         },
         {
-          "line_id": "TK5.01#8",
+          "code": "TK5.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Manipulators invent phantom perils to instill paralyzing fear, positioning themselves as the sole protector you must obey.",
-          "bg": "t10_redflag3_phantom_enemy_mirror",
-          "motion": "still",
-          "source": "5.05#7"
-        },
-        {
-          "line_id": "TK5.01#9",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "Fourth red flag: Shatter “Learned Helplessness” within your own consciousness.",
-          "bg": "t10_redflag4_breaking_helplessness_sparks",
-          "motion": "push",
-          "source": "5.05#8"
-        },
-        {
-          "line_id": "TK5.01#10",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "The most formidable prison is never a wooden box under a bed, but the surrendered belief that one is powerless before adversity.",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "pan",
-          "source": "5.05#10"
-        },
-        {
-          "line_id": "TK5.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "True freedom is not merely stepping out of a dark room, but having the courage to break the invisible shackles that manipulate the human soul.",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "still",
-          "source": "5.05#12"
-        },
-        {
-          "line_id": "TK5.01#12",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Episode ten of Amber Eyes. Watch the full documentary at the link in bio.",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "The Confession That Shattered the Mental Chains",
+      "total_est_duration_s": 50.3,
+      "bgm": "bgm_piano_warm.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "'THE COMPANY IS A LIE' — THE WALL COLLAPSES",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "STEPPING INTO THE LIGHT AFTER 7 YEARS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "THE STRONGEST PRISON IS IN THE MIND",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "pull",
+          "text": "There was no underground syndicate. It was all a lie designed to keep her captive.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.42
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "push",
+          "text": "I took Colleen's hand and told her the truth: Cameron didn't belong to any “Company” at all.",
+          "source": "4.05#8",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "still",
+          "text": "The wall of fear collapsed in an instant, restoring Colleen's primal will to survive.",
+          "source": "4.07#2",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "pan",
+          "text": "After more than seven years imprisoned under the bed, she finally stepped into the light and reclaimed her freedom.",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_fbi_academy_profiling_archive",
+          "cam": "still",
+          "text": "The testimonies of both women brought Cameron Hooker to justice with the sentence he deserved.",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "pull",
+          "text": "The strongest cage is not a wooden box, but the thought of surrender inside the victim's mind.",
+          "source": "5.05#10",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "still",
+          "text": "Only when the phantom of lies is exposed can the invisible chains truly be broken.",
+          "source": "Chốt tập",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t10_amber_eyes_closing_dossier_colleen",
+          "cam": "still",
+          "text": "Episode 10 of Amber Eyes. Watch the full case file at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     }

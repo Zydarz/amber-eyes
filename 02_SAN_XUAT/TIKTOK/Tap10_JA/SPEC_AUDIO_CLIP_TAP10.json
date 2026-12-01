@@ -1,659 +1,781 @@
 {
-  "episode": "10",
-  "lang": "JA",
-  "engine": "Higgs Audio v3 + VoxCPM2 reference voices",
+  "_readme": "SPEC_AUDIO_CLIP_TAP10.json — audio spec to generate WAVs for 6 TikTok clips of Episode 10 (JA). 1:1 synced with VI.",
+  "_episode": "10",
+  "_lang": "JA",
+  "_title": "ベッドの下の木箱（全6話）",
+  "_clips_summary": {
+    "TK1": {
+      "name": "家族連れのワゴンの罠",
+      "lines_count": 8,
+      "est_dur_s": 50.5
+    },
+    "TK2": {
+      "name": "9kgの防音箱とベッドの下",
+      "lines_count": 8,
+      "est_dur_s": 48.5
+    },
+    "TK3": {
+      "name": "架空の組織「ザ・カンパニー」と奴隷契約書",
+      "lines_count": 9,
+      "est_dur_s": 55.1
+    },
+    "TK4": {
+      "name": "開いた扉のパラドックスと学習性無力感",
+      "lines_count": 8,
+      "est_dur_s": 49.0
+    },
+    "TK5": {
+      "name": "共犯者としての7年間と限界点",
+      "lines_count": 8,
+      "est_dur_s": 47.1
+    },
+    "TK6": {
+      "name": "心の鎖を打ち砕いた告白",
+      "lines_count": 8,
+      "est_dur_s": 50.3
+    }
+  },
   "clips": {
     "TK1": {
-      "title": "ファミリーバンの罠とハイウェイの9kg防音ヘッドボックス",
-      "estimated_duration": 82.1,
+      "id": "TK1",
+      "title": "家族連れのワゴンの罠",
+      "total_est_duration_s": 50.5,
       "bgm": "bgm_cello_sad.mp3",
-      "sfx": [
-        "amb_highway_distant.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "車内の笑顔と7年間の地獄",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#3",
+          "text": "無害な偽装：若い夫婦と赤ん坊",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "ハロー効果が警戒心を打ち砕く",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK1.01#1",
+          "code": "TK1.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "車内で微笑む若い母親と無垢な赤ん坊。誰がそれを7年間の地獄の始まりと疑えただろうか？",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
           "bg": "t10_blue_dodge_van_approaching",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "cam": "pull",
+          "text": "ワゴンの中で赤ん坊を抱き微笑む若い母親。それが七年間の地獄の始まりだと誰が想像しただろうか？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
         },
         {
-          "line_id": "TK1.01#2",
+          "code": "TK1.01#2",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "車内にいたのは怪しげな単独の男ではなく、彼女と同年代に見える若い夫婦でした。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_innocent_family_facade",
-          "motion": "push",
-          "source": "1.06#2"
+          "cam": "push",
+          "text": "車に乗っていたのは怪しい男ではなく、彼女と同年代の若い夫婦だった。",
+          "source": "1.06#2",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK1.01#3",
+          "code": "TK1.01#3",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "若き妻は親しみやすい笑顔を浮かべ、腕には無邪気な幼い赤ん坊を抱いていたのです。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_innocent_family_facade",
-          "motion": "still",
-          "source": "1.06#3"
+          "cam": "still",
+          "text": "妻は親しげに微笑み、腕には無邪気な幼い赤ん坊を抱いていた。",
+          "source": "1.06#3",
+          "est_dur_s": 5.57
         },
         {
-          "line_id": "TK1.01#4",
-          "role": "H",
+          "code": "TK1.01#4",
+          "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "その温かく絵に描いたような家庭の情景は完璧な「ハロー効果」を生み出し、若い女性の警戒心を完全に打ち砕いてしまいました。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_stepping_into_abyss_trap",
-          "motion": "pan",
-          "source": "1.06#4"
+          "cam": "pan",
+          "text": "その温かい家族の光景が完璧な「ハロー効果」を生み出し、彼女の警戒心を完全に打ち砕いた。",
+          "source": "1.06#4",
+          "est_dur_s": 6.05
         },
         {
-          "line_id": "TK1.01#5",
+          "code": "TK1.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "コリーンは微笑みながら車に乗り込みましたが、その一歩が7年以上にも及ぶ悪夢の扉を開けたことを知る由もありませんでした。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_knife_shadow_ambush",
-          "motion": "push",
-          "source": "1.06#6"
+          "cam": "push",
+          "text": "コリーンは微笑みながら車に乗り込み、自分が悪夢の真っ只中へ足を踏み入れたとは夢にも思わなかった。",
+          "source": "1.06#6",
+          "est_dur_s": 6.84
         },
         {
-          "line_id": "TK1.01#6",
+          "code": "TK1.01#6",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "彼は数ヶ月前から周到に自作していた、厚手のウレタンスポンジを内張りした防音木箱をコリーンの頭部に被せたのです。",
-          "bg": "t10_soundproof_headbox_forensic",
-          "motion": "pull",
-          "source": "1.10#3"
-        },
-        {
-          "line_id": "TK1.01#7",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "この特製のヘッドボックスは約9キロもの重さがあり、外界からの光と音を完全に遮断する構造になっていました。",
-          "bg": "t10_soundproof_headbox_forensic",
-          "motion": "still",
-          "source": "1.10#4"
-        },
-        {
-          "line_id": "TK1.01#8",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "何ヶ月も前からこの木箱を製造していた事実は、この犯行が決して突発的な衝動によるものではないことを証明しています。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_isolated_red_bluff_cabin",
-          "motion": "pan",
-          "source": "1.10#6"
+          "cam": "pan",
+          "text": "車は街へ向かわず、人里離れた森の奥にある一軒の小屋へとまっすぐ曲がっていった。",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 6.44
         },
         {
-          "line_id": "TK1.01#9",
+          "code": "TK1.01#7",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "そこで彼女は、夫婦の寝室にあるベッドの下に隠された狭い密閉木箱の中へと閉じ込められたのです。",
-          "bg": "t10_wooden_box_under_bed_shadow",
-          "motion": "push",
-          "source": "1.11#2"
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_stepping_into_abyss_trap",
+          "cam": "still",
+          "text": "普通の家族という無害な仮面こそが、最も危険な罠なのである。",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.3
         },
         {
-          "line_id": "TK1.01#10",
+          "code": "TK1.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Amber Eyes 第10話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK2": {
-      "title": "架空組織「カンパニー」の亡霊と奴隷契約書",
-      "estimated_duration": 90.8,
-      "bgm": "bgm_ambient_deep.mp3",
-      "sfx": [
-        "amb_dark_drone.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK2",
+      "title": "9kgの防音箱とベッドの下",
+      "total_est_duration_s": 48.5,
+      "bgm": "bgm_cello_sad.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "9kgの防音ヘッドボックス",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "数ヶ月前から周到に製作",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "ベッドの下への監禁",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK2.01#1",
+          "code": "TK2.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "全米に無数の秘密工作員を放つ地下組織。それは実在か、狂気の幻影か？",
-          "bg": "t10_the_company_shadow_syndicate",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_soundproof_headbox_forensic",
+          "cam": "pull",
+          "text": "彼は彼女の頭に重さ九キロの木箱を被せ、光と音を完全に遮断した。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
         },
         {
-          "line_id": "TK2.01#2",
+          "code": "TK2.01#2",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "フッカーは、「ザ・カンパニー」という謎に満ちた全国規模の地下犯罪組織が存在するという壮大な虚構をでっち上げました。",
-          "bg": "t10_the_company_shadow_syndicate",
-          "motion": "pan",
-          "source": "2.08#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_soundproof_headbox_forensic",
+          "cam": "still",
+          "text": "その防音箱は厚いスポンジが敷き詰められ、数ヶ月前から周到に作られていた。",
+          "source": "1.10#3-4",
+          "est_dur_s": 5.36
         },
         {
-          "line_id": "TK2.01#3",
+          "code": "TK2.01#3",
           "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "彼はコリーンに対し、警察組織からカリフォルニア州政府機関に至るまで、至る所に何千人もの秘密工作員が潜伏していると語り聞かせました。",
-          "bg": "t10_family_home_under_surveillance",
-          "motion": "still",
-          "source": "2.08#2"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_isolated_red_bluff_cabin",
+          "cam": "pan",
+          "text": "これは衝動的な犯行ではなく、計算された捕食計画であったことを証明している。",
+          "source": "1.10#6",
+          "est_dur_s": 6.17
         },
         {
-          "line_id": "TK2.01#4",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "もし逃亡を試みたり、誰かに真実を漏らしたりすれば、組織が即座に彼女の家族を追跡して破滅させると言い放ちました。",
-          "bg": "t10_family_home_under_surveillance",
-          "motion": "push",
-          "source": "2.08#4"
-        },
-        {
-          "line_id": "TK2.01#5",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "その文書は擬似的な法的用語で作成され、監禁と隷属をあたかも自発的な契約義務であるかのように巧妙に偽装していました。",
-          "bg": "t10_written_slave_contract_quill",
-          "motion": "pull",
-          "source": "2.08#6"
-        },
-        {
-          "line_id": "TK2.01#6",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "フッカーはコリーンに書面による「奴隷契約書」への署名を強要し、すべての市民権を放棄して彼への絶対的服従を誓わせたのです。",
-          "bg": "t10_written_slave_contract_quill",
-          "motion": "still",
-          "source": "2.08#7"
-        },
-        {
-          "line_id": "TK2.01#7",
+          "code": "TK2.01#4",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "外部の現実から完全に遮断された若い女性にとって、そのグロテスクな契約書は単なる紙切れではありませんでした。",
-          "bg": "t10_darkness_as_false_shelter",
-          "motion": "pan",
-          "source": "2.09#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_wooden_box_under_bed_shadow",
+          "cam": "push",
+          "text": "人里離れた小屋で、コリーンはベッドの下にぴったりと収まる狭い木箱に閉じ込められた。",
+          "source": "1.11#2",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK2.01#8",
+          "code": "TK2.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "「ザ・カンパニー」に対する恐怖は、いかなる刑務所の鉄格子よりも堅固な鉄の現実として彼女の心に君臨しました。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
           "bg": "t10_coffin_box_claustrophobia",
-          "motion": "push",
-          "source": "2.09#3"
+          "cam": "pull",
+          "text": "彼女は誘拐犯夫婦が生活するすぐ真下の、狭く暗い空間で生きることを強いられた。",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK2.01#9",
+          "code": "TK2.01#6",
           "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "操作された認知の中では、息苦しく暗い木箱こそが、家族の安全を守るための唯一の防空壕へとすり替えられていました。",
-          "bg": "t10_darkness_as_false_shelter",
-          "motion": "still",
-          "source": "2.10#5"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_coffin_box_claustrophobia",
+          "cam": "still",
+          "text": "光と音を継続的に奪われることで、被害者は方向感覚と時間の概念を完全に失う。",
+          "source": "Phân tích tâm lý",
+          "est_dur_s": 6.05
         },
         {
-          "line_id": "TK2.01#10",
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_wooden_box_under_bed_shadow",
+          "cam": "still",
+          "text": "しかしその木箱でさえ、彼が築いた最も強固な牢獄ではなかった。",
+          "source": "Chuyển tiếp",
+          "est_dur_s": 5.46
+        },
+        {
+          "code": "TK2.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Amber Eyes 第10話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK3": {
-      "title": "解放の逆説と学習性無力感の深淵",
-      "estimated_duration": 101.0,
-      "bgm": "bgm_piano_minimal.mp3",
-      "sfx": [
-        "amb_room_silence.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK3",
+      "title": "架空の組織「ザ・カンパニー」と奴隷契約書",
+      "total_est_duration_s": 55.1,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "架空の地下組織「ザ・カンパニー」",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "両親の命への脅迫",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "強要された奴隷契約書",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "木箱が「安全な殻」に変わる",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK3.01#1",
+          "code": "TK3.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "4年ぶりに開かれた実家のドア。なぜ彼女は逃げ出さず、再び木箱へと戻ったのか？",
-          "bg": "t10_open_door_paradox_dilemma",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_the_company_shadow_syndicate",
+          "cam": "pull",
+          "text": "全米に数千人の工作員を持つ地下犯罪組織か、それとも身の毛もよだつ嘘か？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
         },
         {
-          "line_id": "TK3.01#2",
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_the_company_shadow_syndicate",
+          "cam": "pan",
+          "text": "キャメロン・フッカーは「ザ・カンパニー」という謎の地下組織をでっち上げた。",
+          "source": "2.08#1",
+          "est_dur_s": 4.28
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_family_home_under_surveillance",
+          "cam": "still",
+          "text": "警察からカリフォルニア州政府まで、あらゆる場所に工作員が潜んでいると彼は脅した。",
+          "source": "2.08#2",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_family_home_under_surveillance",
+          "cam": "push",
+          "text": "もし逃げたり真実を漏らしたりすれば、組織が即座に彼女の両親や家族全員を狩り出し殺害すると。",
+          "source": "2.08#4",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_written_slave_contract_quill",
+          "cam": "pull",
+          "text": "そして彼は、偽の法的条項を並べた「奴隷契約書」にコリーンを無理やり署名させた。",
+          "source": "2.08#6-7",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK3.01#6",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "檻の扉が完全に開け放たれていたのに、なぜ一人の人間が逃げ出さなかったのでしょうか。",
-          "bg": "t10_open_door_paradox_dilemma",
-          "motion": "still",
-          "source": "3.06#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_darkness_as_false_shelter",
+          "cam": "pan",
+          "text": "「ザ・カンパニー」への恐怖は、どんな牢獄の鉄格子よりも強固な鉄の壁となった。",
+          "source": "2.09#3",
+          "est_dur_s": 7.15
         },
         {
-          "line_id": "TK3.01#3",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "自らの若き歳月を奪い去ったまさにその木箱の中へと、なぜ被害者は自ら進んで戻っていったのでしょうか。",
-          "bg": "t10_packed_suitcase_return_car",
-          "motion": "pan",
-          "source": "3.06#2"
-        },
-        {
-          "line_id": "TK3.01#4",
+          "code": "TK3.01#7",
           "role": "C",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "この逆説を解き明かす鍵こそ、マーティン・セリグマン教授が発見した古典的心理学理論「学習性無力感（Learned Helplessness）」です。",
-          "bg": "t10_martin_seligman_learned_helplessness",
-          "motion": "push",
-          "source": "3.07#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_coffin_box_claustrophobia",
+          "cam": "push",
+          "text": "操られた心の中で、暗い木箱は家族を守るための唯一の安全な場所に変わってしまった。",
+          "source": "2.10#5",
+          "est_dur_s": 6.29
         },
         {
-          "line_id": "TK3.01#5",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "セリグマンはその研究において、初期の抵抗が無力であるような持続的な苦痛を受け続けると、神経系は自動的に諦めることを学習すると指摘しました。",
-          "bg": "t10_open_cage_motionless_silhouette",
-          "motion": "pull",
-          "source": "3.07#2"
-        },
-        {
-          "line_id": "TK3.01#6",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "無力感の観念が潜在意識に深く根付くと、被害者は自らを救うあらゆる好機を無意識に拒絶してしまいます。",
-          "bg": "t10_open_cage_motionless_silhouette",
-          "motion": "still",
-          "source": "3.07#5"
-        },
-        {
-          "line_id": "TK3.01#7",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "コリーンにとって、実家への帰省は組織「ザ・カンパニー」が仕掛けた狡猾な「忠誠心テスト」として認識されていました。",
-          "bg": "t10_window_sniper_paranoia_shadow",
-          "motion": "pan",
-          "source": "3.07#9"
-        },
-        {
-          "line_id": "TK3.01#8",
-          "role": "C",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "沈黙を守り、再び木箱へと戻ることこそが、愛する家族の命を守るための至高の犠牲的行動でした。",
-          "bg": "t10_invisible_timber_prison_mind",
-          "motion": "push",
-          "source": "3.07#11"
-        },
-        {
-          "line_id": "TK3.01#9",
+          "code": "TK3.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "学習性無力感とともに、あの歳月を通じてコリーンを縛り続けた第二の心理的メカニズムは、極限の「トラウマ・ボンディング（外傷的絆）」でした。",
-          "bg": "t10_trauma_bonding_bread_and_whip",
-          "motion": "pull",
-          "source": "3.08#1"
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_darkness_as_false_shelter",
+          "cam": "still",
+          "text": "彼はドアに鍵をかける必要さえなかった。目に見えない恐怖が被害者の心を自ら閉じ込めていたからだ。",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.3
         },
         {
-          "line_id": "TK3.01#10",
+          "code": "TK3.01#9",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "極限の剥奪の深淵において、それらのわずかな情けは、監禁者を生存のために縋りつく唯一の「救済者」へと仕立て上げました。",
-          "bg": "t10_captor_as_sole_savior_complex",
-          "motion": "still",
-          "source": "3.08#8"
-        },
-        {
-          "line_id": "TK3.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Amber Eyes 第10話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK4": {
-      "title": "共犯者の妻の覚醒と崩壊した7年の沈黙",
-      "estimated_duration": 104.4,
-      "bgm": "bgm_violin_heart.mp3",
-      "sfx": [
-        "amb_wood_creak.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK4",
+      "title": "開いた扉のパラドックスと学習性無力感",
+      "total_est_duration_s": 49.0,
+      "bgm": "bgm_piano_minimal.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "1981年・開いた扉のパラドックス",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "学習性無力感",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "トラウマ・ボンディング：加害者が「救世主」に",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK4.01#1",
+          "code": "TK4.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "ウォーターベッドの上で共犯として過ごした7年。何が妻の沈黙を打ち砕いたのか？",
-          "bg": "t10_waterbed_crushing_weight",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_open_door_paradox_dilemma",
+          "cam": "pull",
+          "text": "失踪から四年後、家の扉は大きく開いていた。なぜ彼女は逃げず、自ら戻ったのか？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
         },
         {
-          "line_id": "TK4.01#2",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "その強固な防壁を揺るがしたのは、他ならぬキャメロンの妻であり共犯者でもあったジャニス・フッカーでした。",
-          "bg": "t10_janice_hooker_moral_turmoil",
-          "motion": "push",
-          "source": "4.03#1"
-        },
-        {
-          "line_id": "TK4.01#3",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "しかし、キャメロンが歪んだ妄想世界を拡大しようと、二人目の若い女性を誘拐する野心を露わにし始めた時、ジャニスは極度のパニックに陥りました。",
-          "bg": "t10_second_victim_shadow_threat",
-          "motion": "pan",
-          "source": "4.03#3"
-        },
-        {
-          "line_id": "TK4.01#4",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "彼女は夫の異常な支配欲が決して終わらないことを悟り、二人目の犠牲者が現れれば家庭が完全な地獄へと堕ちることを理解したのです。",
-          "bg": "t10_second_victim_shadow_threat",
-          "motion": "still",
-          "source": "4.03#5"
-        },
-        {
-          "line_id": "TK4.01#5",
-          "role": "D",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "ジャニスは良心の呵責を打ち明け救いを求めるため、地元の教会の牧師を訪ねました。",
-          "bg": "t10_church_pastor_confession_shadow",
-          "motion": "push",
-          "source": "4.03#9"
-        },
-        {
-          "line_id": "TK4.01#6",
+          "code": "TK4.01#2",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "牧師はジャニスに対し、真実と向き合い、手遅れになる前に共犯関係を直ちに断ち切るよう強く促しました。",
-          "bg": "t10_church_pastor_confession_shadow",
-          "motion": "still",
-          "source": "4.04#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_packed_suitcase_return_car",
+          "cam": "pan",
+          "text": "1981年、実家への帰省を許されたとき、コリーンは自らを閉じ込めていた木箱へと自発的に戻った。",
+          "source": "3.06#1-2",
+          "est_dur_s": 7.47
         },
         {
-          "line_id": "TK4.01#7",
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_martin_seligman_learned_helplessness",
+          "cam": "push",
+          "text": "この現象は、マーティン・セリグマン教授の「学習性無力感」の理論で解き明かされる。",
+          "source": "3.07#1",
+          "est_dur_s": 5.09
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_open_cage_motionless_silhouette",
+          "cam": "pull",
+          "text": "あらゆる抵抗が無意味な苦痛を長く受け続けると、神経系は自動的に諦めることを学習する。",
+          "source": "3.07#2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_window_sniper_paranoia_shadow",
+          "cam": "pan",
+          "text": "コリーンは、この帰省も「ザ・カンパニー」による忠誠心のテストに過ぎないと信じていた。",
+          "source": "3.07#9",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK4.01#6",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "沈黙を守り続ければ、コリーンだけでなく、愛する幼い娘たちの未来までもが犯罪の深淵に呑み込まれてしまうことを彼女は悟ったのです。",
-          "bg": "t10_seventh_year_toddler_toys_shadow",
-          "motion": "pull",
-          "source": "4.04#4"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_trauma_bonding_bread_and_whip",
+          "cam": "pull",
+          "text": "さらに「トラウマ・ボンディング」が加わり、わずかな慈悲が監禁者を唯一の救世主に変えた。",
+          "source": "3.08#1-8",
+          "est_dur_s": 7.79
         },
         {
-          "line_id": "TK4.01#8",
-          "role": "N2",
-          "emotion": "fearful",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "しかし、新たな獲物を求める彼の飢えた目つきと、絨毯の上で無邪気に遊ぶ幼い二人の娘を見たとき、あの怪物が止まることは決してないという冷徹な真実が私を貫きました。",
-          "bg": "t10_janice_hooker_moral_turmoil",
-          "motion": "pan",
-          "source": "4.05#4"
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_invisible_timber_prison_mind",
+          "cam": "still",
+          "text": "彼女は家族の安全を守るための犠牲として、木箱へ戻ることを受け入れたのだ。",
+          "source": "3.07#11",
+          "est_dur_s": 5.19
         },
         {
-          "line_id": "TK4.01#9",
-          "role": "N2",
-          "emotion": "sad",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "私はコリーンの手を握りしめ、「キャメロンはザ・カンパニーなどという組織に所属してはおらず、あなたを奴隷として縛り付けるための卑劣な嘘にすぎない」と真実を告げました。",
-          "bg": "t10_truth_revealed_shattered_phantom",
-          "motion": "push",
-          "source": "4.05#8"
-        },
-        {
-          "line_id": "TK4.01#10",
+          "code": "TK4.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "「ザ・カンパニー」への恐怖の防壁は一瞬で崩れ去り、彼女が本来持っていた生き延びるための意志が蘇ったのです。",
-          "bg": "t10_truth_revealed_shattered_phantom",
-          "motion": "still",
-          "source": "4.07#2"
-        },
-        {
-          "line_id": "TK4.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Amber Eyes 第10話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     },
     "TK5": {
-      "title": "捕食者から身を守る4つの生存警告サイン",
-      "estimated_duration": 105.8,
-      "bgm": "bgm_piano_warm.mp3",
-      "sfx": [
-        "amb_morning_breeze.wav（環境音）",
-        "fx_tension_tick.wav",
-        "fx_stinger.wav"
+      "id": "TK5",
+      "title": "共犯者としての7年間と限界点",
+      "total_est_duration_s": 47.1,
+      "bgm": "bgm_violin_heart.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "ウォーターベッドの上の共犯者の悲劇",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "限界点：二人目の被害者を狙う",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "母性の本能が良心を呼び覚ます",
+          "dur_s": 2.5
+        }
       ],
       "lines": [
         {
-          "line_id": "TK5.01#1",
+          "code": "TK5.01#1",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.5,
-          "text": "最も堅固な牢獄は木の箱ではない。心の中で諦めを受け入れてしまうことだ。",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "pull",
-          "source": "Hook mở đầu — tạo tò mò"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_waterbed_crushing_weight",
+          "cam": "pull",
+          "text": "ウォーターベッドの上で共犯者として過ごした七年間。妻がすべてを終わらせると決意した理由とは？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
         },
         {
-          "line_id": "TK5.01#2",
-          "role": "H",
+          "code": "TK5.01#2",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "有害な心理的捕食者から自分自身と愛する人々を守るため、アンバー・アイズはこの歴史的悲劇から、ギャビン・デ・ベッカーの『ギフト・オブ・フィアー』の原則に基づく4つの生存のための赤い警告（レッドフラグ）を導き出します。",
-          "bg": "t10_fbi_academy_profiling_archive",
-          "motion": "still",
-          "source": "5.05#1"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_janice_hooker_moral_turmoil",
+          "cam": "push",
+          "text": "その堅固な壁を揺るがしたのは、キャメロンの妻であり共犯者でもあったジャニス・フッカーだった。",
+          "source": "4.03#1",
+          "est_dur_s": 5.63
         },
         {
-          "line_id": "TK5.01#3",
-          "role": "H",
+          "code": "TK5.01#3",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "第1のサイン：「ハロー効果」と無害に見える完璧な隠れ蓑に警戒すること。",
-          "bg": "t10_redflag1_trojan_innocence_trap",
-          "motion": "pan",
-          "source": "5.05#2"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_second_victim_shadow_threat",
+          "cam": "pan",
+          "text": "キャメロンが二人目の少女を誘拐する野望を露わにしたとき、ジャニスは極度のパニックに陥った。",
+          "source": "4.03#3",
+          "est_dur_s": 5.9
         },
         {
-          "line_id": "TK5.01#4",
-          "role": "H",
+          "code": "TK5.01#4",
+          "role": "D",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "最も危険な心理的捕食者は凶悪な風貌で現れることは稀であり、温かな家庭や無邪気な子供、あるいは過度な親切心の背後に潜み、あなたの自然な警戒網を突破しようとします。",
-          "bg": "t10_redflag1_trojan_innocence_trap",
-          "motion": "still",
-          "source": "5.05#3"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_church_pastor_confession_shadow",
+          "cam": "push",
+          "text": "彼女は地元の牧師のもとへ懺悔に訪れ、直ちに終わらせるよう諭された。",
+          "source": "4.03#9",
+          "est_dur_s": 6.17
         },
         {
-          "line_id": "TK5.01#5",
+          "code": "TK5.01#5",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "第2のサイン：空間の孤立と情報の遮断の手口を見抜くこと。",
-          "bg": "t10_redflag2_spatial_isolation_grid",
-          "motion": "push",
-          "source": "5.05#4"
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_seventh_year_toddler_toys_shadow",
+          "cam": "pull",
+          "text": "ジャニスは、このまま沈黙を続ければ、自分の二人の幼い子供たちの未来も葬られると悟った。",
+          "source": "4.04#4",
+          "est_dur_s": 7.47
         },
         {
-          "line_id": "TK5.01#6",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "あらゆる有害で支配的な関係性は、家族や友人、外部社会との繋がりを断ち切り、操作者自身を唯一の真実の拠り所に仕立て上げることから始まります。",
-          "bg": "t10_redflag2_spatial_isolation_grid",
-          "motion": "still",
-          "source": "5.05#5"
+          "code": "TK5.01#6",
+          "role": "N2",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_janice_hooker_moral_turmoil",
+          "cam": "pan",
+          "text": "新たな獲物を求める彼の目の飢えと、無邪気に遊ぶ二人の子供たちを見て、私は背筋が凍った。",
+          "source": "4.05#4",
+          "est_dur_s": 7.43
         },
         {
-          "line_id": "TK5.01#7",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "第3のサイン：「架空の敵」と見えない脅威に対して常に冷静であること。",
-          "bg": "t10_redflag3_phantom_enemy_mirror",
-          "motion": "pull",
-          "source": "5.05#6"
+          "code": "TK5.01#7",
+          "role": "N2",
+          "emotion": "fearful",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_second_victim_shadow_threat",
+          "cam": "still",
+          "text": "あの悪魔は決して止まらないと。",
+          "source": "4.05#4",
+          "est_dur_s": 3.31
         },
         {
-          "line_id": "TK5.01#8",
+          "code": "TK5.01#8",
           "role": "H",
           "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "操作者は外部に幻影の恐怖をでっち上げることで麻痺した服従心を植え付け、自らを唯一の絶対的な守護者として崇めさせようとします。",
-          "bg": "t10_redflag3_phantom_enemy_mirror",
-          "motion": "still",
-          "source": "5.05#7"
-        },
-        {
-          "line_id": "TK5.01#9",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "第4のサイン：自らの思考の中に巣食う「学習性無力感」を打破すること。",
-          "bg": "t10_redflag4_breaking_helplessness_sparks",
-          "motion": "push",
-          "source": "5.05#8"
-        },
-        {
-          "line_id": "TK5.01#10",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "最も堅牢な牢獄とはベッドの下の木箱ではなく、逆境の前には自分は完全に無力であるという諦めの思考そのものです。",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "pan",
-          "source": "5.05#10"
-        },
-        {
-          "line_id": "TK5.01#11",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.6,
-          "text": "真の自由とは単に暗い部屋から足を踏み出すことではなく、自らの精神を操ろうとする見えない足かせを断ち切る勇気を持つことに他なりません。",
-          "bg": "t10_breaking_invisible_chains_dawn",
-          "motion": "still",
-          "source": "5.05#12"
-        },
-        {
-          "line_id": "TK5.01#12",
-          "role": "H",
-          "emotion": "neutral",
-          "speed": -0.02,
-          "pause_after": 0.0,
-          "text": "Amber Eyes 第10話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
           "bg": "t10_amber_eyes_closing_dossier_colleen",
-          "motion": "still",
-          "source": "CTA — kêu gọi xem tập đầy đủ"
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "心の鎖を打ち砕いた告白",
+      "total_est_duration_s": 50.3,
+      "bgm": "bgm_piano_warm.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "「ザ・カンパニーは嘘」— 恐怖の壁が崩壊",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "7年以上の歳月を経て光の中へ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "最も強固な牢獄は心の中にある",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "pull",
+          "text": "地下組織など存在しなかった。すべては彼女を閉じ込めるための嘘に過ぎなかった。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.42
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "push",
+          "text": "私はコリーンの手を取り、真実を告げた。キャメロンは「ザ・カンパニー」などという組織には属していないと。",
+          "source": "4.05#8",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_truth_revealed_shattered_phantom",
+          "cam": "still",
+          "text": "恐怖の壁は一瞬で崩れ去り、コリーンに本来の生きる意志が戻った。",
+          "source": "4.07#2",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "pan",
+          "text": "ベッドの下に七年以上閉じ込められた末、彼女はついに光の中へ歩み出し、自由を取り戻した。",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_fbi_academy_profiling_archive",
+          "cam": "still",
+          "text": "二人の女性の証言により、キャメロン・フッカーは法廷に引き出され、相応の判決を下された。",
+          "source": "Tổng hợp Hồi 4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "pull",
+          "text": "最も強固な檻は木箱ではなく、被害者の心の中にある諦めの思いである。",
+          "source": "5.05#10",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t10_breaking_invisible_chains_dawn",
+          "cam": "still",
+          "text": "嘘という名の亡霊が暴かれたとき初めて、目に見えない鎖は真に打ち砕かれるのだ。",
+          "source": "Chốt tập",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t10_amber_eyes_closing_dossier_colleen",
+          "cam": "still",
+          "text": "Amber Eyes 第10話。完全な事件ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.44
         }
       ]
     }

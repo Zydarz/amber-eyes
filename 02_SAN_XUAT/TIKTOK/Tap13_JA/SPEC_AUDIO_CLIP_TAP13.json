@@ -1,716 +1,826 @@
 {
-  "TK1": {
-    "title": "優等生の仮面とタイガーペアレンティングの檻",
-    "theme": "ハロー効果と教育熱心な家庭の盲点",
-    "hook": "フィギュアスケートの栄光、ピアノの天才。完璧な「優等生」の裏に隠された見えない檻。",
-    "total_dur_est": 83.0,
-    "bgm": "bgm_cello_sad.mp3",
-    "sfx": [
-      "amb_wind_cold.wav（環境音）",
-      "fx_piano_single_note.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK1.01#1",
-        "text": "ジェニファー・パン事件簿 · カナダ・オンタリオ州マーカム",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK1.01#3",
-        "text": "地域社会が絶賛した「完璧な優等生」の虚像",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#5",
-        "text": "交友・外出・恋愛の全面禁止：極端な鉄の規律",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#7",
-        "text": "父親の怒りへの恐怖が心を徐々に蝕んでいく",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#8",
-        "text": "タイガーペアレンティングと移民家庭の過剰な重圧",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK1.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "学校の教師や近隣住民の目には、ジェニファー・パンは常に丁寧な笑顔と柔らかな物腰、そして絶対的な従順さを備えた模範的な少女として映っていました。",
-        "source": "1.04#1",
-        "bg": "t13_perfect_daughter_facade",
-        "camera": "push",
-        "dur_est": 11.09
-      },
-      {
-        "id": "TK1.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼女は州レベルのフィギュアスケート大会で数々のメダルを獲得し、名誉あるピアノ認定試験にも優秀な成績で合格していました。",
-        "source": "1.04#2",
-        "bg": "t13_perfect_daughter_facade",
-        "camera": "pan",
-        "dur_est": 9.22
-      },
-      {
-        "id": "TK1.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "しかし、輝かしい「完璧な優等生」の仮面の裏には、「タイガー・ペアレンティング」と呼ばれる厳格な権威主義的規律によって築かれた見えない檻が存在していました。",
-        "source": "1.04#3",
-        "bg": "t13_curtain_of_subservience_dropping",
-        "camera": "pull",
-        "dur_est": 12.03
-      },
-      {
-        "id": "TK1.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "父親のフエイ・ハン・パンは、極端なまでに過酷な禁止事項からなる鉄の掟を敷いていました。",
-        "source": "1.04#4",
-        "bg": "t13_tiger_parent_looming_shadow",
-        "camera": "still",
-        "dur_est": 6.72
-      },
-      {
-        "id": "TK1.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "ジェニファーは学校のダンスパーティーへの参加を一切禁じられ、夜間の外出も、化粧も、そして異性との交際も固く禁じられていました。",
-        "source": "1.04#5",
-        "bg": "t13_tiger_parent_looming_shadow",
-        "camera": "push",
-        "dur_est": 9.84
-      },
-      {
-        "id": "TK1.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼女の幼少期と青春のすべては、父親の24時間にわたる監視の下、教室とリンクとピアノの鍵盤の間だけで完結していました。",
-        "source": "1.04#6",
-        "bg": "t13_locked_bedroom_desk_clock",
-        "camera": "pan",
-        "dur_est": 9.06
-      },
-      {
-        "id": "TK1.01#7",
-        "role": "H",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "思春期を通じて続いた感情の抑圧は、少女の内面を着実に侵食し、親への純粋な敬意はやがて評価に対する麻痺した恐怖へと変貌していきました。",
-        "source": "1.04#7",
-        "bg": "t13_locked_bedroom_desk_clock",
-        "camera": "pull",
-        "dur_est": 10.31
-      },
-      {
-        "id": "TK1.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "この悲劇の原点は、父親が徹底的に推し進めた「タイガー・ペアレンティング」と呼ばれる極端な権威主義的教育モデルにあります。",
-        "source": "3.03#1",
-        "bg": "t13_tiger_parenting_immigrant_anxiety",
-        "camera": "pan",
-        "dur_est": 10.54
-      }
-    ]
+  "_readme": "SPEC_AUDIO_CLIP_TAP13.json — 第13話（JA）TikTokクリップ6本の音声生成用仕様書。",
+  "_episode": "13",
+  "_title": "「完璧な娘」の仮面と10年間の嘘 (6 TK)",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
   },
-  "TK2": {
-    "title": "10年間の嘘の楼閣と二重生活の崩壊",
-    "theme": "虚言の段階的エスカレーションと病的虚言症",
-    "hook": "偽造された成績表、トロント大学の偽学位記。たった一つの嘘が10年間の楼閣となった。",
-    "total_dur_est": 77.7,
-    "bgm": "bgm_ambient_deep.mp3",
-    "sfx": [
-      "amb_library_room.wav（環境音）",
-      "fx_paper_scissors.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK2.01#1",
-        "text": "始まりはカッターナイフと糊による成績表偽造",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#3",
-        "text": "その後10年間崩れなかった巨大な嘘の楼閣",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#5",
-        "text": "毎朝通学のふりをして図書館で過ごす二重生活",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK2.01#7",
-        "text": "薬学部卒業証明書と小児病院の研究職まで偽装",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#8",
-        "text": "名誉の幻影を守るための歯止めなきエスカレーション",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK2.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "挫折を素直に認めて助けを求める勇気を持てず、彼女は完璧な仮面を守り通すための運命的な選択を下しました。",
-        "source": "1.06#5",
-        "bg": "t13_forgery_scissors_glue_photocopy",
-        "camera": "still",
-        "dur_est": 7.97
-      },
-      {
-        "id": "TK2.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼女はカッターナイフと接着テープとカラーコピー機を駆使し、全教科オールAの偽造通知表を丹念に作り上げたのです。",
-        "source": "1.06#6",
-        "bg": "t13_house_of_cards_first_lie",
-        "camera": "push",
-        "dur_est": 8.59
-      },
-      {
-        "id": "TK2.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "疑うことを知らない両親を欺いたその最初の嘘こそが、その後10年近くにわたって膨張し続ける巨大な欺瞞の楼閣の礎石となりました。",
-        "source": "1.06#7",
-        "bg": "t13_house_of_cards_first_lie",
-        "camera": "pan",
-        "dur_est": 9.69
-      },
-      {
-        "id": "TK2.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "2004年の秋から、ジェニファー・パンは人々の想像をはるかに絶する巧妙さで、二重生活を本格的に始動させました。",
-        "source": "1.09#1",
-        "bg": "t13_fake_university_acceptance_letter",
-        "camera": "push",
-        "dur_est": 8.59
-      },
-      {
-        "id": "TK2.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "彼女は名門ライアソン大学の奨学金付き合格を果たし、後にトロント大学の薬学部に編入したと家族に偽りの報告を行いました。",
-        "source": "1.09#2",
-        "bg": "t13_fake_university_acceptance_letter",
-        "camera": "pan",
-        "dur_est": 9.06
-      },
-      {
-        "id": "TK2.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "毎朝、彼女はきちんと鞄を持ち、両親に見送られて模範的な大学生のように路線バスへと乗り込んでいきました。",
-        "source": "1.09#3",
-        "bg": "t13_morning_bus_stop_winter_mist",
-        "camera": "pull",
-        "dur_est": 7.97
-      },
-      {
-        "id": "TK2.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "しかし実際には、ジェニファーは日中のすべての時間を公共図書館で小説を読んで過ごすか、恋人のダニエル・ウォンのアパートへと密かに通っていました。",
-        "source": "1.09#4",
-        "bg": "t13_public_library_reading_hours",
-        "camera": "still",
-        "dur_est": 11.09
-      },
-      {
-        "id": "TK2.01#8",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "捜査の実務的観点から見ても、ジェニファー・パンの築いた虚飾の楼閣は、名誉維持のためにエスカレートした欺瞞の典型的な実例です。",
-        "source": "1.10#1",
-        "bg": "t13_father_growing_suspicion",
-        "camera": "pull",
-        "dur_est": 10.5
-      }
-    ]
+  "_clips_summary": {
+    "TK1": {
+      "name": "「完璧な娘」の仮面とタイガー・ペアレンティング",
+      "lines_count": 8,
+      "est_dur_s": 51.9
+    },
+    "TK2": {
+      "name": "10年間の嘘の塔と二重生活",
+      "lines_count": 8,
+      "est_dur_s": 54.0
+    },
+    "TK3": {
+      "name": "奇妙な911通報と矛盾だらけの現場",
+      "lines_count": 9,
+      "est_dur_s": 55.5
+    },
+    "TK4": {
+      "name": "父の証言と取調室の心理戦",
+      "lines_count": 9,
+      "est_dur_s": 58.7
+    },
+    "TK5": {
+      "name": "「認知の区画化」と「罪悪感の最小化」",
+      "lines_count": 8,
+      "est_dur_s": 46.5
+    },
+    "TK6": {
+      "name": "終身刑と「条件付きの愛」への警鐘",
+      "lines_count": 8,
+      "est_dur_s": 47.6
+    }
   },
-  "TK3": {
-    "title": "不可解な911通報と現場に残された矛盾",
-    "theme": "手口MO対署名Signatureと偽装工作の致命的綻び",
-    "hook": "両手を後ろ手に縛られながらどうやって911に通報したのか？ 完璧なシナリオを崩した決定的一撃。",
-    "total_dur_est": 81.8,
-    "bgm": "bgm_piano_minimal.mp3",
-    "sfx": [
-      "amb_rain_night.wav（環境音）",
-      "fx_phone_dial_panic.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK3.01#1",
-        "text": "ヘレン通り238番地 · 偽装された凶悪強盗事件",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#3",
-        "text": "正面玄関に一切ないピッキングや破壊の痕跡",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#5",
-        "text": "緊縛されながらスマートフォンを操作した不自然な通報",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK3.01#7",
-        "text": "放置された現金や貴金属：強盗の動機不在",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#8",
-        "text": "内部協力者の存在を示す現場鑑識の決定打",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK3.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "自律性を根こそぎ奪われた生活に耐え兼ねたジェニファーは、密かに安価なプリペイド携帯を入手し、ダニエル・ウォンとの連絡を再開しました。",
-        "source": "2.04#1",
-        "bg": "t13_simmering_resentment_dark_room",
-        "camera": "pan",
-        "dur_est": 10.31
-      },
-      {
-        "id": "TK3.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "深夜に交わされる秘密のテキストメッセージは、やがて日常の不満や嘆きという次元を大きく踏み越えていきました。",
-        "source": "2.04#2",
-        "bg": "t13_simmering_resentment_dark_room",
-        "camera": "pull",
-        "dur_est": 8.28
-      },
-      {
-        "id": "TK3.01#3",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "2010年11月8日午後10時頃、ヘレン・アベニュー238番地において、血塗られた欺瞞の劇が幕を開けました。",
-        "source": "2.06#1",
-        "bg": "t13_unlocked_front_door_night",
-        "camera": "pan",
-        "dur_est": 9.15
-      },
-      {
-        "id": "TK3.01#4",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "実行犯たちが現場を立ち去った直後、ヨーク地域警察の緊急通報受理センターに、ヘレン・アベニュー238番地からの取り乱した電話が入りました。",
-        "source": "2.10#1",
-        "bg": "t13_panicked_911_call_transcript",
-        "camera": "pull",
-        "dur_est": 11.52
-      },
-      {
-        "id": "TK3.01#5",
-        "role": "D",
-        "emotion": "fearful",
-        "speed": -0.03,
-        "pause_after": 0.6,
-        "text": "録音された音声の中で、ジェニファー・パンは激しく叫び、取り乱して泣きじゃくりながら、両親を救うため救急車を急行させるよう懇願しています。",
-        "source": "2.10#2",
-        "bg": "t13_panicked_911_call_transcript",
-        "camera": "still",
-        "dur_est": 11.52
-      },
-      {
-        "id": "TK3.01#6",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "現場鑑識の記録を徹底的に精査した結果、通常の住宅侵入強盗の論理では到底説明できない矛盾が次々と浮かび上がりました。",
-        "source": "4.03#1",
-        "bg": "t13_unforced_entry_crime_scene_log",
-        "camera": "pan",
-        "dur_est": 9.66
-      },
-      {
-        "id": "TK3.01#7",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "第一に、建物のすべての玄関ドアおよび窓には、外部から工具でこじ開けたり破壊したりした痕跡が一切存在しませんでした。",
-        "source": "4.03#2",
-        "bg": "t13_unforced_entry_crime_scene_log",
-        "camera": "pull",
-        "dur_est": 9.66
-      },
-      {
-        "id": "TK3.01#8",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "しかし最も不可解であったのは、同じ家の中にいた被害者たちに対する著しい扱いの格差でした。",
-        "source": "4.03#4",
-        "bg": "t13_unlocked_front_door_anomaly",
-        "camera": "push",
-        "dur_est": 7.45
-      }
-    ]
-  },
-  "TK4": {
-    "title": "父の証言と取調室の心理戦",
-    "theme": "真実への直面と生き残った父親の告発",
-    "hook": "「娘は両手を縛られておらず、犯人と親しげに囁き合っていた」。昏睡から目覚めた父の証言。",
-    "total_dur_est": 78.5,
-    "bgm": "bgm_violin_heart.mp3",
-    "sfx": [
-      "amb_hospital_tone.wav（環境音）",
-      "fx_door_close_heavy.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK4.01#1",
-        "text": "奇跡的に昏睡から意識を取り戻した父ハン・パン",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#3",
-        "text": "娘のアリバイを根底から覆した鮮明な記憶",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#4",
-        "text": "「娘の手は縛られておらず、犯人と親しげに話していた」",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK4.01#6",
-        "text": "2010年11月22日：歴史的取調室の対決",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#8",
-        "text": "解析された携帯メッセージが暴いた完全犯罪の謀議",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK4.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "捜査員たちが証言を記録するためにベッドサイドに駆けつけた時、父親は事件の構図を根底から覆す真実を苦痛の中で語り始めました。",
-        "source": "4.05#4",
-        "bg": "t13_father_broken_voice_testimony",
-        "camera": "still",
-        "dur_est": 9.53
-      },
-      {
-        "id": "TK4.01#2",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "あの恐ろしい瞬間の記憶を捜査官の方々に打ち明けた時の、父親としての張り裂けるような苦しみを想像してください。",
-        "source": "4.06#1",
-        "bg": "t13_father_memory_unmasked_daughter",
-        "camera": "pan",
-        "dur_est": 8.22
-      },
-      {
-        "id": "TK4.01#3",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "あの夜、見知らぬ男たちに銃口を突きつけられて階段を降ろされる際、私は踊り場に立つ娘の姿をはっきりと目にしました。",
-        "source": "4.06#2",
-        "bg": "t13_father_memory_unmasked_daughter",
-        "camera": "pull",
-        "dur_est": 8.53
-      },
-      {
-        "id": "TK4.01#4",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "さらに恐ろしいことに、あの子は侵入者の一人と親しい間柄であるかのように、極めて平然とした様子で親しげに囁き合っていたのです。",
-        "source": "4.06#4",
-        "bg": "t13_unbound_hands_broken_heart",
-        "camera": "push",
-        "dur_est": 9.44
-      },
-      {
-        "id": "TK4.01#5",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "2010年11月22日、私たちはジェニファー・パンを警察署へと呼び戻し、運命の第3回集中尋問を開始しました。",
-        "source": "4.08#1",
-        "bg": "t13_third_interrogation_november_22",
-        "camera": "still",
-        "dur_est": 9.15
-      },
-      {
-        "id": "TK4.01#6",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "ウィリアム・ゲーツ刑事は段階的尋問法を駆使し、最初は友好的に接してジェニファーに自らの虚構を思う存分語らせました。",
-        "source": "4.08#2",
-        "bg": "t13_third_interrogation_november_22",
-        "camera": "push",
-        "dur_est": 9.66
-      },
-      {
-        "id": "TK4.01#7",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "同時に私たちは、事件前後にジェニファーとダニエル・ウォンの間で交わされた膨大なテキストメッセージの通信記録を机上に並べました。",
-        "source": "4.08#4",
-        "bg": "t13_forensic_cellphone_text_evidence",
-        "camera": "pull",
-        "dur_est": 10.67
-      },
-      {
-        "id": "TK4.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "主たる防衛線が突破されたその極限状態においてさえ、病的虚言者の本能は驚くべき粘り強さで作動し続けました。",
-        "source": "4.09#1",
-        "bg": "t13_deception_body_language_analysis",
-        "camera": "still",
-        "dur_est": 9.14
-      }
-    ]
-  },
-  "TK5": {
-    "title": "被害者学と家庭内危機の4つの警告サイン",
-    "theme": "被害者学と家庭内トラウマを防ぐ4つの危険信号",
-    "hook": "家庭内の心理的崩壊と悲劇を防ぐ「4つの危険信号」。",
-    "total_dur_est": 77.1,
-    "bgm": "bgm_piano_warm.mp3",
-    "sfx": [
-      "amb_room_tone.wav（環境音）",
-      "fx_page_turn.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK5.01#1",
-        "text": "家庭崩壊を防ぐ4つの危険信号 · 理性と共感",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#2",
-        "text": "第1の警告：条件付きの愛と失敗に対する極端な処罰",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#4",
-        "text": "第2の警告：エスカレートする嘘と長期化する二重生活",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#6",
-        "text": "第3の警告：個人の尊厳と決定権を奪う過剰な管理",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#8",
-        "text": "第4の警告：感情的対話の途絶と家庭内の冷たい沈黙",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#10",
-        "text": "ありのままを受け入れる無条件の受容こそ最大の防壁",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK5.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "家庭内の心理的崩壊を未然に察知し、大切な絆を守るため、アンバーアイズはジェニファー・パン事件から導き出された4つの生存危険信号を提示します。",
-        "source": "5.05#1",
-        "bg": "t13_four_redflags_overview_banner",
-        "camera": "still",
-        "dur_est": 10.94
-      },
-      {
-        "id": "TK5.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "危険信号その1: 条件付きの愛情と、失敗に対する極端な懲罰。",
-        "source": "5.05#2",
-        "bg": "t13_four_redflags_overview_banner",
-        "camera": "push",
-        "dur_est": 4.53
-      },
-      {
-        "id": "TK5.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "愛され続けたい一心から、子どもはいかなる代償を払ってでも成績を偽造し、真実を隠蔽する道を選択するようになります。",
-        "source": "5.05#4",
-        "bg": "t13_prevention_compass_analytical_desk",
-        "camera": "pull",
-        "dur_est": 8.75
-      },
-      {
-        "id": "TK5.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "危険信号その2: 日ごとに拡大する嘘の蜘蛛の巣と、長期化する二重生活。",
-        "source": "5.05#6",
-        "bg": "t13_redflag1_conditional_love_punishment",
-        "camera": "push",
-        "dur_est": 5.31
-      },
-      {
-        "id": "TK5.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "公的書類を偽造し、架空の職業を演じ、二つの乖離した人生を維持し始めた時、それは人格の危機的な崩壊を示す赤信号です。",
-        "source": "5.05#8",
-        "bg": "t13_fear_driven_compliance_prison",
-        "camera": "pull",
-        "dur_est": 8.91
-      },
-      {
-        "id": "TK5.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "危険信号その3: 全方位的な監視統制と、個人の自己決定権の剥奪。",
-        "source": "5.05#10",
-        "bg": "t13_redflag2_escalating_web_of_lies",
-        "camera": "push",
-        "dur_est": 4.84
-      },
-      {
-        "id": "TK5.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "自立期にある若者への過度な抑圧は、従順な優等生を育てるのではなく、内面に激しい憤怒と破滅的な反抗心を蓄積させます。",
-        "source": "5.05#12",
-        "bg": "t13_compounding_lies_collapse",
-        "camera": "pull",
-        "dur_est": 8.91
-      },
-      {
-        "id": "TK5.01#8",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "危険信号その4: 情緒的コミュニケーションの断絶と、一つ屋根の下の有害な沈黙。",
-        "source": "5.05#14",
-        "bg": "t13_redflag3_total_control_autonomy_loss",
-        "camera": "push",
-        "dur_est": 5.94
-      },
-      {
-        "id": "TK5.01#9",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "冷淡さと率直な対話の欠如こそが、悲劇的な家庭崩壊を育む最も肥沃な温床となってしまうのです。",
-        "source": "5.05#17",
-        "bg": "t13_redflag4_emotional_disconnect_rupture",
-        "camera": "still",
-        "dur_est": 7.03
-      },
-      {
-        "id": "TK5.01#10",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "人生における真の成功とは、名門大学の学位や世間の称賛を浴びる見せかけの完璧さにあるのではありません。",
-        "source": "5.05#19",
-        "bg": "t13_authentic_soul_open_window_dawn",
-        "camera": "pan",
-        "dur_est": 7.81
-      }
-    ]
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "「完璧な娘」の仮面とタイガー・ペアレンティング",
+      "total_est_duration_s": 51.9,
+      "bgm": "bgm_cello_sad.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "完璧な「優等生」の仮面",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "カナダ・マーカム · 模範的家族",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "鉄の規律：友人禁止・恋愛禁止",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "タイガー・ペアレンティングの条件付きの愛",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_perfect_daughter_facade",
+          "cam": "pull",
+          "text": "フィギュアスケートのメダル、見事なピアノの演奏。しかしジェニファー・パンは目に見えない檻の中で生きていた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_markham_suburb_residential_dusk",
+          "cam": "pan",
+          "text": "カナダのマーカムで、フエイ・ハン・パン一家はかつて模範的な成功の象徴と見なされていた。",
+          "source": "1.02#1",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_golden_child_portrait_silhouette",
+          "cam": "push",
+          "text": "4歳の頃から、ジェニファーはオールAを取るための過酷なスケジュールに従わなければならなかった。",
+          "source": "1.02#5-6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_tiger_parent_looming_shadow",
+          "cam": "still",
+          "text": "父親は鉄の規律を敷き、パーティーも化粧も禁止し、恋愛は絶対に許さなかった。",
+          "source": "1.04#4-5",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_rushing_home_school_curfew",
+          "cam": "pan",
+          "text": "放課後は急いで父の車へ向かい、友人と5分立ち話をすることさえ許されなかった。",
+          "source": "1.07#4",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_tiger_parenting_immigrant_anxiety",
+          "cam": "pull",
+          "text": "極端なタイガー・ペアレンティングでは、愛情は高い成績という条件に固く結びつけられる。",
+          "source": "3.03#1-2",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_locked_bedroom_desk_clock",
+          "cam": "still",
+          "text": "長期にわたる抑圧は、当初の敬意を家族の裁きに対する麻痺的な恐怖へと変えてしまった。",
+          "source": "1.04#7",
+          "est_dur_s": 6.39
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "10年間の嘘の塔と二重生活",
+      "total_est_duration_s": 54.0,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "10年間続いた嘘の塔",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "カッターナイフで成績表を偽造",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "偽の薬学部卒と病院勤務",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "2010年初頭、真実が露呈",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_forgery_scissors_glue_photocopy",
+          "cam": "pull",
+          "text": "高校の成績表を偽造し、さらには薬学部の学位まで捏造して、10年間家族を欺き続けた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_failing_calculus_exam_dread",
+          "cam": "push",
+          "text": "高校最終学年でジェニファーは微積分の単位を落とし、卒業資格を得られなかった。",
+          "source": "1.06#3",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_house_of_cards_first_lie",
+          "cam": "still",
+          "text": "父の怒りにパニックになった彼女は、カッターナイフとコピー機を使って完璧な成績表を偽造した。",
+          "source": "1.06#4-6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_fake_university_acceptance_letter",
+          "cam": "pan",
+          "text": "2004年から、彼女はトロント大学に合格し、後にシックキッズ病院で働いていると嘘をついた。",
+          "source": "1.09#1-2,6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_public_library_reading_hours",
+          "cam": "pull",
+          "text": "毎朝カバンを持って家を出たが、実際は図書館で小説を読んだり彼氏の家で過ごしていた。",
+          "source": "1.09#3-4",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_empty_hospital_roster_shock",
+          "cam": "push",
+          "text": "2010年初頭、父が病院に電話をかけ、娘の名前が一度も存在しなかったことを知り愕然とした。",
+          "source": "1.10#5",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_twenty_years_pride_shattered",
+          "cam": "still",
+          "text": "嘘の塔は完全に崩壊し、厳しい軟禁状態がジェニファーを犯罪の一線へと押しやった。",
+          "source": "1.11#1,4",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "奇妙な911通報と矛盾だらけの現場",
+      "total_est_duration_s": 55.5,
+      "bgm": "bgm_piano_minimal.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "両手を縛られて911に通報？",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "玄関にこじ開けられた痕跡なし",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "貴重品はすべて手つかず",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#8",
+          "text": "内部の人間による自作自演",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_tied_hands_phone_contradiction",
+          "cam": "pull",
+          "text": "階段の手すりに両手をきつく縛られたと証言しながら、正確に911番を押せたのはなぜか？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unlocked_front_door_night",
+          "cam": "pan",
+          "text": "2010年11月8日午後10時頃、ヘレン通り238番地での自作自演の幕が上がった。",
+          "source": "2.06#1",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_three_intruders_stealth_entry",
+          "cam": "still",
+          "text": "武装した3人の侵入者がスムーズに家に入り、夫婦を地下室へ連行して襲撃した。",
+          "source": "2.06#3-5",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "fearful",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.5,
+          "bg": "t13_panicked_911_call_transcript",
+          "cam": "push",
+          "text": "その直後、ジェニファーは911に電話し、両親を助けてくれと泣き叫んだ。",
+          "source": "2.10#1-2",
+          "est_dur_s": 5.63
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unforced_entry_crime_scene_log",
+          "cam": "pan",
+          "text": "しかし警察が現場を検証すると、どのドアにもこじ開けられた痕跡が一切なかった。",
+          "source": "4.03#1-2",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unlocked_front_door_anomaly",
+          "cam": "pull",
+          "text": "貴重品や2台の高級車も手つかずのままで、通常の強盗事件とは完全に矛盾していた。",
+          "source": "4.03#3",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_theatrical_performance_unmasked",
+          "cam": "still",
+          "text": "録音された声のトーンは演技がかっており、実際の被害者特有の震えが欠けていた。",
+          "source": "2.10#6",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_sole_survivor_paradox",
+          "cam": "push",
+          "text": "すべての証拠が一つの仮説を示していた。これは内部の人間が仕組んだ狂言だったのだ。",
+          "source": "4.03#7",
+          "est_dur_s": 6.27
+        },
+        {
+          "code": "TK3.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "父の証言と取調室の心理戦",
+      "total_est_duration_s": 58.7,
+      "bgm": "bgm_violin_heart.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "死の淵から目覚めた父",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "「娘の両手は完全に自由だった」",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "「侵入者と小声で話していた」",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "2010年11月22日 歴史的尋問",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_father_broken_voice_testimony",
+          "cam": "pull",
+          "text": "死の淵から目覚めた父が囁いた一言が、娘の完璧な狂言をすべて打ち砕いた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_hospital_icu_miraculous_awakening",
+          "cam": "still",
+          "text": "重傷による数日間の深い昏睡状態の後、フエイ・ハン・パンは病院で奇跡的に意識を取り戻した。",
+          "source": "4.05#2",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.04,
+          "pause_after_s": 0.5,
+          "bg": "t13_father_memory_unmasked_daughter",
+          "cam": "pan",
+          "text": "あの日階段を通り過ぎる時、ジェニファーが踊り場で両手を完全に自由にして立っているのを見た。",
+          "source": "4.06#2-3",
+          "est_dur_s": 7.13
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.04,
+          "pause_after_s": 0.5,
+          "bg": "t13_unbound_hands_broken_heart",
+          "cam": "push",
+          "text": "あの子はパニックになるどころか、侵入者の一人ととても冷静に小声で話していたんだ。",
+          "source": "4.06#4-5",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_third_interrogation_november_22",
+          "cam": "still",
+          "text": "2010年11月22日、警察はジェニファー・パンを3度目の本格的な尋問に呼び出した。",
+          "source": "4.08#1",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_forensic_cellphone_text_evidence",
+          "cam": "pull",
+          "text": "私たちは父の証言と、彼女と恋人ダニエル・ウォンとの数千件のメッセージを突きつけた。",
+          "source": "4.08#3-4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_crumbling_mask_confession",
+          "cam": "pan",
+          "text": "動かぬ証拠を前に無実の仮面は砕け散り、ジェニファーは泣き崩れて殺し屋を雇ったことを認めた。",
+          "source": "4.08#5,8",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_handcuffs_iron_bars_closed",
+          "cam": "pull",
+          "text": "その夜、緊急逮捕状が執行され、10年に及ぶ嘘の劇は幕を閉じた。",
+          "source": "4.10#1,4",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "「認知の区画化」と「罪悪感の最小化」",
+      "total_est_duration_s": 46.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "10年嘘をつき続けた脳の仕組みとは？",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "サンクコストの罠：後戻りできない",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "二つの世界を分ける認知の区画化",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "罪悪感の最小化メカニズム",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_forgery_factory_blurring_reality",
+          "cam": "pull",
+          "text": "10年間も良心の呵責なく嘘をつき続けたジェニファー・パンの脳は、どう機能していたのか？",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_mythomania_pathological_lying_trap",
+          "cam": "still",
+          "text": "ジェニファーは完璧なイメージを保つため嘘を重ねる、典型的な病的虚言症を示していた。",
+          "source": "3.05#1-2",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_sunk_cost_psychological_quicksand",
+          "cam": "pan",
+          "text": "彼女はサンクコストの罠に陥り、真実の代償が大きすぎて引き返せなくなっていた。",
+          "source": "3.04#5",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_forgery_factory_blurring_reality",
+          "cam": "push",
+          "text": "脳は「認知の区画化」を使い、矛盾する二つの世界を衝突させずに閉じ込めていた。",
+          "source": "3.05#4-6",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_deception_body_language_analysis",
+          "cam": "still",
+          "text": "逮捕された後でさえ、彼女は自分の命を絶つためだけに殺し屋を雇ったと言い逃れた。",
+          "source": "4.09#2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_final_fabrication_suicide_excuse",
+          "cam": "pull",
+          "text": "これは「罪悪感の最小化」であり、自らを哀れな被害者に仕立てて残酷さを和らげる心理だ。",
+          "source": "4.09#4-5",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_unraveling_hitman_suicide_story",
+          "cam": "pan",
+          "text": "しかし稚拙な言い訳では、計画的犯行という真実を消し去ることはできなかった。",
+          "source": "4.09#6",
+          "est_dur_s": 5.67
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "終身刑と「条件付きの愛」への警鐘",
+      "total_est_duration_s": 47.6,
+      "bgm": "bgm_piano_warm.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "25年間仮釈放なしの終身刑",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#2",
+          "text": "2014年12月 · オンタリオ州上級裁判所",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#5",
+          "text": "期待が家庭を毒に変える時",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "家庭は失敗しても安全な場所であるべき",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_first_degree_murder_life_verdict",
+          "cam": "pull",
+          "text": "模範的な娘から一転、ジェニファー・パンは終身刑によってその青春に幕を下ろした。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.1
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_supreme_court_ontario_verdict",
+          "cam": "pan",
+          "text": "2014年12月、オンタリオ州の裁判所はジェニファーと共犯者たちに第一級殺人罪の有罪判決を下した。",
+          "source": "5.02#3",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_court_appeals_conscience_sentence",
+          "cam": "still",
+          "text": "彼女には25年間仮釈放の資格がない終身刑が言い渡された。",
+          "source": "5.02#4",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_irreparable_family_fracture",
+          "cam": "push",
+          "text": "正義は執行されたが、どんな判決もその家族の崩壊を癒やすことはできない。",
+          "source": "5.03#2-3",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_conditional_expectations_chasm",
+          "cam": "pan",
+          "text": "親が子どもを自らの野心を満たす道具に変える時、家庭は毒のある場所へと変わる。",
+          "source": "5.04#3",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unheard_plea_emotional_wall",
+          "cam": "pull",
+          "text": "挫折について本当のことを言えない子どもは、対話の扉が固く閉ざされたサインだ。",
+          "source": "5.04#5",
+          "est_dur_s": 5.33
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_safe_haven_sanctuary_lost",
+          "cam": "still",
+          "text": "家庭は失敗した時に安全な場所であるべきで、逃げ場のない裁きの法廷であってはならない。",
+          "source": "5.04#7",
+          "est_dur_s": 5.43
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Amber Eyes 第13話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
   }
 }

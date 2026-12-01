@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 68: TÂM LÝ KẺ PHÓNG HỎA CÓ HỆ THỐNG (SERIAL ARSON PROFILING)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 68:** Tâm Lý Kẻ Phóng Hỏa Có Hệ Thống (Serial Arson Profiling)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** John Leonard Orr "The Pillowcase Pyro" (Đội trưởng cứu hỏa Glendale, California 1984–1991) & Peter Dinsdale "Bruce George Peter Lee" (Hull, Anh Quốc 1973–1979)  
 **Tài liệu tham chiếu:** Douglas, Burgess, Burgess, & Ressler (Crime Classification Manual: Arson), Rider (The Firesetter), FBI Behavioral Analysis Unit & ATF.
 
@@ -113,6 +113,13 @@ Hắn muốn mình trở thành một vị cứu tinh trong mắt mọi người
 Hắn tự tay châm ngòi đám cháy để rồi sau đó xuất hiện như một chuyên gia tài ba nhất, người đầu tiên phát hiện ra điểm cháy để nhận được những lời khen ngợi và thăng tiến chức vụ.
 Cái tôi ái kỷ và khao khát được tôn sùng đã biến hắn thành một con quái vật hai mặt nguy hiểm nhất!
 
+**CHUYÊN GIA TÂM LÝ** *(Bóc tách phương thức gây án và bằng chứng từ tiểu thuyết của John Leonard Orr)*:
+Trong suốt gần một thập kỷ từ năm 1984 đến năm 1991, John Leonard Orr — khi đó là đội trưởng kiêm điều tra viên hỏa hoạn của Sở Cứu hỏa Glendale, California — đã gây ra hàng loạt vụ cháy lớn tại các cửa hàng bán lẻ và khu dân cư.
+Thủ đoạn quen thuộc của hắn là chế tạo một thiết bị hẹn giờ đơn giản nhưng cực kỳ hiệu quả: kẹp một điếu thuốc lá đang cháy vào bao diêm bằng dây chun, đặt vào giữa những cuộn xốp hoặc gối đệm dễ cháy.
+Nhờ khoảng thời gian trễ vài chục phút của điếu thuốc, Orr có đủ thời gian rời khỏi hiện trường, thậm chí lái xe đến một địa điểm khác để tạo bằng chứng ngoại phạm trước khi ngọn lửa bùng phát.
+Chính sự am hiểu sâu sắc về hiện trường cháy giúp hắn dễ dàng qua mặt các đồng nghiệp, cho đến khi đặc vụ liên bang ATF phát hiện một dấu vân tay mờ trên mảnh giấy cháy dở và đối chiếu trùng khớp với hồ sơ nhân sự của Orr.
+Không chỉ vậy, khi khám xét nhà riêng, cảnh sát còn thu giữ bản thảo cuốn tiểu thuyết mang tên "Points of Origin" do chính Orr viết, mô tả chi tiết từng vụ phóng hỏa giống hệt thực tế.
+
 ---
 
 ## HỒI 3: PETER DINSDALE "BRUCE LEE" — KẺ PHÓNG HỎA VÔ HÌNH VÀ BÓNG TỐI TẠI NƯỚC ANH
@@ -163,6 +170,13 @@ Ngọn lửa trong tay những kẻ lệch lạc tâm lý thực sự là một 
 Vụ án này cho thấy tầm quan trọng sống còn của việc thiết kế lối thoát hiểm thứ hai cho ngôi nhà!
 Nếu lối cửa chính bị chặn bởi lửa, mà các cửa sổ tầng hai đều bị bịt kín bởi chuồng cọp hay lồng sắt, thì căn nhà sẽ biến thành một chiếc lồng thiêu không lối thoát.
 Đó là một bài học đắt giá về an toàn sinh tồn mà mỗi gia đình cần phải ghi nhớ sâu sắc.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung góc nhìn pháp y và tâm lý học về vụ Peter Dinsdale)*:
+Nhìn lại hồ sơ của Peter Dinsdale — sau này đổi tên thành Bruce George Peter Lee — tại thành phố cảng Hull, Anh Quốc vào thập niên 1970, các chuyên gia thấy một bức tranh tâm lý hoàn toàn khác với John Leonard Orr.
+Nếu Orr phóng hỏa vì cái tôi ái kỷ và khao khát làm người hùng, thì Dinsdale lại xuất phát từ sự cô lập xã hội, tổn thương tâm lý nặng nề từ nhỏ và nhu cầu trả thù thế giới xung quanh.
+Vụ cháy kinh hoàng tại đường Selby Street vào năm 1979 đã cướp đi sinh mạng của ba đứa trẻ vô tội và làm rúng động toàn bộ nước Anh.
+Sau khi bị bắt và xét xử, tòa án nhận định Dinsdale có trạng thái tâm thần suy giảm trách nhiệm hình sự nên đã tuyên án giam giữ vô thời hạn tại bệnh viện tâm thần an ninh đặc biệt.
+Vụ án này cũng để lại bài học quan trọng cho các điều tra viên về việc thẩm vấn những nghi phạm có vấn đề tâm lý: phải luôn đối chiếu lời khai với bằng chứng vật lý tại hiện trường cháy để tránh sai sót.
 
 ---
 

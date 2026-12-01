@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP18.json — 第18話（JA）TikTokクリップ6本の音声生成仕様書。",
+  "_episode": "18",
+  "_title": "終末カルトとゾンビ教義（6 TK）",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "二人の子供が消えたハワイの結婚式",
+      "lines_count": 9,
+      "est_dur_s": 63.5
+    },
+    "TK2": {
+      "name": "セイラム農場の地下に隠された秘密",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "二人狂い（フォリ・ア・ドゥ）の狂信装置",
+      "lines_count": 8,
+      "est_dur_s": 56.6
+    },
+    "TK4": {
+      "name": "ゾンビ教義と非人間化の罠",
+      "lines_count": 9,
+      "est_dur_s": 60.9
+    },
+    "TK5": {
+      "name": "終末カップルへの二つの歴史的判決",
+      "lines_count": 9,
+      "est_dur_s": 58.4
+    },
+    "TK6": {
+      "name": "真の信仰か、破壊的カルトか",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "二人の子供が消えたハワイの結婚式",
+      "total_est_duration_s": 63.5,
+      "bgm": "bgm_tension_pulse.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "二人の子供が消えたハワイの結婚式",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "カウアイ島 · 2019年11月",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#3",
+          "text": "祖母ケイ・ウッドコックの直感",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "レックスバーグのアパート：尋常ではない失踪事件",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "pull",
+          "text": "ハワイのビーチで開かれた華やかな結婚式。しかし花嫁の二人の実子は、跡形もなく姿を消していた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "push",
+          "text": "2019年11月初旬、陽光あふれるカウアイ島で、ローリ・ヴァロウとチャド・デイベルは結婚式を挙げた。",
+          "source": "1.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_missing_children_flyers_wet_pole",
+          "cam": "still",
+          "text": "JJの祖母ケイ・ウッドコックが見過ごせない異変に気づいたことで、疑惑は一気に噴き出した。",
+          "source": "1.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_empty_swing_and_family_house_shadow",
+          "cam": "pan",
+          "text": "血を分けた孫が危険に晒されていると直感した祖母の苦痛を、想像してみてほしい。",
+          "source": "1.07",
+          "est_dur_s": 6.94
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_taskforce_map_multistate_flight",
+          "cam": "push",
+          "text": "リゾート地ハワイへの二人の逃避行は、世論の激しい怒りを燃え上がらせた。",
+          "source": "1.09",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_rexburg_townhome_empty_lock_police_door",
+          "cam": "pan",
+          "text": "レックスバーグのアパートに足を踏み入れた最初の日から、私たちはこれが単なる失踪事件ではないと悟っていた。",
+          "source": "1.10",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salem_rural_farm_gate_distant_ominous",
+          "cam": "pull",
+          "text": "セイラムの静かな農村の土地は、一見すると地元の宗教作家の住まいにしか見えなかった。",
+          "source": "1.11",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b1_chalk_timeline_blackboard_dark",
+          "cam": "still",
+          "text": "しかしその穏やかな外見の裏には、周到に隠蔽された嘘の網が張り巡らされていた。",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "セイラム農場の地下に隠された秘密",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_dark_investigation.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "FBIがチャド・デイベルの農場を封鎖",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "2020年6月9日 · アイダホ州セイラム",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "JJ・ヴァロウとタイリー・ライアンの真実",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "段階的にエスカレートする犯罪の連鎖",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "pull",
+          "text": "アイダホ州の農村の早朝、数十台のパトカーとFBIが突如として静かな農場を封鎖した。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "push",
+          "text": "2020年6月9日、捜査当局はセイラムにあるチャド・デイベルの土地の捜索に着手した。",
+          "source": "2.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_pet_cemetery_excavation_trench",
+          "cam": "still",
+          "text": "鑑識チームはまさにその敷地内から、罪のない二人の子供、JJ・ヴァロウとタイリー・ライアンの痕跡を発見した。",
+          "source": "2.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b2_forensic_evidence_boxes_stacked",
+          "cam": "pan",
+          "text": "現場分析により、私たちは犯行の手口と犯人グループの心理的署名を明確に切り分けることができた。",
+          "source": "2.06",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_springville_cemetery_tammy_exhumation",
+          "cam": "push",
+          "text": "悲劇は二人の子供にとどまらず、タミー・デイベルの不審死も再び掘り起こされることになった。",
+          "source": "2.08",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_three_tiered_staircase_escalation_trap",
+          "cam": "pull",
+          "text": "事件記録は、暴力が一段ずつ明確にエスカレートしていく連鎖を示している。",
+          "source": "2.09",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b2_shattered_family_tree_sketch",
+          "cam": "still",
+          "text": "最初の夫婦間の対立から、彼らは二度と引き返せない行為へと転落していった。",
+          "source": "2.09",
+          "est_dur_s": 6.0
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "二人狂い（フォリ・ア・ドゥ）の狂信装置",
+      "total_est_duration_s": 56.6,
+      "bgm": "bgm_psychological_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "献身的な母から家族の悲劇へ",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "フォリ・ア・ドゥ · 感応精神病",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "光と闇の評価スケール",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "選ばれた14万4000人の魂という妄想",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_shattered_maternal_identity_mirror",
+          "cam": "pull",
+          "text": "かつて魅力的で献身的と見られていた母親が、なぜ我が子の悲劇に手を染めることになったのか。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salt_lake_hotel_conference_podium",
+          "cam": "still",
+          "text": "悲劇の連鎖は2018年秋、ローリ・ヴァロウとチャド・デイベルが宗教会議で出会ったことから始まった。",
+          "source": "3.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_folie_a_deux_entangled_threads",
+          "cam": "push",
+          "text": "犯罪心理学において、二人の相互作用は感応精神病、すなわちフォリ・ア・ドゥの典型例である。",
+          "source": "3.03",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_toxic_narcissistic_embrace_shadows",
+          "cam": "pan",
+          "text": "歪んだ二つの自我が共鳴し合い、個人の妄想を閉ざされた信念体系へと変貌させた。",
+          "source": "3.03",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_light_dark_matrix_ledger_scales",
+          "cam": "push",
+          "text": "その狂信システムを動かすため、チャド・デイベルは「光と闇のスケール」と呼ばれる霊的尺度を考案した。",
+          "source": "3.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_one_hundred_forty_four_thousand_scroll",
+          "cam": "pull",
+          "text": "彼は自らとローリを、14万4000人の魂を導く選ばれし者だと自称した。",
+          "source": "3.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_distorted_reflection_dark_mirror",
+          "cam": "still",
+          "text": "二人が自らを至上の存在に置いた瞬間、あらゆる通常の道徳基準は脇へ追いやられた。",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.39
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "ゾンビ教義と非人間化の罠",
+      "total_est_duration_s": 60.9,
+      "bgm": "bgm_acid_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "ゾンビ教義が道徳の境界を消し去る",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "非人間化（デヒューマナイゼーション）の機制",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "認知の区画化",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "露骨な動機：生命保険金と給付金",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_zombie_doctrine_shattered_clay_mask",
+          "cam": "pull",
+          "text": "人間が「ゾンビ」というレッテルを貼られた瞬間、加害者の心にある道徳の境界線は即座に消滅する。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.19
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_dehumanization_abyss_doll_in_dark",
+          "cam": "still",
+          "text": "この記録で最も残酷な転換点は、ゾンビ教義と非人間化のメカニズムを適用したことだった。",
+          "source": "3.05",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b3_broken_clay_mask_fragments_floor",
+          "cam": "push",
+          "text": "彼らは被害者の本来の魂は去り、闇の力に乗っ取られた肉体だけが残っていると信じ込んだ。",
+          "source": "3.05",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_compartmentalized_mind_divided_cabinet",
+          "cam": "pan",
+          "text": "それと並行して認知の区画化が働き、ローリ・ヴァロウは母性愛と冷酷な行為を完全に切り離した。",
+          "source": "3.08",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_life_insurance_policy_payout_checks",
+          "cam": "push",
+          "text": "しかし神秘的な霊的外皮を剥ぎ取れば、その本質には極めて露骨な動機が浮かび上がる。",
+          "source": "3.07",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_social_security_bank_statements_fraud",
+          "cam": "pull",
+          "text": "それは被害者の失踪直後に奪われた、生命保険金と社会保障給付金だった。",
+          "source": "3.07",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_wiretap_log_dual_motive_dossier",
+          "cam": "pan",
+          "text": "終末の教義は、強欲と絶対的な利己主義を覆い隠すための隠れ蓑に過ぎなかった。",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_unmarked_ledger_closed_vault",
+          "cam": "still",
+          "text": "だがその神聖な妄想も、ついには正義の前進を止めることはできなかった。",
+          "source": "3.09",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "終末カップルへの二つの歴史的判決",
+      "total_est_duration_s": 58.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "終末カップルへの二つの歴史的判決",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "2023年5月12日 · ローリ・ヴァロウ全罪状で有罪",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "2024年5月30日 · チャド・デイベルへの評決",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "法廷での自己愛崩壊（ナルシシスティック・コラプス）",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_boise_ada_county_courthouse_exterior",
+          "cam": "pull",
+          "text": "6週間に及ぶ緊迫した裁判の末、神聖な妄想に対する代償がついに下された。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_ada_courtroom_prosecution_evidence_stacks",
+          "cam": "still",
+          "text": "2023年5月12日、陪審員はローリ・ヴァロウに対し、起訴されたすべての罪状で有罪を評決した。",
+          "source": "4.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_judge_gavel_triple_life_verdict",
+          "cam": "push",
+          "text": "スティーブン・ボイス判事は、最後まで反省を見せない被告の頑なな態度への憤りを隠さなかった。",
+          "source": "4.06",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_chad_daybell_trial_death_penalty_notice",
+          "cam": "pan",
+          "text": "その1年後の2024年5月30日、主犯格チャド・デイベルの裁判もついに終結を迎えた。",
+          "source": "4.08–4.10",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_death_row_order_fremont_seal",
+          "cam": "push",
+          "text": "陪審員は全会一致で、チャド・デイベルにすべての第一級殺人罪で有罪を言い渡した。",
+          "source": "4.10",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_narcissistic_collapse_crumbling_statue",
+          "cam": "pull",
+          "text": "法廷での二人の態度は、自己愛崩壊、すなわちナルシシスティック・コラプスを露呈していた。",
+          "source": "4.11",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_podium_microphone_remorseless_statement",
+          "cam": "still",
+          "text": "救世主の仮面が砕け散ってもなお、彼らは自らが与えた苦痛を直視しようとしなかった。",
+          "source": "4.11",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_iron_prison_gates_closing_clang",
+          "cam": "still",
+          "text": "刑務所と死刑囚監房の鉄扉は、ローリ・ヴァロウとチャド・デイベルの背後で永遠に閉じられた。",
+          "source": "4.12",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "真の信仰か、破壊的カルトか",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_reflective_outro.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "真の信仰か、破壊的カルトか",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "米国カルト犯罪捜査における歴史的転換点",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "信仰と有害なカルトの見極め",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "冷静な警戒心こそ家族を守る盾",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_rexburg_memorial_park_spring_blossom",
+          "cam": "pull",
+          "text": "刑務所の扉は閉じられたが、真の信仰と有害なカルトの境界線は今なお重い教訓を残している。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.64
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_community_solidarity_lanterns_dusk",
+          "cam": "still",
+          "text": "真実が明るみに出てから数年が経っても、レックスバーグの地域社会は喪失の痛みを癒やせずにいる。",
+          "source": "5.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_idaho_state_capitol_dome_legislative_reform",
+          "cam": "push",
+          "text": "ローリ・ヴァロウとチャド・デイベルの事件は、米国のカルト犯罪捜査における歴史的転換点となった。",
+          "source": "5.03",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_shield_of_critical_thinking_ancient_marble",
+          "cam": "pan",
+          "text": "最も深く刻まれた教訓は、健全な信仰と破壊的なカルトを明確に区別することである。",
+          "source": "5.04",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b5_broken_golden_scepter_stone",
+          "cam": "pull",
+          "text": "真の信仰は常に人を支えるものであり、孤立や他者の人間性の抹消を求めることは決してない。",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_tylee_and_jj_memorial_bronze_plaque",
+          "cam": "still",
+          "text": "JJ・ヴァロウとタイリー・ライアンの記憶は、罪のない子供たちを守る責務を私たちに思い起こさせる。",
+          "source": "Tưởng niệm",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_golden_rule_child_safety_crest",
+          "cam": "still",
+          "text": "超自然的な約束に対して冷静さを保つことこそ、自分と家族を守る最初の盾となる。",
+          "source": "Chốt kết",
+          "est_dur_s": 7.89
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Amber Eyes 第18話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

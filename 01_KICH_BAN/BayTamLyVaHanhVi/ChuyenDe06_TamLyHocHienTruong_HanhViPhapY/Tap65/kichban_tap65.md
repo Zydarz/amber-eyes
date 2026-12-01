@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 65: NGÂN HÀNG DỮ LIỆU HÀNH VI VI-CAP & PHÂN TÍCH MỐI LIÊN HỆ CHUỖI (VI-CAP & LINKAGE ANALYSIS)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 65:** Ngân Hàng Dữ Liệu Hành Vi Vi-CAP & Phân Tích Mối Liên Hệ Chuỗi (Vi-CAP & Linkage Analysis)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Samuel Little (Kẻ sát nhân liên hoàn nguy hiểm nhất lịch sử Mỹ) & Arthur Shawcross "The Genesee River Killer"  
 **Tài liệu tham chiếu:** FBI Violent Criminal Apprehension Program (Vi-CAP), Pierce Brooks, Hazelwood & Warren (Linkage Analysis), FBI NCAVC.
 
@@ -112,6 +112,13 @@ Việc khai thác tâm lý muốn được lưu danh như "kẻ sát nhân số 
 Vụ án Samuel Little đã thúc đẩy một cuộc cách mạng trong quy trình giám định tử thi trên toàn nước Mỹ.
 Hiệp hội Giám định Y khoa Quốc gia đã đưa ra khuyến cáo bắt buộc: Không bao giờ được vội vã kết luận một ca tử vong của người nghiện ma túy là do sốc thuốc quá liều nếu chưa kiểm tra kỹ các dấu vết vi chấn thương ở vùng cổ và thanh quản.
 Samuel Little đã qua đời trong tù vào năm 2020 ở tuổi 80, nhưng những bài học xương máu mà hắn để lại đã cứu sống hàng ngàn nạn nhân tiềm năng khác thông qua mạng lưới Vi-CAP.
+Ít ai biết rằng trước khi sa lưới tại Kentucky vào năm 2012 nhờ kết quả đối chiếu ADN ở Los Angeles, Samuel Little từng là một võ sĩ quyền anh nghiệp dư có cú đấm cực mạnh.
+Hắn lợi dụng chính kỹ năng đó để làm nạn nhân bất tỉnh ngay lập tức trước khi ra tay, khiến hiện trường gần như không có dấu hiệu giằng co hay xâm nhập cưỡng bức.
+Trong suốt ba mươi lăm năm từ năm 1970 đến năm 2005, hắn di chuyển liên tục qua ít nhất mười chín bang khác nhau, khiến các sở cảnh sát địa phương hoàn toàn mù tịt về mối liên hệ giữa các vụ án.
+Chỉ đến khi Cảnh sát Texas James Holland phối hợp cùng nhà phân tích tội phạm Christie Palazzolo của hệ thống Vi-CAP vào cuộc, bức tranh toàn cảnh mới dần lộ diện.
+Họ đã sử dụng cơ sở dữ liệu Vi-CAP để đối chiếu từng lời thú tội của Little với hàng nghìn hồ sơ án lạnh trên toàn nước Mỹ.
+Điều kinh ngạc là Little có trí nhớ hình ảnh siêu phàm: hắn nhớ rõ từng con đường, chiếc xe hắn lái, và thậm chí tự tay vẽ lại hơn năm mươi bức chân dung của các nạn nhân ngay trong phòng giam.
+FBI đã quyết định công bố những bức vẽ cùng đoạn ghi âm lời khai của hắn lên mạng lưới toàn quốc, giúp xác minh hơn năm mươi vụ án trong tổng số chín mươi ba lời thú tội.
 
 ---
 
@@ -167,6 +174,10 @@ Sau vụ án Arthur Shawcross, FBI đã đưa kỹ thuật Phân Tích Mối Li�
 Khi một vụ án mạng xảy ra có dấu hiệu của kẻ giết người hàng loạt, không một sở cảnh sát nào được phép đơn độc tác chiến.
 Mọi dữ liệu từ hiện trường phải được chia sẻ ngay lập tức về Trung tâm Phân tích Tội phạm Bạo lực Quốc gia (NCAVC) tại Quantico.
 Chính sự phối hợp đồng bộ và chia sẻ dữ liệu không biên giới này đã giúp lực lượng hành pháp vô hiệu hóa hàng trăm kẻ săn mồi nguy hiểm trước khi chúng kịp gây ra những vụ án tiếp theo.
+Thực tế lịch sử cho thấy trước khi Vi-CAP ra đời vào năm 1985 dưới sự khởi xướng của cựu thám tử Pierce Brooks, hiện tượng "mù liên kết" giữa các bang là lỗ hổng lớn nhất của ngành tư pháp Mỹ.
+Những kẻ sát nhân di động chỉ cần lái xe vượt qua ranh giới một tiểu bang là có thể xóa sạch mọi dấu vết điều tra trước đó.
+Ngày nay, nhờ thuật toán đối soát 189 tiêu chí hành vi của Vi-CAP, chỉ cần hai hiện trường cách nhau hàng nghìn kilomet có chung một chữ ký tâm lý đặc thù, hệ thống sẽ lập tức phát tín hiệu cảnh báo đỏ.
+Đó là chiến thắng của tư duy hệ thống và khoa học dữ liệu trước những kẻ săn mồi ẩn mình trong bóng tối.
 
 ---
 

@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 67: HIỆN TRƯỜNG BẠO LỰC THỪA THÃI (OVERKILL & DEPERSONALIZATION)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 67:** Hiện Trường Bạo Lực Thừa Thãi (Overkill & Depersonalization)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Edmund Kemper "Co-ed Killer" (Santa Cruz, California 1972–1973) & Vụ Án Mạng Gia Đình Borden (Fall River, Massachusetts 1892)  
 **Tài liệu tham chiếu:** John Douglas & Mark Olshaker (Mindhunter), Robert Ressler (Whoever Fights Monsters), FBI Behavioral Science Unit.
 
@@ -117,6 +117,12 @@ Từ góc độ khám nghiệm hiện trường đóng kín (Enclosed Crime Scen
 Nếu một ngôi nhà khóa kín, không có dấu vết đột nhập, không mất tài sản, và có sự cách quãng thời gian giữa các nạn nhân — 100% hung thủ là người đang ở bên trong ngôi nhà đó.
 Sự vắng mặt của các dấu vết ngoại lai chính là bằng chứng xác thực nhất khẳng định nội bộ gia đình gây án.
 Dù Lizzie Borden thoát án phạt của tòa án năm 1892, nhưng bà đã phải sống phần đời còn lại trong sự cô lập và ghẻ lạnh tuyệt đối của toàn bộ thị trấn Fall River cho đến lúc qua đời.
+Nếu nhìn vào hồ sơ khám nghiệm năm 1892, các nhà phân tích hành vi hiện đại chỉ ra rằng con số "40 nhát rìu" thực chất là lời đồn đại dân gian từ bài đồng dao nổi tiếng.
+Trên thực tế, hồ sơ pháp y ghi nhận bà mẹ kế Abby Borden bị đánh mười chín nhát vào vùng đầu, còn người cha Andrew Borden bị đánh khoảng mười đến mười một nhát.
+Tuy nhiên, chừng đó vẫn là mức độ bạo lực thừa thãi kinh hoàng, vượt xa mục đích tước đoạt mạng sống thông thường.
+Đặc biệt, hai nạn nhân bị sát hại cách nhau hơn một giờ đồng hồ ngay trong cùng một ngôi nhà yên tĩnh vào buổi sáng tháng Tám.
+Sự chênh lệch thời gian này cho thấy hung thủ không hề hoảng loạn bỏ chạy sau vụ tấn công đầu tiên, mà bình tĩnh ở lại chờ đợi nạn nhân thứ hai trở về.
+Các nhà tâm lý học tội phạm nhận định đây là biểu hiện của một cơn bùng nổ cảm xúc dồn nén lâu ngày kết hợp với trạng thái phân ly cấp tính, nơi ranh giới lý trí bị xóa nhòa hoàn toàn trước cơn thịnh nộ cá nhân.
 
 ---
 
@@ -176,6 +182,11 @@ Chính Edmund Kemper là một trong những đối tượng đầu tiên giúp 
 Những lời thú tội chân thực và chi tiết của hắn đã giúp các đặc vụ hiểu được logic hành vi của những kẻ sát nhân hàng loạt thông minh.
 Hắn đã chỉ ra cho các điều tra viên thấy rằng: Đằng sau mỗi hiện trường bạo lực thừa thãi luôn có một "nạn nhân gốc" (Primary Target) mà kẻ thủ ác chưa thể tiếp cận hoặc chưa dám đối đầu.
 Hiểu được điều này giúp chúng tôi truy ngược lại nguồn gốc chấn thương tâm lý để khoanh vùng thủ phạm nhanh chóng hơn rất nhiều.
+Trong các buổi phỏng vấn với Đặc vụ John Douglas tại nhà tù Vacaville, Edmund Kemper — với chiều cao hơn hai mét và chỉ số thông minh vượt trội — đã tự phân tích tâm lý của chính mình một cách rành mạch đến rợn người.
+Hắn kể rằng mình thường xuyên lui tới một quán bar địa phương nơi các sĩ quan cảnh sát Santa Cruz hay ngồi uống bia, trò chuyện vui vẻ với họ như một người bạn hiền lành để thu thập thông tin điều tra.
+Đó là đỉnh cao của sự phân ngăn tâm lý: một bên là gã khổng lồ lịch thiệp, một bên là kẻ mang nỗi uất ức sâu sắc với người mẹ hay chì chiết.
+Điều kỳ lạ nhất là vào tháng Tư năm 1973, ngay sau khi sát hại người mẹ ruột của mình, Kemper không bỏ trốn mà lại lái xe đến Colorado rồi tự gọi điện cho cảnh sát để đầu thú.
+Hắn thừa nhận rằng khi "nạn nhân gốc" đã biến mất, toàn bộ động lực thôi thúc chuỗi hành vi bạo lực của hắn cũng đột ngột kết thúc.
 
 ---
 

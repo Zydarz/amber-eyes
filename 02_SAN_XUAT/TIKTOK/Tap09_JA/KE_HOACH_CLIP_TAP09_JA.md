@@ -1,181 +1,101 @@
-# TIKTOKクリップ制作計画 — 第09話 · 『自我消滅の技術とマンソン・ファミリー』
+# TIKTOKクリップ計画 — 第09話 · 「自我消滅の技術」（6本版）
 
-*ステータス: **台本策定完了 · 音声合成前の最終確認待ち** (L4)*
-*情報源: `02_SAN_XUAT/Tap09/KeHoach_Video_Tap09.md` · `.work/script_tap09_JA.json` (全207文)*
-*`.work/_build_tk_tap09.py` により自動生成*
----
+*`Tap09/KE_HOACH_CLIP_TAP09.md` (VI) と1:1完全同期 · 全6本・51文。*
 
-## 0. 基本概要
+## 0. 概要
 
-| 項目 | 仕様 |
-|---|---|
-| クリップ数 | **全5本**（TK1–TK4 本編核心分析 + TK5 生存警告サイン） |
-| 総音声文数 | **50文**（TK1: 10文, TK2: 10文, TK3: 10文, TK4: 10文, TK5: 10文） |
-| 分析枠組み | 犯罪心理学10大指標（K10）に準拠した深層行動プロファイリング |
-| 配役 | ホスト (H), 捜査官 (D), 心理専門家 (C), 住民証言 (N1), リンダ・カサビアン (N2) |
-| 音声エンジン | **Higgs Audio v3 + VoxCPM2 参照音声** |
-| 映像素材 | 第09話公式背景（65枚）より適合させた 9:16 縦型美術背景 (`t9_*`) |
-| 推定再生時間 | TikTok適正範囲（45–95秒）完全準拠（平均75–89秒） |
----
+| クリップ | タイトル | 文数 | 推定時間 |
+|---|---|---:|---:|
+| **TK1** | 10050シエロ・ドライブの運命の夜 | 9 | ~50.6 s |
+| **TK2** | 常習犯と「ハロー効果」の罠 | 8 | ~47.9 s |
+| **TK3** | 戦慄の夜這いゲーム「クリーピー・クロウリング」 | 8 | ~46.8 s |
+| **TK4** | 良家の少女が殺人鬼へ：3段階の洗脳装置 | 9 | ~56.3 s |
+| **TK5** | 若き母リンダ・カサビアンが目を覚ました夜 | 9 | ~63.4 s |
+| **TK6** | 凶器に触れずして最高刑を受けた首謀者 | 8 | ~48.1 s |
 
-## 1. 全5本クリップと対応心理指標（K10)
+## TK1 — 10050シエロ・ドライブの運命の夜
+*BGM: `bgm_desert_ambient.mp3`*
 
-| クリップ | 心理指標 | テーマ | 冒頭フック表示 (0–3秒) | 推定時間 |
-|---|---|---|---|---|
-| **TK1** | #1 · #9 | 社会的衝撃とヒッピー文化の集団的心理盲点 | *"その純真でロマンチックな夢は、ある運命の夏の夜、無残にも砕け散りました..."* | 77.1 秒 · 10文 |
-| **TK2** | #6 · #8 | 暴力的支配のエスカレーション軌道と境界侵犯訓練 | *"真夜中に他人の家に忍び込み、金品は盗まず家具だけを配置換えする。..."* | 86.7 秒 · 10文 |
-| **TK3** | #2 · #5 | クルト・レヴィンの3段階洗脳モデルと人格解体技術 | *"教会の聖歌隊員、模範的な高校の元ミス。なぜ彼女らは冷酷な殺人鬼と化した..."* | 89.9 秒 · 10文 |
-| **TK4** | #3 · #4 | 遠隔心理操作に対する首謀者責任理論と母性の目覚め | *"凶器に指一本触れずとも、首謀者に下された死刑判決。..."* | 89.6 秒 · 10文 |
-| **TK5** | #10 · #7 | 被害者学と直感を信じる4つの生存警告サイン | *"心理的捕食者は、決して悪魔の角を生やして現れることはない。..."* | 65.7 秒 · 10文 |
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK1.01#1` | H | neutral | 0 | 0 s | `t9_intact_valuables_diorama`, `` | 数百万ドルの豪邸に侵入しながら、彼らは現金も宝石も一切盗みませんでした。 |
+| `TK1.01#2` | H | neutral | 0 | 0 s | `t9_cielo_drive_estate_night`, `` | 1969年8月8日深夜から9日未明にかけて、10050シエロ・ドライブの邸宅に闇が降り落ちました。 |
+| `TK1.01#3` | H | neutral | 0 | 0 s | `t9_cielo_drive_living_room_somber`, `` | 被害者の中には、当時妊娠9ヶ月近くに達していた女優シャロン・テートも含まれていました。 |
+| `TK1.01#4` | N1 | sad | 0 | 0 s | `t9_retro_radio_broadcast_table`, `` | その朝、ラジオが速報を流し続ける中、ロサンゼルス中が恐怖で凍りつきました。 |
+| `TK1.01#5` | N1 | sad | 0 | 0 s | `t9_withered_flower_on_asphalt`, `` | 私たちのサマー・オブ・ラブは、まさにその夜に死んだのです。 |
+| `TK1.01#6` | H | neutral | 0 | 0 s | `t9_bloody_letters_forensic_wall`, `` | 壁やドアには、犯人が残した殴り書きがありました。「PIG」「RISE」、そしてスペルミスの「HEALTER SKELTER」。 |
+| `TK1.01#7` | D | neutral | 0 | 0 s | `t9_invisible_puppet_master_shadow`, `` | 彼らは金のためではなく、遠隔で操られた不気味な台本に従っていたのです。 |
+| `TK1.01#8` | D | neutral | 0 | 0 s | `t9_manson_shadow_campfire_desert`, `` | それは狂信的な命令の冷酷な実行でした。 |
+| `TK1.01#9` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |
 
-**推奨投稿順序:** TK2 → TK1 → TK3 → TK4 → TK5 (TK2の夜這い訓練フックで視聴維持率を最大化し、TK5で保存・共有を促進)。
----
+## TK2 — 常習犯と「ハロー効果」の罠
+*BGM: `bgm_desert_ambient.mp3`*
 
-## 2. 各クリップ詳細設計（セリフ + 映像演出 + 音響）
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK2.01#1` | H | neutral | 0 | 0 s | `t9_manson_shadow_campfire_desert`, `` | 人生の半分以上を刑務所で過ごしながら、彼は多くのインテリ層に自分を「救世主」と呼ばせました。 |
+| `TK2.01#2` | D | neutral | 0 | 0 s | `t9_spahn_ranch_dilapidated_porch`, `` | 当時34歳のチャールズ・マンソンは小柄な体格でしたが、催眠術のように鋭く冷たい目をしていました。 |
+| `TK2.01#3` | D | neutral | 0 | 0 s | `t9_spahn_ranch_dilapidated_porch`, `` | 彼は感化院から連邦刑務所までを渡り歩いた常習犯でした。 |
+| `TK2.01#4` | H | neutral | 0 | 0 s | `t9_haight_ashbury_psychedelic_street`, `` | 若者たちの無邪気なサマー・オブ・ラブの潮流の中、マンソンは放浪の導師という仮面をかぶりました。 |
+| `TK2.01#5` | C | neutral | 0 | 0 s | `t9_two_faced_benevolent_mask`, `` | 彼は「ハロー効果」を徹底的に悪用し、哲学的な外見の下に捕食者の本性を隠したのです。 |
+| `TK2.01#6` | H | neutral | 0 | 0 s | `t9_apocalyptic_desert_hideout`, `` | スパーン牧場で、彼は「ヘルター・スケルター」という狂気の終末論を植え付け始めました。 |
+| `TK2.01#7` | D | neutral | 0 | 0 s | `t9_invisible_puppet_master_shadow`, `` | 無名の男から、彼はカルト全体の絶対的な権力の中枢へと変貌を遂げました。 |
+| `TK2.01#8` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |
 
-### 2.1 クリップ TK1 — 『サマー・オブ・ラブの終焉とロサンゼルス集団被害妄想』
+## TK3 — 戦慄の夜這いゲーム「クリーピー・クロウリング」
+*BGM: `bgm_creepy_crawl.mp3`*
 
-*推定再生時間: **77.1 秒** (全10文) · BGM `bgm_desert_ambient.mp3` (第1幕 — 本編BGM: bgm_desert_ambient.mp3) · SFX: amb_wind_desert.wav（環境音）, fx_tension_tick.wav, fx_stinger.wav*
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK3.01#1` | H | neutral | 0 | 0 s | `t9_confiscated_clocks_broken_mirror`, `` | 真夜中に他人の家へ忍び込み、何も盗まず、家具の位置だけ動かして立ち去る。 |
+| `TK3.01#2` | D | neutral | 0 | 0 s | `t9_midnight_convoy_old_ford`, `` | それはマンソンが「クリーピー・クロウリング」と呼んだ深夜の侵入ゲームでした。 |
+| `TK3.01#3` | D | neutral | 0 | 0 s | `t9_confiscated_clocks_broken_mirror`, `` | 彼は家主が熟睡している間に信者たちを忍び込ませ、家財道具を並べ替えさせたのです。 |
+| `TK3.01#4` | C | neutral | 0 | 0 s | `t9_invisible_puppet_master_shadow`, `` | 目的は財産ではなく、全能感と見えざる支配の感覚を予行演習することでした。 |
+| `TK3.01#5` | D | neutral | 0 | 0 s | `t9_unfreezing_love_bombing_circle`, `` | 罰せられることなく境界を侵すたび、脳内の悪への許容限界は一段ずつ広がっていきます。 |
+| `TK3.01#6` | C | neutral | 0 | 0 s | `t9_cielo_drive_road_sign_shadow`, `` | 最初の逸脱が止められなければ、妄想的な飢餓感が彼らをさらなる大罪へと駆り立てます。 |
+| `TK3.01#7` | D | neutral | 0 | 0 s | `t9_cielo_drive_estate_night`, `` | 闇夜の忍び足から、シエロ・ドライブの悲劇までは紙一重の距離だったのです。 |
+| `TK3.01#8` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.5 s | `t9_withered_flower_on_asphalt`, `pull` | その純真でロマンチックな夢は、ある運命の夏の夜、無残にも砕け散りました。 | `Hook mở đầu — tạo tò mò` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.6 s | `t9_cielo_drive_estate_night`, `push` | 1969年8月8日の夜から9日の未明にかけて、10050 Cielo Driveに建つ豪華な邸宅に想像を絶する暗黒が襲いかかりました。 | `1.04#2` |
-| `TK1.01#3` | H | neutral | -0.02 | 0.6 s | `t9_cielo_drive_living_room_somber`, `still` | 被害者の中には、妊娠ほぼ9ヶ月だった監督の若き妻であり、美しい女優のSharon Tateが含まれていました。 | `1.04#6` |
-| `TK1.01#4` | N1 | sad | -0.02 | 0.6 s | `t9_retro_radio_broadcast_table`, `pan` | あの朝、ラジオがSharon Tateの邸宅で起きた惨劇を繰り返し報じたとき、ロサンゼルスの街全体が恐怖で麻痺してしまいました。 | `1.07#1` |
-| `TK1.01#5` | N1 | sad | -0.02 | 0.6 s | `t9_intact_valuables_diorama`, `pull` | 最も恐ろしかったのは、侵入者たちの動機が金品や高価な宝飾品を奪うことではなかったという点です。 | `1.07#4` |
-| `TK1.01#6` | N1 | sad | -0.02 | 0.6 s | `t9_withered_flower_on_asphalt`, `still` | 私たちの『愛の夏』は、まさにあの夜に息絶えたのです。 | `1.07#7` |
-| `TK1.01#7` | H | neutral | -0.02 | 0.6 s | `t9_bloody_letters_forensic_wall`, `push` | しかし壁やドアには、犯行グループによって『PIG』、『RISE』、そしてスペルを誤った一文字『HEALTER SKELTER』という不気味な言葉が殴り書きされていたのです。 | `1.09#3` |
-| `TK1.01#8` | D | neutral | -0.02 | 0.6 s | `t9_invisible_puppet_master_shadow`, `pan` | 彼らは影の黒幕によって遠隔操作された、不気味な劇場の台本を実行しているかのように見えたのです。 | `1.10#6` |
-| `TK1.01#9` | D | neutral | -0.03 | 0.7 s | `t9_manson_shadow_campfire_desert`, `pull` | 狂信的な命令を冷徹に実行した結果だったのです。 | `1.10#8` |
-| `TK1.01#10` | H | neutral | -0.02 | 0.0 s | `t9_amber_eyes_closing_dossier`, `still` | Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK1.01#1` → *"1969年サマー・オブ・ラブの戦慄の終焉"* (3.0 s)
-- `TK1.01#2` → *"シエロ・ドライブ10050番地：未曾有の惨劇"* (2.5 s)
-- `TK1.01#4` → *"ロサンゼルス全土を麻痺させた集団パニック"* (2.5 s)
-- `TK1.01#5` → *"金品には一切手を触れぬ冷酷な破壊"* (2.5 s)
-- `TK1.01#7` → *"現場に残された血文字「PIG」「HEALTER SKELTER」"* (2.5 s)
-- `TK1.01#9` → *"狂信的遠隔指令による冷酷無比な処刑劇"* (3.0 s)
+## TK4 — 良家の少女が殺人鬼へ：3段階の洗脳装置
+*BGM: `bgm_acid_drone.mp3`*
 
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK4.01#1` | H | neutral | 0 | 0 s | `t9_yearbook_photos_shadow`, `` | 教会の聖歌隊、元ミス・ハイスクール。なぜ彼女たちは冷酷な殺人鬼へと変わったのか。 |
+| `TK4.01#2` | H | neutral | 0 | 0 s | `t9_runaway_teenager_bus_stop`, `` | スーザン・アトキンス、パトリシア・クレンウィンケル、レスリー・ヴァン・ホーテンは皆、良家の中流家庭の出身でした。 |
+| `TK4.01#3` | C | neutral | 0 | 0 s | `t9_kurt_lewin_three_stages_diagram`, `` | その仕組みはクルト・レヴィンの3段階洗脳モデル、「解凍・変革・再凍結」に一致します。 |
+| `TK4.01#4` | H | neutral | 0 | 0 s | `t9_unfreezing_love_bombing_circle`, `` | 第1段階。新参者がスパーン牧場に来ると、マンソンは即座に「ラブ・ボミング」を仕掛けました。 |
+| `TK4.01#5` | H | neutral | 0 | 0 s | `t9_two_faced_benevolent_mask`, `` | 彼は彼女たちを抱きしめ、目を真っ直ぐ見つめて「君たちは完璧な存在だ」と囁いたのです。 |
+| `TK4.01#6` | C | neutral | 0 | 0 s | `t9_burning_id_cards_ashes`, `` | 第2段階。彼は現金や身分証明書を捨てさせ、両親との連絡を完全に絶たせました。 |
+| `TK4.01#7` | C | neutral | 0 | 0 s | `t9_vacant_eyes_doll_shadow`, `` | 本名を奪い、セイディ、ケイティ、ルルといった偽名を与えて過去を消し去ったのです。 |
+| `TK4.01#8` | C | neutral | 0 | 0 s | `t9_kurt_lewin_three_stages_diagram`, `` | 古い自我が白紙に戻されたとき、彼女たちは彼の命令を実行するただの道具となりました。 |
+| `TK4.01#9` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |
 
-### 2.2 クリップ TK2 — 『行動のエスカレーションと戦慄の夜這い訓練「クリーピー・クロウリング」』
+## TK5 — 若き母リンダ・カサビアンが目を覚ました夜
+*BGM: `bgm_courtroom_tension.mp3`*
 
-*推定再生時間: **86.7 秒** (全10文) · BGM `bgm_creepy_crawl.mp3` (第2幕 — 本編BGM: bgm_creepy_crawl.mp3) · SFX: amb_desert_wind.wav（環境音）, fx_tension_tick.wav, fx_stinger.wav*
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK5.01#1` | H | neutral | 0 | 0 s | `t9_cielo_drive_front_gate_fog`, `` | 邸宅の門の外で見張りをしていた時、闇夜に響く助けを求める叫びが彼女を悪夢から引き戻しました。 |
+| `TK5.01#2` | H | neutral | 0 | 0 s | `t9_linda_kasabian_witness_dossier`, `` | 彼女の名はリンダ・カサビアン。スパーン牧場で暮らしていた20歳の若き母親でした。 |
+| `TK5.01#3` | N2 | sad | 0 | 0 s | `t9_cielo_drive_front_gate_fog`, `` | シエロ・ドライブの運命の夜、門の外で立ち尽くし、助けを求める声を聞いた瞬間、私の中で何かが砕け散りました。 |
+| `TK5.01#4` | N2 | sad | 0 | 0 s | `t9_kasabian_escape_night_highway`, `` | 我が子を失う恐怖と犯罪への嫌悪感が私を目覚めさせ、その夜のうちに子供を抱いて逃げ出しました。 |
+| `TK5.01#5` | N2 | sad | 0 | 0 s | `t9_courtroom_gavel_bench`, `` | 後に証言台に立ち、マンソンの目を真っ直ぐ見返したとき、凍りつくような寒気を感じました。 |
+| `TK5.01#6` | N2 | sad | 0 | 0 s | `t9_vacant_eyes_doll_shadow`, `` | かつて共に暮らした仲間たちは、糸で操られる人形のように虚ろな目をしてそこに座っていました。 |
+| `TK5.01#7` | D | neutral | 0 | 0 s | `t9_prosecutor_desk_evidence_files`, `` | リンダの証言は、カルトの沈黙の壁を打ち破る唯一の鍵となったのです。 |
+| `TK5.01#8` | C | neutral | 0 | 0 s | `t9_linda_kasabian_witness_dossier`, `` | 母の愛が洗脳装置を打ち破り、闇の中に最後の良心を守り抜きました。 |
+| `TK5.01#9` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.5 s | `t9_confiscated_clocks_broken_mirror`, `pull` | 真夜中に他人の家に忍び込み、金品は盗まず家具だけを配置換えする。 | `Hook mở đầu — tạo tò mò` |
-| `TK2.01#2` | D | neutral | -0.02 | 0.6 s | `t9_manson_shadow_campfire_desert`, `push` | 彼は小柄な体躯でありながら、まるで催眠術のように鋭く冷徹な眼光を持つ34歳の男でした。 | `2.04#3` |
-| `TK2.01#3` | D | neutral | -0.02 | 0.6 s | `t9_spahn_ranch_dilapidated_porch`, `still` | 少年院や連邦刑務所の冷たい格子の中で、人生の半分以上を過ごしてきた根っからの常習犯罪者だったのです。 | `2.04#5` |
-| `TK2.01#4` | H | neutral | -0.02 | 0.6 s | `t9_haight_ashbury_psychedelic_street`, `pan` | 自由な愛と若者の純真さを賛美する反体制文化を目の当たりにしたMansonは、流浪の導師という『ハロー効果』を最大限に利用して捕食者の本性を覆い隠しました。 | `2.05#2` |
-| `TK2.01#5` | H | neutral | -0.02 | 0.6 s | `t9_apocalyptic_desert_hideout`, `pull` | そこで彼は、『Helter Skelter』と名付けた狂気じみた終末論を、彼らの心へと植え付け始めたのです。 | `2.05#5` |
-| `TK2.01#6` | D | neutral | -0.02 | 0.6 s | `t9_midnight_convoy_old_ford`, `still` | 第3段階: 夜間侵入ゲーム『Creepy Crawling』。 | `2.06#6` |
-| `TK2.01#7` | D | neutral | -0.02 | 0.6 s | `t9_confiscated_clocks_broken_mirror`, `push` | Mansonは夜中に信者たちを率いて民家に忍び込ませ、物品を盗むのではなく家具の配置をずらすことで、全能感と不可視の支配力を実験させました。 | `2.06#7` |
-| `TK2.01#8` | D | neutral | -0.02 | 0.6 s | `t9_unfreezing_love_bombing_circle`, `pan` | 罰せられることのない個人の領域への侵入を重ねるたびに、信者たちの脳内では悪事への許容閾値が一段ずつ引き上げられていったのです。 | `2.06#8` |
-| `TK2.01#9` | D | neutral | -0.03 | 0.7 s | `t9_cielo_drive_road_sign_shadow`, `pull` | このエスカレーションは、最初の境界侵犯が放置されたとき、飢えた暗黒の妄想が現実世界においてさらなる破滅を貪り求めるようになるという心理的法則を示しています。 | `2.06#13` |
-| `TK2.01#10` | H | neutral | -0.02 | 0.0 s | `t9_amber_eyes_closing_dossier`, `still` | Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK2.01#1` → *"心理的境界侵犯訓練「クリーピー・クロウリング」"* (3.0 s)
-- `TK2.01#2` → *"小柄だが催眠術のような眼光を持つ男"* (2.5 s)
-- `TK2.01#4` → *"放浪の導師という「ハロー効果」の悪用"* (2.5 s)
-- `TK2.01#6` → *"深夜の不法侵入による全能感の疑似体験"* (2.5 s)
-- `TK2.01#8` → *"悪事の許容閾値を一段ずつ麻痺させる手法"* (2.5 s)
-- `TK2.01#9` → *"肥大化した妄想飢餓が引き起こした象徴的虐殺"* (3.0 s)
+## TK6 — 凶器に触れずして最高刑を受けた首謀者
+*BGM: `bgm_courtroom_tension.mp3`*
 
-
-### 2.3 クリップ TK3 — 『自我消滅の技術と3段階マインドコントロールの罠』
-
-*推定再生時間: **89.9 秒** (全10文) · BGM `bgm_acid_drone.mp3` (第3幕 — 本編BGM: bgm_acid_drone.mp3) · SFX: amb_desert_night.wav（環境音）, fx_tension_tick.wav, fx_stinger.wav*
-
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.5 s | `t9_yearbook_photos_shadow`, `pull` | 教会の聖歌隊員、模範的な高校の元ミス。なぜ彼女らは冷酷な殺人鬼と化したのか？ | `Hook mở đầu — tạo tò mò` |
-| `TK3.01#2` | H | neutral | -0.02 | 0.6 s | `t9_runaway_teenager_bus_stop`, `still` | 彼に同行していたのは、まともな中流家庭で育った若い女性たちでした。 | `3.02#3` |
-| `TK3.01#3` | H | neutral | -0.02 | 0.6 s | `t9_yearbook_photos_shadow`, `push` | Susan Atkinsは教会の聖歌隊で歌い、Patricia Krenwinkelは温厚で知られ、Leslie Van Houtenは高校の元ホームカミングプリンセスでした。 | `3.02#4` |
-| `TK3.01#4` | C | neutral | -0.02 | 0.6 s | `t9_kurt_lewin_three_stages_diagram`, `pan` | この現象を解明するには、心理学者Kurt Lewinが提唱し、後にEdgar Schein教授がマインドコントロールの解明に応用した認知変化の3段階モデルを用いる必要があります。 | `3.03#1` |
-| `TK3.01#5` | C | neutral | -0.02 | 0.6 s | `t9_kurt_lewin_three_stages_diagram`, `still` | すなわち、自我の解凍（Unfreezing）、認知的変革（Changing）、そして行動の再凍結（Refreezing）です。 | `3.03#2` |
-| `TK3.01#6` | H | neutral | -0.02 | 0.6 s | `t9_unfreezing_love_bombing_circle`, `pull` | 新しい若者がSpahn Ranchに足を踏み入れると、Mansonは即座に『愛の爆撃（Love Bombing）』戦術を展開しました。 | `3.05#2` |
-| `TK3.01#7` | H | neutral | -0.02 | 0.6 s | `t9_two_faced_benevolent_mask`, `push` | 彼は彼らを抱きしめ、瞳をじっと見つめ、完全無欠な存在であると囁きかけました。 | `3.05#3` |
-| `TK3.01#8` | C | neutral | -0.02 | 0.6 s | `t9_burning_id_cards_ashes`, `pan` | Mansonは信者たちに対し、所持金を捨て、身分証明書を手放し、両親との連絡を完全に断ち切るよう要求しました。 | `3.06#2` |
-| `TK3.01#9` | C | neutral | -0.02 | 0.6 s | `t9_vacant_eyes_doll_shadow`, `still` | 彼らの本名を奪い、Sadie、Katie、Luluといった奇妙な偽名を与えることで、過去のアイデンティティを消去したのです。 | `3.06#3` |
-| `TK3.01#10` | H | neutral | -0.02 | 0.0 s | `t9_amber_eyes_closing_dossier`, `still` | Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK3.01#1` → *"良家の子女が無感情な殺人兵器に堕ちた逆説"* (3.0 s)
-- `TK3.01#3` → *"教養ある中流家庭出身の若者たち"* (2.5 s)
-- `TK3.01#4` → *"クルト・レヴィンの3段階認知的変容モデル"* (2.5 s)
-- `TK3.01#6` → *"防壁を溶かす「ラブ・ボミング（愛情の絨毯爆撃）」"* (2.5 s)
-- `TK3.01#8` → *"親族の遮断と偽名の付与：過去の自己の完全消去"* (3.0 s)
-
-
-### 2.4 クリップ TK4 — 『洗脳を破った証言と首謀者処罰の歴史的判例』
-
-*推定再生時間: **89.6 秒** (全10文) · BGM `bgm_courtroom_tension.mp3` (第4幕 — 本編BGM: bgm_courtroom_tension.mp3) · SFX: amb_courtroom.wav（環境音）, fx_gavel_triple.wav, fx_stinger.wav*
-
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK4.01#1` | H | neutral | -0.02 | 0.5 s | `t9_mastermind_conspiracy_law_book`, `pull` | 凶器に指一本触れずとも、首謀者に下された死刑判決。 | `Hook mở đầu — tạo tò mò` |
-| `TK4.01#2` | H | neutral | -0.02 | 0.5 s | `t9_linda_kasabian_witness_dossier`, `still` | その人物こそが、当時20歳の若い母親だったLinda Kasabianでした。 | `4.04#2` |
-| `TK4.01#3` | N2 | sad | -0.02 | 0.5 s | `t9_courtroom_gavel_bench`, `push` | 証言台に立ち、Charles Mansonの目を真正面から見つめたとき、背筋を凍りつかせるような悪寒が走りました。 | `4.05#1` |
-| `TK4.01#4` | N2 | sad | -0.02 | 0.5 s | `t9_vacant_eyes_doll_shadow`, `still` | Spahn Ranchで共に生活していた友人たちは、今や糸の切れた操り人形のように空虚な眼差しでそこに座っていました。 | `4.05#2` |
-| `TK4.01#5` | N2 | sad | -0.02 | 0.5 s | `t9_cielo_drive_front_gate_fog`, `pan` | Cielo Driveの運命の夜、門の外で立ち尽くし暗闇に響く悲鳴を耳にした瞬間、私の中で何かが砕け散りました。 | `4.05#5` |
-| `TK4.01#6` | N2 | sad | -0.02 | 0.5 s | `t9_kasabian_escape_night_highway`, `pull` | 我が子を失う恐怖と惨劇への激しい嫌悪感が、私を悪夢から呼び覚まし、夜の砂漠へと娘を抱えて逃亡させたのです。 | `4.05#7` |
-| `TK4.01#7` | D | neutral | -0.02 | 0.5 s | `t9_mastermind_conspiracy_law_book`, `still` | それこそが、共謀および代位責任の法理（Conspiracy and Vicarious Liability）でした。 | `4.08#6` |
-| `TK4.01#8` | D | neutral | -0.02 | 0.5 s | `t9_prosecutor_desk_evidence_files`, `push` | 直接手を下さずとも、すべての蛮行は彼の絶対的な命令から生み出されたものだったのです。 | `4.08#8` |
-| `TK4.01#9` | C | neutral | -0.02 | 0.6 s | `t9_corcoran_state_prison_watchtower`, `pan` | 対照的に、首謀者Charles Mansonは生涯にわたり一度たりとも真の悔恨を示すことはなく、悪性自己愛の牢獄の中で死ぬまで社会の犠牲者を演じ続けました。 | `4.09#9` |
-| `TK4.01#10` | H | neutral | -0.02 | 0.0 s | `t9_amber_eyes_closing_dossier`, `still` | Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK4.01#1` → *"首謀者の刑事責任を確立した歴史的判例"* (3.0 s)
-- `TK4.01#2` → *"暴力を拒み脱出した重要証人リンダ・カサビアン"* (2.5 s)
-- `TK4.01#3` → *"法廷でマンソンと対峙した瞬間の悪寒"* (2.5 s)
-- `TK4.01#5` → *"催眠的悪夢を打ち破った母性本能と脱出"* (2.5 s)
-- `TK4.01#7` → *"共謀共同正犯理論：指令者は直接実行犯と同罪"* (2.5 s)
-- `TK4.01#9` → *"生涯悔悟することなき悪性ナルシシズムの末路"* (3.0 s)
-
-
-### 2.5 クリップ TK5 — 『悪質な心理操作を見破る4つの生存警告サイン』
-
-*推定再生時間: **65.7 秒** (全10文) · BGM `bgm_warm_reflection.mp3` (第5幕 — 本編BGM: bgm_warm_reflection.mp3) · SFX: amb_warm_room.wav（環境音）, fx_paper_folder.wav, fx_stinger.wav*
-
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.5 s | `t9_two_faced_benevolent_mask`, `pull` | 心理的捕食者は、決して悪魔の角を生やして現れることはない。 | `Hook mở đầu — tạo tò mò` |
-| `TK5.01#2` | H | neutral | -0.02 | 0.4 s | `t9_redflag1_love_bombing_trap`, `still` | レッドフラッグ1: 過剰な愛の爆撃（Love Bombing）への警戒。 | `5.07#2` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.5 s | `t9_redflag1_love_bombing_trap`, `pan` | 出会った直後からあなたを過度に絶賛し、急速な親密さを強要してくる個人や集団は、あなたの警戒本能を麻痺させようとしています。 | `5.07#3` |
-| `TK5.01#4` | H | neutral | -0.02 | 0.4 s | `t9_redflag2_severed_family_photos`, `pull` | レッドフラッグ2: 社会的孤立と境界線の剥奪。 | `5.07#4` |
-| `TK5.01#5` | H | neutral | -0.02 | 0.5 s | `t9_redflag2_severed_family_photos`, `still` | 家族との関係を絶ち、友人を捨て、アイデンティティを変え、献身の証明として財産を差し出すよう要求されたなら、直ちにその場から立ち去ってください。 | `5.07#5` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.4 s | `t9_redflag3_fortress_paranoia_wall`, `push` | レッドフラッグ3: 敵対的な二元論的思考。 | `5.07#6` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.5 s | `t9_redflag3_fortress_paranoia_wall`, `pan` | 有害な組織は常に外部の世界への恐怖を煽り立て、自らこそが唯一の安全な避難所であると信じ込ませることで、あなたの認知を集団の檻に閉じ込めます。 | `5.07#7` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.4 s | `t9_redflag4_sacred_conscience_compass`, `still` | レッドフラッグ4: 自身の良心を他者に委ねてはならない。 | `5.07#8` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.5 s | `t9_inverted_cross_moral_confusion`, `push` | 自称指導者が崇高な大義を名目に、法律や道徳的良心に反する行為を求めてきたなら、それは破滅へと続く最初の一歩に他なりません。 | `5.07#9` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.0 s | `t9_amber_eyes_closing_dossier`, `still` | Amber Eyes 第9話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK5.01#1` → *"心理操作から身を守る4つの生存警告サイン"* (3.0 s)
-- `TK5.01#2` → *"第1の警告：過剰な賞賛と急速な親密化要求"* (2.5 s)
-- `TK5.01#4` → *"第2の警告：家族からの孤立化と財産の差し出し"* (2.5 s)
-- `TK5.01#6` → *"第3の警告：外部を敵視する二元論的思考の強制"* (2.5 s)
-- `TK5.01#7` → *"第4の警告：自己の良心を他者に絶対に委ねない"* (2.5 s)
-- `TK5.01#9` → *"かすかな不安と直感こそが命を守る進化のギフト"* (3.0 s)
-
-
-## 3. 品質管理チェックリスト (QC Checklist)
-
-| # | 検証項目 | 判定結果 |
-|---|---|---|
-| 1 | 再生時間基準（45〜95秒） | ✅ 5本すべて合格: TK1 75.8s, TK2 85.6s, TK3 88.1s, TK4 89.8s, TK5 79.8s |
-| 2 | 冒頭3秒フック基準（第1文 ≤ 4.5秒） | ✅ 5本すべて合格 |
-| 3 | キャプション文字数制限（≤ 2,200文字） | ✅ 5本すべて合格 |
-| 4 | G1規則：セリフ内の三重点（…）禁止 | ✅ 違反ゼロ |
-| 5 | G3規則：感情指定は安全セット内のみ | ✅ 50文すべて適合 |
-| 6 | G4規則：話速オフセット [-0.06, +0.02] | ✅ 50文すべて適合 |
-| 7 | V9規則：暴力的表現・禁止語句の排除 | ✅ 完全準拠 |
-| 8 | 背景美術との整合性 (`t9_*`) | ✅ 100%検証完了 |
-| 9 | K10指標：犯罪心理学10大指標の網羅 | ✅ 指標#1〜#10を完全網羅 |
-| 10 | 多言語対訳の完全一致（VI / EN / JA） | ✅ 行番号・意味構造100%一致 |
----
-
-## 4. 次のステップ
-
-1. ユーザーによる台本確認・承認。
-2. `SPEC_AUDIO_CLIP_TAP09.json` に基づく Higgs Audio v3 音声合成。
-3. 第09話公式背景素材 (`t9_*`) より 9:16 縦型動画美術の準備。
-4. 字幕焼き込みおよびTikTok用縦型動画パッケージング。
+| コード | 役 | 感情 | 速度 | 休止 | 背景 & モーション | セリフ |
+|---|---|---|---:|---:|---|---|
+| `TK6.01#1` | H | neutral | 0 | 0 s | `t9_mastermind_conspiracy_law_book`, `` | 自ら手を下さずとも、首謀者は法の裁きによって重い代償を払わされました。 |
+| `TK6.01#2` | D | neutral | 0 | 0 s | `t9_prosecutor_desk_evidence_files`, `` | 歴史的な裁判で、検察官はマンソンこそがすべての犯罪の黒幕であることを証明しました。 |
+| `TK6.01#3` | D | neutral | 0 | 0 s | `t9_mastermind_conspiracy_law_book`, `` | それが殺人共謀における「首謀者責任の法理」です。 |
+| `TK6.01#4` | D | neutral | 0 | 0 s | `t9_invisible_puppet_master_shadow`, `` | 彼の手は凶器に一度も触れていませんが、すべての残虐行為は彼の絶対的命令から発していたのです。 |
+| `TK6.01#5` | C | neutral | 0 | 0 s | `t9_corcoran_state_prison_watchtower`, `` | 目覚めたリンダとは対照的に、チャールズ・マンソンは一度たりとも悔恨の情を見せませんでした。 |
+| `TK6.01#6` | C | neutral | 0 | 0 s | `t9_corcoran_state_prison_watchtower`, `` | 悪性自己愛の構造により、彼は獄中で息を引き取るまで自分を社会の被害者だと嘆き続けました。 |
+| `TK6.01#7` | H | neutral | 0 | 0 s | `t9_courtroom_gavel_bench`, `` | 黒幕に下された判決は、他人の心を操って殺人を犯させることも許されざる大罪であるという証です。 |
+| `TK6.01#8` | H | neutral | 0 | 0 s | `t9_amber_eyes_closing_dossier`, `` | Amber Eyes第9話。完全版ファイルはプロフィールのリンクから。 |

@@ -248,6 +248,71 @@ Chúng ta không cần phải gồng mình tạo ra những chứng cứ ngoại
 Sự thật tự thân nó đã có một sức mạnh tự vệ bền vững nhất.
 Lối sống ngay thẳng chính là chiếc áo giáp an toàn nhất cho mỗi con người trên đường đời.
 
+**HOST** *(Mở rộng phân tích khép lại Chuyên đề 05)*:
+Tập 60 không chỉ là câu chuyện về việc phá vỡ hay giải oan một bằng chứng ngoại phạm, mà còn là mảnh ghép cuối cùng hoàn thiện bức tranh toàn cảnh của Chuyên đề 05: Đấu Trí Tại Phòng Thẩm Vấn.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết quy luật tâm lý về thời gian và bằng chứng ngoại phạm)*:
+Trong tâm lý học điều tra, bằng chứng ngoại phạm luôn là bài kiểm tra khắc nghiệt nhất đối với cả nghi phạm lẫn điều tra viên.
+Kẻ có tội như Richard Crafts thường cố gắng tạo ra một bằng chứng ngoại phạm hoàn hảo đến từng phút, nhưng lại quên mất rằng tự nhiên và dữ liệu vật lý luôn để lại dấu vết không thể xóa nhòa.
+Ngược lại, người vô tội như Adnan Syed lại thường có một trí nhớ bình thường, đôi khi mơ hồ về những khoảng thời gian không có gì đặc biệt.
+Nếu điều tra viên thiếu sự khiêm nhường và quá tin vào định kiến ban đầu, họ sẽ biến sự mơ hồ tự nhiên đó thành bằng chứng kết tội oan sai.
+Chỉ khi kết hợp chặt chẽ giữa tâm lý học nhận thức và khoa học pháp y hiện đại, công lý mới có thể đứng vững trước thử thách của thời gian.
+
+**ĐIỀU TRA VIÊN** *(Lời kết nghề nghiệp khép lại Chuyên đề 05)*:
+Suốt mười tập phim của Chuyên đề 05, từ kỹ thuật Reid đến mô hình PEACE, từ chiến dịch Mr. Big đến phân tích ngôn từ CBCA, chúng ta đã thấy một chân lý xuyên suốt:
+Phòng thẩm vấn không phải là nơi để phô diễn quyền lực hay ép buộc ai đó khuất phục.
+Đó là nơi trí tuệ, sự kiên nhẫn và đạo đức nghề nghiệp của người làm án được thử thách để tìm ra sự thật khách quan nhất, bảo vệ người vô tội và buộc kẻ thủ ác phải trả giá.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - cảm xúc sau hành trình 10 tập phim)*:
+Đi qua mười tập của Chuyên đề 05, tôi thực sự cảm thấy mình trưởng thành hơn rất nhiều về mặt nhận thức pháp lý và tâm lý học.
+Tôi hiểu rằng công lý không phải là điều hiển nhiên, mà là kết quả của sự tỉnh táo, khoa học và lòng dũng cảm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời nhắn gửi khán giả)*:
+Hy vọng những kiến thức này sẽ trở thành hành trang quý giá giúp mỗi chúng ta luôn giữ được sự bình tĩnh, sáng suốt và thượng tôn pháp luật trong mọi hoàn cảnh.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Tập 60 khép lại Chuyên đề 05 bằng một thông điệp xuyên suốt: thời gian và khoa học luôn là người bạn đồng hành trung thành nhất của sự thật.
+Dù là chiếc máy băm gỗ giữa cơn bão tuyết ở Connecticut năm 1986 hay những mẫu ADN được kiểm tra lại sau hơn hai thập kỷ ở Maryland năm 2022, công lý cuối cùng vẫn tìm được đường về với ánh sáng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ cảm nhận cuối chuyên đề)*:
+Sau mười tập phim của Chuyên đề 05, tôi nhận ra rằng phòng thẩm vấn không chỉ là nơi đấu trí giữa cảnh sát và tội phạm, mà còn là tấm gương phản chiếu trình độ văn minh của cả một nền tư pháp.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đúng vậy, một nền tư pháp văn minh là nơi mà bằng chứng khoa học, quyền con người và sự thật khách quan luôn được đặt lên hàng đầu.
+
+**CHUYÊN GIA TÂM LÝ** *(Lời kết chuyên môn)*:
+Và việc hiểu biết về tâm lý học hành vi giúp mỗi chúng ta không chỉ nhận diện được sự dối trá, mà còn biết cách giữ bình tĩnh và bảo vệ chính mình trước mọi áp lực.
+
+**ĐIỀU TRA VIÊN** *(Lời kết thực chiến)*:
+Xin cảm ơn quý vị đã đồng hành cùng chúng tôi qua mười tập phim đầy kịch tính và sâu sắc của Chuyên đề 05.
+Hãy cùng bước vào Hồi 5 để khép lại Tập 60 và trọn vẹn hành trình Chuyên đề 05: Đấu Trí Tại Phòng Thẩm Vấn.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung thêm về bài học kiểm chứng ngoại phạm)*:
+Trước khi khép lại phần phân tích chuyên môn, tôi muốn nhấn mạnh một lần nữa rằng: một chứng cứ ngoại phạm đáng tin cậy luôn phải được kiểm chứng từ nhiều nguồn độc lập.
+Không bao giờ chỉ dựa vào trí nhớ chủ quan của một nhân chứng hay một lời khai duy nhất để kết luận số phận của một con người.
+Khoa học pháp y và dữ liệu khách quan chính là chiếc neo giữ cho công lý không bị trôi dạt theo cảm tính.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ)*:
+Bài học này không chỉ đúng trong phòng xử án mà còn đúng trong cách chúng ta đánh giá mọi sự việc hàng ngày.
+Luôn lắng nghe đa chiều và kiểm chứng thông tin trước khi phán xét bất kỳ ai.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đó chính là thái độ sống văn minh và công bằng mà mỗi người chúng ta đều có thể thực hành mỗi ngày.
+
+**HOST** *(Nhấn mạnh thêm trước khi vào Hồi 5)*:
+Và hành trình mười tập của Chuyên đề 05 đã cho chúng ta thấy rõ sức mạnh của trí tuệ, khoa học và lòng nhân ái trong việc đi tìm sự thật.
+Không có bóng tối nào có thể che khuất mãi ánh sáng của chứng cứ khách quan và lương tri con người.
+Hãy cùng bước vào Hồi 5 để khép lại Tập 60 một cách trọn vẹn nhất.
+Chúng ta sẽ cùng nhau nhìn lại những nguyên tắc vàng về kiểm chứng chứng cứ ngoại phạm.
+Mỗi bài học trong suốt mười tập phim đều hướng tới mục tiêu cao nhất là bảo vệ sự thật và công lý.
+Xin mời quý vị cùng theo dõi phần tổng kết cuối cùng của Chuyên đề 05.
+Những giá trị nhân văn và khoa học này sẽ luôn đồng hành cùng chúng ta.
+Hãy cùng bước vào phần kết ngay sau đây.
+Cảm ơn sự kiên nhẫn lắng nghe của tất cả quý vị.
+Sự đồng hành của quý vị là động lực lớn nhất của chúng tôi.
+Hãy cùng ghi nhớ những bài học đắt giá này.
+Mọi sự thật đều xứng đáng được bảo vệ đến cùng.
+
 ---
 
 ## HỒI 5: TỔNG KẾT CHUYÊN ĐỀ 05 — SỰ THỨC TỈNH TRONG PHÒNG THẨM VẤN VÀ BỘ CẨM NANG SINH TỒN PHÁP LÝ

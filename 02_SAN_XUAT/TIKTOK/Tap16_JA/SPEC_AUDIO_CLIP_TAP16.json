@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP16.json — đặc tả âm thanh để SINH WAV cho 6 clip TikTok của Tập 16 (VI). Đã bỏ 4 dấu hiệu cảnh báo.",
+  "_episode": "16",
+  "_title": "KẺ TƯỚC ĐOẠT MẠNG SỐNG CẢ GIA ĐÌNH ĐỂ 'ĐƯA HỌ LÊN THIÊN ĐÀNG' (6 TK)",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "Ngôi nhà sáng đèn suốt một tháng & thảm kịch Breeze Knoll",
+      "lines_count": 9,
+      "est_dur_s": 63.2
+    },
+    "TK2": {
+      "name": "Chiếc kéo cắt mặt trong album ảnh & kịch bản đào tẩu",
+      "lines_count": 8,
+      "est_dur_s": 56.4
+    },
+    "TK3": {
+      "name": "Cơn ác mộng tài chính & Bức thư thú tội 5 trang",
+      "lines_count": 8,
+      "est_dur_s": 59.2
+    },
+    "TK4": {
+      "name": "Bẫy tâm lý OCPD & Ngụy biện đạo đức",
+      "lines_count": 9,
+      "est_dur_s": 57.3
+    },
+    "TK5": {
+      "name": "Bức tượng sáp lão hóa 18 năm của Frank Bender",
+      "lines_count": 9,
+      "est_dur_s": 64.5
+    },
+    "TK6": {
+      "name": "Cuộc gọi định mệnh từ hàng xóm & 5 án chung thân",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "1か月灯り続けた邸宅とブリーズ・ノールの悲劇",
+      "total_est_duration_s": 63.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "人影なく1か月間灯り続けた大邸宅",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "1971年12月7日夜 · 警察が地下室の窓をこじ開ける",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "ジョン・リスト一家5人は11月9日から死亡していた",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "逃亡まで約1か月間の先行時間",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c01_breeze_knoll_victorian_facade",
+          "cam": "pull",
+          "text": "大邸宅の明かりは1か月間こうこうと灯り、賛美歌が響き渡っていたのに、誰一人外に出てくることはありませんでした。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_westfield_residential_avenue_spring",
+          "cam": "push",
+          "text": "1971年末、ニュージャージー州の裕福な町ウェストフィールドで、不気味な静寂がブリーズ・ノール邸を包んでいました。",
+          "source": "1.02#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c07_snow_covered_porch_unread_mail",
+          "cam": "still",
+          "text": "毎日届く郵便物や新聞は、雪に覆われた玄関ポーチの前に少しずつ積み上がっていきました。",
+          "source": "1.02#5",
+          "est_dur_s": 5.89
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c08_police_flashlight_entering_window",
+          "cam": "pan",
+          "text": "1971年12月7日の夜、警察は地下室の窓をこじ開けて内部に踏み込むことを決断します。",
+          "source": "1.09#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c09_freezing_corridor_silent_mansion",
+          "cam": "pull",
+          "text": "暖房システムは何週間も前に切られており、家全体が氷のように冷え切っていました。",
+          "source": "1.09#3",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c10_ballroom_sleeping_bags_tiffany_skylight",
+          "cam": "push",
+          "text": "広い舞踏室では、妻のヘレンと3人の子どもたちが寝袋の上に行儀よく並んで横たわっていました。",
+          "source": "1.09#6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_breeze_knoll_grand_ballroom_empty",
+          "cam": "still",
+          "text": "3階の屋根裏部屋では、84歳の老母アルマもすでに息を引き取っていました。",
+          "source": "1.10#3",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a1_c12_chevrolet_impala_abandoned_airport",
+          "cam": "pan",
+          "text": "家族5人全員が11月9日の時点で命を奪われており、犯人には姿を消すための約1か月もの猶予が与えられていたのです。",
+          "source": "1.10#1 & 1.11#3",
+          "est_dur_s": 7.9
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "アルバムから切り抜かれた顔と逃亡の台本",
+      "total_est_duration_s": 56.4,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "アルバムから自分の顔だけをすべて切り抜く",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "古い正体を抹消し、生まれ変わるため",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#5",
+          "text": "学校を休学・新聞停止・ラジオを流しっぱなしに",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "空港に車を乗り捨て・18年間消息を絶つ",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c02_family_album_cutout_faces",
+          "cam": "pull",
+          "text": "彼は姿を消す前、すべての家族写真から自分の顔だけをハサミで切り抜きました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c01_detectives_dusting_empty_frames",
+          "cam": "push",
+          "text": "19部屋ある邸宅を捜索し、身元確認用の写真を探していた刑事たちは、その異様な光景に戦慄しました。",
+          "source": "2.02#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c03_sharp_scissors_cut_photos_floor",
+          "cam": "still",
+          "text": "あらゆるアルバムや壁の肖像画、記念品が荒らされ、ジョン・リストの写真は一枚も残っていなかったのです。",
+          "source": "2.02#3-4",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_carved_family_album_empty_silhouettes",
+          "cam": "pan",
+          "text": "それは、まったく新しい社会的な姿で生まれ変わるために、古い自分の正体を意図的に抹消する行為でした。",
+          "source": "2.04#2",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c06_vintage_radio_humming_hymns",
+          "cam": "push",
+          "text": "鍵を閉めて立ち去る前、リストは3人の子どもの休学届を出し、新聞配達を止め、ラジオを流しっぱなしにしました。",
+          "source": "2.04#4-6",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c07_thermostat_cranked_freezing_cold",
+          "cam": "pull",
+          "text": "さらに暖房の設定温度を最低まで下げ、現場の発覚を少しでも遅らせようとしたのです。",
+          "source": "2.04#7",
+          "est_dur_s": 5.63
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_chevrolet_impala_airport_parking_snow",
+          "cam": "still",
+          "text": "家族の車は完璧な陽動作戦としてニューヨークの空港に乗り捨てられ、その亡霊は18年間まったく消息を絶ちました。",
+          "source": "2.04#8 & 1.11#5",
+          "est_dur_s": 8.98
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "資金難の悪夢と5ページに及ぶ告白書",
+      "total_est_duration_s": 59.2,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "無職なのに毎朝スーツを着て出勤するふり",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "老母の口座から20万ドルを引き出し尽くす",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#4",
+          "text": "16歳の娘が涙ながらに助けを求めていた",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "5ページの手紙：家族を天国へ送るため",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a1_c05_john_pretending_train_commute",
+          "cam": "pull",
+          "text": "銀行を解雇されても、彼は毎朝スーツを着て鞄を持ち、出勤するかのように家を出て、一日中駅で過ごしていました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.96
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c04_unemployment_bank_deficit_letters",
+          "cam": "push",
+          "text": "1971年夏、ジョン・リストは職を失い、19部屋の邸宅を支えていた唯一の収入源が絶たれました。",
+          "source": "1.06#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_accountant_ledger_red_deficit_ink",
+          "cam": "still",
+          "text": "体面を保つため、彼は老母の貯蓄口座から20万ドルを密かに引き出し尽くしたのです。",
+          "source": "1.06#5",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c06_patricia_theater_script_bedroom",
+          "cam": "pan",
+          "text": "悲劇の数週間前、16歳の娘パトリシアは、父が家族全員に恐ろしいことをするのではないかと私に泣きながら訴えていました。",
+          "source": "1.07#4-5",
+          "est_dur_s": 8.14
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c11_confession_letter_five_pages_pastor",
+          "cam": "push",
+          "text": "現場の机の上から、警察は教区の牧師宛てに書かれた5ページの手紙を押収しました。",
+          "source": "1.10#5",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_lutheran_cross_austere_study_wall",
+          "cam": "pull",
+          "text": "ジョン・リストは、家族が貧困に陥る前にその魂を天国へ送るためにやったのだと冷酷に綴っていました。",
+          "source": "1.10#6",
+          "est_dur_s": 7.8
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "さらに恐ろしいことに、彼は死ぬ前に神へ罪を告白するため、自分だけは生き続けなければならないと主張していたのです。",
+          "source": "1.10#7",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "OCPDの罠と道徳的自己正当化",
+      "total_est_duration_s": 57.3,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "家族を殺めながら救済したと信じ込む",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "強迫性パーソナリティ障害（OCPD）",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "道徳的自己正当化のメカニズム",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "信仰の仮面の下で自己の体面を守る",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a2_c13_cognitive_dissonance_moral_trap",
+          "cam": "pull",
+          "text": "家族全員の命を奪いながら、犯人は自分が正しいことをしていると信じ込んでいました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a2_c11_detectives_studying_ocpd_profile",
+          "cam": "push",
+          "text": "犯罪心理学において、ジョン・リストは強迫性パーソナリティ障害、いわゆるOCPDの典型的な特徴を示していました。",
+          "source": "3.02",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c02_ocpd_versus_ocd_distorted_mirror",
+          "cam": "still",
+          "text": "OCPDの傾向を持つ人は、秩序や名誉、硬直した完璧さに極度に執着し、いかなる逸脱も許しません。",
+          "source": "3.02",
+          "est_dur_s": 7.26
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c04_chasm_between_perfection_ruin",
+          "cam": "pan",
+          "text": "破産し邸宅を失う危機に直面したとき、彼の完璧な自我は完全な崩壊の瀬戸際に立たされました。",
+          "source": "3.04",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c07_moral_disengagement_scales_sin",
+          "cam": "pull",
+          "text": "その内面の葛藤を解消するため、道徳的自己正当化のメカニズムが即座に作動したのです。",
+          "source": "3.07",
+          "est_dur_s": 4.6
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a3_c09_cognitive_compartmentalization_cabinet",
+          "cam": "push",
+          "text": "彼は、家族を貧困の中で生きさせ信仰を失わせるよりは、死の方がましだと自分自身を説得しました。",
+          "source": "3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a1_c02_john_list_conservative_suit_silhouette",
+          "cam": "still",
+          "text": "ハロー効果という立派な仮面のおかげで、社会は何年もの間、あらゆる異常な兆候を見過ごしてきました。",
+          "source": "1.04#6-8",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a3_c08_selfish_preservation_masked_piety",
+          "cam": "still",
+          "text": "しかし実際に彼が守ったのは家族の魂ではなく、彼自身の利己的な体面だけだったのです。",
+          "source": "Chốt Hồi 3",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "フランク・ベンダーによる18年後の年齢予測胸像",
+      "total_est_duration_s": 64.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "1体の胸像が18年間の逃亡犯を暴いた",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "フランク・ベンダー · 法医学彫刻家",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "皺や眼鏡の形まで正確に予測",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "1989年5月21日 · 全米生放送",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "pull",
+          "text": "想像力を頼りに作られた1体の胸像が、18年間逃亡を続けていた犯人の正体を暴き出しました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c01_yellowed_mugshot_challenge",
+          "cam": "still",
+          "text": "20年近くもの間、警察の手元に1960年代の写真しかなかったため、ジョン・リストの事件ファイルは埃をかぶっていました。",
+          "source": "4.01",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c02_frank_bender_sculpting_studio",
+          "cam": "push",
+          "text": "1989年、テレビ番組『アメリカズ・モスト・ウォンテッド』は法医学彫刻家フランク・ベンダーに協力を依頼します。",
+          "source": "4.02",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_frank_bender_sculpting_clay_tools",
+          "cam": "pan",
+          "text": "頭蓋骨の構造と専門家による心理プロファイリングに基づき、ベンダーは63歳になったジョン・リストの顔を造形し始めました。",
+          "source": "4.03-4.04",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c03_richard_walter_profiler_notes",
+          "cam": "pull",
+          "text": "会計士としての保守的な性格から、服装や眼鏡のスタイルを変えないだろうと彼らは予測しました。",
+          "source": "4.03-4.04",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c04_clay_bust_aging_features_glasses",
+          "cam": "push",
+          "text": "ベンダーは胸像に太い鼈甲縁の眼鏡をかけさせ、年齢に応じた皺や額の生え際の後退まで忠実に再現しました。",
+          "source": "4.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_vintage_crt_television_broadcast_amw",
+          "cam": "still",
+          "text": "1989年5月21日の夜、その胸像は全米の数千万人の視聴者に向けて生放送で公開されました。",
+          "source": "4.05",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a4_c05_americas_most_wanted_broadcast_screen",
+          "cam": "still",
+          "text": "粘土と心理学が生んだ奇跡が、ブリーズ・ノールの亡霊が18年間かぶり続けた仮面を引き剥がそうとしていたとは、誰も予想していませんでした。",
+          "source": "Chốt đoạn",
+          "est_dur_s": 9.16
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "元隣人からの運命の通報と5つの終身刑",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "胸像がかつての隣人と瓜二つだった",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "1989年6月1日 · バージニア州でロバート・クラーク逮捕",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#6",
+          "text": "5つの連続終身刑",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "死ぬまで一度も悔いることはなかった",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t16_a4_c06_wanda_flannery_watching_tv_shock",
+          "cam": "pull",
+          "text": "テレビを見ていたある女性は、画面に映った胸像がかつての隣人と瓜二つであることに気づき、息を呑みました。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "N2",
+          "emotion": "surprised",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_colorado_neighbor_whispering_telephone",
+          "cam": "push",
+          "text": "私は画面をじっと見つめ、あの顔はコロラド時代の元隣人ボブ・クラークそのものだと娘に叫びました。",
+          "source": "4.06",
+          "est_dur_s": 8.63
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c09_telephone_call_hotline_tip",
+          "cam": "still",
+          "text": "放送からわずか11日後、ワンダ・フラナリー一家からの通報をもとに、FBIはバージニア州で彼の居場所を突き止めました。",
+          "source": "4.09-4.10",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_richmond_accounting_office_desk_arrest",
+          "cam": "pan",
+          "text": "1989年6月1日、ジョン・リストはロバート・クラークという偽名で働いていた会計事務所の机で逮捕されました。",
+          "source": "4.10",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a4_c11_fingerprint_card_matching_records",
+          "cam": "push",
+          "text": "彼は頑なに否定し続けましたが、指紋照合によって20年近く続いた茶番劇は完全に幕を閉じました。",
+          "source": "4.11",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t16_a5_c01_sentencing_five_life_terms",
+          "cam": "pull",
+          "text": "裁判所はジョン・リストに対し、仮釈放なしの5つの連続終身刑を言い渡しました。",
+          "source": "5.01",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t16_a5_c03_trenton_prison_cemetery_tombstone",
+          "cam": "still",
+          "text": "2008年に獄中で死亡するまで、彼は一度たりとも後悔を見せることなく、支配欲に憑かれた心の底知れぬ冷酷さを晒し続けました。",
+          "source": "5.02-5.03",
+          "est_dur_s": 7.84
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t16_amber_eyes_closing_dossier_list",
+          "cam": "still",
+          "text": "Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

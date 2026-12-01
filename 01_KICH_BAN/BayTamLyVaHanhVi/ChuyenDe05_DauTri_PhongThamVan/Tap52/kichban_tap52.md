@@ -276,6 +276,57 @@ Sự thanh thản trong tâm hồn chính là phần thưởng lớn nhất mà 
 Chính xác là như vậy. Sự thật không cần phải chuẩn bị, vì nó đã tồn tại như một phần của thực tại khách quan.
 Chỉ có sự dối trá mới cần đến những kịch bản trau chuốt, và dù chiếc mặt nạ có tinh vi đến đâu, nó cũng không bao giờ có thể thay thế được khuôn mặt thật của sự thật.
 
+**HOST** *(Đào sâu thêm về hệ thống tự bào chữa và điểm mù xã hội của Chris Watts và Scott Peterson)*:
+Một điểm chung rất đáng suy ngẫm ở cả Chris Watts lẫn Scott Peterson là cách họ xây dựng "hiệu ứng hào quang" trước khi tội ác bị phơi bày.
+Trong mắt hàng xóm, đồng nghiệp và bạn bè, họ đều là những người chồng mẫu mực, điềm đạm, ít nói và chưa từng có tiền án tiền sự.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế chia ngăn tâm lý và tự bào chữa của kẻ thủ ác)*:
+Chính lớp vỏ bọc hoàn hảo đó đã tạo ra một điểm mù xã hội cực lớn, khiến ngay cả người thân trong gia đình nạn nhân ban đầu cũng không dám tin họ là hung thủ.
+Về mặt tâm lý học, những kẻ như Watts và Peterson sở hữu khả năng "chia ngăn tâm lý" (Compartmentalization) đáng kinh ngạc:
+Họ có thể tách biệt hoàn toàn một bên là người đàn ông gia đình lịch thiệp, và bên kia là kẻ sát nhân lạnh lùng đang lên kế hoạch xóa sổ vợ con để chạy theo cuộc sống mới.
+Khi bị dồn vào phòng thẩm vấn, hệ thống tự bào chữa của chúng hoạt động theo cơ chế phủ nhận thực tế và chuyển hướng trách nhiệm.
+Chris Watts ban đầu đổ lỗi cho vợ mình là Shanann, còn Scott Peterson thì kiên quyết bám víu vào kịch bản đi câu cá để tự thuyết phục bản thân rằng mình không hề sơ hở.
+Nhưng khi kỹ thuật SUE tung ra những bằng chứng vật lý không thể chối cãi vào phút chót, lớp ngăn cách tâm lý đó lập tức sụp đổ.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung nguyên tắc quan sát hành vi rò rỉ vi mô kết hợp chứng cứ)*:
+Trong thực tế phá án, điều tra viên giỏi không bao giờ kết tội ai chỉ vì họ run rẩy hay tránh ánh mắt, bởi người vô tội khi bị nghi oan cũng rất căng thẳng.
+Chúng tôi chỉ sử dụng ngôn ngữ cơ thể và sự rò rỉ vi mô như một chiếc la bàn chỉ hướng, kết hợp chặt chẽ với dữ liệu điện thoại, camera, hóa đơn và dấu vết hiện trường.
+Sự kết hợp giữa tâm lý học nhận thức và chứng cứ vật lý mới là đòn kết liễu khiến những kẻ nói dối chuyên nghiệp nhất cũng phải cúi đầu nhận tội.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học cảnh giác trước vẻ ngoài hào nhoáng)*:
+Đúng là không thể nhìn mặt mà bắt hình dong. Những kẻ nguy hiểm nhất đôi khi lại mang gương mặt hiền lành và lời nói ngọt ngào nhất.
+Việc nhận diện được sự bất nhất giữa lời nói và hành động thực tế giúp chúng ta không bị mê hoặc bởi những màn diễn kịch hoàn hảo.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết giá trị của khoa học dữ liệu và tâm lý)*:
+Và dù kẻ thủ ác có tính toán kỹ đến đâu, công nghệ và khoa học điều tra hiện đại luôn đi trước một bước để vạch trần sự thật.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về dấu ấn hành vi khi nói dối)*:
+Thêm một điểm quan trọng nữa: khi kẻ nói dối cố gắng kiểm soát nét mặt để tỏ ra điềm tĩnh, chúng thường rơi vào trạng thái "đông cứng cơ thể bất thường".
+Chúng ít cử động tay tự nhiên hơn người nói thật vì toàn bộ năng lượng não bộ đang bận rộn kiểm duyệt từng câu chữ.
+Đó cũng là một dấu hiệu rò rỉ vi mô mà các chuyên gia tâm lý học hành vi rất chú ý khi phân tích băng ghi hình thẩm vấn.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Sự thật luôn có tiếng nói riêng của nó, ngay cả khi kẻ thủ ác cố gắng im lặng hay diễn kịch.
+Những dữ liệu từ ngôn ngữ cơ thể, kết hợp cùng chiến lược tung bằng chứng đúng thời điểm của mô hình SUE, đã tạo nên một lưới lọc vô cùng sắc bén.
+Không một kịch bản giả tạo nào có thể đứng vững trước áp lực của sự đối chiếu logic và khoa học nhận thức.
+Và điều quan trọng nhất mà chúng ta rút ra không phải là cách phán xét người khác qua ánh mắt hay cái nhíu mày, mà là sự tôn trọng tuyệt đối đối với chứng cứ khách quan.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - tổng kết góc nhìn cá nhân)*:
+Tôi thấy bài học về việc tránh định kiến chủ quan khi nhìn ngôn ngữ cơ thể rất thực tế.
+Trước đây tôi cứ nghĩ ai không dám nhìn thẳng vào mắt mình là đang nói dối, hóa ra đôi khi họ chỉ đang căng thẳng hoặc ngại ngùng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Chính xác, chỉ khi đặt lời nói của họ cạnh những dữ liệu thực tế thì sự thật mới thực sự lộ diện một cách công bằng.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh lại)*:
+Đó chính là tinh thần của khoa học điều tra hiện đại: quan sát tinh tế nhưng kết luận phải dựa trên bằng chứng kiểm chứng được.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Và sự kiên nhẫn chờ đợi đúng thời điểm để tung ra bằng chứng chiến lược luôn mang lại hiệu quả cao hơn mọi sự nóng vội.
+
+**HOST** *(Mở màn Hồi 5)*:
+Hãy cùng bước vào Hồi 5 để tổng kết những bài học đắt giá từ Tập 52.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN NHẬN DIỆN SỰ DỐI TRÁ TRONG ĐỜI THƯỜNG

@@ -1,143 +1,90 @@
-# TIKTOK CLIPS PLAN — EPISODE 13 · "THE GOLDEN CHILD ILLUSION & 10-YEAR WEB OF DECEIT (JENNIFER PAN)"
+# KE_HOACH_CLIP_TAP13_EN — THE 'PERFECT DAUGHTER' FACADE & A 10-YEAR LIE (6 TK)
 
-*Ngôn ngữ: **EN** · Nguồn dữ liệu: master Tập 13 · Tỷ lệ đọc ASR thật.*
-*Kế hoạch cha: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md`.*
+- **Episode:** 13 (EN)
+- **Clips:** 6 (TK1–TK6)
 
----
+## TK1: The 'Perfect Daughter' Facade & Tiger Parenting
+- **BGM:** `bgm_cello_sad.mp3`
+- **Lines:** 8
+- **Overlays:** 4
 
-## 0. Tóm tắt 5 clip và thời lượng đo lường
+- `TK1.01#1` [H] (neutral): Figure skating medals, brilliant piano recitals, yet Jennifer Pan lived inside an invisible cage.
+- `TK1.01#2` [H] (neutral): In Markham, Canada, the Huei Hann Pan family was once seen as a symbol of model success.
+- `TK1.01#3` [H] (neutral): From age four, Jennifer had to follow a grueling schedule to achieve straight A's.
+- `TK1.01#4` [H] (neutral): Her father enforced iron discipline, banning parties, makeup, and strictly forbidding dating.
+- `TK1.01#5` [N1] (sad): Right after school, she had to rush to her father's car, never daring to linger and chat with friends for five minutes.
+- `TK1.01#6` [C] (neutral): In extreme Tiger Parenting, love and affection are tightly tied to high achievement.
+- `TK1.01#7` [C] (neutral): Prolonged repression turned initial respect into paralyzing fear of family judgment.
+- `TK1.01#8` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
 
-| Clip | Chỉ dấu (K10) | Chủ đề | Hook mở đầu (0–3 s) | Ước lượng thời lượng |
-|---|---|---|---|---|
-| **TK1** | #1 · #9 | The Halo Effect & Familial Blind Spots | *"Figure skating medals, piano prodigy. The invisible prison behind the 'golden child' illusion."* | **66.2 s** (8 câu) |
-| **TK2** | #6 · #8 | Escalation Trajectory & Pathological Lying | *"Forging high school reports, faking pharmacy diplomas. A 10-year compounding web of deceit."* | **74.3 s** (8 câu) |
-| **TK3** | #7 · #8 | MO vs. Signature & Staged Crime Scene Flaws | *"Hands tied tightly behind her back, yet dialing 911? The detail unraveling the staged home invasion."* | **67.7 s** (8 câu) |
-| **TK4** | #4 · #5 | Attitude to Reality & The Father's Shattering Truth | *"'My daughter walked freely, whispering with the intruders.' A surviving father's testimony."* | **63.9 s** (8 câu) |
-| **TK5** | #10 | Victimology & 4 Familial Survival Red Flags | *"Four vital survival red flags to prevent hidden psychological trauma in families."* | **67.7 s** (10 câu) |
+## TK2: A 10-Year Tower of Lies & Double Life
+- **BGM:** `bgm_ambient_deep.mp3`
+- **Lines:** 8
+- **Overlays:** 4
 
----
+- `TK2.01#1` [H] (neutral): Forging high school report cards, then fabricating a Pharmacy degree to deceive her family for ten years.
+- `TK2.01#2` [H] (neutral): In her senior year, Jennifer failed Calculus and did not qualify to graduate from high school.
+- `TK2.01#3` [H] (neutral): Panicked by her father's wrath, she used an X-Acto knife and a photocopier to forge a flawless transcript.
+- `TK2.01#4` [H] (neutral): From 2004, she lied about getting into the University of Toronto and later working at SickKids Hospital.
+- `TK2.01#5` [H] (neutral): Every morning she left with her backpack, but actually spent her days reading novels at the library or visiting her boyfriend.
+- `TK2.01#6` [D] (neutral): In early 2010, her father called the hospital and was shocked to discover his daughter's name had never existed there.
+- `TK2.01#7` [D] (neutral): The tower of lies collapsed completely, triggering strict house arrest that pushed Jennifer across the line into crime.
+- `TK2.01#8` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
 
-## 1. Chi tiết kịch bản và dàn dựng từng clip
+## TK3: The Strange 911 Call & A Flawed Crime Scene
+- **BGM:** `bgm_piano_minimal.mp3`
+- **Lines:** 9
+- **Overlays:** 4
 
-### TK1 — The Golden Child Facade & Tiger Parenting Cage
-- **Chủ đề**: The Halo Effect & Familial Blind Spots
-- **Thời lượng dự kiến**: 66.2 giây (8 câu)
-- **BGM**: Act 1 — episode bed: bgm_cello_sad.mp3
-- **SFX**: amb_wind_cold.wav (bed), fx_piano_single_note.wav, fx_stinger.wav
+- `TK3.01#1` [H] (neutral): Claiming both hands were tied tightly to the stair railing, yet still reaching to dial 911 accurately?
+- `TK3.01#2` [D] (neutral): Around 10 p.m. on November 8, 2010, the staged drama at 238 Helen Avenue officially began.
+- `TK3.01#3` [D] (neutral): Three armed intruders walked into the house smoothly, forced the couple into the basement, and attacked them.
+- `TK3.01#4` [D] (fearful): Right after, Jennifer called 911 screaming and sobbing hysterically, begging paramedics to save her parents.
+- `TK3.01#5` [D] (neutral): Yet when police examined the scene, they found not a single door showed signs of forced entry.
+- `TK3.01#6` [D] (neutral): Valuables and two expensive cars were left untouched, completely contradicting an ordinary robbery.
+- `TK3.01#7` [C] (neutral): Her tone on the recording sounded overly theatrical, lacking the natural trembling of a real victim.
+- `TK3.01#8` [D] (neutral): Every clue pointed to one theory: this was a staged plot orchestrated by an insider.
+- `TK3.01#9` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.6s | `t13_perfect_daughter_facade` (push) | In the eyes of teachers and neighbors, Jennifer Pan consistently appeared with a polite smile, a gentle demeanour, and unwavering obedience. | `1.04#1` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.6s | `t13_perfect_daughter_facade` (pan) | She captured numerous medals in regional figure skating competitions and earned prestigious certificates in classical piano performance. | `1.04#2` |
-| `TK1.01#3` | H | neutral | -0.02 | 0.6s | `t13_curtain_of_subservience_dropping` (pull) | Yet behind the glistening veneer of the quintessential “golden child” lay an invisible prison forged by an authoritarian discipline known as “Tiger Parenting”. | `1.04#3` |
-| `TK1.01#4` | H | neutral | -0.02 | 0.6s | `t13_tiger_parent_looming_shadow` (still) | Her father, Huei Hann Pan, enforced an iron discipline governed by prohibitions that bordered on the draconian. | `1.04#4` |
-| `TK1.01#5` | H | neutral | -0.02 | 0.6s | `t13_tiger_parent_looming_shadow` (push) | Jennifer was strictly forbidden from attending high school dances, prohibited from staying out late, disallowed from wearing makeup, and permanently barred from dating. | `1.04#5` |
-| `TK1.01#6` | H | neutral | -0.02 | 0.6s | `t13_locked_bedroom_desk_clock` (pan) | Her entire youth revolved exclusively around classroom study, the skating rink, and the piano bench under the round-the-clock surveillance of her father. | `1.04#6` |
-| `TK1.01#7` | H | sad | -0.04 | 0.6s | `t13_locked_bedroom_desk_clock` (pull) | The prolonged emotional suppression throughout her adolescence steadily eroded her inner sense of self, transforming initial respect into a paralyzing dread of parental disapproval. | `1.04#7` |
-| `TK1.01#8` | C | neutral | -0.02 | 0.0s | `t13_tiger_parenting_immigrant_anxiety` (pan) | The genesis of this tragedy is rooted in the extreme authoritarian model commonly characterized as “Tiger Parenting” enforced by her father. | `3.03#1` |
+## TK4: The Father's Testimony & Interrogation Showdown
+- **BGM:** `bgm_violin_heart.mp3`
+- **Lines:** 9
+- **Overlays:** 4
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK1.01#1` → *"JENNIFER PAN DOSSIER · MARKHAM, ONTARIO, CANADA"* (3.0s)
-- `TK1.01#3` → *"THE FLAWLESS 'GOLDEN CHILD' FACADE"* (2.5s)
-- `TK1.01#5` → *"EXTREME DISCIPLINE: ZERO SOCIAL LIFE, FORBIDDEN DATING"* (2.5s)
-- `TK1.01#7` → *"PARALYZING FEAR ERODING TEENAGE PSYCHE"* (2.5s)
-- `TK1.01#8` → *"TIGER PARENTING & UNREALISTIC EXPECTATIONS"* (3.0s)
+- `TK4.01#1` [H] (neutral): Waking from the brink of death, the father whispered a detail that shattered his daughter's entire charade.
+- `TK4.01#2` [H] (neutral): After days in a deep coma from severe injuries, Huei Hann Pan miraculously regained consciousness in the hospital.
+- `TK4.01#3` [N2] (sad): That night, as I was led past the stairs, I saw Jennifer standing on the landing with both hands completely free.
+- `TK4.01#4` [N2] (sad): She wasn't panicking at all; she was calmly whispering to one of the intruders.
+- `TK4.01#5` [D] (neutral): On November 22, 2010, police summoned Jennifer Pan for her third intensive interrogation.
+- `TK4.01#6` [D] (neutral): We laid out her father's testimony along with thousands of text messages between her and her boyfriend, Daniel Wong.
+- `TK4.01#7` [D] (neutral): Faced with airtight evidence, the innocent mask shattered, and Jennifer broke down admitting she hired the hitmen.
+- `TK4.01#8` [H] (neutral): That night, an emergency arrest warrant was executed, ending a decade-long web of lies.
+- `TK4.01#9` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
 
-### TK2 — The 10-Year Web of Lies & Double Life
-- **Chủ đề**: Escalation Trajectory & Pathological Lying
-- **Thời lượng dự kiến**: 74.3 giây (8 câu)
-- **BGM**: Act 1 — episode bed: bgm_ambient_deep.mp3
-- **SFX**: amb_library_room.wav (bed), fx_paper_scissors.wav, fx_stinger.wav
+## TK5: 'Compartmentalization' & 'Guilt Minimization'
+- **BGM:** `bgm_ambient_deep.mp3`
+- **Lines:** 8
+- **Overlays:** 4
 
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.6s | `t13_forgery_scissors_glue_photocopy` (still) | Instead of gathering the courage to confess her setback and seek guidance, she made a fateful choice to preserve her immaculate facade. | `1.06#5` |
-| `TK2.01#2` | H | neutral | -0.02 | 0.6s | `t13_house_of_cards_first_lie` (push) | Using a craft knife, adhesive tape, and a color photocopier, she meticulously forged her high school report cards with stellar marks across the board. | `1.06#6` |
-| `TK2.01#3` | H | neutral | -0.02 | 0.6s | `t13_house_of_cards_first_lie` (pan) | That first successful deception, sailing smoothly past her unsuspecting parents, served as the opening salvo for a colossal tower of lies that would expand over the next decade. | `1.06#7` |
-| `TK2.01#4` | H | neutral | -0.02 | 0.6s | `t13_fake_university_acceptance_letter` (push) | Beginning in the autumn of 2004, Jennifer Pan began orchestrating a dual existence whose complexity bordered on the extraordinary. | `1.09#1` |
-| `TK2.01#5` | H | neutral | -0.02 | 0.6s | `t13_fake_university_acceptance_letter` (pan) | She announced to her family that she had won a scholarship to Ryerson University, with plans to transfer into the prestigious Pharmacology program at the University of Toronto. | `1.09#2` |
-| `TK2.01#6` | H | neutral | -0.02 | 0.6s | `t13_morning_bus_stop_winter_mist` (pull) | Every single morning, she packed her school bag, bade farewell to her parents, and boarded the public transit bus like a dedicated undergraduate. | `1.09#3` |
-| `TK2.01#7` | H | neutral | -0.02 | 0.6s | `t13_public_library_reading_hours` (still) | In reality, Jennifer spent her days reading novels in public libraries or covertly traveling to the apartment of her boyfriend, Daniel Wong. | `1.09#4` |
-| `TK2.01#8` | D | neutral | -0.02 | 0.0s | `t13_father_growing_suspicion` (pull) | From a professional investigative perspective, Jennifer Pan's sprawling tower of deceit represents a classic textbook study in escalating deception to maintain social prestige. | `1.10#1` |
+- `TK5.01#1` [H] (neutral): Lying for ten years without remorse—how did Jennifer Pan's brain actually operate?
+- `TK5.01#2` [C] (neutral): Jennifer clearly exhibited Pathological Lying, fabricating endlessly to preserve a flawless image.
+- `TK5.01#3` [C] (neutral): She fell into the Sunk Cost Trap, with no way back because the price of the truth was unbearable.
+- `TK5.01#4` [C] (neutral): Her brain used Compartmentalization, locking two opposite worlds apart without internal conflict.
+- `TK5.01#5` [C] (neutral): Even after her arrest, she claimed she hired hitmen only to end her own life.
+- `TK5.01#6` [C] (neutral): This is Guilt Minimization, casting herself as a pitiful victim to soften the cruelty.
+- `TK5.01#7` [C] (neutral): But clumsy excuses could not erase the truth of a premeditated plot.
+- `TK5.01#8` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
 
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK2.01#1` → *"FIRST STEP: FORGING REPORT CARDS WITH BLADES & GLUE"* (2.5s)
-- `TK2.01#3` → *"A HOUSE OF CARDS BUILT ACROSS A DECADE"* (2.5s)
-- `TK2.01#5` → *"DOUBLE LIFE: SPENDING FULL DAYS IN PUBLIC LIBRARIES"* (3.0s)
-- `TK2.01#7` → *"FAKING PHARMACY DEGREES & SICKKIDS HOSPITAL JOBS"* (2.5s)
-- `TK2.01#8` → *"IRREVERSIBLE ESCALATION OF PATHOLOGICAL FRAUD"* (3.0s)
+## TK6: Life Sentence & A Warning on Conditional Love
+- **BGM:** `bgm_piano_warm.mp3`
+- **Lines:** 8
+- **Overlays:** 4
 
-### TK3 — The Bizarre 911 Call & Crime Scene Anomalies
-- **Chủ đề**: MO vs. Signature & Staged Crime Scene Flaws
-- **Thời lượng dự kiến**: 67.7 giây (8 câu)
-- **BGM**: Act 2 — episode bed: bgm_piano_minimal.mp3
-- **SFX**: amb_rain_night.wav (bed), fx_phone_dial_panic.wav, fx_stinger.wav
-
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.6s | `t13_simmering_resentment_dark_room` (pan) | Unwilling to accept a life stripped of autonomy, Jennifer covertly acquired a cheap prepaid phone to re-establish clandestine communication with Daniel Wong. | `2.04#1` |
-| `TK3.01#2` | H | neutral | -0.02 | 0.6s | `t13_simmering_resentment_dark_room` (pull) | The midnight text exchanges between Jennifer and Daniel quickly escalated beyond conventional romantic lamentations. | `2.04#2` |
-| `TK3.01#3` | D | neutral | -0.02 | 0.6s | `t13_unlocked_front_door_night` (pan) | At approximately twenty-two hundred hours on November 8, 2010, the tragic drama at 238 Helen Avenue was set into motion. | `2.06#1` |
-| `TK3.01#4` | D | neutral | -0.02 | 0.6s | `t13_panicked_911_call_transcript` (pull) | Moments after the assailants vanished into the night, the 911 emergency dispatch center of York Regional Police received a chaotic call from 238 Helen Avenue. | `2.10#1` |
-| `TK3.01#5` | D | fearful | -0.03 | 0.6s | `t13_panicked_911_call_transcript` (still) | On the audio recording, Jennifer Pan can be heard screaming hysterically, weeping uncontrollably, and begging dispatchers to rush ambulances to save her parents. | `2.10#2` |
-| `TK3.01#6` | D | neutral | -0.02 | 0.6s | `t13_unforced_entry_crime_scene_log` (pan) | A meticulous review of the forensic physical evidence revealed multiple irreconcilable contradictions with a conventional home invasion. | `4.03#1` |
-| `TK3.01#7` | D | neutral | -0.02 | 0.6s | `t13_unforced_entry_crime_scene_log` (pull) | First, all exterior doors and windows displayed absolutely no evidence of tool marks, jimmying, or forced entry from the outside. | `4.03#2` |
-| `TK3.01#8` | D | neutral | -0.02 | 0.0s | `t13_unlocked_front_door_anomaly` (push) | Most troubling of all was the inexplicable disparity in how the occupants of the household were treated. | `4.03#4` |
-
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK3.01#1` → *"238 HELEN AVENUE · STAGED HOME INVASION"* (2.5s)
-- `TK3.01#3` → *"FRONT DOOR MYSTERIOUSLY UNLOCKED"* (2.5s)
-- `TK3.01#5` → *"911 CALL: DIALING WITH HANDS SUPPOSEDLY BOUND"* (3.0s)
-- `TK3.01#7` → *"VALUABLES LEFT UNTOUCHED IN PLAIN SIGHT"* (2.5s)
-- `TK3.01#8` → *"ANOMALIES POINTING TO AN INSIDE CONSPIRACY"* (3.0s)
-
-### TK4 — The Father's Testimony & Interrogation Room Showdown
-- **Chủ đề**: Attitude to Reality & The Father's Shattering Truth
-- **Thời lượng dự kiến**: 63.9 giây (8 câu)
-- **BGM**: Act 4 — episode bed: bgm_violin_heart.mp3
-- **SFX**: amb_hospital_tone.wav (bed), fx_door_close_heavy.wav, fx_stinger.wav
-
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK4.01#1` | H | neutral | -0.02 | 0.6s | `t13_father_broken_voice_testimony` (still) | When investigators arrived at his bedside to record his statement, the father whispered revelations that shook the very foundations of the case. | `4.05#4` |
-| `TK4.01#2` | N2 | sad | -0.04 | 0.6s | `t13_father_memory_unmasked_daughter` (pan) | Imagine the unbearable agony of a father having to recount those horrific moments to homicide detectives. | `4.06#1` |
-| `TK4.01#3` | N2 | sad | -0.04 | 0.6s | `t13_father_memory_unmasked_daughter` (pull) | That night, as the intruders marched me down the stairs under armed threat, I looked up and saw my daughter standing on the landing. | `4.06#2` |
-| `TK4.01#4` | N2 | sad | -0.04 | 0.6s | `t13_unbound_hands_broken_heart` (push) | Even more horrifying, she was whispering quietly to one of the intruders in an easy, familiar manner, like an old acquaintance. | `4.06#4` |
-| `TK4.01#5` | D | neutral | -0.02 | 0.6s | `t13_third_interrogation_november_22` (still) | On November 22, 2010, we summoned Jennifer Pan to police headquarters for her pivotal third interrogation session. | `4.08#1` |
-| `TK4.01#6` | D | neutral | -0.02 | 0.6s | `t13_third_interrogation_november_22` (push) | Detective William Goetz utilized an advanced sequential interview method, initially fostering rapport to allow Jennifer to commit fully to her narrative. | `4.08#2` |
-| `TK4.01#7` | D | neutral | -0.02 | 0.6s | `t13_forensic_cellphone_text_evidence` (pull) | Simultaneously, we placed cellular extraction reports on the table, documenting thousands of text messages exchanged between Jennifer and Daniel Wong surrounding the crime. | `4.08#4` |
-| `TK4.01#8` | C | neutral | -0.02 | 0.0s | `t13_deception_body_language_analysis` (still) | Even as her primary defense crumbled, the ingrained reflexes of a pathological liar continued to operate in a remarkable fashion. | `4.09#1` |
-
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK4.01#1` → *"FATHER HUEI HANN PAN AWAKENS FROM COMA"* (2.5s)
-- `TK4.01#3` → *"SHATTERING MEMORY DESTROYING JENNIFER'S ALIBI"* (2.5s)
-- `TK4.01#4` → *"“HER HANDS WERE NOT TIED, SHE WHISPERED TO THEM”"* (3.0s)
-- `TK4.01#6` → *"HISTORIC INTERROGATION: NOVEMBER 22, 2010"* (2.5s)
-- `TK4.01#8` → *"INCRIMINATING FORENSIC TEXTS EXPOSED"* (3.0s)
-
-### TK5 — Victimology & 4 Familial Red Flags
-- **Chủ đề**: Victimology & 4 Familial Survival Red Flags
-- **Thời lượng dự kiến**: 67.7 giây (10 câu)
-- **BGM**: Act 5 — episode bed: bgm_piano_warm.mp3
-- **SFX**: amb_room_tone.wav (bed), fx_page_turn.wav, fx_stinger.wav
-
-| Mã câu | Vai | Cảm xúc | Tốc độ | Nghỉ | Hình nền & Camera | Lời thoại | Nguồn câu |
-|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.5s | `t13_four_redflags_overview_banner` (still) | To empower our audience to identify early risks of familial breakdown, Amber Eyes highlights four vital survival red flags drawn from the Jennifer Pan dossier. | `5.05#1` |
-| `TK5.01#2` | H | neutral | -0.02 | 0.4s | `t13_four_redflags_overview_banner` (push) | Red Flag Number One: Conditional love paired with extreme punishment for perceived failure. | `5.05#2` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.5s | `t13_prevention_compass_analytical_desk` (pull) | To preserve the illusion of worth, they inevitably resort to falsifying grades and concealing reality at all costs. | `5.05#4` |
-| `TK5.01#4` | H | neutral | -0.02 | 0.4s | `t13_redflag1_conditional_love_punishment` (push) | Red Flag Number Two: An escalating web of deception resulting in a prolonged dual lifestyle. | `5.05#6` |
-| `TK5.01#5` | H | neutral | -0.02 | 0.5s | `t13_fear_driven_compliance_prison` (pull) | When an individual begins forging legal documents, inventing careers, and navigating two irreconcilable lives, it signals an acute breakdown of character. | `5.05#8` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.4s | `t13_redflag2_escalating_web_of_lies` (push) | Red Flag Number Three: Authoritarian surveillance and the total suppression of personal autonomy. | `5.05#10` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.5s | `t13_compounding_lies_collapse` (pull) | Excessive control over emerging adults does not foster obedience; it breeds hidden fury and desperate impulses toward extreme rebellion. | `5.05#12` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.4s | `t13_redflag3_total_control_autonomy_loss` (push) | Red Flag Number Four: Emotional estrangement and toxic domestic silence under one roof. | `5.05#14` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.5s | `t13_redflag4_emotional_disconnect_rupture` (still) | Cold detachment and the absence of heartfelt dialogue represent the most fertile breeding ground for devastating domestic tragedies. | `5.05#17` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.0s | `t13_authentic_soul_open_window_dawn` (pan) | The greatest achievement in life is found neither in prestigious degrees nor in the hollow praise of high-society expectations. | `5.05#19` |
-
-**Thẻ chữ trên hình (Overlay Card):**
-- `TK5.01#1` → *"4 FAMILIAL RED FLAGS · AMBER EYES"* (2.5s)
-- `TK5.01#2` → *"FLAG 1: CONDITIONAL LOVE & SEVERE PUNISHMENT"* (2.5s)
-- `TK5.01#4` → *"FLAG 2: ESCALATING WEB OF DECEIT & DOUBLE LIFE"* (2.5s)
-- `TK5.01#6` → *"FLAG 3: TOTAL CONTROL CRUSHING AUTONOMY"* (2.5s)
-- `TK5.01#8` → *"FLAG 4: TOXIC SILENCE & EMOTIONAL DISCONNECT"* (2.5s)
-- `TK5.01#10` → *"EMPATHY & UNCONDITIONAL LOVE ARE TRUE SHIELDS"* (3.0s)
+- `TK6.01#1` [H] (neutral): From a model daughter, Jennifer Pan closed her youth with a life sentence in prison.
+- `TK6.01#2` [H] (neutral): In December 2014, an Ontario court found Jennifer and her accomplices guilty of first-degree murder.
+- `TK6.01#3` [H] (neutral): She received a life sentence with no eligibility for parole for twenty-five years.
+- `TK6.01#4` [D] (neutral): Justice was served, yet no verdict could ever mend the shattering of that family.
+- `TK6.01#5` [C] (neutral): When parents turn children into tools to fulfill their own ambitions, home becomes toxic.
+- `TK6.01#6` [C] (neutral): A child who dares not tell the truth about stumbling is a sign the door to dialogue has slammed shut.
+- `TK6.01#7` [C] (neutral): Home must be a safe haven when you fail, not a courtroom of inescapable judgment.
+- `TK6.01#8` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.

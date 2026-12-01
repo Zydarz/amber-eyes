@@ -1,0 +1,843 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP19.json — 第19話（JA）TikTokクリップ6本の音声生成仕様書。",
+  "_episode": "19",
+  "_title": "「頭の中の悪魔」の茶番劇（6 TK）",
+  "_measured_rates": {
+    "H": 0.1412,
+    "N1": 0.1541,
+    "D": 0.1581,
+    "C": 0.1588,
+    "N2": 0.1924
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "取調室での「頭の中の悪魔」の茶番劇",
+      "lines_count": 9,
+      "est_dur_s": 62.8
+    },
+    "TK2": {
+      "name": "サンドイッチのテストと刑事の論理の罠",
+      "lines_count": 8,
+      "est_dur_s": 54.4
+    },
+    "TK3": {
+      "name": "言い訳を粉砕した3本の自撮り動画",
+      "lines_count": 8,
+      "est_dur_s": 55.2
+    },
+    "TK4": {
+      "name": "詐病（マリンガリング）の解読：刑罰逃れの演技",
+      "lines_count": 9,
+      "est_dur_s": 61.3
+    },
+    "TK5": {
+      "name": "1票差での死刑回避と34回の終身刑",
+      "lines_count": 9,
+      "est_dur_s": 61.4
+    },
+    "TK6": {
+      "name": "情報の空白と護送車の扉の向こうの結末",
+      "lines_count": 8,
+      "est_dur_s": 57.2
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "取調室での「頭の中の悪魔」の茶番劇",
+      "total_est_duration_s": 62.8,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "取調室で悪魔に操られたふりをする",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "フロリダ州パークランド · 2018年2月14日",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "ニコラス・クルーズ（19歳）＆ ジョン・カーシオ刑事",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#7",
+          "text": "天井に仕掛けられた秘密の監視カメラ",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#8",
+          "text": "ドアが閉まった瞬間に始まった独演会",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a1_06_cruz_hospital_gown_hunched_shadow",
+          "cam": "pull",
+          "text": "取調室に座り、彼は何度も頭を抱えながら、悪魔に命令されていると主張し続けた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_01_parkland_suburban_mist_dusk",
+          "cam": "push",
+          "text": "2018年2月14日の午後、フロリダ州パークランドのマージョリー・ストーンマン・ダグラス高校を悲劇が襲った。",
+          "source": "1.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "N1",
+          "emotion": "fearful",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_10_student_witness_hiding_classroom_shadows",
+          "cam": "still",
+          "text": "突然鳴り響いた火災報知器が、教室内に混乱と極限の恐怖を引き起こした。",
+          "source": "1.07#2",
+          "est_dur_s": 7.33
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_05_interrogation_room_two_chairs_table",
+          "cam": "pan",
+          "text": "数時間後、19歳の容疑者ニコラス・クルーズは病院着のまま、ベテランのジョン・カーシオ刑事と向かい合った。",
+          "source": "1.04#1",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_12_rejection_of_demon_excuse_broken_mask",
+          "cam": "still",
+          "text": "彼はうつむき、小声で呟き、操られた被害者を演じるために意図的に言葉の間を作った。",
+          "source": "1.04#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_13_curcio_calm_piercing_gaze_shadow",
+          "cam": "push",
+          "text": "尋問の実務において、対象者が自ら作り上げた幻覚と正面から議論してはならないのが鉄則だ。",
+          "source": "1.10#1",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a1_16_detective_leaves_room_closed_door",
+          "cam": "pan",
+          "text": "カーシオ刑事は一時的に部屋を離れ、容疑者を秘密の監視カメラの前に一人で残した。",
+          "source": "1.11#2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a1_17_ceiling_surveillance_camera_red_light",
+          "cam": "pull",
+          "text": "ドアが閉まった瞬間、犯人の独演会が即座に始まった。",
+          "source": "1.11#3 & 2.02#1",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "サンドイッチのテストと刑事の論理の罠",
+      "total_est_duration_s": 54.4,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "茶番を暴いたサンドイッチのテスト",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "独演会の前にマジックミラーをちら見",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "カーシオ刑事の論理の罠",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#7",
+          "text": "法的な逃げ道を完全に封鎖",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_04_fast_food_paper_bag_and_water",
+          "cam": "pull",
+          "text": "たった一つのサンドイッチと炭酸飲料だけで、刑事は精神疾患の演技を完全に暴き出した。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_03_peeking_at_mirror_calculating_eyes",
+          "cam": "push",
+          "text": "一人になると、クルーズはマジックミラーをちらりと見てから頭を抱え、静かな部屋で独演を始めた。",
+          "source": "2.02#1-2",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_05_eating_greedily_instinct_over_delusion",
+          "cam": "still",
+          "text": "しかしカーシオ刑事が食事を差し入れると、彼は完全に冷静な本能で貪るように食べ始めた。",
+          "source": "2.04#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_06_verbal_trap_contradiction_question",
+          "cam": "pan",
+          "text": "私はクルーズに直接尋ねた。その声が常に命令しているなら、なぜ好きなことをする時は無視できたのかと。",
+          "source": "2.06#1",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_07_curcio_direct_question_crossroads",
+          "cam": "push",
+          "text": "具体的に、半自動小銃を買いたかった時、彼は誰にも邪魔されず自分で全てを決断していた。",
+          "source": "2.06#2",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_08_cruz_looking_down_flustered_defeat",
+          "cam": "pull",
+          "text": "矛盾を突く質問にクルーズは動揺し、うつむいて言い訳を続けることができなくなった。",
+          "source": "2.06-2.07",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_09_acknowledgment_of_free_will_legal_lock",
+          "cam": "still",
+          "text": "取調室の机で自由意志を認めたことで、彼の法的な逃げ道は完全に閉ざされた。",
+          "source": "2.07 & 2.09",
+          "est_dur_s": 6.27
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "言い訳を粉砕した3本の自撮り動画",
+      "total_est_duration_s": 55.2,
+      "bgm": "bgm_interrogation_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "スマホに残された3本の自撮り動画",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "病的な自己憐憫の涙",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "犯行前の冷静で論理的な姿",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#7",
+          "text": "「頭の中の悪魔」の茶番を粉砕",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a2_13_smartphone_forensic_evidence_extraction",
+          "cam": "pull",
+          "text": "制御不能だったと泣き叫ぶ一方で、彼のスマートフォン内のデータは真逆の事実を語っていた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_10_two_brothers_embracing_interrogation_room",
+          "cam": "still",
+          "text": "弟のザカリー・クルーズが面会室に入ると、容疑者は即座にむせび泣き始めた。",
+          "source": "2.08#1-2",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_12_crocodile_tears_instrumental_self_pity",
+          "cam": "push",
+          "text": "それは自分自身への自己憐憫の涙であり、17人の犠牲者に対する無感情さとは対照的だった。",
+          "source": "2.08#2",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_14_self_recorded_manifesto_video_playback",
+          "cam": "pan",
+          "text": "個人のスマートフォンを押収・捜索した捜査チームは、クルーズ自身が撮影した3本の短い動画を発見した。",
+          "source": "2.09#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_b2_cold_cellphone_video_recording_setup",
+          "cam": "pan",
+          "text": "その映像の中で彼は冷静かつ明晰に話し、学校襲撃の計画をはっきりと語っていた。",
+          "source": "2.09#2-3",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a2_16_tactical_gear_left_behind_stairwell",
+          "cam": "pull",
+          "text": "彼はタクティカルベストを準備し、ギターケースに銃を隠し、逃走経路や群衆の動きまで計算していた。",
+          "source": "2.10#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a2_17_falling_mask_true_predator_revealed",
+          "cam": "still",
+          "text": "すべての詳細が冷酷な計算を証明し、「頭の中の悪魔」という茶番を完全に粉砕した。",
+          "source": "2.10#3",
+          "est_dur_s": 7.25
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "詐病（マリンガリング）の解読：刑罰逃れの演技",
+      "total_est_duration_s": 61.3,
+      "bgm": "bgm_forensic_analysis.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "チャールズ・スコット博士による心理分析",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "マリンガリング：刑罰を逃れるための精神疾患の演技",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#5",
+          "text": "反社会性パーソナリティ障害",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#8",
+          "text": "弁護側の言い訳の壁を完全に解体",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a3_03_malingering_diagnostic_manual_dsm5",
+          "cam": "pull",
+          "text": "なぜ法医学精神科医たちは、ニコラス・クルーズが犯行時に完全に正気だったと断定したのか。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_01_forensic_psychiatrist_dossier_analysis",
+          "cam": "still",
+          "text": "裁判に先立ち、検察側は米国トップクラスの法医学精神科医であるチャールズ・スコット博士を召喚した。",
+          "source": "3.02#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_04_genuine_psychosis_vs_movie_stereotype",
+          "cam": "pan",
+          "text": "法医学において「マリンガリング（詐病）」とは、刑罰を逃れるために症状を意図的に作り出す行為を指す。",
+          "source": "3.03#1-2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_05_clinical_inconsistency_proof_chart",
+          "cam": "pull",
+          "text": "真の精神病患者は症状が持続的であり、クルーズのように捜査官の前だけで都合よくオンオフを切り替えることはできない。",
+          "source": "3.03#3",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_07_aspd_callous_unemotional_iceberg",
+          "cam": "push",
+          "text": "彼の記録は、規範を無視し共感性を欠く反社会性パーソナリティ障害の特徴を露呈していた。",
+          "source": "3.04#1-2",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_11_notoriety_seeking_spotlight_obsession",
+          "cam": "pan",
+          "text": "自己愛的な傷と相まって、彼は悪名への渇望を抱き、全米の注目の的になることを望んでいた。",
+          "source": "3.05 & 4.11",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a3_13_escalation_cycle_diagram_chalkboard",
+          "cam": "still",
+          "text": "この転落の過程は、少年期の動物虐待から学校での暴力へとエスカレートしていった。",
+          "source": "3.06-3.07",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a3_17_scientific_verdict_demolished_excuse",
+          "cam": "still",
+          "text": "チャールズ・スコット博士の科学的分析は、弁護側の言い訳の壁を完全に解体した。",
+          "source": "3.08#1-2",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "1票差での死刑回避と34回の終身刑",
+      "total_est_duration_s": 61.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "17人の命を奪いながらなぜ死刑を免れたのか",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "フロリダ州の12人全員一致ルール",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#5",
+          "text": "仮釈放なしの終身刑34回",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#7",
+          "text": "裁判後にフロリダ州が法改正",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a4_05_florida_unanimous_jury_ballot_box",
+          "cam": "pull",
+          "text": "17人の命を奪う悲劇を引き起こしながら、なぜニコラス・クルーズは死刑を免れたのか。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_01_broward_county_courthouse_exterior_steps",
+          "cam": "still",
+          "text": "2022年秋、フロリダ州ブロワード郡裁判所で量刑審理が最終局面を迎えた。",
+          "source": "4.02#1",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_06_divided_jury_deliberation_shadows",
+          "cam": "pan",
+          "text": "当時のフロリダ州法では、死刑判決には陪審員12人全員の絶対的な一致が必要だった。",
+          "source": "4.04#1",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_12_juror_reflection_heavy_burden_justice",
+          "cam": "pull",
+          "text": "私たちは最も痛ましい証拠と向き合ったが、全員一致の結論には達しなかった。",
+          "source": "4.09#2",
+          "est_dur_s": 6.83
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_10_judge_scherer_formal_sentencing_gavel",
+          "cam": "push",
+          "text": "2022年11月2日、エリザベス・シェラー判事はクルーズに連続34回の終身刑を言い渡した。",
+          "source": "4.08#1-2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_11_cruz_sentencing_collapse_of_grandeur",
+          "cam": "still",
+          "text": "これら34回の終身刑すべてにおいて、仮釈放が検討される機会は一切ない。",
+          "source": "4.08#2",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_14_florida_legislature_statute_reform_book",
+          "cam": "push",
+          "text": "この歴史的裁判の直後、フロリダ州は法を改正し、12人全員一致の要件を撤廃した。",
+          "source": "4.10#1-2",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a4_15_total_collapse_of_dark_narcissism",
+          "cam": "still",
+          "text": "クルーズのように名声に執着する者にとって、永久の終身刑は自己愛的な自我の完全な崩壊である。",
+          "source": "4.11#1",
+          "est_dur_s": 6.15
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "情報の空白と護送車の扉の向こうの結末",
+      "total_est_duration_s": 57.2,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "悲劇の前に見過ごされた数々の警告",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "行動脅威評価（BTAM）モデル",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#5",
+          "text": "フロリダ州立刑務所での永久服役",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "地域社会を守るための警戒心",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t19_a5_03_missed_red_flags_timeline_investigation",
+          "cam": "pull",
+          "text": "パークランドの悲劇の数年前から、数々の警告が発せられていたにもかかわらず、すべて見過ごされていた。",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_09_deputy_peterson_moral_injury_frozen",
+          "cam": "push",
+          "text": "関係当局は、情報の受理と処理における痛恨の不備を認めざるを得なかった。",
+          "source": "5.03#1-2",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_05_behavioral_threat_assessment_btam_manual",
+          "cam": "still",
+          "text": "この高価な教訓から、暴力を早期に阻止するための行動脅威評価モデルが強化された。",
+          "source": "5.04#1-2",
+          "est_dur_s": 6.78
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a5_01_heroic_teacher_sacrifice_memorial_shadow",
+          "cam": "pan",
+          "text": "裁判の後に最も深く残ったのは、17人の罪のない命と教師たちの犠牲の記憶である。",
+          "source": "5.02#1-2",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_16_armored_prison_van_departing_twilight",
+          "cam": "pan",
+          "text": "装甲護送車の扉が閉まり、ニコラス・クルーズは永久服役のためフロリダ州立刑務所へと送られた。",
+          "source": "4.12#1",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t19_a4_08_maximum_security_prison_cell_void",
+          "cam": "still",
+          "text": "手錠がかけられたその瞬間、犯人の社会的な人生は事実上終わりを告げた。",
+          "source": "4.12#2",
+          "est_dur_s": 7.79
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t19_a5_06_community_vigilance_chain_of_protection",
+          "cam": "pull",
+          "text": "正義は執行されたが、地域社会を守るためにはあらゆる異常な兆候に対する警戒心が求められる。",
+          "source": "Chốt Tập 19",
+          "est_dur_s": 8.21
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t19_amber_eyes_closing_dossier_cruz",
+          "cam": "still",
+          "text": "Amber Eyes 第19話。完全な記録はプロフィールのリンクから。",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}

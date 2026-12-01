@@ -1,716 +1,826 @@
 {
-  "TK1": {
-    "title": "The Golden Child Facade & Tiger Parenting Cage",
-    "theme": "The Halo Effect & Familial Blind Spots",
-    "hook": "Figure skating medals, piano prodigy. The invisible prison behind the 'golden child' illusion.",
-    "total_dur_est": 66.2,
-    "bgm": "bgm_cello_sad.mp3",
-    "sfx": [
-      "amb_wind_cold.wav (bed)",
-      "fx_piano_single_note.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK1.01#1",
-        "text": "JENNIFER PAN DOSSIER · MARKHAM, ONTARIO, CANADA",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK1.01#3",
-        "text": "THE FLAWLESS 'GOLDEN CHILD' FACADE",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#5",
-        "text": "EXTREME DISCIPLINE: ZERO SOCIAL LIFE, FORBIDDEN DATING",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#7",
-        "text": "PARALYZING FEAR ERODING TEENAGE PSYCHE",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK1.01#8",
-        "text": "TIGER PARENTING & UNREALISTIC EXPECTATIONS",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK1.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "In the eyes of teachers and neighbors, Jennifer Pan consistently appeared with a polite smile, a gentle demeanour, and unwavering obedience.",
-        "source": "1.04#1",
-        "bg": "t13_perfect_daughter_facade",
-        "camera": "push",
-        "dur_est": 7.67
-      },
-      {
-        "id": "TK1.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "She captured numerous medals in regional figure skating competitions and earned prestigious certificates in classical piano performance.",
-        "source": "1.04#2",
-        "bg": "t13_perfect_daughter_facade",
-        "camera": "pan",
-        "dur_est": 6.21
-      },
-      {
-        "id": "TK1.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Yet behind the glistening veneer of the quintessential “golden child” lay an invisible prison forged by an authoritarian discipline known as “Tiger Parenting”.",
-        "source": "1.04#3",
-        "bg": "t13_curtain_of_subservience_dropping",
-        "camera": "pull",
-        "dur_est": 8.4
-      },
-      {
-        "id": "TK1.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Her father, Huei Hann Pan, enforced an iron discipline governed by prohibitions that bordered on the draconian.",
-        "source": "1.04#4",
-        "bg": "t13_tiger_parent_looming_shadow",
-        "camera": "still",
-        "dur_est": 6.21
-      },
-      {
-        "id": "TK1.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Jennifer was strictly forbidden from attending high school dances, prohibited from staying out late, disallowed from wearing makeup, and permanently barred from dating.",
-        "source": "1.04#5",
-        "bg": "t13_tiger_parent_looming_shadow",
-        "camera": "push",
-        "dur_est": 8.4
-      },
-      {
-        "id": "TK1.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Her entire youth revolved exclusively around classroom study, the skating rink, and the piano bench under the round-the-clock surveillance of her father.",
-        "source": "1.04#6",
-        "bg": "t13_locked_bedroom_desk_clock",
-        "camera": "pan",
-        "dur_est": 8.04
-      },
-      {
-        "id": "TK1.01#7",
-        "role": "H",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "The prolonged emotional suppression throughout her adolescence steadily eroded her inner sense of self, transforming initial respect into a paralyzing dread of parental disapproval.",
-        "source": "1.04#7",
-        "bg": "t13_locked_bedroom_desk_clock",
-        "camera": "pull",
-        "dur_est": 8.77
-      },
-      {
-        "id": "TK1.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "The genesis of this tragedy is rooted in the extreme authoritarian model commonly characterized as “Tiger Parenting” enforced by her father.",
-        "source": "3.03#1",
-        "bg": "t13_tiger_parenting_immigrant_anxiety",
-        "camera": "pan",
-        "dur_est": 8.29
-      }
-    ]
+  "_readme": "SPEC_AUDIO_CLIP_TAP13.json — audio specification for generating WAVs for 6 TikTok clips of Episode 13 (EN).",
+  "_episode": "13",
+  "_title": "THE 'PERFECT DAUGHTER' FACADE & A 10-YEAR LIE (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
   },
-  "TK2": {
-    "title": "The 10-Year Web of Lies & Double Life",
-    "theme": "Escalation Trajectory & Pathological Lying",
-    "hook": "Forging high school reports, faking pharmacy diplomas. A 10-year compounding web of deceit.",
-    "total_dur_est": 74.3,
-    "bgm": "bgm_ambient_deep.mp3",
-    "sfx": [
-      "amb_library_room.wav (bed)",
-      "fx_paper_scissors.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK2.01#1",
-        "text": "FIRST STEP: FORGING REPORT CARDS WITH BLADES & GLUE",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#3",
-        "text": "A HOUSE OF CARDS BUILT ACROSS A DECADE",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#5",
-        "text": "DOUBLE LIFE: SPENDING FULL DAYS IN PUBLIC LIBRARIES",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK2.01#7",
-        "text": "FAKING PHARMACY DEGREES & SICKKIDS HOSPITAL JOBS",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK2.01#8",
-        "text": "IRREVERSIBLE ESCALATION OF PATHOLOGICAL FRAUD",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK2.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Instead of gathering the courage to confess her setback and seek guidance, she made a fateful choice to preserve her immaculate facade.",
-        "source": "1.06#5",
-        "bg": "t13_forgery_scissors_glue_photocopy",
-        "camera": "still",
-        "dur_est": 8.04
-      },
-      {
-        "id": "TK2.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Using a craft knife, adhesive tape, and a color photocopier, she meticulously forged her high school report cards with stellar marks across the board.",
-        "source": "1.06#6",
-        "bg": "t13_house_of_cards_first_lie",
-        "camera": "push",
-        "dur_est": 8.77
-      },
-      {
-        "id": "TK2.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "That first successful deception, sailing smoothly past her unsuspecting parents, served as the opening salvo for a colossal tower of lies that would expand over the next decade.",
-        "source": "1.06#7",
-        "bg": "t13_house_of_cards_first_lie",
-        "camera": "pan",
-        "dur_est": 10.23
-      },
-      {
-        "id": "TK2.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Beginning in the autumn of 2004, Jennifer Pan began orchestrating a dual existence whose complexity bordered on the extraordinary.",
-        "source": "1.09#1",
-        "bg": "t13_fake_university_acceptance_letter",
-        "camera": "push",
-        "dur_est": 6.94
-      },
-      {
-        "id": "TK2.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "She announced to her family that she had won a scholarship to Ryerson University, with plans to transfer into the prestigious Pharmacology program at the University of Toronto.",
-        "source": "1.09#2",
-        "bg": "t13_fake_university_acceptance_letter",
-        "camera": "pan",
-        "dur_est": 10.23
-      },
-      {
-        "id": "TK2.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Every single morning, she packed her school bag, bade farewell to her parents, and boarded the public transit bus like a dedicated undergraduate.",
-        "source": "1.09#3",
-        "bg": "t13_morning_bus_stop_winter_mist",
-        "camera": "pull",
-        "dur_est": 8.4
-      },
-      {
-        "id": "TK2.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "In reality, Jennifer spent her days reading novels in public libraries or covertly traveling to the apartment of her boyfriend, Daniel Wong.",
-        "source": "1.09#4",
-        "bg": "t13_public_library_reading_hours",
-        "camera": "still",
-        "dur_est": 8.04
-      },
-      {
-        "id": "TK2.01#8",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "From a professional investigative perspective, Jennifer Pan's sprawling tower of deceit represents a classic textbook study in escalating deception to maintain social prestige.",
-        "source": "1.10#1",
-        "bg": "t13_father_growing_suspicion",
-        "camera": "pull",
-        "dur_est": 9.5
-      }
-    ]
+  "_clips_summary": {
+    "TK1": {
+      "name": "The 'Perfect Daughter' Facade & Tiger Parenting",
+      "lines_count": 8,
+      "est_dur_s": 51.9
+    },
+    "TK2": {
+      "name": "A 10-Year Tower of Lies & Double Life",
+      "lines_count": 8,
+      "est_dur_s": 54.0
+    },
+    "TK3": {
+      "name": "The Strange 911 Call & A Flawed Crime Scene",
+      "lines_count": 9,
+      "est_dur_s": 55.5
+    },
+    "TK4": {
+      "name": "The Father's Testimony & Interrogation Showdown",
+      "lines_count": 9,
+      "est_dur_s": 58.7
+    },
+    "TK5": {
+      "name": "'Compartmentalization' & 'Guilt Minimization'",
+      "lines_count": 8,
+      "est_dur_s": 46.5
+    },
+    "TK6": {
+      "name": "Life Sentence & A Warning on Conditional Love",
+      "lines_count": 8,
+      "est_dur_s": 47.6
+    }
   },
-  "TK3": {
-    "title": "The Bizarre 911 Call & Crime Scene Anomalies",
-    "theme": "MO vs. Signature & Staged Crime Scene Flaws",
-    "hook": "Hands tied tightly behind her back, yet dialing 911? The detail unraveling the staged home invasion.",
-    "total_dur_est": 67.7,
-    "bgm": "bgm_piano_minimal.mp3",
-    "sfx": [
-      "amb_rain_night.wav (bed)",
-      "fx_phone_dial_panic.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK3.01#1",
-        "text": "238 HELEN AVENUE · STAGED HOME INVASION",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#3",
-        "text": "FRONT DOOR MYSTERIOUSLY UNLOCKED",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#5",
-        "text": "911 CALL: DIALING WITH HANDS SUPPOSEDLY BOUND",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK3.01#7",
-        "text": "VALUABLES LEFT UNTOUCHED IN PLAIN SIGHT",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK3.01#8",
-        "text": "ANOMALIES POINTING TO AN INSIDE CONSPIRACY",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK3.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Unwilling to accept a life stripped of autonomy, Jennifer covertly acquired a cheap prepaid phone to re-establish clandestine communication with Daniel Wong.",
-        "source": "2.04#1",
-        "bg": "t13_simmering_resentment_dark_room",
-        "camera": "pan",
-        "dur_est": 8.04
-      },
-      {
-        "id": "TK3.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "The midnight text exchanges between Jennifer and Daniel quickly escalated beyond conventional romantic lamentations.",
-        "source": "2.04#2",
-        "bg": "t13_simmering_resentment_dark_room",
-        "camera": "pull",
-        "dur_est": 5.11
-      },
-      {
-        "id": "TK3.01#3",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "At approximately twenty-two hundred hours on November 8, 2010, the tragic drama at 238 Helen Avenue was set into motion.",
-        "source": "2.06#1",
-        "bg": "t13_unlocked_front_door_night",
-        "camera": "pan",
-        "dur_est": 8.26
-      },
-      {
-        "id": "TK3.01#4",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Moments after the assailants vanished into the night, the 911 emergency dispatch center of York Regional Police received a chaotic call from 238 Helen Avenue.",
-        "source": "2.10#1",
-        "bg": "t13_panicked_911_call_transcript",
-        "camera": "pull",
-        "dur_est": 10.32
-      },
-      {
-        "id": "TK3.01#5",
-        "role": "D",
-        "emotion": "fearful",
-        "speed": -0.03,
-        "pause_after": 0.6,
-        "text": "On the audio recording, Jennifer Pan can be heard screaming hysterically, weeping uncontrollably, and begging dispatchers to rush ambulances to save her parents.",
-        "source": "2.10#2",
-        "bg": "t13_panicked_911_call_transcript",
-        "camera": "still",
-        "dur_est": 9.5
-      },
-      {
-        "id": "TK3.01#6",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "A meticulous review of the forensic physical evidence revealed multiple irreconcilable contradictions with a conventional home invasion.",
-        "source": "4.03#1",
-        "bg": "t13_unforced_entry_crime_scene_log",
-        "camera": "pan",
-        "dur_est": 7.02
-      },
-      {
-        "id": "TK3.01#7",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "First, all exterior doors and windows displayed absolutely no evidence of tool marks, jimmying, or forced entry from the outside.",
-        "source": "4.03#2",
-        "bg": "t13_unforced_entry_crime_scene_log",
-        "camera": "pull",
-        "dur_est": 8.26
-      },
-      {
-        "id": "TK3.01#8",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "Most troubling of all was the inexplicable disparity in how the occupants of the household were treated.",
-        "source": "4.03#4",
-        "bg": "t13_unlocked_front_door_anomaly",
-        "camera": "push",
-        "dur_est": 7.02
-      }
-    ]
-  },
-  "TK4": {
-    "title": "The Father's Testimony & Interrogation Room Showdown",
-    "theme": "Attitude to Reality & The Father's Shattering Truth",
-    "hook": "'My daughter walked freely, whispering with the intruders.' A surviving father's testimony.",
-    "total_dur_est": 63.9,
-    "bgm": "bgm_violin_heart.mp3",
-    "sfx": [
-      "amb_hospital_tone.wav (bed)",
-      "fx_door_close_heavy.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK4.01#1",
-        "text": "FATHER HUEI HANN PAN AWAKENS FROM COMA",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#3",
-        "text": "SHATTERING MEMORY DESTROYING JENNIFER'S ALIBI",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#4",
-        "text": "“HER HANDS WERE NOT TIED, SHE WHISPERED TO THEM”",
-        "dur_s": 3.0
-      },
-      {
-        "after_id": "TK4.01#6",
-        "text": "HISTORIC INTERROGATION: NOVEMBER 22, 2010",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK4.01#8",
-        "text": "INCRIMINATING FORENSIC TEXTS EXPOSED",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK4.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "When investigators arrived at his bedside to record his statement, the father whispered revelations that shook the very foundations of the case.",
-        "source": "4.05#4",
-        "bg": "t13_father_broken_voice_testimony",
-        "camera": "still",
-        "dur_est": 8.04
-      },
-      {
-        "id": "TK4.01#2",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "Imagine the unbearable agony of a father having to recount those horrific moments to homicide detectives.",
-        "source": "4.06#1",
-        "bg": "t13_father_memory_unmasked_daughter",
-        "camera": "pan",
-        "dur_est": 4.86
-      },
-      {
-        "id": "TK4.01#3",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "That night, as the intruders marched me down the stairs under armed threat, I looked up and saw my daughter standing on the landing.",
-        "source": "4.06#2",
-        "bg": "t13_father_memory_unmasked_daughter",
-        "camera": "pull",
-        "dur_est": 7.3
-      },
-      {
-        "id": "TK4.01#4",
-        "role": "N2",
-        "emotion": "sad",
-        "speed": -0.04,
-        "pause_after": 0.6,
-        "text": "Even more horrifying, she was whispering quietly to one of the intruders in an easy, familiar manner, like an old acquaintance.",
-        "source": "4.06#4",
-        "bg": "t13_unbound_hands_broken_heart",
-        "camera": "push",
-        "dur_est": 6.39
-      },
-      {
-        "id": "TK4.01#5",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "On November 22, 2010, we summoned Jennifer Pan to police headquarters for her pivotal third interrogation session.",
-        "source": "4.08#1",
-        "bg": "t13_third_interrogation_november_22",
-        "camera": "still",
-        "dur_est": 7.02
-      },
-      {
-        "id": "TK4.01#6",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Detective William Goetz utilized an advanced sequential interview method, initially fostering rapport to allow Jennifer to commit fully to her narrative.",
-        "source": "4.08#2",
-        "bg": "t13_third_interrogation_november_22",
-        "camera": "push",
-        "dur_est": 8.67
-      },
-      {
-        "id": "TK4.01#7",
-        "role": "D",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.6,
-        "text": "Simultaneously, we placed cellular extraction reports on the table, documenting thousands of text messages exchanged between Jennifer and Daniel Wong surrounding the crime.",
-        "source": "4.08#4",
-        "bg": "t13_forensic_cellphone_text_evidence",
-        "camera": "pull",
-        "dur_est": 9.5
-      },
-      {
-        "id": "TK4.01#8",
-        "role": "C",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "Even as her primary defense crumbled, the ingrained reflexes of a pathological liar continued to operate in a remarkable fashion.",
-        "source": "4.09#1",
-        "bg": "t13_deception_body_language_analysis",
-        "camera": "still",
-        "dur_est": 7.9
-      }
-    ]
-  },
-  "TK5": {
-    "title": "Victimology & 4 Familial Red Flags",
-    "theme": "Victimology & 4 Familial Survival Red Flags",
-    "hook": "Four vital survival red flags to prevent hidden psychological trauma in families.",
-    "total_dur_est": 67.7,
-    "bgm": "bgm_piano_warm.mp3",
-    "sfx": [
-      "amb_room_tone.wav (bed)",
-      "fx_page_turn.wav",
-      "fx_stinger.wav"
-    ],
-    "overlay": [
-      {
-        "after_id": "TK5.01#1",
-        "text": "4 FAMILIAL RED FLAGS · AMBER EYES",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#2",
-        "text": "FLAG 1: CONDITIONAL LOVE & SEVERE PUNISHMENT",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#4",
-        "text": "FLAG 2: ESCALATING WEB OF DECEIT & DOUBLE LIFE",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#6",
-        "text": "FLAG 3: TOTAL CONTROL CRUSHING AUTONOMY",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#8",
-        "text": "FLAG 4: TOXIC SILENCE & EMOTIONAL DISCONNECT",
-        "dur_s": 2.5
-      },
-      {
-        "after_id": "TK5.01#10",
-        "text": "EMPATHY & UNCONDITIONAL LOVE ARE TRUE SHIELDS",
-        "dur_s": 3.0
-      }
-    ],
-    "lines": [
-      {
-        "id": "TK5.01#1",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "To empower our audience to identify early risks of familial breakdown, Amber Eyes highlights four vital survival red flags drawn from the Jennifer Pan dossier.",
-        "source": "5.05#1",
-        "bg": "t13_four_redflags_overview_banner",
-        "camera": "still",
-        "dur_est": 9.13
-      },
-      {
-        "id": "TK5.01#2",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "Red Flag Number One: Conditional love paired with extreme punishment for perceived failure.",
-        "source": "5.05#2",
-        "bg": "t13_four_redflags_overview_banner",
-        "camera": "push",
-        "dur_est": 4.75
-      },
-      {
-        "id": "TK5.01#3",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "To preserve the illusion of worth, they inevitably resort to falsifying grades and concealing reality at all costs.",
-        "source": "5.05#4",
-        "bg": "t13_prevention_compass_analytical_desk",
-        "camera": "pull",
-        "dur_est": 6.58
-      },
-      {
-        "id": "TK5.01#4",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "Red Flag Number Two: An escalating web of deception resulting in a prolonged dual lifestyle.",
-        "source": "5.05#6",
-        "bg": "t13_redflag1_conditional_love_punishment",
-        "camera": "push",
-        "dur_est": 5.48
-      },
-      {
-        "id": "TK5.01#5",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "When an individual begins forging legal documents, inventing careers, and navigating two irreconcilable lives, it signals an acute breakdown of character.",
-        "source": "5.05#8",
-        "bg": "t13_fear_driven_compliance_prison",
-        "camera": "pull",
-        "dur_est": 7.67
-      },
-      {
-        "id": "TK5.01#6",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "Red Flag Number Three: Authoritarian surveillance and the total suppression of personal autonomy.",
-        "source": "5.05#10",
-        "bg": "t13_redflag2_escalating_web_of_lies",
-        "camera": "push",
-        "dur_est": 4.75
-      },
-      {
-        "id": "TK5.01#7",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "Excessive control over emerging adults does not foster obedience; it breeds hidden fury and desperate impulses toward extreme rebellion.",
-        "source": "5.05#12",
-        "bg": "t13_compounding_lies_collapse",
-        "camera": "pull",
-        "dur_est": 6.94
-      },
-      {
-        "id": "TK5.01#8",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.4,
-        "text": "Red Flag Number Four: Emotional estrangement and toxic domestic silence under one roof.",
-        "source": "5.05#14",
-        "bg": "t13_redflag3_total_control_autonomy_loss",
-        "camera": "push",
-        "dur_est": 4.75
-      },
-      {
-        "id": "TK5.01#9",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.5,
-        "text": "Cold detachment and the absence of heartfelt dialogue represent the most fertile breeding ground for devastating domestic tragedies.",
-        "source": "5.05#17",
-        "bg": "t13_redflag4_emotional_disconnect_rupture",
-        "camera": "still",
-        "dur_est": 6.58
-      },
-      {
-        "id": "TK5.01#10",
-        "role": "H",
-        "emotion": "neutral",
-        "speed": -0.02,
-        "pause_after": 0.0,
-        "text": "The greatest achievement in life is found neither in prestigious degrees nor in the hollow praise of high-society expectations.",
-        "source": "5.05#19",
-        "bg": "t13_authentic_soul_open_window_dawn",
-        "camera": "pan",
-        "dur_est": 6.94
-      }
-    ]
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "The 'Perfect Daughter' Facade & Tiger Parenting",
+      "total_est_duration_s": 51.9,
+      "bgm": "bgm_cello_sad.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "THE PERFECT 'GOLDEN CHILD' FACADE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "MARKHAM, CANADA · MODEL FAMILY",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#4",
+          "text": "IRON DISCIPLINE: NO FRIENDS, NO DATING",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "CONDITIONAL LOVE IN TIGER PARENTING",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_perfect_daughter_facade",
+          "cam": "pull",
+          "text": "Figure skating medals, brilliant piano recitals, yet Jennifer Pan lived inside an invisible cage.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_markham_suburb_residential_dusk",
+          "cam": "pan",
+          "text": "In Markham, Canada, the Huei Hann Pan family was once seen as a symbol of model success.",
+          "source": "1.02#1",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_golden_child_portrait_silhouette",
+          "cam": "push",
+          "text": "From age four, Jennifer had to follow a grueling schedule to achieve straight A's.",
+          "source": "1.02#5-6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_tiger_parent_looming_shadow",
+          "cam": "still",
+          "text": "Her father enforced iron discipline, banning parties, makeup, and strictly forbidding dating.",
+          "source": "1.04#4-5",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_rushing_home_school_curfew",
+          "cam": "pan",
+          "text": "Right after school, she had to rush to her father's car, never daring to linger and chat with friends for five minutes.",
+          "source": "1.07#4",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_tiger_parenting_immigrant_anxiety",
+          "cam": "pull",
+          "text": "In extreme Tiger Parenting, love and affection are tightly tied to high achievement.",
+          "source": "3.03#1-2",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_locked_bedroom_desk_clock",
+          "cam": "still",
+          "text": "Prolonged repression turned initial respect into paralyzing fear of family judgment.",
+          "source": "1.04#7",
+          "est_dur_s": 6.39
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "A 10-Year Tower of Lies & Double Life",
+      "total_est_duration_s": 54.0,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "A TOWER OF LIES FOR 10 YEARS",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "FORGING REPORT CARDS WITH AN X-ACTO KNIFE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#4",
+          "text": "FAKE PHARMACY DEGREE & HOSPITAL JOB",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "THE TRUTH EXPOSED IN EARLY 2010",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_forgery_scissors_glue_photocopy",
+          "cam": "pull",
+          "text": "Forging high school report cards, then fabricating a Pharmacy degree to deceive her family for ten years.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_failing_calculus_exam_dread",
+          "cam": "push",
+          "text": "In her senior year, Jennifer failed Calculus and did not qualify to graduate from high school.",
+          "source": "1.06#3",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_house_of_cards_first_lie",
+          "cam": "still",
+          "text": "Panicked by her father's wrath, she used an X-Acto knife and a photocopier to forge a flawless transcript.",
+          "source": "1.06#4-6",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_fake_university_acceptance_letter",
+          "cam": "pan",
+          "text": "From 2004, she lied about getting into the University of Toronto and later working at SickKids Hospital.",
+          "source": "1.09#1-2,6",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_public_library_reading_hours",
+          "cam": "pull",
+          "text": "Every morning she left with her backpack, but actually spent her days reading novels at the library or visiting her boyfriend.",
+          "source": "1.09#3-4",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_empty_hospital_roster_shock",
+          "cam": "push",
+          "text": "In early 2010, her father called the hospital and was shocked to discover his daughter's name had never existed there.",
+          "source": "1.10#5",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_twenty_years_pride_shattered",
+          "cam": "still",
+          "text": "The tower of lies collapsed completely, triggering strict house arrest that pushed Jennifer across the line into crime.",
+          "source": "1.11#1,4",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "The Strange 911 Call & A Flawed Crime Scene",
+      "total_est_duration_s": 55.5,
+      "bgm": "bgm_piano_minimal.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "HANDS TIED, YET DIALED 911?",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "NO SIGNS OF FORCED ENTRY",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "VALUABLES LEFT COMPLETELY UNTOUCHED",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#8",
+          "text": "AN INSIDE JOB STAGED FROM WITHIN",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_tied_hands_phone_contradiction",
+          "cam": "pull",
+          "text": "Claiming both hands were tied tightly to the stair railing, yet still reaching to dial 911 accurately?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.74
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unlocked_front_door_night",
+          "cam": "pan",
+          "text": "Around 10 p.m. on November 8, 2010, the staged drama at 238 Helen Avenue officially began.",
+          "source": "2.06#1",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_three_intruders_stealth_entry",
+          "cam": "still",
+          "text": "Three armed intruders walked into the house smoothly, forced the couple into the basement, and attacked them.",
+          "source": "2.06#3-5",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "D",
+          "emotion": "fearful",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.5,
+          "bg": "t13_panicked_911_call_transcript",
+          "cam": "push",
+          "text": "Right after, Jennifer called 911 screaming and sobbing hysterically, begging paramedics to save her parents.",
+          "source": "2.10#1-2",
+          "est_dur_s": 5.63
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unforced_entry_crime_scene_log",
+          "cam": "pan",
+          "text": "Yet when police examined the scene, they found not a single door showed signs of forced entry.",
+          "source": "4.03#1-2",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unlocked_front_door_anomaly",
+          "cam": "pull",
+          "text": "Valuables and two expensive cars were left untouched, completely contradicting an ordinary robbery.",
+          "source": "4.03#3",
+          "est_dur_s": 6.71
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_theatrical_performance_unmasked",
+          "cam": "still",
+          "text": "Her tone on the recording sounded overly theatrical, lacking the natural trembling of a real victim.",
+          "source": "2.10#6",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_sole_survivor_paradox",
+          "cam": "push",
+          "text": "Every clue pointed to one theory: this was a staged plot orchestrated by an insider.",
+          "source": "4.03#7",
+          "est_dur_s": 6.27
+        },
+        {
+          "code": "TK3.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "The Father's Testimony & Interrogation Showdown",
+      "total_est_duration_s": 58.7,
+      "bgm": "bgm_violin_heart.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "THE FATHER WAKES FROM THE BRINK OF DEATH",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#3",
+          "text": "“HER HANDS WERE COMPLETELY FREE”",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "“SHE WAS WHISPERING TO THE INTRUDER”",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "THE HISTORIC INTERROGATION: NOV 22, 2010",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_father_broken_voice_testimony",
+          "cam": "pull",
+          "text": "Waking from the brink of death, the father whispered a detail that shattered his daughter's entire charade.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_hospital_icu_miraculous_awakening",
+          "cam": "still",
+          "text": "After days in a deep coma from severe injuries, Huei Hann Pan miraculously regained consciousness in the hospital.",
+          "source": "4.05#2",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.04,
+          "pause_after_s": 0.5,
+          "bg": "t13_father_memory_unmasked_daughter",
+          "cam": "pan",
+          "text": "That night, as I was led past the stairs, I saw Jennifer standing on the landing with both hands completely free.",
+          "source": "4.06#2-3",
+          "est_dur_s": 7.13
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "N2",
+          "emotion": "sad",
+          "speed_offset": -0.04,
+          "pause_after_s": 0.5,
+          "bg": "t13_unbound_hands_broken_heart",
+          "cam": "push",
+          "text": "She wasn't panicking at all; she was calmly whispering to one of the intruders.",
+          "source": "4.06#4-5",
+          "est_dur_s": 6.52
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_third_interrogation_november_22",
+          "cam": "still",
+          "text": "On November 22, 2010, police summoned Jennifer Pan for her third intensive interrogation.",
+          "source": "4.08#1",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_forensic_cellphone_text_evidence",
+          "cam": "pull",
+          "text": "We laid out her father's testimony along with thousands of text messages between her and her boyfriend, Daniel Wong.",
+          "source": "4.08#3-4",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_crumbling_mask_confession",
+          "cam": "pan",
+          "text": "Faced with airtight evidence, the innocent mask shattered, and Jennifer broke down admitting she hired the hitmen.",
+          "source": "4.08#5,8",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_handcuffs_iron_bars_closed",
+          "cam": "pull",
+          "text": "That night, an emergency arrest warrant was executed, ending a decade-long web of lies.",
+          "source": "4.10#1,4",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "'Compartmentalization' & 'Guilt Minimization'",
+      "total_est_duration_s": 46.5,
+      "bgm": "bgm_ambient_deep.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "HOW DOES A 10-YEAR LIAR'S BRAIN WORK?",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#3",
+          "text": "SUNK COST TRAP: NO WAY BACK",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "COMPARTMENTALIZING TWO OPPOSITE WORLDS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "THE GUILT MINIMIZATION MECHANISM",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_forgery_factory_blurring_reality",
+          "cam": "pull",
+          "text": "Lying for ten years without remorse—how did Jennifer Pan's brain actually operate?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.05
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_mythomania_pathological_lying_trap",
+          "cam": "still",
+          "text": "Jennifer clearly exhibited Pathological Lying, fabricating endlessly to preserve a flawless image.",
+          "source": "3.05#1-2",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_sunk_cost_psychological_quicksand",
+          "cam": "pan",
+          "text": "She fell into the Sunk Cost Trap, with no way back because the price of the truth was unbearable.",
+          "source": "3.04#5",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_forgery_factory_blurring_reality",
+          "cam": "push",
+          "text": "Her brain used Compartmentalization, locking two opposite worlds apart without internal conflict.",
+          "source": "3.05#4-6",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_deception_body_language_analysis",
+          "cam": "still",
+          "text": "Even after her arrest, she claimed she hired hitmen only to end her own life.",
+          "source": "4.09#2",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_final_fabrication_suicide_excuse",
+          "cam": "pull",
+          "text": "This is Guilt Minimization, casting herself as a pitiful victim to soften the cruelty.",
+          "source": "4.09#4-5",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_unraveling_hitman_suicide_story",
+          "cam": "pan",
+          "text": "But clumsy excuses could not erase the truth of a premeditated plot.",
+          "source": "4.09#6",
+          "est_dur_s": 5.67
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "Life Sentence & A Warning on Conditional Love",
+      "total_est_duration_s": 47.6,
+      "bgm": "bgm_piano_warm.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "LIFE IN PRISON, 25 YEARS NO PAROLE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#2",
+          "text": "DEC 2014 · ONTARIO SUPERIOR COURT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#5",
+          "text": "WHEN EXPECTATIONS TURN HOME TOXIC",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "HOME MUST BE SAFE WHEN YOU FAIL",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t13_first_degree_murder_life_verdict",
+          "cam": "pull",
+          "text": "From a model daughter, Jennifer Pan closed her youth with a life sentence in prison.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.1
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_supreme_court_ontario_verdict",
+          "cam": "pan",
+          "text": "In December 2014, an Ontario court found Jennifer and her accomplices guilty of first-degree murder.",
+          "source": "5.02#3",
+          "est_dur_s": 6.84
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_court_appeals_conscience_sentence",
+          "cam": "still",
+          "text": "She received a life sentence with no eligibility for parole for twenty-five years.",
+          "source": "5.02#4",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_irreparable_family_fracture",
+          "cam": "push",
+          "text": "Justice was served, yet no verdict could ever mend the shattering of that family.",
+          "source": "5.03#2-3",
+          "est_dur_s": 6.44
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_conditional_expectations_chasm",
+          "cam": "pan",
+          "text": "When parents turn children into tools to fulfill their own ambitions, home becomes toxic.",
+          "source": "5.04#3",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t13_unheard_plea_emotional_wall",
+          "cam": "pull",
+          "text": "A child who dares not tell the truth about stumbling is a sign the door to dialogue has slammed shut.",
+          "source": "5.04#5",
+          "est_dur_s": 5.33
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t13_safe_haven_sanctuary_lost",
+          "cam": "still",
+          "text": "Home must be a safe haven when you fail, not a courtroom of inescapable judgment.",
+          "source": "5.04#7",
+          "est_dur_s": 5.43
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t13_amber_eyes_closing_dossier_jennifer",
+          "cam": "still",
+          "text": "Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
   }
 }

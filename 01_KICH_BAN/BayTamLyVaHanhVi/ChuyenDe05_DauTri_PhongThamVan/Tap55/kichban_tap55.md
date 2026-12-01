@@ -257,6 +257,53 @@ Biết khi nào nên nói và khi nào nên im lặng chính là đỉnh cao c�
 Lời nói một khi đã thốt ra thì không bao giờ có thể thu hồi lại được.
 Sự điềm tĩnh và thận trọng luôn là người bạn đồng hành tốt nhất trên đường đời.
 
+**HOST** *(Mở rộng góc nhìn về sự im lặng trong tâm lý học và pháp luật)*:
+Sự im lặng trong phòng thẩm vấn là một thứ ngôn ngữ đặc biệt: nó có thể là tấm khiên bảo vệ công dân vô tội, nhưng cũng có thể là bức tường che chắn cho những liên minh tội ác.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích áp lực tâm lý khi duy trì sự im lặng)*:
+Về mặt tâm lý học nhận thức, việc giữ im lặng hoàn toàn trước những câu hỏi dồn dập của điều tra viên đòi hỏi một nguồn năng lượng tinh thần khổng lồ.
+Khi một người bị cô lập trong phòng kín, não bộ tự nhiên có xu hướng muốn giải thích, muốn thanh minh để giải tỏa sự căng thẳng.
+Đối với người vô tội, nếu không được giáo dục về quyền Miranda, họ thường mắc sai lầm là cố gắng nói thật nhiều để chứng minh mình trong sạch, và vô tình rơi vào bẫy mâu thuẫn ngôn từ.
+Ngược lại, với những kẻ phạm tội có tổ chức như gia tộc Wagner trong vụ thảm sát Rhoden, sự im lặng lại là một hợp đồng ngầm dựa trên nỗi sợ hãi.
+Nhưng điểm yếu chết người của hợp đồng này nằm ở chỗ: mỗi thành viên đều không biết chắc chắn người thân của mình đang khai gì ở phòng bên cạnh.
+Khi điều tra viên tung ra những mảnh ghép bằng chứng vật lý rời rạc và tạo ra sự bất đối xứng thông tin, lòng tin giữa các đồng phạm lập tức rạn nứt.
+Lúc đó, bản năng tự bảo vệ sẽ chiến thắng lời thề im lặng, buộc kẻ yếu tâm lý nhất phải lên tiếng trước để tìm kiếm thỏa thuận giảm án.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ kỹ năng xử lý khi nghi phạm sử dụng quyền im lặng)*:
+Trong thực tế nghiệp vụ, khi nghi phạm tuyên bố thực hiện quyền im lặng và yêu cầu luật sư, điều tra viên bắt buộc phải dừng ngay mọi câu hỏi thẩm vấn.
+Chúng tôi không bao giờ được phép cố tình gài bẫy hay ép buộc họ nói tiếp, bởi làm như vậy sẽ khiến toàn bộ hồ sơ bị tòa án hủy bỏ.
+Thay vào đó, công tác điều tra sẽ chuyển hướng hoàn toàn sang chứng cứ vật chất: phân tích dữ liệu điện thoại, đối chiếu ADN, kiểm tra camera an ninh và phỏng vấn nhân chứng xung quanh.
+Khi hệ thống chứng cứ ngoại vi đã khép kín hoàn toàn, sự im lặng của nghi phạm không còn là trở ngại nữa, mà chính sự im lặng đó lại cho thấy họ không có bất kỳ lời giải thích hợp lý nào.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ghi nhớ quyền lợi hợp pháp của bản thân)*:
+Bài học lớn nhất tôi rút ra hôm nay là hiểu rõ giá trị của quyền im lặng và quyền có luật sư.
+Giữ im lặng đúng lúc không phải là dấu hiệu của sự có tội, mà là cách để giữ cho cái đầu lạnh và bảo vệ bản thân khỏi những sai sót ngôn từ đáng tiếc.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - sự tôn trọng quy trình tố tụng văn minh)*:
+Và khi pháp luật tôn trọng quyền của công dân một cách nghiêm minh, thì mọi bản án được tuyên ra mới thực sự có sức thuyết phục và công bằng tuyệt đối.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về tâm lý học của sự im lặng)*:
+Trong giao tiếp pháp lý, sự im lặng không phải là khoảng trống vô nghĩa, mà là một ranh giới tâm lý bảo vệ chủ thể khỏi sự thao túng.
+Khi bạn giữ im lặng và yêu cầu luật sư, bạn đang lấy lại quyền kiểm soát nhịp độ cuộc đối thoại, không để bản thân bị cuốn vào vòng xoáy áp lực của người hỏi cung.
+
+**HOST** *(Chuyển sang Hồi 5)*:
+Từ phán quyết lịch sử Miranda v. Arizona năm 1966 cho đến cuộc đấu trí kéo dài nhiều năm với gia tộc Wagner tại Ohio, chúng ta thấy quyền im lặng luôn là một con dao hai lưỡi đầy quyền năng.
+Nó là tấm khiên bảo vệ người dân lương thiện khỏi sự hoảng loạn và bức cung, nhưng cũng là thử thách đòi hỏi điều tra viên phải dựa vào khoa học chứng cứ thay vì ép buộc lời khai.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ thêm)*:
+Trước khi xem tập này, tôi từng nghĩ chỉ có kẻ gian mới sợ nói chuyện với cảnh sát và đòi giữ im lặng.
+Bây giờ tôi mới hiểu rằng ngay cả người ngay thẳng nhất cũng cần sự bảo vệ của quy trình pháp lý chuẩn mực.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đúng vậy, quyền im lặng và quyền có luật sư là nền tảng để bảo đảm mọi cuộc làm việc pháp lý đều diễn ra công bằng và minh bạch.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh thêm)*:
+Khi bạn không phải gồng mình đối phó với những câu hỏi dồn dập trong trạng thái căng thẳng, bạn sẽ giữ được sự sáng suốt để bảo vệ sự thật.
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Và đối với người làm án, sự im lặng của nghi phạm chỉ càng thúc đẩy chúng tôi làm việc tỉ mỉ hơn với hiện trường và chứng cứ vật lý.
+Hãy cùng bước vào Hồi 5 để tổng kết những nguyên tắc vàng về quyền im lặng và bản lĩnh công dân.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, SỰ THỨC TỈNH VÀ BỘ CẨM NANG SINH TỒN BẢO VỆ BẢN THÂN BẰNG SỰ IM LẶNG

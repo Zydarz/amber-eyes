@@ -1,0 +1,838 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP18.json — audio specification for generating WAVs for 6 TikTok clips of Episode 18 (EN).",
+  "_episode": "18",
+  "_title": "DOOMSDAY CULTS & THE ZOMBIE DOCTRINE (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "A Hawaii Wedding While Two Children Vanished",
+      "lines_count": 9,
+      "est_dur_s": 63.5
+    },
+    "TK2": {
+      "name": "Secrets Beneath the Salem Farmstead",
+      "lines_count": 8,
+      "est_dur_s": 56.1
+    },
+    "TK3": {
+      "name": "The Folie à Deux Fanaticism Machine",
+      "lines_count": 8,
+      "est_dur_s": 56.6
+    },
+    "TK4": {
+      "name": "The Zombie Doctrine & Dehumanization Trap",
+      "lines_count": 9,
+      "est_dur_s": 60.9
+    },
+    "TK5": {
+      "name": "Two Historic Verdicts for the Doomsday Couple",
+      "lines_count": 9,
+      "est_dur_s": 58.4
+    },
+    "TK6": {
+      "name": "True Faith or Destructive Cult?",
+      "lines_count": 8,
+      "est_dur_s": 57.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "id": "TK1",
+      "title": "A Hawaii Wedding While Two Children Vanished",
+      "total_est_duration_s": 63.5,
+      "bgm": "bgm_tension_pulse.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK1.01#1",
+          "text": "A HAWAII WEDDING WHILE TWO CHILDREN VANISHED",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK1.01#2",
+          "text": "KAUAI ISLAND · NOVEMBER 2019",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#3",
+          "text": "GRANDMOTHER KAY WOODCOCK'S INSTINCT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK1.01#6",
+          "text": "THE REXBURG APARTMENT: NO ORDINARY MISSING CASE",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "pull",
+          "text": "A lavish wedding on a Hawaiian beach, while the bride's two biological children had vanished without a trace.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.37
+        },
+        {
+          "code": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_kauai_beach_wedding_dusk_shadows",
+          "cam": "push",
+          "text": "In early November 2019, on the sun-drenched island of Kauai, Lori Vallow and Chad Daybell tied the knot.",
+          "source": "1.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_missing_children_flyers_wet_pole",
+          "cam": "still",
+          "text": "Suspicions erupted when JJ's grandmother, Kay Woodcock, noticed alarming signs she could no longer ignore.",
+          "source": "1.04",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#4",
+          "role": "N",
+          "emotion": "sad",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_empty_swing_and_family_house_shadow",
+          "cam": "pan",
+          "text": "Imagine a grandmother's agony when her instinct tells her that her own flesh and blood is in grave danger.",
+          "source": "1.07",
+          "est_dur_s": 6.94
+        },
+        {
+          "code": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_taskforce_map_multistate_flight",
+          "cam": "push",
+          "text": "The couple's flight to the vacation paradise of Hawaii ignited a wave of public outrage.",
+          "source": "1.09",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_rexburg_townhome_empty_lock_police_door",
+          "cam": "pan",
+          "text": "From the very first days we entered the Rexburg apartment, we knew this was no ordinary missing persons case.",
+          "source": "1.10",
+          "est_dur_s": 6.98
+        },
+        {
+          "code": "TK1.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salem_rural_farm_gate_distant_ominous",
+          "cam": "pull",
+          "text": "The quiet rural property in Salem looked at first glance like the home of a local religious author.",
+          "source": "1.11",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK1.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b1_chalk_timeline_blackboard_dark",
+          "cam": "still",
+          "text": "But beneath that calm exterior lay a meticulously concealed web of lies.",
+          "source": "Tổng hợp Hồi 1",
+          "est_dur_s": 5.73
+        },
+        {
+          "code": "TK1.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK2": {
+      "id": "TK2",
+      "title": "Secrets Beneath the Salem Farmstead",
+      "total_est_duration_s": 56.1,
+      "bgm": "bgm_dark_investigation.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK2.01#1",
+          "text": "FBI CORDONS OFF CHAD DAYBELL'S FARMSTEAD",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK2.01#2",
+          "text": "JUNE 9, 2020 · SALEM, IDAHO",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#3",
+          "text": "THE TRUTH ABOUT JJ VALLOW & TYLEE RYAN",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK2.01#6",
+          "text": "A STEP-BY-STEP ESCALATION OF CRIME",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "pull",
+          "text": "Early morning in rural Idaho, dozens of police cars and FBI agents suddenly cordoned off a quiet farmstead.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_fbi_convoy_freemont_farmhouse_dawn",
+          "cam": "push",
+          "text": "On June 9, 2020, law enforcement executed a search warrant on Chad Daybell's property in Salem.",
+          "source": "2.02",
+          "est_dur_s": 7.15
+        },
+        {
+          "code": "TK2.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_pet_cemetery_excavation_trench",
+          "cam": "still",
+          "text": "Forensic teams uncovered the remains of both innocent children, JJ Vallow and Tylee Ryan, right on that land.",
+          "source": "2.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK2.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b2_forensic_evidence_boxes_stacked",
+          "cam": "pan",
+          "text": "Scene analysis allowed us to clearly separate the perpetrators' modus operandi from their psychological signature.",
+          "source": "2.06",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK2.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_springville_cemetery_tammy_exhumation",
+          "cam": "push",
+          "text": "The tragedy did not stop with the two children, as the earlier suspicious death of Tammy Daybell was reopened.",
+          "source": "2.08",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK2.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_three_tiered_staircase_escalation_trap",
+          "cam": "pull",
+          "text": "Case files reveal a clear cycle of escalating violence, climbing rung by rung.",
+          "source": "2.09",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b2_shattered_family_tree_sketch",
+          "cam": "still",
+          "text": "From initial marital conflicts, they spiraled into acts from which there was no turning back.",
+          "source": "2.09",
+          "est_dur_s": 6.0
+        },
+        {
+          "code": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK3": {
+      "id": "TK3",
+      "title": "The Folie à Deux Fanaticism Machine",
+      "total_est_duration_s": 56.6,
+      "bgm": "bgm_psychological_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK3.01#1",
+          "text": "FROM DEVOTED MOTHER TO FAMILY TRAGEDY",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK3.01#3",
+          "text": "FOLIE À DEUX · SHARED DELUSIONAL DISORDER",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#5",
+          "text": "THE LIGHT AND DARK RATING SCALE",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK3.01#6",
+          "text": "THE DELUSION OF 144,000 CHOSEN SOULS",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_shattered_maternal_identity_mirror",
+          "cam": "pull",
+          "text": "How could a mother once seen as charming and devoted become entangled in the tragedy of her own children?",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.32
+        },
+        {
+          "code": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_salt_lake_hotel_conference_podium",
+          "cam": "still",
+          "text": "The chain of tragedy began in the fall of 2018, when Lori Vallow and Chad Daybell met at a religious conference.",
+          "source": "3.02",
+          "est_dur_s": 8.11
+        },
+        {
+          "code": "TK3.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_folie_a_deux_entangled_threads",
+          "cam": "push",
+          "text": "In criminal psychology, the dynamic between these two is a textbook case of Shared Delusional Disorder, or Folie à Deux.",
+          "source": "3.03",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK3.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_toxic_narcissistic_embrace_shadows",
+          "cam": "pan",
+          "text": "Two distorted egos resonated with each other, turning personal delusions into a closed belief system.",
+          "source": "3.03",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK3.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_light_dark_matrix_ledger_scales",
+          "cam": "push",
+          "text": "To operate that cultic system, Chad Daybell invented a spiritual metric called the Light and Dark Scale.",
+          "source": "3.04",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK3.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_one_hundred_forty_four_thousand_scroll",
+          "cam": "pull",
+          "text": "He proclaimed himself and Lori as the chosen ones meant to lead one hundred and forty-four thousand souls.",
+          "source": "3.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_distorted_reflection_dark_mirror",
+          "cam": "still",
+          "text": "Once both placed themselves above all else, every ordinary moral boundary was cast aside.",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.39
+        },
+        {
+          "code": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK4": {
+      "id": "TK4",
+      "title": "The Zombie Doctrine & Dehumanization Trap",
+      "total_est_duration_s": 60.9,
+      "bgm": "bgm_acid_drone.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK4.01#1",
+          "text": "THE ZOMBIE DOCTRINE ERASES MORAL BOUNDARIES",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK4.01#2",
+          "text": "THE MECHANISM OF DEHUMANIZATION",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#4",
+          "text": "COGNITIVE COMPARTMENTALIZATION",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK4.01#6",
+          "text": "THE NAKED MOTIVE: INSURANCE & BENEFITS",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK4.01#1",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_zombie_doctrine_shattered_clay_mask",
+          "cam": "pull",
+          "text": "When a human being is labeled a zombie, every moral boundary in the perpetrator's mind is instantly erased.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 6.19
+        },
+        {
+          "code": "TK4.01#2",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_dehumanization_abyss_doll_in_dark",
+          "cam": "still",
+          "text": "The most brutal turning point in this dossier was the application of the Zombie Doctrine and Dehumanization.",
+          "source": "3.05",
+          "est_dur_s": 6.05
+        },
+        {
+          "code": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b3_broken_clay_mask_fragments_floor",
+          "cam": "push",
+          "text": "They believed the victim's true soul had departed, leaving only a body possessed by dark forces.",
+          "source": "3.05",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_compartmentalized_mind_divided_cabinet",
+          "cam": "pan",
+          "text": "Alongside it ran Cognitive Compartmentalization, allowing Lori Vallow to completely sever maternal love from ruthless acts.",
+          "source": "3.08",
+          "est_dur_s": 7.02
+        },
+        {
+          "code": "TK4.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_life_insurance_policy_payout_checks",
+          "cam": "push",
+          "text": "Yet strip away that mystical spiritual veneer, and the true nature reveals an utterly naked motive.",
+          "source": "3.07",
+          "est_dur_s": 9.06
+        },
+        {
+          "code": "TK4.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_social_security_bank_statements_fraud",
+          "cam": "pull",
+          "text": "It was the life insurance payouts and social security benefits seized right after the victims disappeared.",
+          "source": "3.07",
+          "est_dur_s": 8.74
+        },
+        {
+          "code": "TK4.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_wiretap_log_dual_motive_dossier",
+          "cam": "pan",
+          "text": "Doomsday doctrine was merely a smokescreen concealing greed and absolute selfishness.",
+          "source": "Tổng hợp Hồi 3",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_b3_unmarked_ledger_closed_vault",
+          "cam": "still",
+          "text": "But those divine delusions ultimately could not halt the march of justice.",
+          "source": "3.09",
+          "est_dur_s": 6.62
+        },
+        {
+          "code": "TK4.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK5": {
+      "id": "TK5",
+      "title": "Two Historic Verdicts for the Doomsday Couple",
+      "total_est_duration_s": 58.4,
+      "bgm": "bgm_courtroom_tension.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK5.01#1",
+          "text": "TWO HISTORIC VERDICTS FOR THE DOOMSDAY COUPLE",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK5.01#2",
+          "text": "MAY 12, 2023 · LORI VALLOW GUILTY ON ALL COUNTS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#4",
+          "text": "MAY 30, 2024 · CHAD DAYBELL'S VERDICT",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK5.01#6",
+          "text": "NARCISSISTIC COLLAPSE IN COURT",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_boise_ada_county_courthouse_exterior",
+          "cam": "pull",
+          "text": "After six tense weeks of trial, the price to be paid for those divine delusions was finally decided.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 7.69
+        },
+        {
+          "code": "TK5.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_ada_courtroom_prosecution_evidence_stacks",
+          "cam": "still",
+          "text": "On May 12, 2023, a jury found Lori Vallow guilty on all charges brought against her.",
+          "source": "4.04",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_judge_gavel_triple_life_verdict",
+          "cam": "push",
+          "text": "Judge Steven Boyce could not hide his outrage at the defendant's obstinate attitude until the very end.",
+          "source": "4.06",
+          "est_dur_s": 6.17
+        },
+        {
+          "code": "TK5.01#4",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_chad_daybell_trial_death_penalty_notice",
+          "cam": "pan",
+          "text": "One year later, on May 30, 2024, the trial of mastermind Chad Daybell also came to a close.",
+          "source": "4.08–4.10",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK5.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_death_row_order_fremont_seal",
+          "cam": "push",
+          "text": "The jury unanimously found Chad Daybell guilty on all counts of first-degree murder.",
+          "source": "4.10",
+          "est_dur_s": 5.9
+        },
+        {
+          "code": "TK5.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_narcissistic_collapse_crumbling_statue",
+          "cam": "pull",
+          "text": "Their courtroom demeanor exposed the phenomenon of Narcissistic Collapse.",
+          "source": "4.11",
+          "est_dur_s": 5.57
+        },
+        {
+          "code": "TK5.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_podium_microphone_remorseless_statement",
+          "cam": "still",
+          "text": "When the savior facade shattered, they still refused to face the pain they had inflicted.",
+          "source": "4.11",
+          "est_dur_s": 5.81
+        },
+        {
+          "code": "TK5.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_iron_prison_gates_closing_clang",
+          "cam": "still",
+          "text": "The iron gates of prison and death row have permanently closed behind Lori Vallow and Chad Daybell.",
+          "source": "4.12",
+          "est_dur_s": 7.57
+        },
+        {
+          "code": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    },
+    "TK6": {
+      "id": "TK6",
+      "title": "True Faith or Destructive Cult?",
+      "total_est_duration_s": 57.5,
+      "bgm": "bgm_reflective_outro.mp3",
+      "overlays": [
+        {
+          "sau_cau": "TK6.01#1",
+          "text": "TRUE FAITH OR DESTRUCTIVE CULT?",
+          "dur_s": 2.8
+        },
+        {
+          "sau_cau": "TK6.01#3",
+          "text": "A MILESTONE IN U.S. CULT CRIME INVESTIGATIONS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#4",
+          "text": "DISTINGUISHING FAITH FROM TOXIC CULTS",
+          "dur_s": 2.5
+        },
+        {
+          "sau_cau": "TK6.01#7",
+          "text": "VIGILANCE IS THE SHIELD PROTECTING FAMILIES",
+          "dur_s": 2.5
+        }
+      ],
+      "lines": [
+        {
+          "code": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.4,
+          "bg": "t18_rexburg_memorial_park_spring_blossom",
+          "cam": "pull",
+          "text": "The prison doors have closed, yet the line between true faith and toxic cultism remains a costly lesson.",
+          "source": "Hook mở đầu",
+          "est_dur_s": 8.64
+        },
+        {
+          "code": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_community_solidarity_lanterns_dusk",
+          "cam": "still",
+          "text": "Years after the truth came to light, the Rexburg community still aches from the pain of loss.",
+          "source": "5.02",
+          "est_dur_s": 7.47
+        },
+        {
+          "code": "TK6.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_idaho_state_capitol_dome_legislative_reform",
+          "cam": "push",
+          "text": "The Lori Vallow and Chad Daybell case became a historic milestone in investigating cult-related crimes in the United States.",
+          "source": "5.03",
+          "est_dur_s": 7.53
+        },
+        {
+          "code": "TK6.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_shield_of_critical_thinking_ancient_marble",
+          "cam": "pan",
+          "text": "The deepest takeaway is drawing a clear line between healthy faith and a destructive cult.",
+          "source": "5.04",
+          "est_dur_s": 6.29
+        },
+        {
+          "code": "TK6.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_b5_broken_golden_scepter_stone",
+          "cam": "pull",
+          "text": "True faith always uplifts humanity; it never demands isolation or the erasure of another's humanity.",
+          "source": "Chốt tâm lý",
+          "est_dur_s": 6.54
+        },
+        {
+          "code": "TK6.01#6",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.5,
+          "bg": "t18_tylee_and_jj_memorial_bronze_plaque",
+          "cam": "still",
+          "text": "The memory of JJ Vallow and Tylee Ryan endures as a reminder of our duty to protect innocent children.",
+          "source": "Tưởng niệm",
+          "est_dur_s": 8.42
+        },
+        {
+          "code": "TK6.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.03,
+          "pause_after_s": 0.6,
+          "bg": "t18_golden_rule_child_safety_crest",
+          "cam": "still",
+          "text": "Staying vigilant against supernatural promises is the first shield to protect yourself and your family.",
+          "source": "Chốt kết",
+          "est_dur_s": 7.89
+        },
+        {
+          "code": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_offset": -0.02,
+          "pause_after_s": 0.0,
+          "bg": "t18_amber_eyes_closing_dossier_vallow",
+          "cam": "still",
+          "text": "Episode eighteen of Amber Eyes. See the full dossier at the link in bio.",
+          "source": "CTA",
+          "est_dur_s": 4.75
+        }
+      ]
+    }
+  }
+}
