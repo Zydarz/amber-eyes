@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TK1.01#1",
+    "vai": "H",
+    "start": 0.0,
+    "end": 5.16,
+    "pause": 0.4,
+    "text": "Một tên sát nhân gửi thư hỏi thẳng cảnh sát: dùng đĩa mềm có bị bắt không?",
+    "bg": "tk05_handwritten_note_floppy",
+    "motion": "push",
+    "match_ratio": 0.882,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#2",
+    "vai": "D",
+    "start": 5.72,
+    "end": 10.62,
+    "pause": 0.5,
+    "text": "Nghe như chuyện đùa, nhưng đó là câu hỏi thật của BTK sau ba mươi năm lẩn trốn.",
+    "bg": "tk05_handwritten_note_floppy",
+    "motion": "pan",
+    "match_ratio": 0.833,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#3",
+    "vai": "D",
+    "start": 11.52,
+    "end": 16.26,
+    "pause": 0.5,
+    "text": "Cảnh sát lập tức giăng bẫy trên mục rao vặt báo: “Rex, mọi chuyện sẽ ổn để gửi nó”.",
+    "bg": "tk05_newspaper_classified_494",
+    "motion": "still",
+    "match_ratio": 0.737,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#4",
+    "vai": "H",
+    "start": 16.5,
+    "end": 21.22,
+    "pause": 0.5,
+    "text": "Tin lời kẻ thù, hắn gửi ngay một chiếc đĩa mềm Memorex màu tím.",
+    "bg": "tk05_purple_floppy_disk",
+    "motion": "pull",
+    "match_ratio": 0.929,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#5",
+    "vai": "H",
+    "start": 22.04,
+    "end": 25.62,
+    "pause": 0.5,
+    "text": "Hắn không ngờ mọi file Word đều lưu lại dấu vết ẩn bên trong.",
+    "bg": "tk05_digital_forensics_lab",
+    "motion": "pan",
+    "match_ratio": 0.929,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#6",
+    "vai": "H",
+    "start": 26.82,
+    "end": 31.32,
+    "pause": 0.5,
+    "text": "Chỉ vài phút kiểm tra, hai dòng chữ hiện lên: “Sửa đổi lần cuối bởi: Dennis”.",
+    "bg": "tk05_metadata_screen",
+    "motion": "push",
+    "match_ratio": 0.938,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#7",
+    "vai": "H",
+    "start": 32.34,
+    "end": 35.9,
+    "pause": 0.5,
+    "text": "Và tổ chức đăng ký: “Nhà thờ Lutheran Chúa Kitô”.",
+    "bg": "tk05_church_website_search",
+    "motion": "still",
+    "match_ratio": 0.9,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#8",
+    "vai": "D",
+    "start": 36.2,
+    "end": 41.64,
+    "pause": 0.6,
+    "text": "Bị bắt, hắn ngơ ngác hỏi Trung úy Landwehr: “Tại sao các anh lại nói dối tôi?”",
+    "bg": "tk05_interrogation_confrontation",
+    "motion": "push",
+    "match_ratio": 0.882,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#9",
+    "vai": "D",
+    "start": 42.58,
+    "end": 45.12,
+    "pause": 0.7,
+    "text": "Trung úy đáp gọn: “Vì chúng tôi tìm cách bắt ông.”",
+    "bg": "tk05_interrogation_confrontation",
+    "motion": "still",
+    "match_ratio": 0.818,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#10",
+    "vai": "H",
+    "start": 45.84,
+    "end": 52.58,
+    "pause": 0.0,
+    "text": "Nhưng hắn đã qua mặt FBI suốt 30 năm bằng cách nào? Xem bản đầy đủ ở link trong bio.",
+    "bg": "tk05_amber_eyes_dossier_05",
+    "motion": "still",
+    "match_ratio": 1.0,
+    "interp": false
+  }
+]

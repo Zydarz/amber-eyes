@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468926156255348",
+   "file_name": "tk06_compartmentalization_floor_section.jpg"
+  },
+  {
+   "node_id": "468926053417273",
+   "file_name": "tk06_two_faces_silhouette.jpg"
+  },
+  {
+   "node_id": "468926148895030",
+   "file_name": "tk06_redflag_externalized_blame.jpg"
+  },
+  {
+   "node_id": "468926831018179",
+   "file_name": "tk06_dossier_gacy_case_06.jpg"
+  }
+ ],
+ "failed_items": []
+}

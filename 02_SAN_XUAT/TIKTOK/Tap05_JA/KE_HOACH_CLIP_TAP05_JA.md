@@ -117,8 +117,8 @@
 | ID | 役 | 感情 | 速度 | 間 | 背景 (9:16) | 動き | セリフ | 出典 |
 |---|---|---|---|---|---|---|---|---|
 | `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk05_solitary_confinement_cell` | push | 世界中から恐れられることに中毒だった男にとって、死より恐ろしい罰とは何か？ | `hook` |
-| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_shattered_mask_confession` | pan | 二〇〇五年八月十八日、ウィチタの法廷。 | `5.01#1` |
-| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_narcissistic_throne` | still | デニス・レイダーに下されたのは十の連続終身刑、仮釈放なしの最低百七十五年。 | `5.01#2` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | pan | 二〇〇五年八月十八日、ウィチタの法廷。 | `5.01#1` |
+| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | still | デニス・レイダーに下されたのは十の連続終身刑、仮釈放なしの最低百七十五年。 | `5.01#2` |
 | `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk05_projection_mask` | push | 法廷で彼は反省の色を一切見せず、ただ自分への同情ばかりを口にした。 | `5.01#4` |
 | `TK5.01#5` | H | neutral | -0.02 | 0.5 | `tk05_solitary_confinement_cell` | pull | 八十歳を超えた今も、彼はエルドラド刑務所の独房に閉じ込められている。 | `5.02#1` |
 | `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk05_darkened_house_exterior` | still | メディアもスポットライトもなく、外の世界から完全に遮断された空間。 | `5.02#2` |

@@ -1,5 +1,9 @@
 # BÁO CÁO ẢNH NỀN DỌC (9:16) — CLIP TIKTOK TẬP 06
 
+> ⚠️ **BÁO CÁO CŨ — KỊCH BẢN v1 (24/11/2026).**
+> Kịch bản đã viết lại lên **v2** (30/11/2026): 50 câu, **23 nền** (thay 26 nền của v1).
+> Báo cáo mới: **`BAO_CAO_ANH_NEN_DOC_TAP06_V2_20261130.md`** — 11 nền dự phòng đã sinh AI thật lại.
+
 *Ngày: 24/11/2026 · Ngôn ngữ: **VI / EN / JA** (dùng chung một bộ nền cho cả 3 bản)*
 
 ---

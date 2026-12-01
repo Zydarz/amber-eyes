@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "469138341757236",
+   "file_name": "tk08_intellectual_hubris_chess.jpg"
+  },
+  {
+   "node_id": "469139577504026",
+   "file_name": "tk08_tokyo_dawn_restored_peace.jpg"
+  },
+  {
+   "node_id": "469139078414452",
+   "file_name": "tk08_concrete_cell_isolation.jpg"
+  }
+ ],
+ "failed_items": []
+}

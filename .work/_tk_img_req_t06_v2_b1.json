@@ -1,0 +1,60 @@
+{
+ "requests": [
+  {
+   "prompt": "Transform Picture 1 into a new scene: a dark architectural cross-section cutaway of a modest suburban house, revealing a hidden crawlspace beneath the living room floor and a narrow secret tunnel running under the bedroom, a dim trapdoor opening in the wooden floorboards above. Keep the exact ink linework, palette, chiaroscuro lighting and level of detail of Picture 1. Build a full-bleed vertical 9:16 composition, continue the wall, the floor and the background upward and downward, no letterboxing, no black bars, no borders, no frame. Keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. No people in this image. Absolutely no writing anywhere: every visible surface is completely blank and unmarked, with no writing, no lettering, no characters, no numbers, no symbols and no glyphs of any kind. No signs, no banners, no placards, no posters, no labels, no stickers, no tags, no logos, no watermark, no captions, no subtitles, no title, no serial numbers, no license plates, no emblems or badges, no screen content, no book or paper pages with print, no signage of any kind. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F402d6af5-5501-4609-be8e-d833e66550c4.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T110722Z&x-oss-expires=3600&x-oss-signature=78e32f7bd0df87581713cd8b57d62bdba7c072f39f8f1e9436099bccb52dcd0a&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk06_compartmentalization_floor_section"
+  },
+  {
+   "prompt": "Transform Picture 1 into a new scene: a single man's dark silhouette whose face is split down the middle into two completely separate halves, one mask-like half hanging loose and detached, cold empty clinical room shadow behind him. Keep the exact ink linework, palette, chiaroscuro lighting and level of detail of Picture 1. Build a full-bleed vertical 9:16 composition, continue the wall and the floor upward and downward, no letterboxing, no black bars, no borders, no frame. Place the silhouette in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. No facial features, no visible eyes, no expression. Absolutely no writing anywhere: every visible surface is completely blank and unmarked, with no writing, no lettering, no characters, no numbers, no symbols and no glyphs of any kind. No signs, no banners, no placards, no posters, no labels, no stickers, no tags, no logos, no watermark, no captions, no subtitles, no title, no serial numbers, no license plates, no emblems or badges, no screen content, no book or paper pages with print, no signage of any kind. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2Fdb2fa952-5514-48c7-aae4-2efca195ed52.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T110726Z&x-oss-expires=3600&x-oss-signature=e1a2e8cb09d2611d410270844759207fa7d7ff6f590d35346050e52cce18a3f9&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk06_two_faces_silhouette"
+  },
+  {
+   "prompt": "A masterpiece graphic novel noir illustration, dark investigative crime dossier aesthetic, bold black ink linework, high contrast psychological chiaroscuro lighting, deep pitch-black shadows, cold desaturated grey-blue palette, faded eerie retro colors, decayed autumn tones, fine 35mm film grain, David Fincher meets vintage crime comic style, gloomy overcast suffocating atmosphere, cold mist, unsettling silence, creeping psychological dread, hidden crime scene atmosphere, Recompose the scene of Picture 1 as a full-bleed vertical 9:16 illustration for a mobile phone video. Keep exactly the same subject, mood, ink linework, palette, lighting direction and level of detail as Picture 1. Extend the scene upward and downward so it fills the vertical frame naturally: continue the wall, the floor, the ceiling and the background, no letterboxing, no black bars, no borders, no frame. Place the main subject in the middle band of the frame and keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. If a person is present, keep them a fully dark silhouette seen from behind or in profile, with no facial features visible, no visible eyes and no expression. Absolutely no writing anywhere: every visible surface is completely blank and unmarked, with no writing, no lettering, no characters, no numbers, no symbols and no glyphs of any kind. No signs, no banners, no placards, no posters, no labels, no stickers, no tags, no logos, no watermark, no captions, no subtitles, no title, no serial numbers, no license plates, no emblems or badges, no screen content, no book or paper pages with print, no signage of any kind. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F4e1e444c-cbdc-44e1-9d12-0c0911a82bd6.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T110729Z&x-oss-expires=3600&x-oss-signature=efdf8b92a18786121e85766e3656d0fbdaa8f12de601dfbcbb4f0b4bbd3c97e7&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk06_redflag_externalized_blame"
+  },
+  {
+   "prompt": "Recompose the SAME scene of Picture 1 from a slightly tighter, more top-down camera angle: a cold detective's desk with a thick closed case file, a magnifying glass resting on it and a single pair of reading glasses, the open pages of the file completely blank and unmarked, a blank ruled sheet of paper, venetian blinds behind in shadow. Every page, sheet, cover and surface is plain and unmarked with no writing, no printing, no handwriting, no typed characters and no symbols of any kind. Keep the same ink linework, palette, chiaroscuro lighting and level of detail as Picture 1. Build a full-bleed vertical 9:16 composition, continue the desk, the wall and the blinds upward and downward, no letterboxing, no black bars, no borders, no frame. Keep the upper third and the lower third as quiet, dark, low-contrast shadow areas where captions can be overlaid. Absolutely no writing anywhere: every visible surface is completely blank and unmarked, with no writing, no lettering, no characters, no numbers, no symbols and no glyphs of any kind. No signs, no banners, no placards, no posters, no labels, no stickers, no tags, no logos, no watermark, no captions, no subtitles, no title, no serial numbers, no license plates, no emblems or badges, no screen content, no book or paper pages with print, no signage of any kind. Strictly no vibrant colors, no cheerful sunlight, no bright blue sky, no warm golden glow, no 3D render, no CGI, no photorealism, no photographic look, no border, no letterbox bars, no collage, no split screen",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-11-30%2F32d161d2-9318-45ff-ab29-7134f231b0cb.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261130%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261130T110732Z&x-oss-expires=3600&x-oss-signature=7b8a57f41544fbbd4b76f9cdeb6cf474c49a17e7adcfc52f7db8e3917a18999d&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "area": "2K",
+   "n": 1,
+   "output_format": "jpeg",
+   "output_file": "tk06_dossier_gacy_case_06"
+  }
+ ]
+}

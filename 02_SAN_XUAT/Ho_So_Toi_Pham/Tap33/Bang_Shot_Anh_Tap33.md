@@ -1,7 +1,7 @@
 # BẢNG MAPPING SHOT ↔ ẢNH NỀN · TẬP 33
 
 - Nguồn: `.work/bg_jobs_tap33.json` + kịch bản VN hiện tại · **152 shot · 152 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 240/240 câu
-- Ảnh đã có file `assets/bg/`: **136/152** · Tổng thời lượng ƯỚC LƯỢNG: 32.5 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
+- Ảnh đã có file `assets/bg/`: **152/152** · Tổng thời lượng ƯỚC LƯỢNG: 32.5 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
 - **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap33.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự. Trước khi dựng chạy `py -3 .work/map_shot_anh.py --check 33` phải ĐẠT.
 - Cách dùng: dựng theo đúng thứ tự dòng; shot bắt đầu ở câu đầu của cột Câu và kéo tới hết câu cuối; ảnh = cột Tên ảnh.
 - Lỗi mapping (cần xử lý): 0
@@ -13,13 +13,13 @@
 | 1-002 | 1 | `1.02#2 – 1.02#3` | 2 | 17.6 | `t33_a1_02_donaustadt_brick_houses_street` | ✅ | Phố ven đô Donaustadt với nhà gạch đỏ, bóng cây, cuộc sống mẫu mực. |
 | 1-003 | 1 | `1.02#4 – 1.02#5` | 2 | 15.3 | `t33_a1_03_morning_school_path_empty_fog` | ✅ | Con đường đến trường buổi sáng vắng, sương mỏng, cảm giác an toàn mong manh. |
 | 1-004 | 1 | `1.02#6` | 1 | 9.1 | `t33_a1_04_curtained_windows_privacy` | ✅ | Cửa sổ rèm kín và hàng rào, ranh giới riêng tư che giấu bí mật. |
-| 1-005 | 1 | `1.02#7` | 1 | 9.1 | `t33_a1_04b_two_neighboring_houses_low_fence_closed_softly_lit_windows_dusk` | ⏳ | Hai ngôi nhà liền kề cách nhau hàng rào thấp, cửa sổ đóng kín sáng dịu — niềm tin vào người hàng xóm. |
+| 1-005 | 1 | `1.02#7` | 1 | 9.1 | `t33_a1_04b_two_neighboring_houses_low_fence_closed_softly_lit_windows_dusk` | ✅ | Hai ngôi nhà liền kề cách nhau hàng rào thấp, cửa sổ đóng kín sáng dịu — niềm tin vào người hàng xóm. |
 | 1-006 | 1 | `1.02#8` | 1 | 10.7 | `t33_a1_05_iron_gate_flower_wall_shadow` | ✅ | Cổng sắt, tường hoa rực rỡ, bóng người thờ ơ sau rèm. |
-| 1-007 | 1 | `1.02#9` | 1 | 9.9 | `t33_a1_05b_fortress_of_polished_stones_around_dark_center_clear_sky` | ⏳ | Pháo đài đá mài nhẵn bao quanh khoảng tối, bầu trời quang đãng bên trên — pháo đài tội ác giữa lịch thiệp. |
+| 1-007 | 1 | `1.02#9` | 1 | 9.9 | `t33_a1_05b_fortress_of_polished_stones_around_dark_center_clear_sky` | ✅ | Pháo đài đá mài nhẵn bao quanh khoảng tối, bầu trời quang đãng bên trên — pháo đài tội ác giữa lịch thiệp. |
 | 1-008 | 1 | `1.02#10` | 1 | 8.5 | `t33_a1_06_sunlit_empty_road_chalk_arcs` | ✅ | Con đường quen thuộc giữa ban ngày trống trải. |
 | 1-009 | 1 | `1.02#11 – 1.02#12` | 2 | 17.3 | `t33_a1_07_closed_case_folder_dark_desk` | ✅ | Hồ sơ vụ án khép kín và cầu thang xuống tầng hầm tối. |
 | 1-010 | 1 | `1.04#1` | 1 | 8.5 | `t33_a1_08_empty_apartment_door_morning` | ✅ | Sáng 2/3/1998 trước căn hộ ở Donaustadt, ngày đầu đi học một mình. |
-| 1-011 | 1 | `1.04#2` | 1 | 9.3 | `t33_a1_08b_empty_doorstep_key_hook_lit_hallway_morning` | ⏳ | Bậc cửa trống với móc chìa khóa và hành lang sáng buổi sớm — bước trưởng thành đi học một mình. |
+| 1-011 | 1 | `1.04#2` | 1 | 9.3 | `t33_a1_08b_empty_doorstep_key_hook_lit_hallway_morning` | ✅ | Bậc cửa trống với móc chìa khóa và hành lang sáng buổi sớm — bước trưởng thành đi học một mình. |
 | 1-012 | 1 | `1.04#3 – 1.04#4` | 2 | 16.5 | `t33_a1_09_blank_craft_paper_school_desk` | ✅ | Bàn thủ công dang dở: giấy màu, kéo, tuổi thơ ngây thơ. |
 | 1-013 | 1 | `1.04#5` | 1 | 5.7 | `t33_a1_10_lime_tree_lane_near_school` | ✅ | Lối nhỏ rợp cây gần trường vài trăm mét. |
 | 1-014 | 1 | `1.04#6` | 1 | 7.7 | `t33_a1_11_schrannekgasse_corner_white_van` | ✅ | Khúc cua vắng với chiếc xe tải nhỏ màu trắng đỗ chờ. |
@@ -31,16 +31,16 @@
 | 1-020 | 1 | `1.07#5` | 1 | 9.9 | `t33_a1_17_corner_streetlamp_haunted_memory` | ✅ | Góc phố ám ảnh nhiều năm sau. |
 | 1-021 | 1 | `1.09#1 – 1.09#2` | 2 | 14.8 | `t33_a1_18_vienna_police_cars_dawn_search` | ✅ | Chiến dịch tìm kiếm lớn của cảnh sát Áo. |
 | 1-022 | 1 | `1.09#3 – 1.09#4` | 2 | 13.4 | `t33_a1_19_corkboard_blank_cards_string` | ✅ | Bảng điều tra với thẻ trắng và dây nối, rà soát hàng xóm. |
-| 1-023 | 1 | `1.09#5` | 1 | 8.8 | `t33_a1_20a_torch_beam_passing_over_closed_garage_door_and_moving_on` | ⏳ | Chùm đèn pin lướt qua cánh cửa garage đóng kín rồi bỏ đi — cơ hội bị bỏ qua. |
+| 1-023 | 1 | `1.09#5` | 1 | 8.8 | `t33_a1_20a_torch_beam_passing_over_closed_garage_door_and_moving_on` | ✅ | Chùm đèn pin lướt qua cánh cửa garage đóng kín rồi bỏ đi — cơ hội bị bỏ qua. |
 | 1-024 | 1 | `1.10#1` | 1 | 9.6 | `t33_a1_20_slipped_folder_shadow_desk` | ✅ | Một hồ sơ trượt khỏi chồng, danh sách chủ xe van. |
 | 1-025 | 1 | `1.10#2 – 1.10#3` | 2 | 16.7 | `t33_a1_21_heinestrasse_tidy_house_garden` | ✅ | Ngôi nhà gọn gàng ở Strasshof, bóng người nhã nhặn. |
 | 1-026 | 1 | `1.10#4` | 1 | 8.5 | `t33_a1_22_ordered_living_room_silhouette` | ✅ | Phòng khách ngăn nắp, bóng người hợp tác lịch sự. |
 | 1-027 | 1 | `1.10#5` | 1 | 9.9 | `t33_a1_23_manicured_garden_halo_light` | ✅ | Khu vườn chải chuốt dưới ánh vàng, hiệu ứng hào quang. |
-| 1-028 | 1 | `1.10#6` | 1 | 8.5 | `t33_a1_23b_polished_garage_door_in_golden_halo_light_dark_gap_beneath` | ⏳ | Cửa garage bóng loáng trong quầng sáng vàng, khe tối bên dưới — hiệu ứng hào quang che mắt người điều tra. |
+| 1-028 | 1 | `1.10#6` | 1 | 8.5 | `t33_a1_23b_polished_garage_door_in_golden_halo_light_dark_gap_beneath` | ✅ | Cửa garage bóng loáng trong quầng sáng vàng, khe tối bên dưới — hiệu ứng hào quang che mắt người điều tra. |
 | 1-029 | 1 | `1.10#7` | 1 | 8.2 | `t33_a1_24_garage_floor_hidden_seam` | ✅ | Sàn bê tông garage che giấu hầm kín. |
 | 1-030 | 1 | `1.11#1 – 1.11#2` | 2 | 14.5 | `t33_a1_25_strasshof_dusk_gate_and_hatch` | ✅ | Xe về Strasshof lúc hoàng hôn và miệng hầm dưới garage. |
 | 1-031 | 1 | `1.11#3` | 1 | 7.4 | `t33_a1_26_steel_door_ajar_line_of_light` | ✅ | Cửa sắt hé mở, vệt sáng mảnh, cuộc chiến sinh tồn bắt đầu. |
-| 1-032 | 1 | `1.11#4 – 1.11#5` | 2 | 15.6 | `t33_a1_26b_shrinking_sunbeam_on_dark_concrete_floor_heavy_door_closing` | ⏳ | Vệt nắng thu hẹp dần trên nền bê tông tối khi cánh cửa nặng khép lại — tước đoạt ánh sáng mặt trời. |
+| 1-032 | 1 | `1.11#4 – 1.11#5` | 2 | 15.6 | `t33_a1_26b_shrinking_sunbeam_on_dark_concrete_floor_heavy_door_closing` | ✅ | Vệt nắng thu hẹp dần trên nền bê tông tối khi cánh cửa nặng khép lại — tước đoạt ánh sáng mặt trời. |
 | 2-033 | 2 | `2.02#1 – 2.02#2` | 2 | 12.6 | `t33_a2_01_bunker_windowless_low_ceiling` | ✅ | Căn hầm 5 m2 không cửa sổ, trần thấp. |
 | 2-034 | 2 | `2.02#3` | 1 | 9.3 | `t33_a2_02_concrete_lined_steel_door` | ✅ | Cánh cửa sắt bọc bê tông nặng, khóa điện tử. |
 | 2-035 | 2 | `2.02#4 – 2.02#5` | 2 | 15.1 | `t33_a2_03_vent_pipe_dust_beam` | ✅ | Ống thông hơi nhỏ, bụi bay trong vệt sáng yếu. |
@@ -49,13 +49,13 @@
 | 2-038 | 2 | `2.04#3 – 2.04#4` | 2 | 14.2 | `t33_a2_06_tray_of_food_at_dark_doorway` | ✅ | Khay thức ăn và bát nước đặt ngoài ngưỡng cửa tối. |
 | 2-039 | 2 | `2.04#5 – 2.04#6` | 2 | 15.6 | `t33_a2_07_backlit_man_on_stair_long_shadow` | ✅ | Bóng người đứng trên cầu thang, bóng đổ dài xuống tầng hầm. |
 | 2-040 | 2 | `2.04#7` | 1 | 8.5 | `t33_a2_08_ring_of_iron_keys_on_hook` | ✅ | Chùm chìa khóa sắt, kiểm soát từng quyền tự chủ. |
-| 2-041 | 2 | `2.04#8` | 1 | 9.9 | `t33_a2_08b_lamp_warm_glow_one_wall_harsh_black_shadow_opposite_wall` | ⏳ | Ngọn đèn rọi một bức tường ấm, tường đối diện đổ bóng đen gắt — kẻ trừng phạt và người bảo hộ. |
+| 2-041 | 2 | `2.04#8` | 1 | 9.9 | `t33_a2_08b_lamp_warm_glow_one_wall_harsh_black_shadow_opposite_wall` | ✅ | Ngọn đèn rọi một bức tường ấm, tường đối diện đổ bóng đen gắt — kẻ trừng phạt và người bảo hộ. |
 | 2-042 | 2 | `2.04#9 – 2.04#10` | 2 | 16.5 | `t33_a2_09_blank_textbooks_wooden_blocks` | ✅ | Sách giáo khoa và bộ xếp hình, vai người bảo hộ giả tạo. |
 | 2-043 | 2 | `2.05#1 – 2.05#2` | 2 | 17.0 | `t33_a2_10_bare_cell_dust_in_lamp_glow` | ✅ | Căn phòng không ngày đêm, thời gian ngưng đọng. |
 | 2-044 | 2 | `2.05#3 – 2.05#4` | 2 | 17.0 | `t33_a2_11_seedling_in_jar_toward_bulb` | ✅ | Mầm cây trong lọ vươn về bóng đèn yếu, ý chí sinh tồn. |
 | 2-045 | 2 | `2.05#5` | 1 | 8.5 | `t33_a2_12_chessboard_two_chairs_silhouette` | ✅ | Ván cờ với bóng người, đánh bại kẻ thao túng trong trò chơi của hắn. |
 | 2-046 | 2 | `2.06#1 – 2.06#2` | 2 | 14.8 | `t33_a2_13_psychologist_office_empty_armchair` | ✅ | Phòng chuyên gia với ghế bành trống, giải thích hội chứng Stockholm. |
-| 2-047 | 2 | `2.06#3` | 1 | 9.9 | `t33_a2_13b_taut_steel_cable_between_two_dark_pillars_cold_light` | ⏳ | Sợi cáp thép căng giữa hai trụ tối — chiến lược liên kết sinh tồn chủ động, không phải khuất phục. |
+| 2-047 | 2 | `2.06#3` | 1 | 9.9 | `t33_a2_13b_taut_steel_cable_between_two_dark_pillars_cold_light` | ✅ | Sợi cáp thép căng giữa hai trụ tối — chiến lược liên kết sinh tồn chủ động, không phải khuất phục. |
 | 2-048 | 2 | `2.06#4 – 2.06#5` | 2 | 17.3 | `t33_a2_14_cracked_mirror_warm_cold_halves` | ✅ | Gương nứt hai nửa, ấm và lạnh, tâm trí phân ly hai ngăn. |
 | 2-049 | 2 | `2.06#6` | 1 | 9.1 | `t33_a2_15_kitchen_table_two_cups_blank_book` | ✅ | Bàn bếp có hai tách và cuốn sách trống, sự ngoan ngoãn chiến thuật. |
 | 2-050 | 2 | `2.06#7 – 2.06#8` | 2 | 15.9 | `t33_a2_16_golden_glow_hollow_in_wall` | ✅ | Ánh vàng nhỏ trong hốc tường, pháo đài nội tâm. |
@@ -72,7 +72,7 @@
 | 2-061 | 2 | `2.09#3 – 2.09#4` | 2 | 16.5 | `t33_a2_27_empty_birdcage_open_sky` | ✅ | Lồng chim trống bên cửa sổ, nỗi tê liệt trước khoảng trời rộng. |
 | 2-062 | 2 | `2.10#1 – 2.10#2` | 2 | 14.0 | `t33_a2_28_rainy_city_street_through_window` | ✅ | Thành phố mưa nhìn qua cửa sổ tối, thế giới bên ngoài như mối đe dọa. |
 | 2-063 | 2 | `2.10#3 – 2.10#4` | 2 | 16.2 | `t33_a2_29_empty_classroom_vacant_desk` | ✅ | Lớp học vắng, bàn ghế trống, cảm giác bị lãng quên. |
-| 2-064 | 2 | `2.10#5` | 1 | 8.2 | `t33_a2_30a_seed_hidden_in_concrete_crack_touched_by_faint_beam` | ⏳ | Hạt giống nép trong khe nứt bê tông, một tia sáng mảnh chạm tới — chiến lược sinh tồn dài hạn. |
+| 2-064 | 2 | `2.10#5` | 1 | 8.2 | `t33_a2_30a_seed_hidden_in_concrete_crack_touched_by_faint_beam` | ✅ | Hạt giống nép trong khe nứt bê tông, một tia sáng mảnh chạm tới — chiến lược sinh tồn dài hạn. |
 | 2-065 | 2 | `2.10#6` | 1 | 11.3 | `t33_a2_30_tree_sprouting_through_concrete` | ✅ | Cây mọc xuyên bê tông, ý chí không thể khuất phục. |
 | 2-066 | 2 | `2.11#1` | 1 | 7.4 | `t33_a2_31_dim_cell_hair_thin_sunbeam` | ✅ | Tia nắng mảnh như sợi tóc trong căn hầm tối, tám năm tôi luyện. |
 | 2-067 | 2 | `2.11#2 – 2.11#3` | 2 | 13.4 | `t33_a2_32_summer_noon_strasshof_unlatched_gate` | ✅ | Trưa hè 2006 ở Strasshof, cánh cổng hé mở, bước ngoặt từ sơ hở. |
@@ -88,7 +88,7 @@
 | 3-077 | 3 | `3.06#3 – 3.06#4` | 2 | 13.7 | `t33_a3_10_sunny_alley_between_fences` | ✅ | Ngõ ngoại ô nắng giữa những hàng rào, hơi nóng bốc lên. |
 | 3-078 | 3 | `3.07#1 – 3.07#2` | 2 | 16.5 | `t33_a3_11_doorway_flooded_with_light` | ✅ | Khung cửa tràn ánh sáng ở cuối hành lang tối, cửa sổ cơ hội vàng. |
 | 3-079 | 3 | `3.07#3` | 1 | 9.3 | `t33_a3_12_loose_fence_plank_in_light` | ✅ | Tấm ván hàng rào lỏng, ánh sáng lọt qua, dũng khí bộc phát. |
-| 3-080 | 3 | `3.07#4` | 1 | 9.6 | `t33_a3_12b_dark_storm_cloud_dissolving_into_clear_air_over_quiet_fence` | ⏳ | Đám mây giông tối tan vào bầu trời trong trên hàng rào tĩnh lặng — vượt qua nỗi sợ tê liệt. |
+| 3-080 | 3 | `3.07#4` | 1 | 9.6 | `t33_a3_12b_dark_storm_cloud_dissolving_into_clear_air_over_quiet_fence` | ✅ | Đám mây giông tối tan vào bầu trời trong trên hàng rào tĩnh lặng — vượt qua nỗi sợ tê liệt. |
 | 3-081 | 3 | `3.07#5 – 3.07#6` | 2 | 15.1 | `t33_a3_13_wide_summer_sky_birds_rooftops` | ✅ | Bầu trời hè rộng với đàn chim trên mái nhà, khát vọng tự do. |
 | 3-082 | 3 | `3.07#7 – 3.07#8` | 2 | 14.2 | `t33_a3_14_dusty_footprints_on_dirt_path` | ✅ | Dấu chân trần in trên đường đất bụi, không người. |
 | 3-083 | 3 | `3.07#9 – 3.07#10` | 2 | 15.6 | `t33_a3_15_sunflower_against_concrete_wall` | ✅ | Hoa hướng dương vươn trước bức tường bê tông, ngọn lửa tự do. |
@@ -97,10 +97,10 @@
 | 3-086 | 3 | `3.08#3 – 3.08#4` | 2 | 14.0 | `t33_a3_18_elderly_woman_silhouette_flowerbed` | ✅ | Bóng bà cụ chăm luống hoa cạnh cửa sổ bếp. |
 | 3-087 | 3 | `3.08#5 – 3.08#6` | 2 | 16.7 | `t33_a3_19_half_open_window_curtain_drifting` | ✅ | Cửa sổ hé mở, rèm bay, phản ứng ngỡ ngàng kỳ quặc. |
 | 3-088 | 3 | `3.08#7 – 3.08#8` | 2 | 17.8 | `t33_a3_20_perfect_lawn_sprinkler_contrast` | ✅ | Thảm cỏ cắt tỉa hoàn hảo, đối nghịch với thảm kịch. |
-| 3-089 | 3 | `3.09#1` | 1 | 9.1 | `t33_a3_21a_elderly_woman_silhouette_behind_curtain_seen_from_outside` | ⏳ | Bóng bà cụ sau tấm rèm nhìn từ ngoài, quay đi — nếp thường nhật tiếp diễn. |
+| 3-089 | 3 | `3.09#1` | 1 | 9.1 | `t33_a3_21a_elderly_woman_silhouette_behind_curtain_seen_from_outside` | ✅ | Bóng bà cụ sau tấm rèm nhìn từ ngoài, quay đi — nếp thường nhật tiếp diễn. |
 | 3-090 | 3 | `3.09#2` | 1 | 9.1 | `t33_a3_21_corridor_identical_closed_doors` | ✅ | Hành lang dài với những cánh cửa giống hệt đóng kín, thành kiến bình thường hóa. |
 | 3-091 | 3 | `3.09#3 – 3.09#4` | 2 | 17.0 | `t33_a3_22_pegboard_garden_tools_order` | ✅ | Bảng treo dụng cụ làm vườn gọn gàng, bám víu trật tự vụn vặt. |
-| 3-092 | 3 | `3.09#5` | 1 | 9.6 | `t33_a3_23a_rigid_square_frames_of_light_on_bare_wall_boxing_in` | ⏳ | Những khung vuông cứng bằng ánh sáng trên tường trống — vùng an toàn nhận thức đóng khung. |
+| 3-092 | 3 | `3.09#5` | 1 | 9.6 | `t33_a3_23a_rigid_square_frames_of_light_on_bare_wall_boxing_in` | ✅ | Những khung vuông cứng bằng ánh sáng trên tường trống — vùng an toàn nhận thức đóng khung. |
 | 3-093 | 3 | `3.09#6` | 1 | 8.5 | `t33_a3_23_row_of_shutters_one_ajar` | ✅ | Hàng cửa chớp đóng, một cánh hé mở. |
 | 3-094 | 3 | `3.09#7 – 3.09#8` | 2 | 17.3 | `t33_a3_24_hallway_landline_phone_dusk` | ✅ | Điện thoại bàn trên bàn hành lang, cuộc gọi lịch sử cho cảnh sát. |
 | 3-095 | 3 | `3.10#1 – 3.10#2` | 2 | 15.3 | `t33_a3_25_noon_sun_doorstep_long_shadow` | ✅ | Ánh nắng trưa chói trên bậc cửa, cơn ác mộng tám năm kết thúc. |
@@ -143,15 +143,15 @@
 | 5-132 | 5 | `5.02#8` | 1 | 9.3 | `t33_a5_05_writing_desk_blank_notebook_dawn` | ✅ | Bàn viết với cuốn sổ trống và bút máy, bình minh ngoài cửa sổ. |
 | 5-133 | 5 | `5.03#1 – 5.03#2` | 2 | 16.2 | `t33_a5_06_sapling_through_concrete_soft_sun` | ✅ | Cây non mọc qua khe bê tông dưới nắng dịu, tăng trưởng sau sang chấn. |
 | 5-134 | 5 | `5.03#3` | 1 | 9.1 | `t33_a5_07_cemetery_path_mist_votive_candle` | ✅ | Lối nghĩa trang buổi sớm sương, một ngọn nến nhỏ cạnh bia đá trơn. |
-| 5-135 | 5 | `5.03#4` | 1 | 9.3 | `t33_a5_07b_small_lantern_set_beside_empty_cracked_chair_quiet_room` | ⏳ | Ngọn đèn lồng nhỏ đặt bên chiếc ghế nứt trống trong căn phòng lặng — xót thương một đời cô độc. |
-| 5-136 | 5 | `5.03#5` | 1 | 9.9 | `t33_a5_08a_broken_chain_links_open_on_dark_floor_thread_of_morning_light` | ⏳ | Mắt xích đứt mở trên nền tối, vệt sáng ban mai mảnh — từ chối nuôi dưỡng hận thù. |
+| 5-135 | 5 | `5.03#4` | 1 | 9.3 | `t33_a5_07b_small_lantern_set_beside_empty_cracked_chair_quiet_room` | ✅ | Ngọn đèn lồng nhỏ đặt bên chiếc ghế nứt trống trong căn phòng lặng — xót thương một đời cô độc. |
+| 5-136 | 5 | `5.03#5` | 1 | 9.9 | `t33_a5_08a_broken_chain_links_open_on_dark_floor_thread_of_morning_light` | ✅ | Mắt xích đứt mở trên nền tối, vệt sáng ban mai mảnh — từ chối nuôi dưỡng hận thù. |
 | 5-137 | 5 | `5.03#6` | 1 | 9.3 | `t33_a5_08_open_cage_bird_flying_dawn` | ✅ | Cửa lồng mở, chim bay về phía bình minh, tha thứ giải thoát tâm trí. |
 | 5-138 | 5 | `5.03#7` | 1 | 9.3 | `t33_a5_09_snapped_open_iron_lock_wet_ground` | ✅ | Ổ khóa sắt bật mở trên nền ướt, tự do của tâm trí. |
 | 5-139 | 5 | `5.04#1` | 1 | 10.4 | `t33_a5_10_commission_room_long_table_blank_folders` | ✅ | Phòng ủy ban điều tra, bàn dài với hồ sơ trống, bóng người ở cuối phòng. |
-| 5-140 | 5 | `5.04#2` | 1 | 9.9 | `t33_a5_10b_magnifier_over_blank_pages_one_page_pulled_crooked` | ⏳ | Kính lúp trên chồng giấy trắng, một trang rút lệch — sai sót nghiêm trọng bị phơi bày. |
+| 5-140 | 5 | `5.04#2` | 1 | 9.9 | `t33_a5_10b_magnifier_over_blank_pages_one_page_pulled_crooked` | ✅ | Kính lúp trên chồng giấy trắng, một trang rút lệch — sai sót nghiêm trọng bị phơi bày. |
 | 5-141 | 5 | `5.04#3 – 5.04#4` | 2 | 16.7 | `t33_a5_11_night_aerial_european_city_lights` | ✅ | Cảnh đêm thành phố châu Âu nhìn từ trên cao, mạng lưới ánh đèn nối nhau. |
 | 5-142 | 5 | `5.04#5` | 1 | 9.1 | `t33_a5_12_tall_hedge_closed_gate_suburb` | ✅ | Hàng rào cao và cổng đóng, thờ ơ sau bức tường ngoại ô. |
-| 5-143 | 5 | `5.04#6` | 1 | 9.6 | `t33_a5_12b_porch_lamps_lit_one_by_one_along_quiet_suburban_street_dusk` | ⏳ | Những ngọn đèn hiên sáng lên từng nhà dọc phố ngoại ô chạng vạng — công lý bắt đầu từ sự tỉnh thức. |
+| 5-143 | 5 | `5.04#6` | 1 | 9.6 | `t33_a5_12b_porch_lamps_lit_one_by_one_along_quiet_suburban_street_dusk` | ✅ | Những ngọn đèn hiên sáng lên từng nhà dọc phố ngoại ô chạng vạng — công lý bắt đầu từ sự tỉnh thức. |
 | 5-144 | 5 | `5.05#1 – 5.05#2` | 2 | 17.6 | `t33_a5_13_four_unlit_lanterns_on_shelf` | ✅ | Bốn chiếc đèn lồng chưa thắp trên kệ gỗ tối, bốn bài học cảnh báo. |
 | 5-145 | 5 | `5.05#3` | 1 | 11.6 | `t33_a5_14_perfect_suburb_street_dusk_windows` | ✅ | Phố ngoại ô hoàn hảo lúc hoàng hôn, những ô cửa sáng ấm. |
 | 5-146 | 5 | `5.05#4 – 5.05#5` | 2 | 16.7 | `t33_a5_15_threadwork_birdcage_dim_room` | ✅ | Chiếc lồng chim dệt từ sợi chỉ đen treo trong phòng mờ. |

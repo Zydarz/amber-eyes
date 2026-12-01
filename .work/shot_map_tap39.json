@@ -126,13 +126,21 @@
   "act": 1,
   "name": "t39_a1_14_empty_teacher_desk_abandoned",
   "codes": [
-   "1.04#7",
-   "1.04#8"
+   "1.04#7"
   ],
-  "est": 21.5
+  "est": 9.9
  },
  {
   "id": "1-015",
+  "act": 1,
+  "name": "t39_a1_14b_school_corridor_row_of_classroom_doors_single_window_of_light_far_end",
+  "codes": [
+   "1.04#8"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "1-016",
   "act": 1,
   "name": "t39_a1_15_white_blouse_on_hook_cramped_room",
   "codes": [
@@ -141,7 +149,7 @@
   "est": 8.8
  },
  {
-  "id": "1-016",
+  "id": "1-017",
   "act": 1,
   "name": "t39_a1_16_monotonous_routine_prison_of_mind",
   "codes": [
@@ -150,7 +158,7 @@
   "est": 9.9
  },
  {
-  "id": "1-017",
+  "id": "1-018",
   "act": 1,
   "name": "t39_a1_17_birthday_party_candles_silhouettes",
   "codes": [
@@ -159,7 +167,7 @@
   "est": 7.4
  },
  {
-  "id": "1-018",
+  "id": "1-019",
   "act": 1,
   "name": "t39_a1_18_rough_man_silhouette_party_door",
   "codes": [
@@ -169,7 +177,7 @@
   "est": 18.1
  },
  {
-  "id": "1-019",
+  "id": "1-020",
   "act": 1,
   "name": "t39_a1_19_imported_motorcycle_night_street",
   "codes": [
@@ -179,7 +187,7 @@
   "est": 18.1
  },
  {
-  "id": "1-020",
+  "id": "1-021",
   "act": 1,
   "name": "t39_a1_20_lavish_spending_night_market",
   "codes": [
@@ -188,17 +196,25 @@
   "est": 6.8
  },
  {
-  "id": "1-021",
+  "id": "1-022",
   "act": 1,
   "name": "t39_a1_21_young_woman_crossroads_bus_station",
   "codes": [
-   "1.05#9",
-   "1.05#10"
+   "1.05#9"
   ],
-  "est": 20.3
+  "est": 14.9
  },
  {
-  "id": "1-022",
+  "id": "1-023",
+  "act": 1,
+  "name": "t39_a1_21b_thin_fracture_line_spreading_across_glass_pane_cold_dawn",
+  "codes": [
+   "1.05#10"
+  ],
+  "est": 5.5
+ },
+ {
+  "id": "1-024",
   "act": 1,
   "name": "t39_a1_22_family_table_empty_chair",
   "codes": [
@@ -208,7 +224,7 @@
   "est": 13.7
  },
  {
-  "id": "1-023",
+  "id": "1-025",
   "act": 1,
   "name": "t39_a1_23_open_door_dark_road_ahead",
   "codes": [
@@ -218,17 +234,25 @@
   "est": 19.5
  },
  {
-  "id": "1-024",
+  "id": "1-026",
   "act": 1,
   "name": "t39_a1_24_expert_silhouette_dark_study",
   "codes": [
-   "1.07#2",
-   "1.07#3"
+   "1.07#2"
   ],
-  "est": 22.0
+  "est": 10.2
  },
  {
-  "id": "1-025",
+  "id": "1-027",
+  "act": 1,
+  "name": "t39_a1_24b_lit_window_with_hidden_second_glow_behind_curtain_night",
+  "codes": [
+   "1.07#3"
+  ],
+  "est": 11.8
+ },
+ {
+  "id": "1-028",
   "act": 1,
   "name": "t39_a1_25_iron_chain_two_silhouettes",
   "codes": [
@@ -238,7 +262,7 @@
   "est": 16.2
  },
  {
-  "id": "1-026",
+  "id": "1-029",
   "act": 1,
   "name": "t39_a1_26_greed_dim_stairwell_corners",
   "codes": [
@@ -248,7 +272,7 @@
   "est": 17.3
  },
  {
-  "id": "1-027",
+  "id": "1-030",
   "act": 1,
   "name": "t39_a1_27_innocent_look_velvet_curtain",
   "codes": [
@@ -258,7 +282,7 @@
   "est": 17.6
  },
  {
-  "id": "1-028",
+  "id": "1-031",
   "act": 1,
   "name": "t39_a1_28_two_shadows_merge_concrete_wall",
   "codes": [
@@ -268,7 +292,7 @@
   "est": 20.1
  },
  {
-  "id": "1-029",
+  "id": "1-032",
   "act": 1,
   "name": "t39_a1_29_dark_spiral_staircase_vortex",
   "codes": [
@@ -278,7 +302,7 @@
   "est": 15.6
  },
  {
-  "id": "1-030",
+  "id": "1-033",
   "act": 1,
   "name": "t39_a1_30_two_sets_of_footprints_wet_road",
   "codes": [
@@ -287,7 +311,7 @@
   "est": 5.5
  },
  {
-  "id": "1-031",
+  "id": "1-034",
   "act": 1,
   "name": "t39_a1_31_party_aftermath_empty_room_dawn",
   "codes": [
@@ -297,7 +321,7 @@
   "est": 18.1
  },
  {
-  "id": "1-032",
+  "id": "1-035",
   "act": 1,
   "name": "t39_a1_32_two_masks_iron_and_porcelain",
   "codes": [
@@ -307,7 +331,7 @@
   "est": 9.8
  },
  {
-  "id": "1-033",
+  "id": "1-036",
   "act": 1,
   "name": "t39_a1_33_big_city_night_trap_closing",
   "codes": [
@@ -317,7 +341,7 @@
   "est": 11.5
  },
  {
-  "id": "2-034",
+  "id": "2-037",
   "act": 2,
   "name": "t39_a2_01_railway_platform_night_timeline",
   "codes": [
@@ -327,7 +351,7 @@
   "est": 17.3
  },
  {
-  "id": "2-035",
+  "id": "2-038",
   "act": 2,
   "name": "t39_a2_02_nightclub_entrance_hostess_silhouette",
   "codes": [
@@ -337,7 +361,7 @@
   "est": 17.6
  },
  {
-  "id": "2-036",
+  "id": "2-039",
   "act": 2,
   "name": "t39_a2_03_rented_room_corridor_closed_door",
   "codes": [
@@ -347,7 +371,7 @@
   "est": 17.8
  },
  {
-  "id": "2-037",
+  "id": "2-040",
   "act": 2,
   "name": "t39_a2_04_archive_room_detective_desk",
   "codes": [
@@ -357,7 +381,7 @@
   "est": 17.3
  },
  {
-  "id": "2-038",
+  "id": "2-041",
   "act": 2,
   "name": "t39_a2_05_nanchang_apartment_1996_night",
   "codes": [
@@ -367,7 +391,7 @@
   "est": 18.4
  },
  {
-  "id": "2-039",
+  "id": "2-042",
   "act": 2,
   "name": "t39_a2_06_house_key_midnight_lane",
   "codes": [
@@ -377,7 +401,7 @@
   "est": 15.6
  },
  {
-  "id": "2-040",
+  "id": "2-043",
   "act": 2,
   "name": "t39_a2_07_family_home_door_ajar_night",
   "codes": [
@@ -387,7 +411,7 @@
   "est": 16.7
  },
  {
-  "id": "2-041",
+  "id": "2-044",
   "act": 2,
   "name": "t39_a2_08_wenzhou_alley_autumn_1997",
   "codes": [
@@ -397,7 +421,7 @@
   "est": 15.3
  },
  {
-  "id": "2-042",
+  "id": "2-045",
   "act": 2,
   "name": "t39_a2_09_bank_hall_empty_afternoon",
   "codes": [
@@ -407,7 +431,7 @@
   "est": 19.8
  },
  {
-  "id": "2-043",
+  "id": "2-046",
   "act": 2,
   "name": "t39_a2_10_changzhou_alley_summer_1998",
   "codes": [
@@ -417,17 +441,25 @@
   "est": 13.4
  },
  {
-  "id": "2-044",
+  "id": "2-047",
   "act": 2,
   "name": "t39_a2_11_old_telephone_woman_with_cloth_bag",
   "codes": [
-   "2.04#13",
-   "2.04#14"
+   "2.04#13"
   ],
-  "est": 21.2
+  "est": 13.2
  },
  {
-  "id": "2-045",
+  "id": "2-048",
+  "act": 2,
+  "name": "t39_a2_11b_city_skyline_summer_dusk_heavy_dark_clouds_gathering",
+  "codes": [
+   "2.04#14"
+  ],
+  "est": 8.0
+ },
+ {
+  "id": "2-049",
   "act": 2,
   "name": "t39_a2_12_hefei_dance_hall_july_1999",
   "codes": [
@@ -437,17 +469,25 @@
   "est": 19.5
  },
  {
-  "id": "2-046",
+  "id": "2-050",
   "act": 2,
   "name": "t39_a2_13_empty_iron_cage_bare_room",
   "codes": [
-   "2.04#17",
-   "2.04#18"
+   "2.04#17"
   ],
-  "est": 20.6
+  "est": 8.2
  },
  {
-  "id": "2-047",
+  "id": "2-051",
+  "act": 2,
+  "name": "t39_a2_13b_worn_carpenter_plane_and_stool_in_bare_rented_room",
+  "codes": [
+   "2.04#18"
+  ],
+  "est": 12.4
+ },
+ {
+  "id": "2-052",
   "act": 2,
   "name": "t39_a2_14_market_lane_carpenter_toolbox",
   "codes": [
@@ -457,7 +497,7 @@
   "est": 15.6
  },
  {
-  "id": "2-048",
+  "id": "2-053",
   "act": 2,
   "name": "t39_a2_15_hefei_morning_house_closed_door",
   "codes": [
@@ -467,7 +507,7 @@
   "est": 19.2
  },
  {
-  "id": "2-049",
+  "id": "2-054",
   "act": 2,
   "name": "t39_a2_16_calm_woman_to_police_gate_dawn",
   "codes": [
@@ -477,7 +517,7 @@
   "est": 17.0
  },
  {
-  "id": "2-050",
+  "id": "2-055",
   "act": 2,
   "name": "t39_a2_17_police_cordon_street_haze",
   "codes": [
@@ -487,7 +527,7 @@
   "est": 15.3
  },
  {
-  "id": "2-051",
+  "id": "2-056",
   "act": 2,
   "name": "t39_a2_18_hospital_interrogation_room_lamp",
   "codes": [
@@ -497,7 +537,7 @@
   "est": 17.8
  },
  {
-  "id": "2-052",
+  "id": "2-057",
   "act": 2,
   "name": "t39_a2_19_blank_notebook_cold_tea_table",
   "codes": [
@@ -507,7 +547,7 @@
   "est": 11.7
  },
  {
-  "id": "2-053",
+  "id": "2-058",
   "act": 2,
   "name": "t39_a2_20_police_at_rental_house_door",
   "codes": [
@@ -517,7 +557,7 @@
   "est": 15.9
  },
  {
-  "id": "2-054",
+  "id": "2-059",
   "act": 2,
   "name": "t39_a2_21_messy_empty_room_open_window",
   "codes": [
@@ -527,7 +567,7 @@
   "est": 15.1
  },
  {
-  "id": "2-055",
+  "id": "2-060",
   "act": 2,
   "name": "t39_a2_22_hefei_night_skyline_anxious_knots",
   "codes": [
@@ -537,7 +577,7 @@
   "est": 16.2
  },
  {
-  "id": "2-056",
+  "id": "2-061",
   "act": 2,
   "name": "t39_a2_23_two_toolkits_dark_table",
   "codes": [
@@ -547,7 +587,7 @@
   "est": 20.3
  },
  {
-  "id": "2-057",
+  "id": "2-062",
   "act": 2,
   "name": "t39_a2_24_empty_stool_worn_workbench",
   "codes": [
@@ -557,17 +597,25 @@
   "est": 16.5
  },
  {
-  "id": "2-058",
+  "id": "2-063",
   "act": 2,
   "name": "t39_a2_25_silhouette_seated_facing_blank_wall",
   "codes": [
-   "2.06#7",
-   "2.06#8"
+   "2.06#7"
   ],
-  "est": 22.8
+  "est": 8.5
  },
  {
-  "id": "2-059",
+  "id": "2-064",
+  "act": 2,
+  "name": "t39_a2_25b_sculptor_bench_half_carved_dark_clay_head_single_lamp",
+  "codes": [
+   "2.06#8"
+  ],
+  "est": 14.3
+ },
+ {
+  "id": "2-065",
   "act": 2,
   "name": "t39_a2_26_blank_face_wall_clock_stillness",
   "codes": [
@@ -577,7 +625,7 @@
   "est": 17.0
  },
  {
-  "id": "2-060",
+  "id": "2-066",
   "act": 2,
   "name": "t39_a2_27_rainy_intersection_police_lights",
   "codes": [
@@ -587,7 +635,7 @@
   "est": 12.0
  },
  {
-  "id": "2-061",
+  "id": "2-067",
   "act": 2,
   "name": "t39_a2_28_town_rooftops_long_shadow_fear",
   "codes": [
@@ -597,7 +645,7 @@
   "est": 11.5
  },
  {
-  "id": "2-062",
+  "id": "2-068",
   "act": 2,
   "name": "t39_a2_29_residents_doorsteps_porch_lamps",
   "codes": [
@@ -607,7 +655,7 @@
   "est": 17.3
  },
  {
-  "id": "2-063",
+  "id": "2-069",
   "act": 2,
   "name": "t39_a2_30_police_wall_blank_sheet_route_pins",
   "codes": [
@@ -617,17 +665,25 @@
   "est": 10.9
  },
  {
-  "id": "3-064",
+  "id": "3-070",
   "act": 3,
   "name": "t39_a3_01_empty_courtyard_behind_courthouse_dawn",
   "codes": [
-   "3.02#1",
-   "3.02#2"
+   "3.02#1"
   ],
-  "est": 22.0
+  "est": 10.4
  },
  {
-  "id": "3-065",
+  "id": "3-071",
+  "act": 3,
+  "name": "t39_a3_01b_blank_sheet_pinned_on_wall_faint_female_silhouette_outline",
+  "codes": [
+   "3.02#2"
+  ],
+  "est": 11.6
+ },
+ {
+  "id": "3-072",
   "act": 3,
   "name": "t39_a3_02_fading_footprints_dusty_road",
   "codes": [
@@ -637,7 +693,7 @@
   "est": 16.2
  },
  {
-  "id": "3-066",
+  "id": "3-073",
   "act": 3,
   "name": "t39_a3_03_southern_bus_window_night_towns",
   "codes": [
@@ -647,7 +703,7 @@
   "est": 15.3
  },
  {
-  "id": "3-067",
+  "id": "3-074",
   "act": 3,
   "name": "t39_a3_04_workplaces_cosmetics_eatery_bar",
   "codes": [
@@ -657,7 +713,7 @@
   "est": 17.3
  },
  {
-  "id": "3-068",
+  "id": "3-075",
   "act": 3,
   "name": "t39_a3_05_xiamen_coast_skyline_2016",
   "codes": [
@@ -667,7 +723,7 @@
   "est": 14.5
  },
  {
-  "id": "3-069",
+  "id": "3-076",
   "act": 3,
   "name": "t39_a3_06_elegant_woman_window_xiamen_night",
   "codes": [
@@ -677,7 +733,7 @@
   "est": 17.8
  },
  {
-  "id": "3-070",
+  "id": "3-077",
   "act": 3,
   "name": "t39_a3_07_upscale_restaurant_candlelit_toast",
   "codes": [
@@ -687,7 +743,7 @@
   "est": 13.4
  },
  {
-  "id": "3-071",
+  "id": "3-078",
   "act": 3,
   "name": "t39_a3_08_piano_violin_flowers_living_room",
   "codes": [
@@ -697,7 +753,7 @@
   "est": 15.6
  },
  {
-  "id": "3-072",
+  "id": "3-079",
   "act": 3,
   "name": "t39_a3_09_burning_paper_bowl_balcony",
   "codes": [
@@ -707,7 +763,7 @@
   "est": 14.8
  },
  {
-  "id": "3-073",
+  "id": "3-080",
   "act": 3,
   "name": "t39_a3_10_regular_customer_silhouette_at_bar",
   "codes": [
@@ -717,7 +773,7 @@
   "est": 17.6
  },
  {
-  "id": "3-074",
+  "id": "3-081",
   "act": 3,
   "name": "t39_a3_11_lakeside_bar_terrace_dusk",
   "codes": [
@@ -726,7 +782,7 @@
   "est": 11.8
  },
  {
-  "id": "3-075",
+  "id": "3-082",
   "act": 3,
   "name": "t39_a3_12_twenty_years_hiding_calendar_leaves",
   "codes": [
@@ -735,7 +791,7 @@
   "est": 5.5
  },
  {
-  "id": "3-076",
+  "id": "3-083",
   "act": 3,
   "name": "t39_a3_13_cloud_sword_police_command_room",
   "codes": [
@@ -744,17 +800,25 @@
   "est": 8.2
  },
  {
-  "id": "3-077",
+  "id": "3-084",
   "act": 3,
   "name": "t39_a3_14_face_recognition_camera_mall_ceiling",
   "codes": [
-   "3.05#3",
-   "3.05#4"
+   "3.05#3"
   ],
-  "est": 27.8
+  "est": 12.1
  },
  {
-  "id": "3-078",
+  "id": "3-085",
+  "act": 3,
+  "name": "t39_a3_14b_single_highlighted_outline_among_blurred_crowd_shapes_atrium",
+  "codes": [
+   "3.05#4"
+  ],
+  "est": 15.7
+ },
+ {
+  "id": "3-086",
   "act": 3,
   "name": "t39_a3_15_plainclothes_detectives_approach_counter",
   "codes": [
@@ -764,7 +828,7 @@
   "est": 18.7
  },
  {
-  "id": "3-079",
+  "id": "3-087",
   "act": 3,
   "name": "t39_a3_16_interview_desk_blank_card_dna_lab",
   "codes": [
@@ -774,17 +838,25 @@
   "est": 15.3
  },
  {
-  "id": "3-080",
+  "id": "3-088",
   "act": 3,
   "name": "t39_a3_17_escorted_silhouette_camera_flashes",
   "codes": [
-   "3.05#9",
-   "3.05#10"
+   "3.05#9"
   ],
-  "est": 22.0
+  "est": 12.9
  },
  {
-  "id": "3-081",
+  "id": "3-089",
+  "act": 3,
+  "name": "t39_a3_17b_thin_curved_sliver_of_light_on_dark_wall_like_faint_smile",
+  "codes": [
+   "3.05#10"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "3-090",
   "act": 3,
   "name": "t39_a3_18_broken_mirror_shard_curved_highlight",
   "codes": [
@@ -794,17 +866,25 @@
   "est": 15.3
  },
  {
-  "id": "3-082",
+  "id": "3-091",
   "act": 3,
   "name": "t39_a3_19_empty_chair_spotlight_bare_stage",
   "codes": [
-   "3.06#2",
-   "3.06#3"
+   "3.06#2"
   ],
-  "est": 22.6
+  "est": 8.5
  },
  {
-  "id": "3-083",
+  "id": "3-092",
+  "act": 3,
+  "name": "t39_a3_19b_thin_crescent_of_light_on_dark_theatre_curtain_edge",
+  "codes": [
+   "3.06#3"
+  ],
+  "est": 14.1
+ },
+ {
+  "id": "3-093",
   "act": 3,
   "name": "t39_a3_20_trophy_shelf_dim_lamp",
   "codes": [
@@ -813,7 +893,7 @@
   "est": 4.9
  },
  {
-  "id": "3-084",
+  "id": "3-094",
   "act": 3,
   "name": "t39_a3_21_filing_cabinet_locked_drawer",
   "codes": [
@@ -823,27 +903,43 @@
   "est": 16.7
  },
  {
-  "id": "3-085",
+  "id": "3-095",
   "act": 3,
   "name": "t39_a3_22_serene_salon_dog_sunlight_pendulum",
   "codes": [
-   "3.06#7",
-   "3.06#8"
+   "3.06#7"
   ],
-  "est": 22.3
+  "est": 9.3
  },
  {
-  "id": "3-086",
+  "id": "3-096",
+  "act": 3,
+  "name": "t39_a3_22b_swinging_pocket_watch_pendulum_leaving_light_trail_before_closed_door",
+  "codes": [
+   "3.06#8"
+  ],
+  "est": 12.9
+ },
+ {
+  "id": "3-097",
   "act": 3,
   "name": "t39_a3_23_shattered_glass_wall_luxury_room",
   "codes": [
-   "3.06#9",
-   "3.06#10"
+   "3.06#9"
   ],
-  "est": 22.0
+  "est": 12.7
  },
  {
-  "id": "3-087",
+  "id": "3-098",
+  "act": 3,
+  "name": "t39_a3_23b_cracked_porcelain_mask_standing_upright_alone_dim_light",
+  "codes": [
+   "3.06#10"
+  ],
+  "est": 9.3
+ },
+ {
+  "id": "3-099",
   "act": 3,
   "name": "t39_a3_24_proud_silhouette_before_big_window",
   "codes": [
@@ -853,7 +949,7 @@
   "est": 12.6
  },
  {
-  "id": "3-088",
+  "id": "3-100",
   "act": 3,
   "name": "t39_a3_25_split_silhouette_light_and_dark",
   "codes": [
@@ -862,7 +958,7 @@
   "est": 5.7
  },
  {
-  "id": "3-089",
+  "id": "3-101",
   "act": 3,
   "name": "t39_a3_26_dimming_stage_lights_empty_podium",
   "codes": [
@@ -872,7 +968,7 @@
   "est": 10.3
  },
  {
-  "id": "3-090",
+  "id": "3-102",
   "act": 3,
   "name": "t39_a3_27_detention_room_courtroom_ahead",
   "codes": [
@@ -883,7 +979,7 @@
   "est": 16.6
  },
  {
-  "id": "4-091",
+  "id": "4-103",
   "act": 4,
   "name": "t39_a4_01_nanchang_courthouse_exterior_dec_2020",
   "codes": [
@@ -893,7 +989,7 @@
   "est": 20.1
  },
  {
-  "id": "4-092",
+  "id": "4-104",
   "act": 4,
   "name": "t39_a4_02_millions_watching_live_broadcast_homes",
   "codes": [
@@ -903,7 +999,7 @@
   "est": 19.8
  },
  {
-  "id": "4-093",
+  "id": "4-105",
   "act": 4,
   "name": "t39_a4_03_courtroom_witness_stand_empty",
   "codes": [
@@ -913,7 +1009,7 @@
   "est": 19.0
  },
  {
-  "id": "4-094",
+  "id": "4-106",
   "act": 4,
   "name": "t39_a4_04_handkerchief_tissue_box_on_stand",
   "codes": [
@@ -923,7 +1019,7 @@
   "est": 15.1
  },
  {
-  "id": "4-095",
+  "id": "4-107",
   "act": 4,
   "name": "t39_a4_05_expert_silhouette_victim_playing_stage",
   "codes": [
@@ -933,17 +1029,25 @@
   "est": 14.8
  },
  {
-  "id": "4-096",
+  "id": "4-108",
   "act": 4,
   "name": "t39_a4_06_five_empty_chairs_row_stage",
   "codes": [
-   "4.04#3",
-   "4.04#4"
+   "4.04#3"
   ],
-  "est": 21.2
+  "est": 10.4
  },
  {
-  "id": "4-097",
+  "id": "4-109",
+  "act": 4,
+  "name": "t39_a4_06b_dimmer_lowering_light_small_object_beside_large_shadow_table",
+  "codes": [
+   "4.04#4"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "4-110",
   "act": 4,
   "name": "t39_a4_07_white_paper_innocence_false_halo",
   "codes": [
@@ -953,7 +1057,7 @@
   "est": 19.5
  },
  {
-  "id": "4-098",
+  "id": "4-111",
   "act": 4,
   "name": "t39_a4_08_puppet_strings_tyrant_silhouette",
   "codes": [
@@ -963,7 +1067,7 @@
   "est": 14.5
  },
  {
-  "id": "4-099",
+  "id": "4-112",
   "act": 4,
   "name": "t39_a4_09_self_pity_tears_rain_on_window",
   "codes": [
@@ -973,7 +1077,7 @@
   "est": 18.7
  },
  {
-  "id": "4-100",
+  "id": "4-113",
   "act": 4,
   "name": "t39_a4_10_cracked_mask_on_floor_courtroom",
   "codes": [
@@ -983,7 +1087,7 @@
   "est": 16.5
  },
  {
-  "id": "4-101",
+  "id": "4-114",
   "act": 4,
   "name": "t39_a4_11_fog_of_deception_courthouse_hall",
   "codes": [
@@ -993,7 +1097,7 @@
   "est": 12.8
  },
  {
-  "id": "4-102",
+  "id": "4-115",
   "act": 4,
   "name": "t39_a4_12_prosecutor_silhouette_questioning",
   "codes": [
@@ -1003,7 +1107,7 @@
   "est": 16.2
  },
  {
-  "id": "4-103",
+  "id": "4-116",
   "act": 4,
   "name": "t39_a4_13_hammer_blows_tower_of_excuses",
   "codes": [
@@ -1013,7 +1117,7 @@
   "est": 12.6
  },
  {
-  "id": "4-104",
+  "id": "4-117",
   "act": 4,
   "name": "t39_a4_14_dossier_archive_investigator_light",
   "codes": [
@@ -1023,17 +1127,25 @@
   "est": 14.0
  },
  {
-  "id": "4-105",
+  "id": "4-118",
+  "act": 4,
+  "name": "t39_a4_15a_lone_woman_silhouette_at_bank_counter_hall_from_behind",
+  "codes": [
+   "4.07#3"
+  ],
+  "est": 12.1
+ },
+ {
+  "id": "4-119",
   "act": 4,
   "name": "t39_a4_15_lone_woman_crowded_station_escape_chance",
   "codes": [
-   "4.07#3",
    "4.07#4"
   ],
-  "est": 24.2
+  "est": 12.1
  },
  {
-  "id": "4-106",
+  "id": "4-120",
   "act": 4,
   "name": "t39_a4_16_rental_flat_cash_split_table",
   "codes": [
@@ -1042,7 +1154,7 @@
   "est": 6.0
  },
  {
-  "id": "4-107",
+  "id": "4-121",
   "act": 4,
   "name": "t39_a4_17_hardware_shelf_rope_iron_bars_evening",
   "codes": [
@@ -1051,27 +1163,43 @@
   "est": 6.8
  },
  {
-  "id": "4-108",
+  "id": "4-122",
   "act": 4,
   "name": "t39_a4_18_abandoned_room_packed_bag_curtain_light",
   "codes": [
-   "4.07#7",
-   "4.07#8"
+   "4.07#7"
   ],
-  "est": 20.9
+  "est": 14.6
  },
  {
-  "id": "4-109",
+  "id": "4-123",
+  "act": 4,
+  "name": "t39_a4_18b_locked_plain_apartment_door_thin_line_of_light_beneath",
+  "codes": [
+   "4.07#8"
+  ],
+  "est": 6.3
+ },
+ {
+  "id": "4-124",
   "act": 4,
   "name": "t39_a4_19_survivor_witness_bench_courthouse_corridor",
   "codes": [
-   "4.07#9",
-   "4.07#10"
+   "4.07#9"
   ],
-  "est": 24.2
+  "est": 13.5
  },
  {
-  "id": "4-110",
+  "id": "4-125",
+  "act": 4,
+  "name": "t39_a4_19b_two_matched_shadows_moving_in_step_across_sunlit_wall",
+  "codes": [
+   "4.07#10"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "4-126",
   "act": 4,
   "name": "t39_a4_20_two_shadows_one_leading_dark_street",
   "codes": [
@@ -1081,7 +1209,7 @@
   "est": 18.7
  },
  {
-  "id": "4-111",
+  "id": "4-127",
   "act": 4,
   "name": "t39_a4_21_scales_of_justice_tilted_light",
   "codes": [
@@ -1090,7 +1218,7 @@
   "est": 4.9
  },
  {
-  "id": "4-112",
+  "id": "4-128",
   "act": 4,
   "name": "t39_a4_22_tears_cannot_erase_dossiers_damp_desk",
   "codes": [
@@ -1100,7 +1228,7 @@
   "est": 15.1
  },
  {
-  "id": "4-113",
+  "id": "4-129",
   "act": 4,
   "name": "t39_a4_23_light_through_courthouse_door_mask_drops",
   "codes": [
@@ -1110,7 +1238,7 @@
   "est": 10.3
  },
  {
-  "id": "4-114",
+  "id": "4-130",
   "act": 4,
   "name": "t39_a4_24_gavel_poised_verdict_hour",
   "codes": [
@@ -1119,17 +1247,25 @@
   "est": 3.0
  },
  {
-  "id": "5-115",
+  "id": "5-131",
   "act": 5,
   "name": "t39_a5_01_solid_evidence_binders_courtroom_table",
   "codes": [
-   "5.02#1",
-   "5.02#2"
+   "5.02#1"
   ],
-  "est": 20.9
+  "est": 8.5
  },
  {
-  "id": "5-116",
+  "id": "5-132",
+  "act": 5,
+  "name": "t39_a5_01b_wooden_gavel_beside_sealed_file_box_under_spotlight",
+  "codes": [
+   "5.02#2"
+  ],
+  "est": 12.4
+ },
+ {
+  "id": "5-133",
   "act": 5,
   "name": "t39_a5_02_empty_defendant_dock_courtroom",
   "codes": [
@@ -1139,7 +1275,7 @@
   "est": 12.3
  },
  {
-  "id": "5-117",
+  "id": "5-134",
   "act": 5,
   "name": "t39_a5_03_jiangxi_high_court_winter_exterior",
   "codes": [
@@ -1149,7 +1285,7 @@
   "est": 19.5
  },
  {
-  "id": "5-118",
+  "id": "5-135",
   "act": 5,
   "name": "t39_a5_04_nanchang_dawn_december_2023_skyline",
   "codes": [
@@ -1158,7 +1294,7 @@
   "est": 9.6
  },
  {
-  "id": "5-119",
+  "id": "5-136",
   "act": 5,
   "name": "t39_a5_05_family_visiting_room_empty_chairs",
   "codes": [
@@ -1167,7 +1303,7 @@
   "est": 5.5
  },
  {
-  "id": "5-120",
+  "id": "5-137",
   "act": 5,
   "name": "t39_a5_06_memorial_candle_beside_empty_bench",
   "codes": [
@@ -1177,7 +1313,7 @@
   "est": 19.0
  },
  {
-  "id": "5-121",
+  "id": "5-138",
   "act": 5,
   "name": "t39_a5_07_courthouse_pillars_scales_pale_sky",
   "codes": [
@@ -1187,7 +1323,7 @@
   "est": 13.7
  },
  {
-  "id": "5-122",
+  "id": "5-139",
   "act": 5,
   "name": "t39_a5_08_expert_silhouette_beside_blank_chalkboard",
   "codes": [
@@ -1197,7 +1333,7 @@
   "est": 16.2
  },
  {
-  "id": "5-123",
+  "id": "5-140",
   "act": 5,
   "name": "t39_a5_09_elegant_silhouette_gilded_mirror_cold_shadow",
   "codes": [
@@ -1208,7 +1344,7 @@
   "est": 19.4
  },
  {
-  "id": "5-124",
+  "id": "5-141",
   "act": 5,
   "name": "t39_a5_10_nightlife_street_one_figure_turns_away",
   "codes": [
@@ -1218,7 +1354,7 @@
   "est": 17.6
  },
  {
-  "id": "5-125",
+  "id": "5-142",
   "act": 5,
   "name": "t39_a5_11_empty_mirror_reflecting_empty_chair",
   "codes": [
@@ -1228,7 +1364,7 @@
   "est": 20.3
  },
  {
-  "id": "5-126",
+  "id": "5-143",
   "act": 5,
   "name": "t39_a5_12_open_hands_reaching_into_dark",
   "codes": [
@@ -1237,7 +1373,7 @@
   "est": 6.3
  },
  {
-  "id": "5-127",
+  "id": "5-144",
   "act": 5,
   "name": "t39_a5_13_old_wooden_shield_dawn_wall",
   "codes": [
@@ -1247,7 +1383,7 @@
   "est": 14.8
  },
  {
-  "id": "5-128",
+  "id": "5-145",
   "act": 5,
   "name": "t39_a5_14_heavens_net_over_night_mountains",
   "codes": [
@@ -1256,7 +1392,7 @@
   "est": 2.7
  },
  {
-  "id": "5-129",
+  "id": "5-146",
   "act": 5,
   "name": "t39_a5_15_hourglass_sand_run_out_dark_table",
   "codes": [
@@ -1265,7 +1401,7 @@
   "est": 10.2
  },
  {
-  "id": "5-130",
+  "id": "5-147",
   "act": 5,
   "name": "t39_a5_16_mask_falls_through_shaft_of_light",
   "codes": [
@@ -1274,7 +1410,7 @@
   "est": 8.8
  },
  {
-  "id": "5-131",
+  "id": "5-148",
   "act": 5,
   "name": "t39_a5_17_long_empty_road_to_bright_horizon",
   "codes": [
@@ -1283,7 +1419,7 @@
   "est": 8.2
  },
  {
-  "id": "5-132",
+  "id": "5-149",
   "act": 5,
   "name": "t39_a5_18_memorial_chrysanthemums_candles_hall",
   "codes": [
@@ -1293,7 +1429,7 @@
   "est": 17.0
  },
  {
-  "id": "5-133",
+  "id": "5-150",
   "act": 5,
   "name": "t39_a5_19_studio_closing_amber_lamp_empty_chair",
   "codes": [
@@ -1302,7 +1438,7 @@
   "est": 5.5
  },
  {
-  "id": "5-134",
+  "id": "5-151",
   "act": 5,
   "name": "t39_a5_20_studio_door_open_lit_corridor_goodbye",
   "codes": [
@@ -1311,7 +1447,7 @@
   "est": 6.8
  },
  {
-  "id": "5-135",
+  "id": "5-152",
   "act": 5,
   "name": "t39_a5_21_amber_eyes_closing_card_case_file_closed",
   "codes": [

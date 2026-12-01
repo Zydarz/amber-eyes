@@ -622,7 +622,7 @@ The high-stakes psychological war waged by Lieutenant Joseph Kozenczak and the D
 
         doc_lines.append("")
         doc_lines.append("**Thẻ chữ trên hình (Text Scrim / Overlay Card):**" if is_vi else ("**On-screen Overlay Cards:**" if is_en else "**画面表示テロップ（オーバーレイカード）：**"))
-        for ov in s_info["overlays"]:
+        for ov in s_info.get("overlays", []):
             key_id = ov.get("sau_cau") or ov.get("after_id")
             doc_lines.append(f"- `{key_id}` → *\"{ov['text']}\"* ({ov['dur_s']} s)")
         doc_lines.append("")
@@ -665,6 +665,15 @@ def update_tracking_table():
         print(f"Đã cập nhật thêm {len(new_rows)} dòng vào BangTheoDoi_TikTok.csv")
 
 if __name__ == "__main__":
+    # --- CHỐT 30/11/2026: kịch bản Tap06 đã lên bản 2 (50 câu, 23 nền dọc).
+    # Script này là BẢN 1 (CLIPS_DEF hard-code) → chạy lại sẽ GHI ĐÈ cả md v2 lẫn spec v2.
+    # Dùng .work/_build_tk_tap06_v2.py (parse md → spec) cho bản 2.
+    if "--force-v1" not in sys.argv:
+        print("CHẶN: script này sinh bản 1 (CLIPS_DEF hard-code) và sẽ ghi đè "
+              "KE_HOACH_CLIP_TAP06*.md + SPEC_AUDIO_CLIP_TAP06.json bản 2 (30/11/2026).\n"
+              "        Dùng:  py -3 .work/_build_tk_tap06_v2.py\n"
+              "        Nếu THẬT SỰ muốn ghi đè bản 2 bằng bản 1: thêm --force-v1")
+        raise SystemExit(1)
     for l in ["VI", "EN", "JA"]:
         build_for_lang(l)
     update_tracking_table()

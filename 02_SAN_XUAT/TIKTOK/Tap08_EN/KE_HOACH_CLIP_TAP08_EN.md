@@ -1,157 +1,164 @@
-# TIKTOK CLIP PRODUCTION PLAN — EPISODE 08 · "WHEN GENIUSES ARE BRAINWASHED"
+# TIKTOK CLIP PLAN — EPISODE 08 · "WHEN GENIUSES ARE BRAINWASHED"
 
-*Status: **Script completed, ready for verification prior to TTS generation** (L4)*
-*Single source of truth: `02_SAN_XUAT/Tap08/KeHoach_Video_Tap08.md` · `.work/script_tap08_EN.json` (218 lines)*
-*Auto-generated via `.work/_build_tk_tap08.py`*
+*Updated: 01/12/2026 · Status: **rewritten script (v2 — concise, suspenseful, curiosity-gap driven), ready for review before TTS** (L4)*
+*Backup: `.work/_cu/KE_HOACH_CLIP_TAP08_EN_cu_20261201.md`*
+*Parent plan: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md` · Machine-readable audio spec: `02_SAN_XUAT/TIKTOK/Tap08_EN/SPEC_AUDIO_CLIP_TAP08.json`*
+
 ---
 
-## 0. Executive Summary
+## 0. Summary
 
 | Item | Value |
 |---|---|
-| Total Clips | **5 clips** (TK1–TK4 narrative hooks + TK5 cult survival red flags) |
-| Spoken Lines | **52 lines** (TK1: 10, TK2: 10, TK3: 11, TK4: 11, TK5: 11) |
-| Framework | Psychological behavioral analysis based on 10 Core Markers (K10) |
-| Cast | Host (H), Detective (D), Psychologist (C), Dr. Hayashi Testimony (N2) |
-| Voice Engine | **Higgs Audio v3 + VoxCPM2 Reference Voices** |
-| Visuals | 9:16 Vertical background art adapted from 74 original 16:9 backgrounds |
-| Estimated Duration | Strictly within 45–95s TikTok gate (average 67–81s) |
+| Clips | **5 clips** (Part 1–5: standalone stories linked into a 5-part series) |
+| Total lines | **50 lines** (10 lines/clip — fast-paced, concise) |
+| Target duration | ~45–65 s/clip |
+| K10 coverage | All 10 core psychological & behavioral indicators of Episode 08 |
+| Language | English · Cast: Host (H), Detective (D), Psychologist (C), Dr. Hayashi (N2) |
+| TTS Engine | **Higgs Audio v3 + VoxCPM2 voice refs** |
+| Visuals | Reusing **vertical 9:16 backgrounds** `t8_*` (Q5: no burn-in text) |
+
 ---
 
-## 1. 5 Clips & Corresponding Psychological Markers (K10)
+## 1. 5-Clip Structure — Curiosity Gap Series
 
-| Clip | Markers | Theme | Visual Hook Card (0–3 s) | Duration |
+| Clip | Indicators | Creative Angle | Hook (0–3 s) | Lines |
 |---|---|---|---|---|
-| **TK1** | #1 · #9 | Intellectual Halo Effect & Existential Vacuum in Elite Youth | *"Valedictorians, chief cardiologists, cosmic p..."* | 76.5 s · 10 lines |
-| **TK2** | #6 · #8 | Dismantling Critical Faculties & Escalation of Coercive Control | *"Two hours of sleep, twenty hours of dark medi..."* | 74.5 s · 10 lines |
-| **TK3** | #5 · #7 | Moral Disengagement & Cognitive Neutralization (Cult Signature) | *"Taking human lives while truly believing it w..."* | 84.8 s · 11 lines |
-| **TK4** | #3 · #4 | Cognitive Compartmentalization & Collapse of Pathological Narcissism | *"Hands trained to save lives punctured sarin b..."* | 83.8 s · 11 lines |
-| **TK5** | #10 · #2 | Victimology & Four Vital Survival Red Flags Against Deceptive Coercion | *"Four vital survival red flags to never fall v..."* | 74.0 s · 11 lines |
+| **TK1** | #1 · #9 | **The Genius Paradox**: Valedictorians and chief surgeons kneeling before a fake-medicine peddler | *"Valedictorians, chief surgeons, top physicists — why did they kneel before a man who sold fake medicine?"* | 10 |
+| **TK2** | #6 · #8 | **Brainwashing Tech**: Two hours of sleep, twenty hours of meditation, and the PSI electrode helmet | *"Two hours of sleep, twenty hours of meditation in the dark, and an electrode helmet strapped to your head."* | 10 |
+| **TK3** | #5 · #7 | **Twisting the Concept of Poa**: Turning murder into an act of spiritual salvation | *"Taking human lives while truly believing you are performing an act of mercy to save their souls."* | 10 |
+| **TK4** | #3 · #4 | **Fall of a Surgeon & a Messiah**: Healing hands piercing poison bags, and a god trembling in a ceiling crawlspace | *"Hands that once performed open-heart surgery used an umbrella tip to puncture poison bags on a subway."* | 10 |
+| **TK5** | #4 · #10 | **Fall of a False Messiah**: Feigning madness in court and 13 death sentences closing 23 years | *"A self-proclaimed Messiah feigned madness in court — and faced the verdict after two decades."* | 10 |
 
 ---
 
-## 2. Detailed Clip Production Specs (Dialogue + Visuals + Audio)
+## 2. Clip Scripts & Direction
 
-### 2.1 CLIP TK1 — "The Elite Intellectual Paradox & The Existential Vacuum"
+### TK1 — "The Genius Paradox" (Part 1)
 
-*Estimated Duration: **76.5 s** (10 lines) · BGM `bgm_piano_minimal.mp3` (Act 1 — episode bed: bgm_piano_minimal.mp3) · SFX: amb_lab_equipment.wav (bed), fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_piano_minimal.mp3` · Arc: Paradox hook → Aum's elite brainpower → Existential emptiness → Intellectual hubris → YouTube CTA.*
 
-| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
-|---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.5 s | `t8_todai_red_gate_shadow`, `pull` | Valedictorians, chief cardiologists, cosmic physicists. Why did they kneel before a half-blind charlatan? | `Hook mở đầu — tạo tò mò` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.6 s | `t8_asahara_shadow_profile`, `push` | Yet groveling at the feet of this half-blind charlatan were the most distinguished minds of Japan. | `3.02#8` |
-| `TK1.01#3` | H | neutral | -0.02 | 0.6 s | `t8_todai_red_gate_shadow`, `still` | They surrendered their fortunes, their intellect, and their moral consciences to a man previously scorned by mainstream society. | `3.02#9` |
-| `TK1.01#4` | D | neutral | -0.02 | 0.6 s | `t8_dossier_elite_scientists`, `pan` | The academic pedigree of Aum’s inner sanctum left seasoned criminal investigators dumbfounded by the sheer concentration of intellect. | `3.03#1` |
-| `TK1.01#5` | D | neutral | -0.02 | 0.6 s | `t8_cardiac_surgery_theatre`, `still` | And most prominent of all, directing the cult's medical facilities was Doctor Ikuo Hayashi, an acclaimed cardiologist graduated from Keio University who had served as chief of staff at a major national hospital. | `3.03#6` |
-| `TK1.01#6` | C | neutral | -0.02 | 0.6 s | `t8_tokyo_stock_crash_1990`, `pull` | The explanation stems from a profound sociological and psychological crisis termed the Existential Vacuum. | `3.05#1` |
-| `TK1.01#7` | C | neutral | -0.02 | 0.6 s | `t8_moral_rationalization_books`, `still` | Many brilliant university graduates attained flawless test scores, yet inside they harbored absolute emptiness regarding life's ultimate purpose and ethical bearings. | `3.05#4` |
-| `TK1.01#8` | C | neutral | -0.02 | 0.6 s | `t8_fragile_boundary_mirror`, `push` | They held flawless empirical answers to the scientific question “How”, yet remained entirely paralyzed before the existential question “Why do we live”. | `3.05#5` |
-| `TK1.01#9` | H | neutral | -0.02 | 0.6 s | `t8_intellectual_hubris_chess`, `pan` | Highly educated individuals frequently possess a perilous psychological vulnerability: Intellectual Hubris. | `3.06#1` |
-| `TK1.01#10` | H | neutral | -0.02 | 0.0 s | `t8_tokyo_dawn_restored_peace`, `still` | Episode eight of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
-**On-Screen Overlay Cards:**
-- `TK1.01#1` → *"THE SCIENTIFIC GENIUS PARADOX"* (3.0 s)
-- `TK1.01#3` → *"UNPRECEDENTED CONCENTRATION OF ACADEMIC ELITES"* (2.5 s)
-- `TK1.01#4` → *"CHIEF CARDIOLOGIST FROM KEIO UNIVERSITY"* (2.5 s)
-- `TK1.01#5` → *"THE PSYCHOLOGICAL CRISIS: EXISTENTIAL VACUUM"* (2.5 s)
-- `TK1.01#8` → *"LETHAL VULNERABILITY: INTELLECTUAL HUBRIS"* (3.0 s)
+| ID | Role | Emotion | Speed | Pause | Background (9:16) | Motion | Line | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK1.01#1` | H | neutral | -0.02 | 0.4 | `tk08_todai_red_gate_shadow` | pull | Valedictorians, chief surgeons, top physicists — why did they kneel before a man who sold fake medicine? | `hook` |
+| `TK1.01#2` | H | neutral | -0.02 | 0.5 | `tk08_asahara_shadow_profile` | push | At the feet of that blind man knelt some of Japan's most brilliant minds. | `3.02#8` |
+| `TK1.01#3` | H | neutral | -0.02 | 0.5 | `tk08_todai_red_gate_shadow` | still | They surrendered their wealth, reason, and conscience to a man society once mocked. | `3.02#9` |
+| `TK1.01#4` | D | neutral | -0.02 | 0.5 | `tk08_dossier_elite_scientists` | pan | The Aum leadership dossier reveals an unprecedented concentration of elite intellect. | `3.03#1` |
+| `TK1.01#5` | D | neutral | -0.02 | 0.5 | `tk08_cardiac_surgery_theatre` | still | Running the cult's hospital was Dr. Ikuo Hayashi, a former chief cardiac surgeon. | `3.03#6` |
+| `TK1.01#6` | C | neutral | -0.02 | 0.5 | `tk08_tokyo_stock_crash_1990` | pull | The answer lies in a deep psychological phenomenon: existential emptiness. | `3.05#1` |
+| `TK1.01#7` | C | neutral | -0.02 | 0.5 | `tk08_moral_rationalization_books` | still | They scored top marks in school, yet their inner lives felt completely hollow. | `3.05#4` |
+| `TK1.01#8` | C | neutral | -0.02 | 0.5 | `tk08_fragile_boundary_mirror` | push | Science answered "how" things work, but left them lost on "why we live." | `3.05#5` |
+| `TK1.01#9` | H | neutral | -0.02 | 0.6 | `tk08_intellectual_hubris_chess` | pan | Brilliant minds often share one fatal blind spot: overwhelming intellectual hubris. | `3.06#1` |
+| `TK1.01#10` | H | neutral | -0.02 | 0.0 | `tk08_tokyo_dawn_restored_peace` | still | Why are geniuses so easy to manipulate? Watch Episode 8 in full via the link in bio. | `CTA` |
 
+---
 
-### 2.2 CLIP TK2 — "Systematic Physical Deprivation & The PSI Electrode Headgear"
+### TK2 — "The PSI Electrode Helmet" (Part 2)
 
-*Estimated Duration: **74.5 s** (10 lines) · BGM `bgm_ambient_deep.mp3` (Act 2 — episode bed: bgm_ambient_deep.mp3) · SFX: amb_dark_drone.wav (bed), fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_ambient_deep.mp3` · Arc: Chilling hook → Isolation & sleep deprivation → Prefrontal cortex shutdown → PSI helmet & LSD → YouTube CTA.*
 
-| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
-|---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.5 s | `t8_concrete_cell_isolation`, `pull` | Two hours of sleep, twenty hours of dark meditation, and a multi-thousand-dollar electrode skullcap. | `Hook mở đầu — tạo tò mò` |
-| `TK2.01#2` | H | neutral | -0.02 | 0.6 s | `t8_concrete_cell_isolation`, `still` | Within the barricaded compounds of Aum Shinrikyo, disciples were entirely severed from the outside world. | `4.02#1` |
-| `TK2.01#3` | H | neutral | -0.02 | 0.6 s | `t8_frontal_lobe_brain_scan`, `push` | Yet the most insidious weapon utilized to crush independent agency was the systematic physical exhaustion of the body. | `4.02#3` |
-| `TK2.01#4` | H | neutral | -0.02 | 0.6 s | `t8_hidden_ceiling_hideout`, `pan` | Members were restricted to two or three hours of sleep per night, coupled with a severely impoverished, nutrient-depleted diet. | `4.02#4` |
-| `TK2.01#5` | H | neutral | -0.02 | 0.6 s | `t8_frontal_lobe_brain_scan`, `still` | When the human physiology enters prolonged chronic exhaustion, the prefrontal cortex governing critical analysis and moral discretion deteriorates, rendering the individual completely compliant. | `4.02#6` |
-| `TK2.01#6` | D | neutral | -0.02 | 0.6 s | `t8_psi_headgear_electrodes`, `pull` | Criminal proceedings documented bizarre physical apparitions deployed by the cult to manipulate disciple neurology. | `4.03#1` |
-| `TK2.01#7` | D | neutral | -0.03 | 0.6 s | `t8_psi_headgear_electrodes`, `push` | They engineered an electrode-studded skullcap designated the Perfect Salvation Initiation, forcing disciples to wear it continuously for hours. | `4.03#2` |
-| `TK2.01#8` | D | neutral | -0.02 | 0.6 s | `t8_hallucinogen_ritual_hall`, `pan` | Furthermore, forensic teams discovered clandestine stockpiles of potent hallucinogens including LSD and psychotropic compounds administered during pitch-black initiations. | `4.03#5` |
-| `TK2.01#9` | D | neutral | -0.02 | 0.6 s | `t8_frontal_lobe_brain_scan`, `still` | Under the combined assault of chemical impairment and nervous system collapse, young intellectuals genuinely believed they witnessed divine halos, losing all capacity for skepticism. | `4.03#7` |
-| `TK2.01#10` | H | neutral | -0.02 | 0.0 s | `t8_tokyo_dawn_restored_peace`, `still` | Episode eight of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
-**On-Screen Overlay Cards:**
-- `TK2.01#1` → *"CLANDESTINE MIND CONTROL IN TOTAL ISOLATION"* (3.0 s)
-- `TK2.01#3` → *"CHRONIC EXHAUSTION CRUSHING INDEPENDENT WILL"* (2.5 s)
-- `TK2.01#4` → *"PREFRONTAL CORTEX FUNCTIONAL COLLAPSE"* (2.5 s)
-- `TK2.01#6` → *"PSI BRAINWAVE SYNCHRONIZATION HEADGEAR"* (2.5 s)
-- `TK2.01#8` → *"CHEMICAL MANIPULATION ERASING SKEPTICISM"* (3.0 s)
+| ID | Role | Emotion | Speed | Pause | Background (9:16) | Motion | Line | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK2.01#1` | H | neutral | -0.02 | 0.4 | `tk08_concrete_cell_isolation` | pull | Two hours of sleep, twenty hours of meditation in the dark, and an electrode helmet strapped to your head. | `hook` |
+| `TK2.01#2` | H | neutral | -0.02 | 0.5 | `tk08_concrete_cell_isolation` | still | Inside Aum's closed compounds, followers were completely cut off from the outside world. | `4.02#1` |
+| `TK2.01#3` | H | neutral | -0.02 | 0.5 | `tk08_frontal_lobe_brain_scan` | push | Their most ruthless weapon was systematic physical exhaustion to erase free will. | `4.02#3` |
+| `TK2.01#4` | H | neutral | -0.02 | 0.5 | `tk08_hidden_ceiling_hideout` | pan | Members slept only two to three hours a day on a severely nutrient-deficient diet. | `4.02#4` |
+| `TK2.01#5` | H | neutral | -0.02 | 0.5 | `tk08_frontal_lobe_brain_scan` | still | Under chronic exhaustion, the prefrontal cortex shuts down, leaving total obedience. | `4.02#6` |
+| `TK2.01#6` | D | neutral | -0.02 | 0.5 | `tk08_psi_headgear_electrodes` | pull | Investigators also uncovered bizarre devices built to manipulate followers' brains. | `4.03#1` |
+| `TK2.01#7` | D | neutral | -0.03 | 0.5 | `tk08_psi_headgear_electrodes` | push | They invented the PSI headgear, lined with electrodes, worn for hours on end. | `4.03#2` |
+| `TK2.01#8` | D | neutral | -0.02 | 0.5 | `tk08_hallucinogen_ritual_hall` | pan | The cult also secretly dosed disciples with powerful hallucinogens like LSD during dark rituals. | `4.03#5` |
+| `TK2.01#9` | D | neutral | -0.02 | 0.6 | `tk08_frontal_lobe_brain_scan` | still | Under chemical influence, young intellectuals truly believed they saw their guru's divine aura. | `4.03#7` |
+| `TK2.01#10` | H | neutral | -0.02 | 0.0 | `tk08_tokyo_dawn_restored_peace` | still | Uncover Aum's full brainwashing apparatus in Episode 8, link in bio. | `CTA` |
 
+---
 
-### 2.3 CLIP TK3 — "Cult Brainwashing & The Perversion of Poa Doctrine"
+### TK3 — "Twisting the Concept of Poa" (Part 3)
 
-*Estimated Duration: **84.8 s** (11 lines) · BGM `bgm_sub_drone.mp3` (Act 3 — episode bed: bgm_sub_drone.mp3) · SFX: amb_dark_drone.wav (bed), fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_sub_drone.mp3` · Arc: Moral paradox hook → Original Poa → Twisted doctrine → Moral neutralization & externalized blame → YouTube CTA.*
 
-| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
-|---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.5 s | `t8_poa_twisted_doctrine`, `pull` | Taking human lives while truly believing it was an act of holy mercy to save their souls. | `Hook mở đầu — tạo tò mò` |
-| `TK3.01#2` | H | neutral | -0.02 | 0.6 s | `t8_poa_twisted_doctrine`, `still` | Yet the most psychologically catastrophic weapon Asahara deployed to dissolve the ethical oaths of physicians and scientists was the grotesque subversion of Poa. | `4.04#1` |
-| `TK3.01#3` | H | neutral | -0.02 | 0.6 s | `t8_buddhist_mandala_distortion`, `pan` | Within Tibetan Buddhist tradition, Poa represents a serene meditative discipline intended to facilitate the conscious transference of consciousness at the moment of death. | `4.04#2` |
-| `TK3.01#4` | H | neutral | -0.02 | 0.6 s | `t8_broken_hippocratic_oath`, `push` | Yet Asahara twisted that sacred concept into a perverse doctrine justifying the physical liquidation of human life. | `4.04#3` |
-| `TK3.01#5` | C | neutral | -0.02 | 0.6 s | `t8_apocalypse_prophecy_scroll`, `pan` | Asahara preached that secular society was irreparably tainted and hurtling toward an inevitable nuclear holocaust. | `4.05#1` |
-| `TK3.01#6` | C | neutral | -0.02 | 0.6 s | `t8_devotion_altar_kneeling`, `still` | He proclaimed that if ordinary human beings continued living, they would merely accumulate further negative karma and inevitably plummet into subterranean hells. | `4.05#2` |
-| `TK3.01#7` | C | neutral | -0.02 | 0.6 s | `t8_weapons_of_mass_destruction`, `pull` | Consequently, terminating their earthly existence before they could commit further karmic offenses was not murder, but an act of supreme mercy liberating their souls. | `4.05#3` |
-| `TK3.01#8` | C | neutral | -0.02 | 0.6 s | `t8_moral_rationalization_books`, `still` | This constitutes the ultimate manifestation of Moral Disengagement and Cognitive Neutralization. | `4.05#5` |
-| `TK3.01#9` | C | neutral | -0.02 | 0.6 s | `t8_devotion_altar_kneeling`, `push` | Simultaneously, the externalization of agency convinced them they were merely passive instruments executing the cosmic will of the Supreme Master. | `4.05#7` |
-| `TK3.01#10` | C | neutral | -0.02 | 0.6 s | `t8_moral_rationalization_books`, `pan` | This diabolical cognitive pivot thoroughly dismantled every natural moral barrier within the minds of the nation's scientific elite. | `4.05#8` |
-| `TK3.01#11` | H | neutral | -0.02 | 0.0 s | `t8_tokyo_dawn_restored_peace`, `still` | Episode eight of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
-**On-Screen Overlay Cards:**
-- `TK3.01#1` → *"CONSCIENCE-CRUSHING WEAPON: PERVERTED POA"* (3.0 s)
-- `TK3.01#3` → *"REPACKAGING HOMICIDE AS SUBLIME COMPASSION"* (2.5 s)
-- `TK3.01#5` → *"APOCALYPTIC PROPHECIES FUELING EXTREMISM"* (2.5 s)
-- `TK3.01#6` → *"THE ZENITH OF MORAL DISENGAGEMENT"* (2.5 s)
-- `TK3.01#8` → *"EXTERNALIZING AGENCY TO THE SUPREME MASTER"* (3.0 s)
+| ID | Role | Emotion | Speed | Pause | Background (9:16) | Motion | Line | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK3.01#1` | H | neutral | -0.02 | 0.4 | `tk08_poa_twisted_doctrine` | pull | Taking human lives while truly believing you are performing an act of mercy to save their souls. | `hook` |
+| `TK3.01#2` | H | neutral | -0.02 | 0.5 | `tk08_poa_twisted_doctrine` | still | Asahara's deadliest weapon against doctors and scientists was twisting the concept of Poa. | `4.04#1` |
+| `TK3.01#3` | H | neutral | -0.02 | 0.5 | `tk08_buddhist_mandala_distortion` | pan | In Tibetan Buddhism, Poa is a peaceful meditation for transferring consciousness at death. | `4.04#2` |
+| `TK3.01#4` | H | neutral | -0.02 | 0.5 | `tk08_broken_hippocratic_oath` | push | Asahara hijacked that sacred practice to justify taking human lives. | `4.04#3` |
+| `TK3.01#5` | C | neutral | -0.02 | 0.5 | `tk08_apocalypse_prophecy_scroll` | pan | He preached that nuclear apocalypse was imminent and ordinary people were accumulating bad karma. | `4.05#1-2` |
+| `TK3.01#6` | C | neutral | -0.02 | 0.5 | `tk08_weapons_of_mass_destruction` | pull | Ending their lives was framed as ultimate compassion to liberate their souls. | `4.05#3` |
+| `TK3.01#7` | C | neutral | -0.02 | 0.5 | `tk08_moral_rationalization_books` | still | This is the peak of moral neutralization and conscience disconnection. | `4.05#5` |
+| `TK3.01#8` | C | neutral | -0.02 | 0.5 | `tk08_devotion_altar_kneeling` | push | Externalizing responsibility made them believe they were merely instruments of a higher will. | `4.05#7` |
+| `TK3.01#9` | C | neutral | -0.02 | 0.6 | `tk08_moral_rationalization_books` | pan | This cognitive shift dismantled every natural moral barrier in their minds. | `4.05#8` |
+| `TK3.01#10` | H | neutral | -0.02 | 0.0 | `tk08_tokyo_dawn_restored_peace` | still | Watch the full psychological breakdown of Aum Shinrikyo via the link in bio. | `CTA` |
 
+---
 
-### 2.4 CLIP TK4 — "Tears of the Keio Cardiologist & The Collapse of the Messiah"
+### TK4 — "A Surgeon's Tears & A Messiah in the Ceiling" (Part 4)
 
-*Estimated Duration: **83.8 s** (11 lines) · BGM `bgm_violin_heart.mp3` (Act 4 — episode bed: bgm_violin_heart.mp3) · SFX: amb_courtroom.wav (bed), fx_gavel_triple.wav, fx_door_metal_slam.wav, fx_stinger.wav*
+*BGM: `bgm_violin_heart.mp3` · Arc: Contrast hook → Dr. Hayashi's umbrella → Courtroom confession → Asahara's arrest in crawlspace → YouTube CTA.*
 
-| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
-|---|---|---|---|---|---|---|---|
-| `TK4.01#1` | H | neutral | -0.02 | 0.5 s | `t8_dr_hayashi_umbrella_subway`, `pull` | Hands trained to save lives punctured sarin bags. And the self-proclaimed messiah trembled in a ceiling crawl space. | `Hook mở đầu — tạo tò mò` |
-| `TK4.01#2` | H | neutral | -0.02 | 0.6 s | `t8_dr_hayashi_umbrella_subway`, `still` | That diabolical rationalization totally extinguished the conscience of Doctor Ikuo Hayashi, a man who had once headed an acclaimed hospital cardiology department. | `4.06#1` |
-| `TK4.01#3` | H | neutral | -0.02 | 0.6 s | `t8_cardiac_surgery_theatre`, `push` | Hands that had performed hundreds of delicate cardiac surgeries to preserve human life now became the instrument of an unspeakable crime. | `4.06#2` |
-| `TK4.01#4` | H | neutral | -0.02 | 0.6 s | `t8_dr_hayashi_umbrella_subway`, `pan` | On the morning of March 20, the very hands that had saved thousands of patients punctured two sarin pouches aboard the Chiyoda Line. | `4.06#3` |
-| `TK4.01#5` | N2 | sad | -0.02 | 0.6 s | `t8_grand_courtroom_proceedings`, `still` | Standing before this court, I seek no forgiveness whatsoever for myself. | `4.08#1` |
-| `TK4.01#6` | N2 | sad | -0.02 | 0.6 s | `t8_tokyo_court_witness_stand`, `pull` | I was once a physician sworn by solemn oath to preserve human life at all costs. | `4.08#2` |
-| `TK4.01#7` | N2 | sad | -0.02 | 0.6 s | `t8_broken_hippocratic_oath`, `push` | I betrayed the sacred Hippocratic Oath that I had etched into my heart throughout the years of my youth. | `4.08#3` |
-| `TK4.01#8` | N2 | sad | -0.02 | 0.6 s | `t8_tokyo_court_witness_stand`, `still` | Yet I permitted blind dogma to paralyze my intellect, inflicting irreparable suffering upon innocent fellow human beings. | `4.08#4` |
-| `TK4.01#9` | H | neutral | -0.02 | 0.6 s | `t8_hidden_ceiling_hideout`, `pan` | On May 16, 1995, law enforcement discovered Shoko Asahara cowering within a tiny crawl space concealed between the second and third floors of Satyam Number 6. | `4.09#6` |
-| `TK4.01#10` | H | neutral | -0.02 | 0.6 s | `t8_hidden_ceiling_hideout`, `pull` | The man who had proclaimed himself the savior of humanity sat huddled in absolute darkness, trembling beside bundles of cash totaling nearly ten million yen and solid gold bars. | `4.09#7` |
-| `TK4.01#11` | H | neutral | -0.02 | 0.0 s | `t8_tokyo_dawn_restored_peace`, `still` | Episode eight of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
-**On-Screen Overlay Cards:**
-- `TK4.01#1` → *"THE MORAL EXTINCTION OF AN ACCLAIMED SURGEON"* (3.0 s)
-- `TK4.01#3` → *"TRAGIC MORNING ABOARD THE CHIYODA LINE"* (2.5 s)
-- `TK4.01#4` → *"COURTROOM TESTIMONY: ASKING NO FORGIVENESS"* (2.5 s)
-- `TK4.01#6` → *"BETRAYAL OF THE SACRED HIPPOCRATIC OATH"* (2.5 s)
-- `TK4.01#8` → *"MAY 16, 1995: THE FALSE SAVIOR COWERING IN DARKNESS"* (3.0 s)
+| ID | Role | Emotion | Speed | Pause | Background (9:16) | Motion | Line | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK4.01#1` | H | neutral | -0.02 | 0.4 | `tk08_dr_hayashi_umbrella_subway` | pull | Hands that once performed open-heart surgery used an umbrella tip to puncture poison bags on a subway. | `hook` |
+| `TK4.01#2` | H | neutral | -0.02 | 0.5 | `tk08_cardiac_surgery_theatre` | push | Twisted doctrine completely paralyzed the conscience of cardiac surgeon Dr. Ikuo Hayashi. | `4.06#1-2` |
+| `TK4.01#3` | H | neutral | -0.02 | 0.5 | `tk08_dr_hayashi_umbrella_subway` | pan | On the morning of March 20, he punctured two sarin bags on the Chiyoda subway line. | `4.06#3` |
+| `TK4.01#4` | N2 | sad | -0.03 | 0.5 | `tk08_grand_courtroom_proceedings` | still | Before this court, I am not seeking any forgiveness for myself. | `4.08#1` |
+| `TK4.01#5` | N2 | sad | -0.03 | 0.5 | `tk08_tokyo_court_witness_stand` | pull | I was once a doctor sworn to protect human life at all costs. | `4.08#2` |
+| `TK4.01#6` | N2 | sad | -0.03 | 0.5 | `tk08_broken_hippocratic_oath` | push | I betrayed the sacred Hippocratic Oath I carried in my heart throughout my youth. | `4.08#3` |
+| `TK4.01#7` | N2 | sad | -0.03 | 0.6 | `tk08_tokyo_court_witness_stand` | still | I let blind dogma paralyze my reason and inflicted irreversible pain on innocent people. | `4.08#4` |
+| `TK4.01#8` | H | neutral | -0.02 | 0.5 | `tk08_hidden_ceiling_hideout` | pan | On May 16, 1995, police found Asahara hiding inside a cramped ceiling crawlspace. | `4.09#6` |
+| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk08_hidden_ceiling_hideout` | pull | The self-proclaimed Messiah trembled in the dark beside nearly ten million yen in cash. | `4.09#7` |
+| `TK4.01#10` | H | neutral | -0.02 | 0.0 | `tk08_tokyo_dawn_restored_peace` | still | The full story of the Tokyo subway attack is in Episode 8, link in bio. | `CTA` |
 
+---
 
-### 2.5 CLIP TK5 — "Four Survival Red Flags to Defeat Cult Mind Manipulation"
+### TK5 — "Fall of a False Messiah & 13 Death Sentences" (Part 5)
 
-*Estimated Duration: **74.0 s** (11 lines) · BGM `bgm_piano_warm.mp3` (Act 5 — episode bed: bgm_piano_warm.mp3) · SFX: amb_office_night.wav (bed), fx_paper_folder.wav, fx_stinger.wav*
+*BGM: `bgm_piano_warm.mp3` · Arc: Feigning madness hook → Narcissistic collapse → 13 death sentences → Dr. Hayashi's life sentence → July 2018 executions → YouTube CTA.*
 
-| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
-|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.5 s | `t8_redflag1_social_isolation`, `pull` | Four vital survival red flags to never fall victim to malicious psychological manipulation. | `Hook mở đầu — tạo tò mò` |
-| `TK5.01#2` | H | neutral | -0.02 | 0.6 s | `t8_redflag1_social_isolation`, `still` | To safeguard ourselves and our loved ones against predatory groups employing deceptive mind control, Amber Eyes synthesizes four vital survival red flags from this historical case: | `5.06#1` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.6 s | `t8_redflag1_social_isolation`, `push` | First Red Flag: Strategic social isolation and the severing of support networks. | `5.06#2` |
-| `TK5.01#4` | H | neutral | -0.02 | 0.6 s | `t8_redflag1_social_isolation`, `pan` | Any healthy organization respects your family and external social relationships; if a group seeks to detach you from loved ones and control your information intake, walk away immediately. | `5.06#3` |
-| `TK5.01#5` | H | neutral | -0.02 | 0.6 s | `t8_redflag2_physical_exhaustion`, `pull` | Second Red Flag: Systematic physical exhaustion engineered to dismantle critical faculties. | `5.06#4` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.6 s | `t8_redflag3_cult_of_personality`, `still` | Third Red Flag: Absolute personal veneration and the prohibition of critical inquiry. | `5.06#7` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.6 s | `t8_redflag3_cult_of_personality`, `push` | An authentic mentor constantly encourages disciples to think independently and test empirical truth; only charlatans claim their word supersedes civil law and condemn honest doubt as sin. | `5.06#8` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.6 s | `t8_redflag4_moral_inversion`, `pan` | Fourth Red Flag: Moral inversion and the incitement of societal hostility. | `5.06#9` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.6 s | `t8_redflag4_moral_inversion`, `still` | Resolutely reject any ideology preaching that inflicting harm upon others is an act of benevolent mercy serving a grand cause. | `5.06#10` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.6 s | `t8_tokyo_dawn_restored_peace`, `pull` | Always remember that no noble objective can ever justify cruel and dehumanizing methodologies. | `5.06#11` |
-| `TK5.01#11` | H | neutral | -0.02 | 0.0 s | `t8_tokyo_dawn_restored_peace`, `still` | Episode eight of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
-**On-Screen Overlay Cards:**
-- `TK5.01#1` → *"FOUR SURVIVAL RED FLAGS AGAINST CULT COERCION"* (3.0 s)
-- `TK5.01#2` → *"RED FLAG 1: STRATEGIC SOCIAL ISOLATION"* (2.5 s)
-- `TK5.01#4` → *"RED FLAG 2: SYSTEMATIC PHYSICAL EXHAUSTION"* (2.5 s)
-- `TK5.01#5` → *"RED FLAG 3: ABSOLUTE CULT OF PERSONALITY"* (2.5 s)
-- `TK5.01#7` → *"RED FLAG 4: MORAL INVERSION JUSTIFYING CRUELTY"* (2.5 s)
-- `TK5.01#9` → *"NO NOBLE OBJECTIVE CAN JUSTIFY CRUEL METHODOLOGY"* (3.0 s)
+| ID | Role | Emotion | Speed | Pause | Background (9:16) | Motion | Line | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk08_tokyo_court_gavel_strike` | push | A self-proclaimed Messiah feigned madness in court — and faced the verdict after two decades. | `hook` |
+| `TK5.01#2` | H | neutral | -0.02 | 0.5 | `tk08_grand_courtroom_proceedings` | still | The Aum Shinrikyo trials dragged on for more than twenty years. | `5.02#1` |
+| `TK5.01#3` | H | neutral | -0.02 | 0.5 | `tk08_tokyo_court_gavel_strike` | pan | Before the bench, Asahara muttered nonsense and refused to communicate with anyone. | `5.02#2` |
+| `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk08_fragile_boundary_mirror` | push | It was a textbook narcissistic collapse once all his privileges were stripped away. | `5.02#3` |
+| `TK5.01#5` | C | neutral | -0.02 | 0.5 | `tk08_concrete_cell_isolation` | pull | He chose total silence over admitting the humiliating failure of his grand delusion. | `5.02#6` |
+| `TK5.01#6` | D | neutral | -0.02 | 0.5 | `tk08_thirteen_death_verdicts` | pan | Japan's Supreme Court handed death sentences to Asahara and twelve key disciples. | `5.03#1` |
+| `TK5.01#7` | D | neutral | -0.02 | 0.5 | `tk08_dossier_elite_scientists` | still | Dr. Ikuo Hayashi, who cooperated and showed genuine remorse, received life in prison. | `5.03#3` |
+| `TK5.01#8` | D | neutral | -0.02 | 0.5 | `tk08_iron_gate_closing` | push | In July 2018, all thirteen death sentences were officially carried out by hanging. | `5.03#5` |
+| `TK5.01#9` | H | neutral | -0.02 | 0.6 | `tk08_matsumoto_court_dossier` | pull | The executions closed a dark chapter that haunted Japan for twenty-three years. | `5.03#6` |
+| `TK5.01#10` | H | neutral | -0.02 | 0.0 | `tk08_tokyo_dawn_restored_peace` | still | Watch the complete Episode 8 dossier on Amber Eyes YouTube, link in bio. | `CTA` |
 
+---
+
+## 3. TikTok Captions & Hashtags
+
+> Note: Enable the **"AI-generated content"** toggle when posting per `KE_HOACH_TIKTOK.md` §2.2.
+
+### TK1 — The Genius Paradox
+> Valedictorians, chief surgeons, top physicists — why did they kneel before a man who sold fake medicine? Unpacking existential emptiness and intellectual hubris.
+> Watch the full Episode 08 analysis on **Amber Eyes** YouTube — link in bio.
+> *(AI-generated voice and illustrations used)*
+> `#AmberEyes #CriminalPsychology #AumShinrikyo #TrueCrime #CultPsychology`
+
+### TK2 — The PSI Electrode Helmet
+> Two hours of sleep, twenty hours of meditation in the dark, and an electrode helmet strapped to your head. How Aum systematically erased critical thinking.
+> Watch full Episode 08 on **Amber Eyes** YouTube — link in bio.
+> *(AI-generated voice and illustrations used)*
+> `#AmberEyes #Brainwashing #MindControl #TrueCrime #Psychology`
+
+### TK3 — Twisting the Concept of Poa
+> Taking human lives while truly believing it's an act of mercy. Inside the moral neutralization technique that broke the conscience of elite scientists.
+> Watch the full breakdown in Episode 08 on **Amber Eyes** YouTube — link in bio.
+> *(AI-generated voice and illustrations used)*
+> `#AmberEyes #CriminalPsychology #AumShinrikyo #TrueCrime #MoralDisengagement`
+
+### TK4 — A Surgeon's Tears & A Messiah in the Ceiling
+> Hands that once saved lives punctured sarin bags on a Tokyo subway. Dr. Ikuo Hayashi's haunting courtroom confession vs. Asahara trembling in a ceiling crawlspace.
+> Watch the full story in Episode 08 on **Amber Eyes** YouTube — link in bio.
+> *(AI-generated voice and illustrations used)*
+> `#AmberEyes #TokyoSubway #TrueCrime #CriminalPsychology #CaseFile`
+
+### TK5 — Fall of a False Messiah & 13 Death Sentences
+> A self-proclaimed Messiah feigned madness and muttered nonsense in court. After two decades of trials, 13 death sentences finally closed a 23-year dark chapter in Japan.
+> Watch the complete Episode 08 dossier on **Amber Eyes** YouTube — link in bio.
+> *(AI-generated voice and illustrations used)*
+> `#AmberEyes #AumShinrikyo #CriminalPsychology #TrueCrime #CaseFile`

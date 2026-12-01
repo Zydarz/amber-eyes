@@ -93,9 +93,16 @@
   {
     "name": "t39_a1_14_empty_teacher_desk_abandoned",
     "act": 1,
-    "sentences": "1.04#7,1.04#8",
+    "sentences": "1.04#7",
     "desc": "Bàn giáo viên bỏ trống, cặp tài liệu và áo khoác còn lại.",
     "prompt": "Empty teacher desk in a deserted classroom, a neat satchel and folded cardigan left behind, dusty light, door ajar, nothing written anywhere."
+  },
+  {
+    "name": "t39_a1_14b_school_corridor_row_of_classroom_doors_single_window_of_light_far_end",
+    "act": 1,
+    "sentences": "1.04#8",
+    "desc": "Hành lang trường với dãy cửa lớp và một ô sáng ở cuối — đồng nghiệp không dám tin.",
+    "prompt": "Empty school corridor with a row of plain classroom doors and a single window of light at the far end, colleagues disbelief, no people, no signs, no writing."
   },
   {
     "name": "t39_a1_15_white_blouse_on_hook_cramped_room",
@@ -142,9 +149,16 @@
   {
     "name": "t39_a1_21_young_woman_crossroads_bus_station",
     "act": 1,
-    "sentences": "1.05#9,1.05#10",
+    "sentences": "1.05#9",
     "desc": "Cô gái trẻ đứng trước ngã rẽ cuộc đời, bến xe lúc rạng sáng.",
     "prompt": "Young woman silhouette with a small suitcase standing at a lonely bus station platform at dawn in 1995, mist, empty benches."
+  },
+  {
+    "name": "t39_a1_21b_thin_fracture_line_spreading_across_glass_pane_cold_dawn",
+    "act": 1,
+    "sentences": "1.05#10",
+    "desc": "Đường nứt mảnh lan trên tấm kính trong ánh bình minh lạnh — đứt gãy đạo đức.",
+    "prompt": "Thin fracture line spreading across a glass pane in cold dawn light, the break of moral bonds, no people, no writing."
   },
   {
     "name": "t39_a1_22_family_table_empty_chair",
@@ -163,9 +177,16 @@
   {
     "name": "t39_a1_24_expert_silhouette_dark_study",
     "act": 1,
-    "sentences": "1.07#2,1.07#3",
+    "sentences": "1.07#2",
     "desc": "Phòng làm việc của chuyên gia: bóng người nữ bên đèn bàn và sách tâm lý.",
     "prompt": "Silhouette of a woman expert at a desk in a dark study, shelves of books with completely blank spines, a desk lamp, face fully in shadow."
+  },
+  {
+    "name": "t39_a1_24b_lit_window_with_hidden_second_glow_behind_curtain_night",
+    "act": 1,
+    "sentences": "1.07#3",
+    "desc": "Ô cửa sáng đèn bàn, sau rèm lấp ló ánh sáng thứ hai — khao khát được chú ý và kịch tính.",
+    "prompt": "Lit window of a quiet home at night with a hidden second colored glow flickering behind the curtain seen from outside, secret craving for thrill, no people, no signs, no writing."
   },
   {
     "name": "t39_a1_25_iron_chain_two_silhouettes",
@@ -303,9 +324,16 @@
   {
     "name": "t39_a2_11_old_telephone_woman_with_cloth_bag",
     "act": 2,
-    "sentences": "2.04#13,2.04#14",
+    "sentences": "2.04#13",
     "desc": "Chiếc điện thoại bàn cũ và bóng người phụ nữ cầm túi tiền.",
     "prompt": "Old rotary telephone on a plain table in a dim room, a faint silhouette of a woman in the doorway holding a cloth bag, face hidden."
+  },
+  {
+    "name": "t39_a2_11b_city_skyline_summer_dusk_heavy_dark_clouds_gathering",
+    "act": 2,
+    "sentences": "2.04#14",
+    "desc": "Đường chân trời thành phố chiều hè, mây đen nặng kéo tới — đỉnh điểm tàn bạo sắp đến.",
+    "prompt": "City skyline at summer dusk under heavy gathering dark clouds, a peak of cruelty approaching, distant windows lit, no people, no signs, no writing."
   },
   {
     "name": "t39_a2_12_hefei_dance_hall_july_1999",
@@ -317,9 +345,16 @@
   {
     "name": "t39_a2_13_empty_iron_cage_bare_room",
     "act": 2,
-    "sentences": "2.04#17,2.04#18",
+    "sentences": "2.04#17",
     "desc": "Chiếc lồng sắt lớn trống không trong căn phòng trống.",
     "prompt": "Large empty welded iron cage standing in the middle of a bare rental room, concrete floor, one bare bulb overhead, no one present."
+  },
+  {
+    "name": "t39_a2_13b_worn_carpenter_plane_and_stool_in_bare_rented_room",
+    "act": 2,
+    "sentences": "2.04#18",
+    "desc": "Chiếc bào gỗ cũ và ghế đẩu trong phòng trọ trống — người thợ mộc nghèo bị dụ về.",
+    "prompt": "Worn carpenter hand plane and a wooden stool in a bare rented room with a closed door, a poor craftsman lured away, dim warm lamp, no people, no writing."
   },
   {
     "name": "t39_a2_14_market_lane_carpenter_toolbox",
@@ -401,9 +436,16 @@
   {
     "name": "t39_a2_25_silhouette_seated_facing_blank_wall",
     "act": 2,
-    "sentences": "2.06#7,2.06#8",
+    "sentences": "2.06#7",
     "desc": "Bóng người ngồi lặng trong phòng thẩm vấn, đối diện bức tường trắng.",
     "prompt": "Lone silhouette seated motionless in an interrogation room facing a bare wall, bright lamp behind, face in shadow."
+  },
+  {
+    "name": "t39_a2_25b_sculptor_bench_half_carved_dark_clay_head_single_lamp",
+    "act": 2,
+    "sentences": "2.06#8",
+    "desc": "Bàn nhà điêu khắc với khối đất sét tối đang nặn dở dưới một ngọn đèn — tác phẩm do chính hắn nhào nặn.",
+    "prompt": "Sculptor workbench with a half-carved dark clay head with no facial detail and tools under a single lamp, a creation shaped by its maker, no people, no writing."
   },
   {
     "name": "t39_a2_26_blank_face_wall_clock_stillness",
@@ -443,9 +485,16 @@
   {
     "name": "t39_a3_01_empty_courtyard_behind_courthouse_dawn",
     "act": 3,
-    "sentences": "3.02#1,3.02#2",
+    "sentences": "3.02#1",
     "desc": "Sân trống lạnh buổi sớm sau toà án năm chín mươi chín, bí mật theo người tình xuống mồ.",
     "prompt": "Empty grey courtyard behind a Chinese courthouse at dawn in December 1999, wet stone floor, a lone barred window, no people, mist."
+  },
+  {
+    "name": "t39_a3_01b_blank_sheet_pinned_on_wall_faint_female_silhouette_outline",
+    "act": 3,
+    "sentences": "3.02#2",
+    "desc": "Tờ giấy trắng ghim trên tường chỉ còn hình bóng nữ mờ nhạt — lệnh truy nã bị thời gian bào mòn.",
+    "prompt": "Blank faded sheet of paper pinned on a bare wall bearing only a faint outline of a female silhouette with no features, worn by two decades, no letters, no writing."
   },
   {
     "name": "t39_a3_02_fading_footprints_dusty_road",
@@ -534,9 +583,16 @@
   {
     "name": "t39_a3_14_face_recognition_camera_mall_ceiling",
     "act": 3,
-    "sentences": "3.05#3,3.05#4",
+    "sentences": "3.05#3",
     "desc": "Camera giám sát trên trần trung tâm thương mại, nhận diện khuôn mặt.",
     "prompt": "Surveillance dome camera on a mall ceiling with a small red light, shoppers as blurred silhouettes below, evening in Xiamen, no signs."
+  },
+  {
+    "name": "t39_a3_14b_single_highlighted_outline_among_blurred_crowd_shapes_atrium",
+    "act": 3,
+    "sentences": "3.05#4",
+    "desc": "Một đường viền sáng nổi bật giữa đám bóng nhòe trong sảnh trung tâm thương mại — thuật toán báo trùng khớp.",
+    "prompt": "Single softly highlighted human outline standing out among blurred crowd shapes in a vast mall atrium, an algorithm finding a match after twenty years, cold blue light, faces never visible, no screens, no writing."
   },
   {
     "name": "t39_a3_15_plainclothes_detectives_approach_counter",
@@ -555,9 +611,16 @@
   {
     "name": "t39_a3_17_escorted_silhouette_camera_flashes",
     "act": 3,
-    "sentences": "3.05#9,3.05#10",
+    "sentences": "3.05#9",
     "desc": "Bóng người bị áp giải trước ống kính và đèn flash của phóng viên.",
     "prompt": "Silhouette escorted toward an unmarked police vehicle at dusk, many camera lenses and flash bursts from silhouetted reporters, faces hidden."
+  },
+  {
+    "name": "t39_a3_17b_thin_curved_sliver_of_light_on_dark_wall_like_faint_smile",
+    "act": 3,
+    "sentences": "3.05#10",
+    "desc": "Vệt sáng cong mảnh trên tường tối như nụ cười mờ — dấu hỏi về thế giới nội tâm.",
+    "prompt": "Thin curved sliver of light on a dark wall resembling a faint unsettling smile, a question about an inner world, no people, no writing."
   },
   {
     "name": "t39_a3_18_broken_mirror_shard_curved_highlight",
@@ -569,9 +632,16 @@
   {
     "name": "t39_a3_19_empty_chair_spotlight_bare_stage",
     "act": 3,
-    "sentences": "3.06#2,3.06#3",
+    "sentences": "3.06#2",
     "desc": "Chiếc ghế trống dưới đèn sân khấu, niềm khoái chí ngầm.",
     "prompt": "Empty chair on a bare stage under a single spotlight, dark theater beyond, faint outlines of empty seats, no text."
+  },
+  {
+    "name": "t39_a3_19b_thin_crescent_of_light_on_dark_theatre_curtain_edge",
+    "act": 3,
+    "sentences": "3.06#3",
+    "desc": "Vệt sáng cong mảnh trên mép tấm màn sân khấu tối — niềm hưng phấn ngầm khi lừa được người khác.",
+    "prompt": "Thin crescent of light curving along the edge of a dark theatre curtain like a hidden smile, the secret thrill of fooling others, no people, no writing."
   },
   {
     "name": "t39_a3_20_trophy_shelf_dim_lamp",
@@ -590,16 +660,30 @@
   {
     "name": "t39_a3_22_serene_salon_dog_sunlight_pendulum",
     "act": 3,
-    "sentences": "3.06#7,3.06#8",
+    "sentences": "3.06#7",
     "desc": "Phòng khách thanh nhã, quả lắc đồng hồ đung đưa, ngăn nhân cách mới.",
     "prompt": "Serene tidy salon with a piano, flowers, a small dog asleep in sun and a brass pendulum swinging in the shade, faint dark shadow on one wall."
   },
   {
+    "name": "t39_a3_22b_swinging_pocket_watch_pendulum_leaving_light_trail_before_closed_door",
+    "act": 3,
+    "sentences": "3.06#8",
+    "desc": "Quả lắc đồng hồ quả quýt đung đưa để lại vệt sáng trước cánh cửa đóng — tự thôi miên.",
+    "prompt": "Swinging pendulum of an antique pocket watch leaving a trail of light before a closed salon door, self-hypnosis convincing the mind of a new self, no numerals, no people, no writing."
+  },
+  {
     "name": "t39_a3_23_shattered_glass_wall_luxury_room",
     "act": 3,
-    "sentences": "3.06#9,3.06#10",
+    "sentences": "3.06#9",
     "desc": "Bức tường kính vỡ của căn phòng sang trọng, thế giới giả tạo sụp đổ.",
     "prompt": "Shattered glass wall of a luxurious room breaking apart under cold light, silhouette behind it, shards in mid-air."
+  },
+  {
+    "name": "t39_a3_23b_cracked_porcelain_mask_standing_upright_alone_dim_light",
+    "act": 3,
+    "sentences": "3.06#10",
+    "desc": "Chiếc mặt nạ sứ nứt đứng thẳng một mình trong ánh sáng mờ — phản xạ phòng vệ ái kỷ.",
+    "prompt": "Cracked porcelain mask standing upright alone on a dark table in dim light with nothing behind it, a narcissistic defensive reflex, no face, no writing."
   },
   {
     "name": "t39_a3_24_proud_silhouette_before_big_window",
@@ -667,9 +751,16 @@
   {
     "name": "t39_a4_06_five_empty_chairs_row_stage",
     "act": 4,
-    "sentences": "4.04#3,4.04#4",
+    "sentences": "4.04#3",
     "desc": "Ba chiếc ghế bóng, biểu tượng đổ lỗi và giảm nhẹ trách nhiệm.",
     "prompt": "Row of three plain chairs under harsh light, the shadows cast pointing away from them, black void behind."
+  },
+  {
+    "name": "t39_a4_06b_dimmer_lowering_light_small_object_beside_large_shadow_table",
+    "act": 4,
+    "sentences": "4.04#4",
+    "desc": "Ánh sáng hạ thấp, vật nhỏ cạnh bóng lớn trên bàn — giảm nhẹ mức độ nghiêm trọng.",
+    "prompt": "Light slowly dimming over a plain table where a small object sits beside a much larger shadow, minimizing the seriousness of deeds, no people, no writing."
   },
   {
     "name": "t39_a4_07_white_paper_innocence_false_halo",
@@ -728,9 +819,16 @@
     "prompt": "Desk with thick stacks of completely blank investigation dossiers under a desk lamp, an investigator silhouette beside them."
   },
   {
+    "name": "t39_a4_15a_lone_woman_silhouette_at_bank_counter_hall_from_behind",
+    "act": 4,
+    "sentences": "4.07#3",
+    "desc": "Bóng người phụ nữ một mình ở quầy sảnh ngân hàng nhìn từ phía sau — chủ động làm mọi việc.",
+    "prompt": "Lone woman silhouette standing alone at a plain bank counter hall seen from behind, quietly handling errands by herself, bare counters, no faces, no signs, no writing."
+  },
+  {
     "name": "t39_a4_15_lone_woman_crowded_station_escape_chance",
     "act": 4,
-    "sentences": "4.07#3,4.07#4",
+    "sentences": "4.07#4",
     "desc": "Bến xe đông đúc, một bóng người phụ nữ đứng giữa dòng người, cơ hội bỏ trốn.",
     "prompt": "A woman seen from behind in a crowd inside a station concourse, tight framing on her shoulders and surrounding heads, blurred light haze, cinematic still, film grain"
   },
@@ -751,16 +849,30 @@
   {
     "name": "t39_a4_18_abandoned_room_packed_bag_curtain_light",
     "act": 4,
-    "sentences": "4.07#7,4.07#8",
+    "sentences": "4.07#7",
     "desc": "Chiếc túi vải gói vội trong căn phòng trống, người đã rời đi.",
     "prompt": "Hastily packed cloth bag on the floor of an empty room, drawers open, bus-window light through the curtains, no people."
   },
   {
+    "name": "t39_a4_18b_locked_plain_apartment_door_thin_line_of_light_beneath",
+    "act": 4,
+    "sentences": "4.07#8",
+    "desc": "Cánh cửa căn hộ khóa chặt, vệt sáng mảnh dưới khe — vô cảm của kẻ bỏ đi.",
+    "prompt": "Locked plain apartment door in a dim corridor with a thin line of light beneath it, the cold indifference of someone who walked away, no people, no signs, no writing."
+  },
+  {
     "name": "t39_a4_19_survivor_witness_bench_courthouse_corridor",
     "act": 4,
-    "sentences": "4.07#9,4.07#10",
+    "sentences": "4.07#9",
     "desc": "Bóng nhân chứng sống sót ngồi trên ghế dài trong hành lang tòa.",
     "prompt": "Silhouette of a survivor witness seated on a bench in a quiet courthouse corridor, head slightly bowed, face lost in shadow."
+  },
+  {
+    "name": "t39_a4_19b_two_matched_shadows_moving_in_step_across_sunlit_wall",
+    "act": 4,
+    "sentences": "4.07#10",
+    "desc": "Hai cái bóng bước đồng nhịp trên bức tường nắng — phối hợp bình tĩnh, nhịp nhàng.",
+    "prompt": "Two matched shadows moving in step across a sunlit plain wall in calm rhythm, a coordinated partnership, no figures visible, no writing."
   },
   {
     "name": "t39_a4_20_two_shadows_one_leading_dark_street",
@@ -800,9 +912,16 @@
   {
     "name": "t39_a5_01_solid_evidence_binders_courtroom_table",
     "act": 5,
-    "sentences": "5.02#1,5.02#2",
+    "sentences": "5.02#1",
     "desc": "Hồ sơ chứng cứ dày dặn trên bàn phòng xử án, phiên tòa tuyên án.",
     "prompt": "Thick stacks of completely blank case binders arranged on a courtroom table, judges' bench in shadow behind, cold light."
+  },
+  {
+    "name": "t39_a5_01b_wooden_gavel_beside_sealed_file_box_under_spotlight",
+    "act": 5,
+    "sentences": "5.02#2",
+    "desc": "Búa gỗ cạnh thùng hồ sơ niêm phong dưới đèn rọi — bản án cao nhất được tuyên.",
+    "prompt": "Wooden gavel resting beside a heavy sealed file box under a strict spotlight on a bench, the highest sentence handed down, no people, no writing."
   },
   {
     "name": "t39_a5_02_empty_defendant_dock_courtroom",

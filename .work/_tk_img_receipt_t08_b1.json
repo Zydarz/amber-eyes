@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "469140341399842",
+   "file_name": "tk08_frontal_lobe_brain_scan.jpg"
+  },
+  {
+   "node_id": "469140583698758",
+   "file_name": "tk08_hidden_ceiling_hideout.jpg"
+  },
+  {
+   "node_id": "469139577504045",
+   "file_name": "tk08_psi_headgear_electrodes.jpg"
+  }
+ ],
+ "failed_items": []
+}

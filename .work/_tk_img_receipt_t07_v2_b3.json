@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "469001152225489",
+   "file_name": "tk07_incoming_call_timer_40min.jpg"
+  },
+  {
+   "node_id": "469000842117297",
+   "file_name": "tk07_two_phone_screens_contrast.jpg"
+  },
+  {
+   "node_id": "469000941510940",
+   "file_name": "tk07_bristol_county_indictment_stamp.jpg"
+  }
+ ],
+ "failed_items": []
+}

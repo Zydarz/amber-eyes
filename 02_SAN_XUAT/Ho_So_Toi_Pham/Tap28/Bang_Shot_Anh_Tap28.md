@@ -1,7 +1,7 @@
 # BẢNG MAPPING SHOT ↔ ẢNH NỀN · TẬP 28
 
 - Nguồn: `.work/bg_jobs_tap28.json` + kịch bản VN hiện tại · **176 shot · 176 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 240/240 câu
-- Ảnh đã có file `assets/bg/`: **152/176** · Tổng thời lượng ƯỚC LƯỢNG: 32.9 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
+- Ảnh đã có file `assets/bg/`: **176/176** · Tổng thời lượng ƯỚC LƯỢNG: 32.9 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
 - **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap28.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự. Trước khi dựng chạy `py -3 .work/map_shot_anh.py --check 28` phải ĐẠT.
 - Cách dùng: dựng theo đúng thứ tự dòng; shot bắt đầu ở câu đầu của cột Câu và kéo tới hết câu cuối; ảnh = cột Tên ảnh.
 - Lỗi mapping (cần xử lý): 0
@@ -10,7 +10,7 @@
 | Shot | Hồi | Câu (đầu – cuối) | Số câu | Ước (s) | Tên ảnh (`assets/bg/<tên>.png`) | Có file | Mô tả cảnh |
 |---|---|---|---|---|---|---|---|
 | 1-001 | 1 | `1.02#1` | 1 | 9.1 | `t28_a1_01_pho_san_tropical_storm_night` | ✅ | Đêm mưa bão nhiệt đới dữ dội tại ngã tư Phố Sàn huyện Lục Nam, sấm sét xé toạc bầu trời đêm u tối. |
-| 1-002 | 1 | `1.02#2` | 1 | 9.9 | `t28_a1_02a_wet_night_highway_shuttered_shopfronts_rain_halo` | ⏳ | Quốc lộ đêm mưa với dãy cửa hàng đóng kín, quầng sáng đèn đường và vũng nước gợn — thị tứ sắp bị chấn động. |
+| 1-002 | 1 | `1.02#2` | 1 | 9.9 | `t28_a1_02a_wet_night_highway_shuttered_shopfronts_rain_halo` | ✅ | Quốc lộ đêm mưa với dãy cửa hàng đóng kín, quầng sáng đèn đường và vũng nước gợn — thị tứ sắp bị chấn động. |
 | 1-003 | 1 | `1.02#3` | 1 | 9.6 | `t28_a1_02_ngoc_bich_jewelry_shop_facade` | ✅ | Tòa nhà bốn tầng của tiệm vàng Ngọc Bích sừng sững bên Quốc lộ 31, cửa cuốn sắt tầng trệt đóng kín mít trong mưa bão. |
 | 1-004 | 1 | `1.02#4 – 1.02#5` | 2 | 14.5 | `t28_a1_12_hospital_emergency_doors_rushing` | ✅ | Cánh cửa phòng cấp cứu mở toang, đội ngũ y bác sĩ chạy đua với tử thần để giành giật sinh mạng cho nhân chứng duy nhất của vụ án. |
 | 1-005 | 1 | `1.02#6 – 1.02#7` | 2 | 15.9 | `t28_a1_03_national_route_31_puddles` | ✅ | Quốc lộ 31 lúc rạng sáng sau cơn bão, những vũng nước mưa loang lổ phản chiếu bóng tối của dãy phố buôn bán thưa thớt. |
@@ -27,32 +27,32 @@
 | 1-016 | 1 | `1.06#4` | 1 | 7.4 | `t28_a1_15_forensic_team_entering_balcony` | ✅ | Các chuyên gia Viện Khoa học Hình sự mang thiết bị chuyên dụng trèo lên ban công tầng hai để tiếp cận hiện trường nguyên vẹn. |
 | 1-017 | 1 | `1.06#5` | 1 | 8.8 | `t28_a1_21_circuit_breaker_box_switched_off` | ✅ | Hộp cầu dao tổng của tiệm vàng ở tầng một bị gạt ngắt điện có chủ đích, khiến hệ thống camera an ninh và chuông báo động bị vô hiệu hóa. |
 | 1-018 | 1 | `1.06#6 – 1.06#7` | 2 | 16.2 | `t28_a1_26_pawn_shop_motorcycle_pledge` | ✅ | Hiệu cầm đồ vùng quê với những chiếc xe máy cũ xếp lớp, nơi Luyện đã cắm chiếc xe máy của chú để lấy tiền chơi bời dẫn đến áp lực nợ nần. |
-| 1-019 | 1 | `1.07#1 – 1.07#2` | 2 | 10.6 | `t28_a1_30a_closed_steel_shutter_grey_morning_damp_pavement` | ⏳ | Cửa cuốn sắt vẫn đóng trong sáng xám, vỉa hè ẩm — tiệm lẽ ra đã phải mở cửa. |
+| 1-019 | 1 | `1.07#1 – 1.07#2` | 2 | 10.6 | `t28_a1_30a_closed_steel_shutter_grey_morning_damp_pavement` | ✅ | Cửa cuốn sắt vẫn đóng trong sáng xám, vỉa hè ẩm — tiệm lẽ ra đã phải mở cửa. |
 | 1-020 | 1 | `1.07#3` | 1 | 5.7 | `t28_a1_30_buried_gold_uncovered_mud` | ✅ | Chiếc túi nilon màu đen dính đầy bùn đất hé mở những xấp vàng miếng và nhẫn vàng vừa được đào lên từ lòng đất vườn chuối. |
 | 1-021 | 1 | `1.07#4` | 1 | 5.2 | `t28_a1_11_ambulance_rushing_surviving_child` | ✅ | Chiếc xe cứu thương bật còi hú ưu tiên lao nhanh trên quốc lộ, đưa cháu bé chín tuổi sống sót kỳ diệu đi cấp cứu tại bệnh viện. |
-| 1-022 | 1 | `1.07#5 – 1.07#6` | 2 | 10.1 | `t28_a1_29a_quiet_street_closed_shopfronts_dusk_single_wet_lamp` | ⏳ | Con phố vắng với cửa hàng đóng then, một ngọn đèn ướt — nỗi sợ bao trùm nhiều ngày. |
+| 1-022 | 1 | `1.07#5 – 1.07#6` | 2 | 10.1 | `t28_a1_29a_quiet_street_closed_shopfronts_dusk_single_wet_lamp` | ✅ | Con phố vắng với cửa hàng đóng then, một ngọn đèn ướt — nỗi sợ bao trùm nhiều ngày. |
 | 1-023 | 1 | `1.07#7` | 1 | 4.3 | `t28_a1_29_search_warrant_luyen_home_village` | ✅ | Lực lượng chức năng tiến hành khám xét khẩn cấp ngôi nhà của gia đình Lê Văn Luyện tại thôn Sân Đình, phát hiện bao tải vàng chôn sau chuồng lợn. |
 | 1-024 | 1 | `1.09#1` | 1 | 8.8 | `t28_a1_19_flashlight_beam_balcony_floor` | ✅ | Chùm đèn pin chuyên dụng quét qua sàn ban công tầng hai, phát hiện dấu vết trượt ngã và vết máu khô của kẻ gây án. |
 | 1-025 | 1 | `1.09#2 – 1.09#3` | 2 | 8.4 | `t28_a1_18_rain_gutters_climbing_marks` | ✅ | Dấu vết trèo leo ngoài bức tường: Ống thoát nước mưa và các gờ bê tông hằn vết bùn đất tươi mới của kẻ đột nhập trong đêm bão. |
 | 1-026 | 1 | `1.09#4` | 1 | 8.5 | `t28_a1_16_smashed_glass_showcases_dark` | ✅ | Tầng trệt tiệm vàng: Những tủ kính trưng bày trang sức bị đập vỡ nham nhở, các khay nhung trống rỗng nằm vương vãi trên sàn nhà. |
 | 1-027 | 1 | `1.09#5` | 1 | 10.2 | `t28_a1_23_solitary_invader_profile_evidence` | ✅ | Điều tra viên phân tích dấu vết: Kích thước bàn chân nhỏ và sự hỗn loạn ở tủ vàng cho thấy hung thủ hoạt động đơn độc và thiếu chuyên nghiệp. |
-| 1-028 | 1 | `1.09#6` | 1 | 9.3 | `t28_a1_23b_single_trail_of_small_muddy_footprints_flashlight_beam` | ⏳ | Một vệt dấu chân nhỏ lấm bùn trên nền gạch tối dưới chùm đèn pin — kẻ đột nhập đơn độc, hoảng loạn. |
+| 1-028 | 1 | `1.09#6` | 1 | 9.3 | `t28_a1_23b_single_trail_of_small_muddy_footprints_flashlight_beam` | ✅ | Một vệt dấu chân nhỏ lấm bùn trên nền gạch tối dưới chùm đèn pin — kẻ đột nhập đơn độc, hoảng loạn. |
 | 1-029 | 1 | `1.09#7 – 1.09#8` | 2 | 14.2 | `t28_a1_17_scattered_gold_debris_floor` | ✅ | Những sợi dây chuyền và mảnh vàng vụn rơi rớt trên sàn gạch men trong cơn gom đồ hoảng loạn của kẻ thủ ác. |
 | 1-030 | 1 | `1.09#9 – 1.09#10` | 2 | 15.1 | `t28_a1_20_blood_droplets_forensic_swab` | ✅ | Kỹ thuật viên hình sự cẩn trọng dùng tăm bông chuyên dụng thu thập mẫu sinh học lạ nghi của kẻ đột nhập bị thương tích. |
 | 1-031 | 1 | `1.09#11 – 1.09#12` | 2 | 15.1 | `t28_a1_28_investigators_scrutinizing_clinic_log` | ✅ | Trinh sát hình sự kiểm tra sổ theo dõi tiếp nhận bệnh nhân tại trạm xá, phát hiện tung tích kẻ khả nghi vừa băng bó vết thương rồi biến mất. |
-| 1-032 | 1 | `1.10#1 – 1.10#2` | 2 | 16.2 | `t28_a1_24a_tangled_red_string_web_on_bare_wall_detective_aside` | ⏳ | Mạng dây đỏ rối tung trên tường trống, bóng trinh sát đứng bên — hỗn loạn của kẻ không chuyên nghiệp. |
+| 1-032 | 1 | `1.10#1 – 1.10#2` | 2 | 16.2 | `t28_a1_24a_tangled_red_string_web_on_bare_wall_detective_aside` | ✅ | Mạng dây đỏ rối tung trên tường trống, bóng trinh sát đứng bên — hỗn loạn của kẻ không chuyên nghiệp. |
 | 1-033 | 1 | `1.10#3` | 1 | 7.7 | `t28_a1_24_thanh_son_commune_rural_lane` | ✅ | Manh mối trinh sát mở rộng về xã Thanh Sơn lân cận: con đường làng đồi gồ ghề rợp bóng cây ăn quả, quê hương của thiếu niên Lê Văn Luyện. |
 | 1-034 | 1 | `1.10#4 – 1.10#5` | 2 | 17.8 | `t28_a1_27_suspect_hands_bandaged_clinic` | ✅ | Manh mối quan trọng: Một thiếu niên xuất hiện tại trạm xá địa phương khâu vết thương sâu ở ngón tay vào sáng sớm ngày xảy ra vụ án. |
 | 1-035 | 1 | `1.10#6 – 1.10#7` | 2 | 18.1 | `t28_a1_25_internet_cafe_dim_screens_glow` | ✅ | Quán internet bình dân ở vùng quê sáng le lói ánh đèn màn hình vi tính, nơi đối tượng thường xuyên tụ tập cày game thâu đêm. |
-| 1-036 | 1 | `1.11#1` | 1 | 7.7 | `t28_a1_32a_brass_key_turning_in_old_lock_light_through_door` | ⏳ | Chiếc chìa khóa đồng xoay trong ổ khóa cũ, ánh sáng lọt qua cánh cửa hé — mắt xích mở toang chuyên án. |
+| 1-036 | 1 | `1.11#1` | 1 | 7.7 | `t28_a1_32a_brass_key_turning_in_old_lock_light_through_door` | ✅ | Chiếc chìa khóa đồng xoay trong ổ khóa cũ, ánh sáng lọt qua cánh cửa hé — mắt xích mở toang chuyên án. |
 | 1-037 | 1 | `1.11#2` | 1 | 9.3 | `t28_a1_32_fugitive_running_through_night_hills` | ✅ | Bóng thiếu niên khoác áo gió mỏng lầm lũi băng qua những đồi ngô và lối mòn biên giới trong đêm tối ẩm ướt trốn chạy. |
-| 1-038 | 1 | `1.11#3` | 1 | 7.7 | `t28_a1_32b_border_hills_scattered_search_lights_mist_manhunt` | ⏳ | Triền đồi biên giới với những chùm đèn tìm kiếm rải rác trong sương — cuộc truy lùng xuyên biên giới sắp mở màn. |
+| 1-038 | 1 | `1.11#3` | 1 | 7.7 | `t28_a1_32b_border_hills_scattered_search_lights_mist_manhunt` | ✅ | Triền đồi biên giới với những chùm đèn tìm kiếm rải rác trong sương — cuộc truy lùng xuyên biên giới sắp mở màn. |
 | 1-039 | 1 | `1.11#4` | 1 | 8.0 | `t28_a1_31_wanted_notice_bulletin_boards` | ✅ | Lệnh truy nã đặc biệt toàn quốc được phát đi khẩn cấp tới các đồn biên phòng và cửa khẩu phía Bắc, chân dung đối tượng bị bao vây. |
 | 1-040 | 1 | `1.11#5` | 1 | 7.1 | `t28_a1_33_surveillance_border_crossing_posts` | ✅ | Các chốt kiểm soát biên phòng dọc tuyến biên giới Lạng Sơn căng mình trực chiến thâu đêm, đèn pha quét qua từng lùm cây bờ suối. |
 | 1-041 | 1 | `1.11#6` | 1 | 7.1 | `t28_a1_34_act1_closing_storm_receding_highway` | ✅ | Cơn bão qua đi để lại bầu trời xám xịt trên Quốc lộ 31, khép lại Hồi 1 để mở ra cuộc đại truy lùng xuyên quốc gia nghẹt thở. |
 | 2-042 | 2 | `2.02#1` | 1 | 5.2 | `t28_a2_01_lang_son_mountain_pass_mist` | ✅ | Cung đường đèo uốn lượn hiểm trở qua vùng núi Lạng Sơn chìm trong sương mù dày đặc, nơi kẻ trốn chạy tìm đường vượt biên. |
 | 2-043 | 2 | `2.02#2` | 1 | 8.8 | `t28_a2_07_special_investigators_tracking_leads` | ✅ | Tổ trinh sát đặc biệt thuộc C45 bám sát từng dấu vết di biến động, phân tích mối quan hệ thân tộc của đối tượng tại Lạng Sơn. |
-| 2-044 | 2 | `2.02#3` | 1 | 10.2 | `t28_a2_07b_chain_of_flashlight_silhouettes_along_mountain_ridge_night` | ⏳ | Chuỗi bóng người cầm đèn pin dàn dọc sống núi trong đêm — chốt chặn mọi lối mòn biên giới. |
+| 2-044 | 2 | `2.02#3` | 1 | 10.2 | `t28_a2_07b_chain_of_flashlight_silhouettes_along_mountain_ridge_night` | ✅ | Chuỗi bóng người cầm đèn pin dàn dọc sống núi trong đêm — chốt chặn mọi lối mòn biên giới. |
 | 2-045 | 2 | `2.02#4 – 2.02#5` | 2 | 15.6 | `t28_a2_02_remote_border_hamlet_thanh_loa` | ✅ | Bản làng vùng cao heo hút thuộc xã Thanh Lòa huyện Cao Lộc, những mái nhà sàn nép mình lưng chừng núi đá vắng lặng. |
 | 2-046 | 2 | `2.04#1` | 1 | 4.1 | `t28_a2_03_secret_forest_footpath_crossing` | ✅ | Lối mòn tiểu ngạch băng rừng hiểm trở qua đường biên giới, đá tai mèo trơn trượt sau những trận mưa rừng tầm tã. |
 | 2-047 | 2 | `2.04#2` | 1 | 5.7 | `t28_a2_04_crossing_boundary_stream_night` | ✅ | Bóng kẻ đào tẩu lội qua dòng suối biên giới chảy xiết trong đêm tối đen như mực, sang tới vùng đất Bằng Tường Trung Quốc. |
@@ -80,17 +80,17 @@
 | 2-069 | 2 | `2.10#1 – 2.10#2` | 2 | 15.6 | `t28_a2_23_panic_driven_coverup_action` | ✅ | Hành vi xóa dấu vết trong hoảng loạn: kẻ thủ ác vơ vét vàng bạc trong tủ kính rồi tìm lối thoát thân qua ban công trong cơn mưa rào. |
 | 2-070 | 2 | `2.10#3 – 2.10#4` | 2 | 12.3 | `t28_a2_27_reconstruction_at_crime_scene_cordon` | ✅ | Thực nghiệm điều tra tại tiệm vàng Ngọc Bích: Xe đặc chủng đưa đối tượng trở lại hiện trường dưới sự bảo vệ của hàng trăm cảnh sát cơ động. |
 | 2-071 | 2 | `2.10#5` | 1 | 7.4 | `t28_a2_16_confiscated_personal_belongings` | ✅ | Kiểm đếm tư trang cá nhân của Luyện: chiếc ví rách, vài đồng tiền lẻ và một số nhẫn vàng tang vật còn sót lại trong túi quần. |
-| 2-072 | 2 | `2.10#6 – 2.10#7` | 2 | 17.0 | `t28_a2_16b_teenager_silhouette_on_bed_edge_blank_glowing_monitor` | ⏳ | Bóng thiếu niên ngồi mép giường, màn hình trống phát sáng — ranh giới mỏng giữa bồng bột và tội ác. |
-| 2-073 | 2 | `2.10#8 – 2.10#9` | 2 | 14.5 | `t28_a2_31a_cracked_dam_wall_leaking_thin_streams_cold_light` | ⏳ | Bức tường đập nứt rỉ những dòng nước mảnh — hệ thống kiềm chế cảm xúc sụp đổ. |
+| 2-072 | 2 | `2.10#6 – 2.10#7` | 2 | 17.0 | `t28_a2_16b_teenager_silhouette_on_bed_edge_blank_glowing_monitor` | ✅ | Bóng thiếu niên ngồi mép giường, màn hình trống phát sáng — ranh giới mỏng giữa bồng bột và tội ác. |
+| 2-073 | 2 | `2.10#8 – 2.10#9` | 2 | 14.5 | `t28_a2_31a_cracked_dam_wall_leaking_thin_streams_cold_light` | ✅ | Bức tường đập nứt rỉ những dòng nước mảnh — hệ thống kiềm chế cảm xúc sụp đổ. |
 | 2-074 | 2 | `2.10#10` | 1 | 7.7 | `t28_a2_31_act2_closing_gavel_resting` | ✅ | Chiếc búa gỗ đặt trên bàn công tố, khép lại hành trình 6 ngày truy lùng phá án nghẹt thở để bước sang phần giải mã tâm lý ở Hồi 3. |
 | 2-075 | 2 | `2.10#11 – 2.10#12` | 2 | 17.8 | `t28_a2_24_evidence_locker_recovery_full_gold` | ✅ | Kho tang vật hoàn chỉnh: Toàn bộ số lượng vàng cướp được gần năm mươi cây vàng được phục hồi và niêm phong đầy đủ trước cơ quan điều tra. |
-| 3-076 | 3 | `3.02#1` | 1 | 9.9 | `t28_a3_30a_large_brass_school_bell_in_dark_empty_corridor` | ⏳ | Chiếc chuông trường bằng đồng treo trong hành lang tối vắng — hồi chuông cảnh tỉnh cho nhà giáo dục. |
+| 3-076 | 3 | `3.02#1` | 1 | 9.9 | `t28_a3_30a_large_brass_school_bell_in_dark_empty_corridor` | ✅ | Chiếc chuông trường bằng đồng treo trong hành lang tối vắng — hồi chuông cảnh tỉnh cho nhà giáo dục. |
 | 3-077 | 3 | `3.02#2` | 1 | 10.4 | `t28_a3_30_psychiatric_evaluation_report_desk` | ✅ | Bản kết luận giám định tâm thần pháp y kết luận bị cáo hoàn toàn tỉnh táo và đủ năng lực nhận thức hành vi khi gây án. |
 | 3-078 | 3 | `3.02#3 – 3.02#4` | 2 | 19.8 | `t28_a3_28_psychological_roots_in_schooling` | ✅ | Nguồn cơn xã hội: Khoảng trống giáo dục đạo đức và kỹ năng kiểm soát cảm xúc cho thanh thiếu niên trong thời kỳ bùng nổ internet. |
 | 3-079 | 3 | `3.03#1 – 3.03#2` | 2 | 19.2 | `t28_a3_01_adolescent_brain_anatomy_sketch` | ✅ | Bản vẽ giải phẫu hệ thần kinh học: Vùng vỏ não trước trán chưa hoàn thiện đối lập với hạch hạnh nhân cảm xúc hoạt động quá mức ở tuổi dậy thì. |
 | 3-080 | 3 | `3.03#3` | 1 | 8.8 | `t28_a3_03_school_dropout_aimless_wandering` | ✅ | Bóng thiếu niên bỏ học lang thang trên đường làng đồi gồ ghề, sự thiếu định hướng và thiếu giám sát của gia đình tạo kẽ hở cho sa ngã. |
 | 3-081 | 3 | `3.03#4` | 1 | 8.8 | `t28_a3_02_video_game_violence_screen_glow` | ✅ | Màn hình trò chơi điện tử bạo lực chém giết phát sáng lập lòe trong đêm tối, sự trơ lì cảm xúc trước nỗi đau của đồng loại dần hình thành. |
-| 3-082 | 3 | `3.03#5` | 1 | 11.3 | `t28_a3_02b_row_of_candle_flames_dying_one_by_one_single_flicker` | ⏳ | Hàng ngọn nến tắt dần từng ngọn, chỉ còn một đốm lập lòe — lòng trắc ẩn mòn đi. |
+| 3-082 | 3 | `3.03#5` | 1 | 11.3 | `t28_a3_02b_row_of_candle_flames_dying_one_by_one_single_flicker` | ✅ | Hàng ngọn nến tắt dần từng ngọn, chỉ còn một đốm lập lòe — lòng trắc ẩn mòn đi. |
 | 3-083 | 3 | `3.03#6` | 1 | 7.7 | `t28_a3_19_lack_of_empathy_dissociation` | ✅ | Cơ chế phân ly tâm lý (Dissociation): Đối tượng tách rời cảm xúc khỏi thực tại tàn khốc, cư xử như một khán giả vô cảm trước hành vi của chính mình. |
 | 3-084 | 3 | `3.03#7 – 3.03#8` | 2 | 15.9 | `t28_a3_20_callous_unemotional_traits_profile` | ✅ | Đặc điểm tính cách Vô cảm - Lạnh lùng (Callous-Unemotional Traits): Hồ sơ tâm lý học hành vi vạch trần khiếm khuyết trong năng lực thấu cảm. |
 | 3-085 | 3 | `3.04#1` | 1 | 7.1 | `t28_a3_04_motorcycle_debt_pawn_slip_desk` | ✅ | Tờ giấy biên nhận cầm đồ chiếc xe máy của người chú ruột, áp lực chuộc xe trước khi bị gia đình phát hiện trở thành ngòi nổ tội ác. |
@@ -107,18 +107,18 @@
 | 3-096 | 3 | `3.06#1 – 3.06#2` | 2 | 14.0 | `t28_a3_21_interrogation_bravado_crumbling` | ✅ | Chiếc mặt nạ ngổ ngáo ban đầu dần tan biến trong phòng thẩm vấn, để lộ sự non nớt và nỗi khiếp sợ nguyên thủy trước công lý. |
 | 3-097 | 3 | `3.06#3` | 1 | 7.7 | `t28_a3_17_disposal_of_weapons_deep_well` | ✅ | Vạch phấn trên nền đá bị cái bóng dài vắt qua, sau đó là vực tối. |
 | 3-098 | 3 | `3.07#1` | 1 | 8.5 | `t28_a3_22_late_night_crying_in_solitary` | ✅ | Tiếng khóc nức nở giữa đêm khuya trong buồng giam: Khi đối diện với bốn bức tường đá, kẻ thủ ác mới thực sự thấu hiểu cái giá của tội lỗi. |
-| 3-099 | 3 | `3.07#2 – 3.07#3` | 2 | 15.6 | `t28_a3_22b_two_glass_jars_murky_and_clear_water_on_dark_table` | ⏳ | Hai lọ thủy tinh, một đục một trong, trên bàn tối — phân biệt tự thương hại với ăn năn thật. |
+| 3-099 | 3 | `3.07#2 – 3.07#3` | 2 | 15.6 | `t28_a3_22b_two_glass_jars_murky_and_clear_water_on_dark_table` | ✅ | Hai lọ thủy tinh, một đục một trong, trên bàn tối — phân biệt tự thương hại với ăn năn thật. |
 | 3-100 | 3 | `3.07#4` | 1 | 10.7 | `t28_a3_16_washing_wounds_at_rural_pond` | ✅ | Bóng người trẻ cúi đầu trên ghế phòng giam, một giọt phản chiếu trên sàn. |
-| 3-101 | 3 | `3.07#5 – 3.07#6` | 2 | 19.2 | `t28_a3_16b_cell_mirror_reflecting_turned_away_silhouette_tear_mark` | ⏳ | Tấm gương buồng giam chỉ phản chiếu bóng người quay đi, vệt nước mắt trên sàn — thương xót cho chính mình. |
-| 3-102 | 3 | `3.07#7` | 1 | 6.3 | `t28_a3_12a_pleading_hands_casting_long_shadow_on_cell_wall` | ⏳ | Đôi bàn tay chắp van xin đổ bóng dài lên tường buồng giam — cơ chế tự vệ tìm sự tha thứ. |
+| 3-101 | 3 | `3.07#5 – 3.07#6` | 2 | 19.2 | `t28_a3_16b_cell_mirror_reflecting_turned_away_silhouette_tear_mark` | ✅ | Tấm gương buồng giam chỉ phản chiếu bóng người quay đi, vệt nước mắt trên sàn — thương xót cho chính mình. |
+| 3-102 | 3 | `3.07#7` | 1 | 6.3 | `t28_a3_12a_pleading_hands_casting_long_shadow_on_cell_wall` | ✅ | Đôi bàn tay chắp van xin đổ bóng dài lên tường buồng giam — cơ chế tự vệ tìm sự tha thứ. |
 | 3-103 | 3 | `3.07#8` | 1 | 9.1 | `t28_a3_12_severed_telephone_wire_wall` | ✅ | Cây non lớn chậm bên chiếc đồng hồ gõ nhịp: sự ăn năn thật cần thời gian. |
-| 3-104 | 3 | `3.07#9` | 1 | 7.7 | `t28_a3_12b_half_formed_clay_figure_on_potters_table_dim_light` | ⏳ | Bức tượng đất sét dang dở trên bàn thợ gốm — tâm trí chưa đủ chín để hiểu mất mát vĩnh viễn. |
-| 3-105 | 3 | `3.07#10` | 1 | 9.9 | `t28_a3_26a_slow_sunrise_light_entering_quiet_cell_window_bare_floor` | ⏳ | Ánh bình minh chậm rãi lọt qua cửa sổ buồng giam yên tĩnh — thời gian để vỏ não hoàn thiện. |
+| 3-104 | 3 | `3.07#9` | 1 | 7.7 | `t28_a3_12b_half_formed_clay_figure_on_potters_table_dim_light` | ✅ | Bức tượng đất sét dang dở trên bàn thợ gốm — tâm trí chưa đủ chín để hiểu mất mát vĩnh viễn. |
+| 3-105 | 3 | `3.07#10` | 1 | 9.9 | `t28_a3_26a_slow_sunrise_light_entering_quiet_cell_window_bare_floor` | ✅ | Ánh bình minh chậm rãi lọt qua cửa sổ buồng giam yên tĩnh — thời gian để vỏ não hoàn thiện. |
 | 3-106 | 3 | `3.07#11` | 1 | 11.0 | `t28_a3_26_father_regret_suspect_family` | ✅ | Nỗi xót xa của người cha bị cáo: Ông Lê Văn Miên chết lặng khi biết con trai phạm tội tày đình và việc cất giấu vàng khiến bản thân vướng lao lý. |
 | 3-107 | 3 | `3.07#12 – 3.07#13` | 2 | 14.5 | `t28_a3_29_village_stigma_heavy_atmosphere` | ✅ | Bóng đen bao trùm làng quê: Ngôi làng vốn yên bình nay phải gánh chịu vết nhơ tai tiếng và nỗi e dè từ cộng đồng xung quanh. |
 | 3-108 | 3 | `3.07#14 – 3.07#15` | 2 | 15.9 | `t28_a3_25_family_tragedy_unbearable_loss` | ✅ | Bóng người ngồi trong phòng giam, bức tường dồn lại thành những vệt bóng chéo. |
 | 3-109 | 3 | `3.07#16 – 3.07#17` | 2 | 18.7 | `t28_a3_27_complicity_through_concealment` | ✅ | Lớp vỏ đất sét cứng nứt ra, lộ ánh sáng mềm bên trong. |
-| 3-110 | 3 | `3.07#18` | 1 | 6.8 | `t28_a3_27b_young_sapling_growing_through_stone_floor_crack_toward_light` | ⏳ | Cây non mọc qua khe nứt nền đá hướng về ánh sáng — phục thiện và giáo dục nhân cách. |
+| 3-110 | 3 | `3.07#18` | 1 | 6.8 | `t28_a3_27b_young_sapling_growing_through_stone_floor_crack_toward_light` | ✅ | Cây non mọc qua khe nứt nền đá hướng về ánh sáng — phục thiện và giáo dục nhân cách. |
 | 3-111 | 3 | `3.08#1 – 3.08#2` | 2 | 17.8 | `t28_a3_31_act3_closing_symbolic_scales` | ✅ | Hình tượng chiếc đồng hồ cát đang chảy những hạt cát cuối cùng, khép lại Hồi 3 để chuẩn bị bước vào phiên tòa xét xử lịch sử ở Hồi 4. |
 | 3-112 | 3 | `3.08#3 – 3.08#4` | 2 | 18.4 | `t28_a3_23_victims_nine_year_old_heroism` | ✅ | Cán cân công lý: một bên chiếc lông vũ, một bên con rối gỗ nhỏ. |
 | 3-113 | 3 | `3.08#5 – 3.08#6` | 2 | 12.8 | `t28_a3_24_medical_resuscitation_miracle` | ✅ | Đám đông bóng người lấp kín con phố trước tòa án tỉnh lúc rạng sáng. |
@@ -148,14 +148,14 @@
 | 4-137 | 4 | `4.10#4` | 1 | 12.4 | `t28_a4_21_appeals_court_upholding_sentence` | ✅ | Phiên tòa phúc thẩm Tòa án Nhân dân Tối cao sau đó: Giữ nguyên mức án sơ thẩm 18 năm tù, khẳng định pháp luật không có ngoại lệ cảm xúc. |
 | 4-138 | 4 | `4.10#5` | 1 | 9.1 | `t28_a4_17_secondary_defendants_sentencing` | ✅ | Tòa tuyên án các bị cáo che giấu tội phạm: Cha của Luyện nhận mức án tù nghiêm khắc vì hành vi bao che và giúp con phi tang tang vật. |
 | 4-139 | 4 | `4.10#6` | 1 | 8.2 | `t28_a4_19_police_escort_rushing_suspect_out` | ✅ | Lực lượng cảnh sát tư pháp khẩn trương áp giải Luyện ra xe đặc chủng bằng cửa sau dưới sự che chắn dày đặc để bảo đảm an toàn. |
-| 4-140 | 4 | `4.11#1` | 1 | 10.7 | `t28_a4_19b_steady_balance_scale_with_sapling_beside_it_morning` | ⏳ | Cán cân thăng bằng với cây non bên cạnh trong ánh sáng ban mai — pháp luật bảo vệ quyền người chưa thành niên. |
-| 4-141 | 4 | `4.11#2` | 1 | 10.2 | `t28_a4_19c_open_hand_planting_seedling_into_dark_soil_soft_light` | ⏳ | Bàn tay gieo cây giống vào đất tối dưới ánh sáng dịu — cải tạo và giáo dục. |
+| 4-140 | 4 | `4.11#1` | 1 | 10.7 | `t28_a4_19b_steady_balance_scale_with_sapling_beside_it_morning` | ✅ | Cán cân thăng bằng với cây non bên cạnh trong ánh sáng ban mai — pháp luật bảo vệ quyền người chưa thành niên. |
+| 4-141 | 4 | `4.11#2` | 1 | 10.2 | `t28_a4_19c_open_hand_planting_seedling_into_dark_soil_soft_light` | ✅ | Bàn tay gieo cây giống vào đất tối dưới ánh sáng dịu — cải tạo và giáo dục. |
 | 4-142 | 4 | `4.11#3` | 1 | 11.0 | `t28_a4_23_reformatory_prison_walls_north` | ✅ | Trại giam số 3 Bộ Công an tại Nghệ An, nơi thụ án của phạm nhân: Những bức tường bao bê tông cao vút và chòi gác canh gác nghiêm ngặt. |
-| 4-143 | 4 | `4.11#4 – 4.11#5` | 2 | 15.1 | `t28_a4_23b_schoolroom_dusk_row_of_desks_warm_lamp_on_teachers_desk` | ⏳ | Lớp học lúc chạng vạng, dãy bàn và ngọn đèn ấm trên bàn giáo viên — thành trì đầu tiên của gia đình, học đường. |
+| 4-143 | 4 | `4.11#4 – 4.11#5` | 2 | 15.1 | `t28_a4_23b_schoolroom_dusk_row_of_desks_warm_lamp_on_teachers_desk` | ✅ | Lớp học lúc chạng vạng, dãy bàn và ngọn đèn ấm trên bàn giáo viên — thành trì đầu tiên của gia đình, học đường. |
 | 4-144 | 4 | `4.11#6` | 1 | 8.2 | `t28_a4_24_convict_in_prison_workshop` | ✅ | Lê Văn Luyện trong bộ quần áo phạm nhân lao động cải tạo tại xưởng may trại giam, từng ngày trả nợ lỗi lầm sau chấn song sắt. |
-| 4-145 | 4 | `4.11#7 – 4.11#8` | 2 | 14.5 | `t28_a4_24b_lone_lantern_glowing_in_vast_dark_field_distant_dim_lights` | ⏳ | Ngọn đèn lồng lẻ loi trong cánh đồng tối mênh mông — những đứa trẻ lạc lối không nơi nương tựa. |
+| 4-145 | 4 | `4.11#7 – 4.11#8` | 2 | 14.5 | `t28_a4_24b_lone_lantern_glowing_in_vast_dark_field_distant_dim_lights` | ✅ | Ngọn đèn lồng lẻ loi trong cánh đồng tối mênh mông — những đứa trẻ lạc lối không nơi nương tựa. |
 | 4-146 | 4 | `4.12#1` | 1 | 9.6 | `t28_a4_25_surviving_child_rehabilitation_home` | ✅ | Cháu bé Bích nay được người thân bảo bọc yêu thương, tập viết lại bằng bàn tay trái kiên cường và từng bước hồi phục cuộc sống. |
-| 4-147 | 4 | `4.12#2 – 4.12#3` | 2 | 17.0 | `t28_a4_25b_family_home_door_with_chain_and_bright_night_lamp_above` | ⏳ | Cửa nhà có xích khóa và ngọn đèn đêm sáng phía trên — cảnh giác và chăm sóc tinh thần cho con trẻ. |
+| 4-147 | 4 | `4.12#2 – 4.12#3` | 2 | 17.0 | `t28_a4_25b_family_home_door_with_chain_and_bright_night_lamp_above` | ✅ | Cửa nhà có xích khóa và ngọn đèn đêm sáng phía trên — cảnh giác và chăm sóc tinh thần cho con trẻ. |
 | 4-148 | 4 | `4.12#4 – 4.12#5` | 2 | 15.1 | `t28_a4_29_act4_closing_reflection_shadow` | ✅ | Ánh đèn phòng xử tắt hẳn, khép lại Hồi 4 để mở ra phần đúc kết bài học cảnh tỉnh sâu sắc cho các gia đình và xã hội ở Hồi 5. |
 | 5-149 | 5 | `5.02#1` | 1 | 10.7 | `t28_a5_022_dawn_breaking_over_luc_nam_river` | ✅ | Bình minh rạng rỡ soi bóng xuống dòng sông Lục Nam hiền hòa, xua tan hoàn toàn bóng đen của đêm bão năm nào. |
 | 5-150 | 5 | `5.02#2` | 1 | 7.4 | `t28_a5_019_surviving_child_bright_future` | ✅ | Hình bóng người thiếu nữ kiên cường bước đi trên con đường ngập tràn ánh nắng ban mai, biểu tượng cho sức sống mãnh liệt vượt qua nghịch cảnh. |
@@ -173,7 +173,7 @@
 | 5-162 | 5 | `5.04#7 – 5.04#8` | 2 | 13.1 | `t28_a5_027_epilogue_silence_moral_beacon` | ✅ | Khung hình tĩnh kết tập: Ngọn hải đăng trí tuệ Amber Eyes chiếu sáng xuyên qua màn đêm, lời chào tạm biệt và hẹn gặp lại ở tập tiếp theo. |
 | 5-163 | 5 | `5.05#1` | 1 | 15.7 | `t28_a5_01_amber_eyes_owl_symbol_beacon` | ✅ | Biểu tượng mắt cú Amber Eyes rực sáng sắc hổ phách xuyên qua sương đêm, ngọn hải đăng trí tuệ dẫn lối vào bài học sinh tồn. |
 | 5-164 | 5 | `5.05#2` | 1 | 10.2 | `t28_a5_03_redflag1_unmonitored_internet_addiction` | ✅ | Cảnh báo đỏ 1: Cơn nghiện game bạo lực và bỏ học sớm — Sự buông lỏng quản lý biến thế giới ảo thành mầm mống trơ lì cảm xúc ngoài đời thực. |
-| 5-165 | 5 | `5.05#3` | 1 | 11.3 | `t28_a5_03b_child_silhouette_at_desk_lit_only_by_blank_glowing_screen` | ⏳ | Bóng đứa trẻ bên bàn chỉ sáng bởi màn hình trống — trơ lì trước các vấn đề đạo đức. |
+| 5-165 | 5 | `5.05#3` | 1 | 11.3 | `t28_a5_03b_child_silhouette_at_desk_lit_only_by_blank_glowing_screen` | ✅ | Bóng đứa trẻ bên bàn chỉ sáng bởi màn hình trống — trơ lì trước các vấn đề đạo đức. |
 | 5-166 | 5 | `5.05#4` | 1 | 10.4 | `t28_a5_013_family_communication_open_dialogue` | ✅ | Cha mẹ chủ động lắng nghe con cái: Xây dựng mối quan hệ tin cậy để con em dám chia sẻ những rắc rối tài chính trước khi quá muộn. |
 | 5-167 | 5 | `5.05#5 – 5.05#6` | 2 | 16.7 | `t28_a5_04_gambling_and_debt_spiral_youth` | ✅ | Vòng xoáy nợ nần và cờ bạc mạng: Những tờ biên nhận cầm đồ và áp lực tài chính vượt quá khả năng chi trả của người trẻ chưa thành niên. |
 | 5-168 | 5 | `5.05#7` | 1 | 13.5 | `t28_a5_014_community_early_intervention_programs` | ✅ | Sự vào cuộc của đoàn thanh niên và hội phụ nữ cơ sở: Phát hiện và hỗ trợ kịp thời các thanh thiếu niên có nguy cơ bỏ học, sa ngã. |

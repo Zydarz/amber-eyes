@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TK1.01#1",
+    "vai": "H",
+    "start": 0.08,
+    "end": 6.1,
+    "pause": 0.4,
+    "text": "連続殺人犯が警察に手紙で尋ねた。フロッピーディスクは追跡されますか？",
+    "bg": "tk05_handwritten_note_floppy",
+    "motion": "push",
+    "match_ratio": 0.938,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#2",
+    "vai": "D",
+    "start": 6.88,
+    "end": 12.92,
+    "pause": 0.5,
+    "text": "冗談のようだが、これは三十年間逃亡を続けたBTKの実際の質問だった。",
+    "bg": "tk05_handwritten_note_floppy",
+    "motion": "pan",
+    "match_ratio": 0.844,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#3",
+    "vai": "D",
+    "start": 13.82,
+    "end": 20.34,
+    "pause": 0.5,
+    "text": "警察はすぐさま新聞の案内欄に罠を仕掛けた。「レックス、送っても大丈夫だ」と。",
+    "bg": "tk05_newspaper_classified_494",
+    "motion": "still",
+    "match_ratio": 0.939,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#4",
+    "vai": "H",
+    "start": 20.74,
+    "end": 24.62,
+    "pause": 0.5,
+    "text": "それを信じた彼は、紫色のフロッピーディスクを送りつけた。",
+    "bg": "tk05_purple_floppy_disk",
+    "motion": "pull",
+    "match_ratio": 1.0,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#5",
+    "vai": "H",
+    "start": 25.14,
+    "end": 29.74,
+    "pause": 0.5,
+    "text": "彼は知らなかった。ワードファイルには隠れた履歴が残ることを。",
+    "bg": "tk05_digital_forensics_lab",
+    "motion": "pan",
+    "match_ratio": 1.0,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#6",
+    "vai": "H",
+    "start": 30.62,
+    "end": 36.08,
+    "pause": 0.5,
+    "text": "わずか数分の解析で二行の文字が浮かんだ。「最終更新者：デニス」。",
+    "bg": "tk05_metadata_screen",
+    "motion": "push",
+    "match_ratio": 0.963,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#7",
+    "vai": "H",
+    "start": 36.28,
+    "end": 40.12,
+    "pause": 0.5,
+    "text": "そして登録組織名は「キリスト・ルーテル教会」。",
+    "bg": "tk05_church_website_search",
+    "motion": "still",
+    "match_ratio": 0.895,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#8",
+    "vai": "D",
+    "start": 40.52,
+    "end": 45.86,
+    "pause": 0.6,
+    "text": "逮捕された彼は呆然と尋ねた。「なぜディスクについて嘘をついたんだ？」",
+    "bg": "tk05_interrogation_confrontation",
+    "motion": "push",
+    "match_ratio": 0.967,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#9",
+    "vai": "D",
+    "start": 46.98,
+    "end": 50.68,
+    "pause": 0.7,
+    "text": "警部補は冷ややかに答えた。「お前を逮捕するためだ」。",
+    "bg": "tk05_interrogation_confrontation",
+    "motion": "still",
+    "match_ratio": 0.773,
+    "interp": false
+  },
+  {
+    "id": "TK1.01#10",
+    "vai": "H",
+    "start": 51.5,
+    "end": 58.2,
+    "pause": 0.0,
+    "text": "だが彼はどうやって三十年間もFBIを欺き続けたのか？本編はプロフィールのリンクから。",
+    "bg": "tk05_amber_eyes_dossier_05",
+    "motion": "still",
+    "match_ratio": 0.875,
+    "interp": false
+  }
+]

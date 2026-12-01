@@ -1,150 +1,169 @@
-# TIKTOK CLIPS PLAN — EPISODE 06 (EN) · "THE CLOWN'S SMILE & 29 BURIED SECRETS"
+# TIKTOK CLIP PLAN — EPISODE 06 · "THE CLOWN'S SMILE & 29 SECRETS BENEATH THE FLOOR"
 
-*Ngày: 20/11/2026 · Ngôn ngữ: **EN** · Trạng thái: **kịch bản đã hoàn thành, sẵn sàng duyệt trước khi đọc giọng** (L4)*
-*Đặc tả audio: `02_SAN_XUAT/TIKTOK/Tap06_EN/SPEC_AUDIO_CLIP_TAP06.json`*
+*Updated: 30/11/2026 · Status: **rewritten script (v2 — concise, suspenseful, curiosity-gap driven), ready for TTS***
+*Backup: `.work/_cu/KE_HOACH_CLIP_TAP06_EN_cu_20261130.md`*
+*Parent plan: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md` · Machine-readable audio spec: `02_SAN_XUAT/TIKTOK/Tap06_EN/SPEC_AUDIO_CLIP_TAP06.json`*
+
+> **Spec synced to v2 (30/11/2026):** `SPEC_AUDIO_CLIP_TAP06.json` (VI/EN/JA) is regenerated from **this table**
+> by `.work/_build_tk_tap06_v2.py` — **50 lines · 23 backgrounds · 0 QC errors**. TK5's `Source` column has 4 codes
+> that don't exist in the master (`4.14#1`, `4.14#3-4`, `5.01#1`, `5.01#3`) — see `BAO_CAO_SPEC_TAP06_V2_20261130.md` §7.2.
+> **This table is the source of truth:** edit the md, then re-run the builder — never hand-edit the spec.
 
 ---
 
-## 0. Executive Summary
+## 0. Summary
 
 | Item | Value |
 |---|---|
-| Clips Count | **5 clips** (TK1–TK4 Core Profiling + TK5 Survival Red Flags) |
-| Total Lines | **45 lines** |
-| Measured Speech Rates from Master | {'H': 0.35445228020686426, 'N1': 0.32839999999999975, 'D': 0.4000386473429956, 'C': 0.39840728100113654, 'N2': 0.3177981651376135} |
+| Clips | **5 clips** (Part 1–5: standalone stories linked into a 5-part series) |
+| Total lines | **50 lines** (10 lines/clip — fast-paced, concise) |
+| Target duration | ~45–65 s/clip |
+| K10 coverage | All 10 core psychological & behavioral indicators of Episode 06 |
+| Language | English · Cast: Host (H), Detective (D), Psychologist (C) |
+| TTS Engine | **Higgs Audio v3 + VoxCPM2 voice refs** |
+| Visuals | Reusing vertical 9:16 backgrounds `assets/bg/tk06_*.png` (Q5: no burn-in text) |
 
 ---
 
-## 1. Five Clips and Psychological Indicators (K10)
+## 1. 5-Clip Structure — Curiosity Gap Series
 
-| Clip | Indicators | Theme | Hook (0–3s) | Est. Duration |
+| Clip | Indicators | Creative Angle | Hook (0–3 s) | Lines |
 |---|---|---|---|---|
-| **TK1** | #9 · #1 | The Halo Effect & Social Blind Spots Surrounding Predators | *"Shaking hands with the First Lady, donning a clown suit, and 29 chilling secrets buried."* | 73.7 s (8 câu) |
-| **TK2** | #7 · #8 | Modus Operandi Evolution vs. Invariable Psychological Signature | *"A pair of handcuffs and a magic trick. The deadly trap that claimed 33 lives."* | 79.2 s (9 câu) |
-| **TK3** | #4 · #8 | Malignant Narcissism & The Delusion of Omnipotent Control | *"Tapping the police car window, buying beers, and mocking: You will never find anything."* | 71.5 s (9 câu) |
-| **TK4** | #3 · #2 | Psychological Compartmentalization & Cognitive Dehumanization | *"Dining and sleeping directly above 26 buried bodies. The chilling horror of compartmentalization."* | 71.9 s (9 câu) |
-| **TK5** | #10 | Victimology & Four Critical Survival Red Flags | *"Four vital survival red flags distilled from the harrowing John Wayne Gacy tragedy."* | 58.9 s (10 câu) |
+| **TK1** | #9 · #1 | **The Clown & The First Lady**: A model citizen facade that fooled an entire nation | *"Shaking hands with the First Lady, dressing as a clown, and hiding 29 dark secrets beneath his floor."* | 10 |
+| **TK2** | #7 · #8 | **The Handcuff Trick**: Separating an evolving MO from an unchanging psychological Signature | *"A pair of handcuffs and a magic trick. The deadly trap that claimed thirty-three lives."* | 10 |
+| **TK3** | #4 · #8 | **Buying Police a Beer**: Malignant narcissistic arrogance under 24/7 surveillance | *"The killer knocked on the police car window, offered them a beer, and said: You'll never find anything."* | 10 |
+| **TK4** | #3 · #2 | **Sleeping Above 26 Bodies**: Extreme psychological compartmentalization | *"Eating dinner and sleeping soundly right above twenty-six bodies. The chilling compartmentalization of a predator."* | 10 |
+| **TK5** | #4 · #10 | **The Thirty-Fourth Victim**: Death sentence, 14 years painting clowns, and zero remorse | *"He murdered thirty-three people, yet in court he claimed to be the thirty-fourth victim."* | 10 |
 
 ---
 
-## 2. Detailed Clip Breakdown (Script, Visuals, Overlays & Audio)
+## 2. Clip Scripts & Direction
 
-### 2.1 CLIP TK1 — "The Clown’s Smile & The Pristine Civic Mask"
+### TK1 — "The Clown's Smile and the Model Citizen Mask" (Part 1)
 
-*Thời lượng ước tính: 73.7 s · BGM: `bgm_sub_drone.mp3` (Act 1 — episode bed: bgm_sub_drone.mp3)*
-*SFX: amb_suburban_evening.wav (bed), fx_camera_flash.wav, fx_crowd_applause.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_sub_drone.mp3`*
 
-| Line ID | Role | Pause (s) | Background | Motion | Spoken Text | Source |
-|---|---|---:|---|---|---|---|
-| `TK1.01#1` | H | 0.5 | `tk06_clown_mirror_chiaroscuro` | still | Shaking hands with the First Lady, donning a clown suit, and 29 chilling secrets buried. | hook — không phải dữ kiện kịch bản |
-| `TK1.01#2` | H | 0.6 | `tk06_polish_parade_chicago_1978` | pan | On May 6, 1978, during the Polish Constitution Day parade in Chicago, a dapper, middle-aged man confidently shook hands with First Lady of the United States Rosalynn Carter. | 1.02#1 |
-| `TK1.01#3` | H | 0.6 | `tk06_secret_service_pin_handshake` | push | Pinned to the lapel of his tailored suit was a prestigious security clearance badge bearing the letter S, issued directly by the United States Secret Service after rigorous background screening. | 1.02#2 |
-| `TK1.01#4` | H | 0.6 | `tk06_clown_costume_closet` | still | And most admirable of all, he was known as the benevolent citizen who frequently donned the colorful costume of Pogo the Clown. | 1.02#6 |
-| `TK1.01#5` | C | 0.7 | `tk06_psychological_mask_metaphor` | pull | The mask worn by predators of this typology is not forged from secretive isolation, but woven from the conspicuous glare of social status and philanthropic charity. | 1.15#2 |
-| `TK1.01#6` | C | 0.7 | `tk06_clown_mirror_chiaroscuro` | push | Within Gacy’s psychological architecture, donning the costume of Pogo the Clown or shaking hands with political elites served two vital psychic functions. | 1.15#3 |
-| `TK1.01#7` | C | 0.7 | `tk06_psychological_mask_twin_silhouette` | still | Second, it functioned as a cognitive self-hypnosis mechanism, allowing him to convince himself that he was a benevolent benefactor entitled to exist above all ethical and legal boundaries. | 1.15#5 |
-| `TK1.01#8` | H | 0.0 | `tk06_closing_rose_closed_dossier` | still | Episode six of Amber Eyes. Watch the full documentary via the link in our bio. | CTA — không phải dữ kiện kịch bản |
+| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK1.01#1` | H | neutral | -0.02 | 0.4 | `tk06_clown_mirror_chiaroscuro` | push | Shaking hands with the First Lady, dressing as a clown, and hiding 29 dark secrets beneath his floor. | `hook` |
+| `TK1.01#2` | H | neutral | -0.02 | 0.5 | `tk06_polish_parade_chicago_1978` | pan | May 6, 1978, at a parade in Chicago. | `1.02#1` |
+| `TK1.01#3` | H | neutral | -0.02 | 0.5 | `tk06_polish_parade_chicago_1978` | push | A sharp, confident man shook hands with First Lady Rosalynn Carter. | `1.02#1` |
+| `TK1.01#4` | H | neutral | -0.02 | 0.5 | `tk06_secret_service_pin_handshake` | still | On his lapel sat a Secret Service clearance pin, issued after a strict background check. | `1.02#2` |
+| `TK1.01#5` | H | neutral | -0.02 | 0.5 | `tk06_clown_costume_closet` | pull | He was also known as a kind-hearted man who performed charity as Pogo the Clown. | `1.02#6` |
+| `TK1.01#6` | C | neutral | -0.02 | 0.5 | `tk06_psychological_mask_metaphor` | push | A predator's mask isn't woven from isolation, but from social status and public applause. | `1.15#2` |
+| `TK1.01#7` | C | neutral | -0.02 | 0.5 | `tk06_clown_mirror_chiaroscuro` | still | Dressing as a clown and greeting politicians served two vital purposes in Gacy's mind. | `1.15#3` |
+| `TK1.01#8` | C | neutral | -0.02 | 0.6 | `tk06_psychological_mask_twin_silhouette` | push | It acted as self-hypnosis, convincing him he was a great citizen above the law. | `1.15#5` |
+| `TK1.01#9` | H | neutral | -0.02 | 0.6 | `tk06_dossier_gacy_case_06` | pull | Nobody suspected a thing, until the stench of death rose from beneath his floorboards. | `CTA` |
+| `TK1.01#10` | H | neutral | -0.02 | 0.0 | `tk06_closing_rose_closed_dossier` | still | Watch the full Episode 6 dossier on Amber Eyes via the link in bio. | `CTA` |
 
-**On-screen Overlay Cards:**
-- `TK1.01#1` → *"THE EXEMPLARY CIVIC CITIZEN MASK"* (3.0 s)
-- `TK1.01#3` → *"SECRET SERVICE SPECIAL SECURITY CLEARANCE"* (2.5 s)
-- `TK1.01#4` → *"POGO THE CLOWN CHARITY IN CHILDREN’S HOSPITALS"* (2.5 s)
-- `TK1.01#5` → *"CIVIC STATUS FORGING A PREDATORY MASK"* (2.5 s)
-- `TK1.01#7` → *"PATHOLOGICAL SELF-HYPNOSIS MECHANISM"* (3.0 s)
+---
 
-### 2.2 CLIP TK2 — "The Handcuff Trick & The Dark Psychological Signature"
+### TK2 — "The Handcuff Trap and Psychological Signature" (Part 2)
 
-*Thời lượng ước tính: 79.2 s · BGM: `bgm_jazz_noir.mp3` (Act 2 — episode bed: bgm_jazz_noir.mp3)*
-*SFX: amb_dark_drone.wav (bed), fx_handcuff_click.wav, fx_door_creak.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_jazz_noir.mp3`*
 
-| Line ID | Role | Pause (s) | Background | Motion | Spoken Text | Source |
-|---|---|---:|---|---|---|---|
-| `TK2.01#1` | H | 0.5 | `tk06_redflag_trick_handcuffs` | still | A pair of handcuffs and a magic trick. The deadly trap that claimed 33 lives. | hook — không phải dữ kiện kịch bản |
-| `TK2.01#2` | D | 0.6 | `tk06_psychological_mask_metaphor` | still | The crime scene evidence allowed us to draw a sharp demarcation between John Wayne Gacy’s evolving “Modus Operandi” and his immutable “Psychological Signature”: | 2.09#1 |
-| `TK2.01#3` | D | 0.6 | `tk06_pharmacy_counters_renovation` | pan | Regarding his Modus Operandi MO: He continually adapted his techniques over time to facilitate control and ensure escape. | 2.09#2 |
-| `TK2.01#4` | D | 0.6 | `tk06_pharmacy_counters_renovation` | pull | He lured young victims with promises of lucrative construction jobs, plying them with alcohol and marijuana to disarm their physical defenses. | 2.09#3 |
-| `TK2.01#5` | D | 0.6 | `tk06_redflag_trick_handcuffs` | push | He then performed a sleight-of-hand trick called the “handcuff trick”, tricking victims into letting themselves be handcuffed under the guise of demonstrating an escape, before locking them in complete helplessness. | 2.09#4 |
-| `TK2.01#6` | D | 0.7 | `tk06_psychological_mask_twin_silhouette` | still | Conversely, his psychological “Signature” remained permanently unaltered: | 2.09#5 |
-| `TK2.01#7` | D | 0.7 | `tk06_highschool_ring_jas` | pull | It was the retention of morbid trophies, such as class rings, wallets, and driver's licenses, to rekindle his fantasy addiction whenever he gazed upon them. | 2.09#7 |
-| `TK2.01#8` | D | 0.7 | `tk06_crawlspace_trapdoor_opened` | push | And most macabre of all, it was choosing the crawl space directly beneath his own home as a burial ground, allowing him to walk daily above the bodies of those whose lives he had extinguished. | 2.09#8 |
-| `TK2.01#9` | H | 0.0 | `tk06_closing_rose_closed_dossier` | still | Episode six of Amber Eyes. Watch the full documentary via the link in our bio. | CTA — không phải dữ kiện kịch bản |
+| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK2.01#1` | H | neutral | -0.02 | 0.4 | `tk06_redflag_trick_handcuffs` | push | A pair of handcuffs and a magic trick. The deadly trap that claimed thirty-three lives. | `hook` |
+| `TK2.01#2` | D | neutral | -0.02 | 0.5 | `tk06_psychological_mask_metaphor` | still | Crime scene files clearly separate John Wayne Gacy's MO from his psychological Signature. | `2.09#1` |
+| `TK2.01#3` | D | neutral | -0.02 | 0.5 | `tk06_pharmacy_counters_renovation` | pan | His Modus Operandi kept evolving to control victims faster and easier. | `2.09#2` |
+| `TK2.01#4` | D | neutral | -0.02 | 0.5 | `tk06_pharmacy_counters_renovation` | pull | He lured young men with high-paying job offers, then used alcohol or drugs to lower their guard. | `2.09#3` |
+| `TK2.01#5` | D | neutral | -0.02 | 0.5 | `tk06_redflag_trick_handcuffs` | push | Next, he offered to show a handcuff trick, letting victims lock themselves in before trapping them. | `2.09#4` |
+| `TK2.01#6` | D | neutral | -0.02 | 0.5 | `tk06_psychological_mask_twin_silhouette` | still | By contrast, his psychological Signature never changed. | `2.09#5` |
+| `TK2.01#7` | D | neutral | -0.02 | 0.5 | `tk06_highschool_ring_jas` | pull | He kept class rings, wallets, and driver's licenses as trophies to feed his fantasies. | `2.09#7` |
+| `TK2.01#8` | D | neutral | -0.02 | 0.6 | `tk06_crawlspace_trapdoor_opened` | push | Most bizarrely, he buried his victims beneath his own home so he could walk above them daily. | `2.09#8` |
+| `TK2.01#9` | H | neutral | -0.02 | 0.6 | `tk06_crawlspace_subterranean_tunnel` | pull | It wasn't just a hiding spot; it was an underground kingdom of absolute control. | `2.09#8` |
+| `TK2.01#10` | H | neutral | -0.02 | 0.0 | `tk06_closing_rose_closed_dossier` | still | Unpack the full psychology of John Wayne Gacy in Episode 6, link in bio. | `CTA` |
 
-**On-screen Overlay Cards:**
-- `TK2.01#1` → *"THE LETHAL HANDCUFF TRICK ENTRAPMENT"* (3.0 s)
-- `TK2.01#3` → *"MODUS OPERANDI: EVOLVING PREDATORY TECHNIQUES"* (2.5 s)
-- `TK2.01#5` → *"EMPLOYMENT BAIT & TOTAL INCAPACITATION"* (2.5 s)
-- `TK2.01#6` → *"INVARIABLE PSYCHOLOGICAL SIGNATURE"* (2.5 s)
-- `TK2.01#8` → *"TURNING HIS OWN RESIDENCE INTO A MASS GRAVE"* (3.0 s)
+---
 
-### 2.3 CLIP TK3 — "Mocking the Police & Narcissistic Overcompensation"
+### TK3 — "Taunting Police and Narcissistic Arrogance" (Part 3)
 
-*Thời lượng ước tính: 71.5 s · BGM: `bgm_jazz_noir.mp3` (Act 2 — episode bed: bgm_jazz_noir.mp3)*
-*SFX: amb_bar.wav (bed), fx_car_drive.wav, fx_glass_clink.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_jazz_noir.mp3`*
 
-| Line ID | Role | Pause (s) | Background | Motion | Spoken Text | Source |
-|---|---|---:|---|---|---|---|
-| `TK3.01#1` | H | 0.5 | `tk06_diner_booth_confrontation` | still | Tapping the police car window, buying beers, and mocking: You will never find anything. | hook — không phải dữ kiện kịch bản |
-| `TK3.01#2` | H | 0.6 | `tk06_gas_station_neon_midnight` | pan | Two unmarked surveillance cruisers tracked Gacy’s Oldsmobile relentlessly from early morning hours until late into the freezing night. | 2.10#4 |
-| `TK3.01#3` | H | 0.6 | `tk06_diner_booth_confrontation` | push | On bitterly cold winter nights, he pulled over, walked up to the unmarked patrol cars, and casually invited the trailing officers to join him for dinner inside restaurants. | 2.10#8 |
-| `TK3.01#4` | H | 0.7 | `tk06_diner_booth_confrontation` | still | He laughed boisterously, buying them rounds of beer and declaring boldly: “I know you guys are doing your job, but you are never going to find anything on me.” | 2.10#9 |
-| `TK3.01#5` | C | 0.7 | `tk06_psychological_mask_metaphor` | pull | Buying drinks and brazenly mocking the investigators is an extreme manifestation of “Power Compensation” in malignant narcissists. | 2.11#1 |
-| `TK3.01#6` | C | 0.7 | `tk06_police_entry_summerdale` | push | For Gacy, being shadowed by an entire police detail did not induce dread of punishment, but triggered an intoxicating adrenaline rush. | 2.11#2 |
-| `TK3.01#7` | C | 0.7 | `tk06_diner_counter_officers` | still | He viewed law enforcement officers as a captive audience compelled to witness his intellectual superiority. | 2.11#3 |
-| `TK3.01#8` | C | 0.7 | `tk06_psychological_mask_twin_silhouette` | pull | By actively manipulating the emotions of his pursuers, the predator reaffirmed his delusion that he remained untouchable and in total command. | 2.11#4 |
-| `TK3.01#9` | H | 0.0 | `tk06_closing_rose_closed_dossier` | still | Episode six of Amber Eyes. Watch the full documentary via the link in our bio. | CTA — không phải dữ kiện kịch bản |
+| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK3.01#1` | H | neutral | -0.02 | 0.4 | `tk06_diner_booth_confrontation` | push | The killer knocked on the police car window, offered them a beer, and said: You'll never find anything. | `hook` |
+| `TK3.01#2` | H | neutral | -0.02 | 0.5 | `tk06_gas_station_neon_midnight` | pan | Two unmarked police cars tailed Gacy's Oldsmobile from dawn until freezing midnight. | `2.10#4` |
+| `TK3.01#3` | H | neutral | -0.02 | 0.5 | `tk06_diner_booth_confrontation` | push | On bitter winter nights, he casually pulled over and invited the officers to join him for dinner. | `2.10#8` |
+| `TK3.01#4` | H | neutral | -0.02 | 0.5 | `tk06_diner_booth_confrontation` | still | Laughing, he bought them beers and declared: “I know you're doing your job, but it's useless.” | `2.10#9` |
+| `TK3.01#5` | C | neutral | -0.02 | 0.5 | `tk06_psychological_mask_metaphor` | pull | Taunting investigators like this is an extreme form of power overcompensation. | `2.11#1` |
+| `TK3.01#6` | C | neutral | -0.02 | 0.5 | `tk06_police_entry_summerdale` | push | Being tailed by a police squad didn't scare Gacy; it triggered an adrenaline rush. | `2.11#2` |
+| `TK3.01#7` | C | neutral | -0.02 | 0.5 | `tk06_diner_counter_officers` | still | He viewed law enforcement as a captive audience admiring his superior intellect. | `2.11#3` |
+| `TK3.01#8` | C | neutral | -0.02 | 0.6 | `tk06_psychological_mask_twin_silhouette` | pull | By controlling his pursuers' emotions, he convinced himself he was untouchable. | `2.11#4` |
+| `TK3.01#9` | H | neutral | -0.02 | 0.6 | `tk06_police_entry_summerdale` | push | Yet that very arrogance became the spark that made police tear his house apart. | `CTA` |
+| `TK3.01#10` | H | neutral | -0.02 | 0.0 | `tk06_closing_rose_closed_dossier` | still | Watch the full cat-and-mouse showdown in Episode 6 on YouTube, link in bio. | `CTA` |
 
-**On-screen Overlay Cards:**
-- `TK3.01#1` → *"24/7 TACTICAL SURVEILLANCE BY DES PLAINES POLICE"* (3.0 s)
-- `TK3.01#3` → *"BUYING ROUNDS FOR HIS SHADOW DETECTIVES"* (2.5 s)
-- `TK3.01#4` → *"“YOU BOYS WILL NEVER FIND A THING”"* (2.5 s)
-- `TK3.01#5` → *"PSYCHOPATHIC OVERCOMPENSATION OF POWER"* (2.5 s)
-- `TK3.01#8` → *"THE FATAL HUBRIS OF OMNIPOTENT MANIPULATION"* (3.0 s)
+---
 
-### 2.4 CLIP TK4 — "26 Buried Secrets & Extreme Compartmentalization"
+### TK4 — "Sleeping Above 26 Bodies and Compartmentalization" (Part 4)
 
-*Thời lượng ước tính: 71.9 s · BGM: `bgm_cellar_wind.mp3` (Act 3 — episode bed: bgm_cellar_wind.mp3)*
-*SFX: amb_cellar_drip.wav (bed), fx_shovel_dig.wav, fx_bone_tap.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_cellar_wind.mp3`*
 
-| Line ID | Role | Pause (s) | Background | Motion | Spoken Text | Source |
-|---|---|---:|---|---|---|---|
-| `TK4.01#1` | H | 0.5 | `tk06_crawlspace_subterranean_tunnel` | still | Dining and sleeping directly above 26 buried bodies. The chilling horror of compartmentalization. | hook — không phải dữ kiện kịch bản |
-| `TK4.01#2` | H | 0.6 | `tk06_forensic_trowel_damp_soil` | pan | With the very first shovelful of dirt, a detective’s hand unearthed fabric fragments and human skeletal remains buried in the cold ground. | 3.08#1 |
-| `TK4.01#3` | H | 0.6 | `tk06_crawlspace_trapdoor_opened` | push | Directly beneath the warm living room where Gacy entertained guests, directly beneath the bedroom where he rested each night, lay a mass subterranean cemetery of innocent young lives. | 3.08#3 |
-| `TK4.01#4` | D | 0.7 | `tk06_flashlight_beam_lime_dust` | still | A total of twenty-six victims were found buried in the cramped crawl space beneath the house. | 3.10#4 |
-| `TK4.01#5` | C | 0.7 | `tk06_gacy_house_daylight_winter` | pull | How could a human being live placidly for years directly atop the graves of nearly thirty victims he had personally murdered? | 3.11#1 |
-| `TK4.01#6` | C | 0.7 | `tk06_compartmentalization_floor_section` | push | The explanation lies in the extreme pathological mechanism of “Cognitive Compartmentalization” within the psychopathic brain. | 3.11#2 |
-| `TK4.01#7` | C | 0.7 | `tk06_two_faces_silhouette` | still | Gacy maintained two completely sealed, mutually exclusive psychological drawers within his psyche that were never permitted to touch: | 3.11#3 |
-| `TK4.01#8` | C | 0.7 | `tk06_crawlspace_subterranean_tunnel` | pull | After murdering a victim in the basement, he could shower, walk up to the kitchen, dine casually with his family, and sleep soundly as though nothing had occurred. | 3.11#8 |
-| `TK4.01#9` | H | 0.0 | `tk06_closing_rose_closed_dossier` | still | Episode six of Amber Eyes. Watch the full documentary via the link in our bio. | CTA — không phải dữ kiện kịch bản |
+| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK4.01#1` | H | neutral | -0.02 | 0.4 | `tk06_crawlspace_subterranean_tunnel` | push | Eating dinner and sleeping soundly right above twenty-six bodies. The chilling compartmentalization of a predator. | `hook` |
+| `TK4.01#2` | H | neutral | -0.02 | 0.5 | `tk06_forensic_trowel_damp_soil` | pan | After just a few shovel scoops, a detective's hand struck cloth and human bones in the damp soil. | `3.08#1` |
+| `TK4.01#3` | H | neutral | -0.02 | 0.5 | `tk06_crawlspace_trapdoor_opened` | push | Right beneath the cozy living room and his own bedroom lay a mass grave. | `3.08#3` |
+| `TK4.01#4` | D | neutral | -0.02 | 0.5 | `tk06_flashlight_beam_lime_dust` | still | A total of twenty-six bodies were found crammed inside the house's crawlspace. | `3.10#4` |
+| `TK4.01#5` | C | neutral | -0.02 | 0.5 | `tk06_gacy_house_daylight_winter` | pull | How could a man live peacefully for years directly above his own burial ground? | `3.11#1` |
+| `TK4.01#6` | C | neutral | -0.02 | 0.5 | `tk06_compartmentalization_floor_section` | push | The answer lies in extreme psychological compartmentalization. | `3.11#2` |
+| `TK4.01#7` | C | neutral | -0.02 | 0.5 | `tk06_two_faces_silhouette` | still | Gacy built two sealed mental drawers that were never allowed to touch. | `3.11#3` |
+| `TK4.01#8` | C | neutral | -0.02 | 0.6 | `tk06_crawlspace_subterranean_tunnel` | pull | After taking a life downstairs, he could shower, eat dinner, and sleep like nothing happened. | `3.11#8` |
+| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk06_gacy_house_daylight_winter` | still | A cold mental wall separated the friendly neighbor from the monster below. | `3.11#8` |
+| `TK4.01#10` | H | neutral | -0.02 | 0.0 | `tk06_closing_rose_closed_dossier` | still | Watch the full breakdown of compartmentalization in Episode 6, link in bio. | `CTA` |
 
-**On-screen Overlay Cards:**
-- `TK4.01#1` → *"SUBTERRANEAN EXCAVATION AT 8213 W SUMMERDALE"* (3.0 s)
-- `TK4.01#3` → *"WARM PARLOR SUSPENDED DIRECTLY ABOVE A TOMB"* (2.5 s)
-- `TK4.01#4` → *"26 BODIES ENTOMBED BENEATH THE CRAWLSPACE"* (2.5 s)
-- `TK4.01#6` → *"EXTREME PSYCHOLOGICAL COMPARTMENTALIZATION"* (2.5 s)
-- `TK4.01#8` → *"SHOWERING, DINING, AND RESTING PEACEFULLY"* (3.0 s)
+---
 
-### 2.5 CLIP TK5 — "Four Vital Survival Red Flags"
+### TK5 — "The Thirty-Fourth Victim" (Part 5)
 
-*Thời lượng ước tính: 58.9 s · BGM: `bgm_cellar_wind.mp3` (Act 5 — episode bed: bgm_cellar_wind.mp3)*
-*SFX: amb_dark_drone.wav (bed), fx_clock_ticking.wav, fx_warning_bell.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_piano_warm.mp3`*
 
-| Line ID | Role | Pause (s) | Background | Motion | Spoken Text | Source |
-|---|---|---:|---|---|---|---|
-| `TK5.01#1` | H | 0.5 | `tk06_closing_rose_closed_dossier` | still | Four vital survival red flags distilled from the harrowing John Wayne Gacy tragedy. | hook — không phải dữ kiện kịch bản |
-| `TK5.01#2` | H | 0.6 | `tk06_redflag_charity_facade` | still | First red flag: Maintain vigilance against the seductive glare of philanthropic and civic status. | 5.06#9 |
-| `TK5.01#3` | H | 0.6 | `tk06_clown_mirror_chiaroscuro` | push | All too often, benevolent civic masks are the very shields engineered by dangerous personalities to disarm communal suspicion. | 5.06#11 |
-| `TK5.01#4` | H | 0.6 | `tk06_pharmacy_counters_renovation` | pan | Second red flag: Beware of suspiciously lucrative job offers targeting inexperienced youth. | 5.06#12 |
-| `TK5.01#5` | H | 0.6 | `tk06_deserted_parking_lot_snow` | pull | Such offers are classic bait designed to lure vulnerable individuals into isolated, controlled settings. | 5.06#14 |
-| `TK5.01#6` | H | 0.6 | `tk06_handcuff_trick_demonstration` | still | Third red flag: Never permit anyone to physically restrain you under the guise of casual games or magic tricks. | 5.06#15 |
-| `TK5.01#7` | H | 0.6 | `tk06_handcuff_trick_demonstration` | push | Maintain strict personal boundaries and unequivocally refuse any physical restraint from casual acquaintances. | 5.06#17 |
-| `TK5.01#8` | H | 0.6 | `tk06_redflag_externalized_blame` | still | Fourth red flag: Always heed your intuitive unease and recognize early boundary testing. | 5.06#18 |
-| `TK5.01#9` | H | 0.7 | `tk06_dossier_gacy_case_06` | pull | When a situation triggers intuitive alarm without obvious cause, trust that gut instinct and remove yourself from the environment immediately. | 5.06#20 |
-| `TK5.01#10` | H | 0.0 | `tk06_closing_rose_closed_dossier` | still | Episode six of Amber Eyes. Watch the full documentary via the link in our bio. | CTA — không phải dữ kiện kịch bản |
+| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
+|---|---|---|---|---|---|---|---|---|
+| `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk06_clown_mirror_chiaroscuro` | push | He murdered thirty-three people, yet in court he claimed to be the thirty-fourth victim. | `hook` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk06_dossier_gacy_case_06` | pan | On March 12, 1980, the jury rejected Gacy's insanity defense completely. | `4.14#1` |
+| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk06_police_entry_summerdale` | still | He was found guilty of all thirty-three murders and sentenced to death. | `4.14#3-4` |
+| `TK5.01#4` | H | neutral | -0.02 | 0.5 | `tk06_clown_costume_closet` | push | During fourteen years on death row at Menard, he never offered a single apology. | `5.01#1` |
+| `TK5.01#5` | H | neutral | -0.02 | 0.5 | `tk06_clown_mirror_chiaroscuro` | pull | Instead, he painted over two thousand Pogo the Clown portraits to auction for profit. | `5.01#3` |
+| `TK5.01#6` | C | neutral | -0.02 | 0.5 | `tk06_redflag_externalized_blame` | still | Calling himself the “thirty-fourth victim” exposed his pathological self-pity. | `5.02#1` |
+| `TK5.01#7` | C | neutral | -0.02 | 0.5 | `tk06_psychological_mask_metaphor` | push | To a psychopath, losing his own freedom is a tragedy, while human lives mean nothing. | `5.02#4` |
+| `TK5.01#8` | H | neutral | -0.02 | 0.6 | `tk06_closing_rose_closed_dossier` | still | At midnight on May 10, 1994, at Stateville Correctional Center, his execution was carried out. | `5.03#1` |
+| `TK5.01#9` | H | neutral | -0.02 | 0.7 | `tk06_closing_rose_closed_dossier` | pull | Until his final breath, he stubbornly refused to bow before justice. | `5.03#4` |
+| `TK5.01#10` | H | neutral | -0.02 | 0.0 | `tk06_closing_rose_closed_dossier` | still | Watch the complete John Wayne Gacy dossier on Amber Eyes YouTube, link in bio. | `CTA` |
 
-**On-screen Overlay Cards:**
-- `TK5.01#1` → *"FOUR VITAL SURVIVAL RED FLAGS"* (3.0 s)
-- `TK5.01#3` → *"RED FLAG 1: CHARITY AND CIVIC PRESTIGE AS SHIELDS"* (2.5 s)
-- `TK5.01#5` → *"RED FLAG 2: SUSPICIOUS HIGH-PAYING JOB OFFERS"* (2.5 s)
-- `TK5.01#7` → *"RED FLAG 3: NEVER PERMIT RESTRAINT EVEN AS A TRICK"* (2.5 s)
-- `TK5.01#9` → *"RED FLAG 4: TRUST YOUR INTUITIVE ALARM INSTANTLY"* (3.0 s)
+---
+
+## 3. TikTok Captions & Hashtags
+
+> Note: Enable the **"AI-generated content"** toggle when posting per `KE_HOACH_TIKTOK.md` §2.2.
+
+### TK1 — The Clown's Smile and the Model Citizen Mask
+> Shaking hands with the First Lady, wearing a Secret Service pin, and performing as Pogo the Clown — while hiding 29 dark secrets beneath his floor.
+> Watch the full Episode 6 breakdown (John Wayne Gacy) on **Amber Eyes** YouTube — link in bio.
+> *(This video uses AI-generated voiceover and illustrations)*
+> `#AmberEyes #CriminalPsychology #TrueCrime #JohnWayneGacy #TrueCrimeCommunity`
+
+### TK2 — The Handcuff Trap and Psychological Signature
+> A pair of handcuffs and a magic trick claimed 33 lives. Separating John Wayne Gacy's evolving Modus Operandi from his unchanging psychological Signature.
+> Watch the full Episode 6 on **Amber Eyes** YouTube — link in bio.
+> *(This video uses AI-generated voiceover and illustrations)*
+> `#AmberEyes #ForensicPsychology #JohnWayneGacy #TrueCrime #CrimeAnalysis`
+
+### TK3 — Taunting Police and Narcissistic Arrogance
+> Tailed 24/7 by two unmarked police cars, Gacy knocked on their window, offered them a beer, and said: "You'll never find anything."
+> Unpacking power overcompensation in Episode 6 on **Amber Eyes** YouTube — link in bio.
+> *(This video uses AI-generated voiceover and illustrations)*
+> `#AmberEyes #CriminalPsychology #JohnWayneGacy #TrueCrime #Narcissism`
+
+### TK4 — Sleeping Above 26 Bodies and Compartmentalization
+> How could a man eat dinner and sleep soundly right above 26 bodies? Inside the extreme psychological compartmentalization of John Wayne Gacy.
+> Watch the full Episode 6 on **Amber Eyes** YouTube — link in bio.
+> *(This video uses AI-generated voiceover and illustrations)*
+> `#AmberEyes #Psychology #Compartmentalization #JohnWayneGacy #TrueCrime`
+
+### TK5 — The Thirty-Fourth Victim
+> He murdered 33 people, yet in court John Wayne Gacy claimed to be the "34th victim." Fourteen years on death row and an execution with zero remorse.
+> Watch the full Episode 6 on **Amber Eyes** YouTube — link in bio.
+> *(This video uses AI-generated voiceover and illustrations)*
+> `#AmberEyes #JohnWayneGacy #CriminalPsychology #TrueCrime #TrueCrimeCommunity`

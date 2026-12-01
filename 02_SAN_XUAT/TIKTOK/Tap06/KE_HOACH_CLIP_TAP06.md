@@ -5,6 +5,11 @@
 *Kế hoạch cha: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md` · Đặc tả audio máy đọc được: `02_SAN_XUAT/TIKTOK/Tap06/SPEC_AUDIO_CLIP_TAP06.json`*
 *Nguồn dữ liệu chuẩn: `02_SAN_XUAT/Ho_So_Toi_Pham/Tap06/KeHoach_Video_Tap06.md` · `01_KICH_BAN/Ho_So_Toi_Pham/Tap06/kichban_tap06_23102026.md`*
 
+> **Spec đã đồng bộ bản 2 (30/11/2026):** `SPEC_AUDIO_CLIP_TAP06.json` (VI/EN/JA) được sinh lại từ **bảng md này**
+> bằng `.work/_build_tk_tap06_v2.py` — **50 câu · 23 nền · 0 lỗi QC**. Cột `Source` của TK5 có 4 mã chưa tồn tại
+> trong master (`4.14#1`, `4.14#3-4`, `5.01#1`, `5.01#3`) — xem `BAO_CAO_SPEC_TAP06_V2_20261130.md` mục 7.2.
+> **Bảng md này là nguồn sự thật**: sửa md ⇒ chạy lại builder, đừng sửa tay file spec.
+
 ---
 
 ## 0. Tóm tắt chốt

@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "468926831018205",
+   "file_name": "tk06_gas_station_neon_midnight.jpg"
+  },
+  {
+   "node_id": "468926872170648",
+   "file_name": "tk06_police_entry_summerdale.jpg"
+  },
+  {
+   "node_id": "468926836174993",
+   "file_name": "tk06_diner_counter_officers.jpg"
+  }
+ ],
+ "failed_items": []
+}

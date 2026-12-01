@@ -117,8 +117,8 @@
 | ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
 |---|---|---|---|---|---|---|---|---|
 | `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk05_solitary_confinement_cell` | push | For a killer addicted to being feared, what punishment is worse than death itself? | `hook` |
-| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_shattered_mask_confession` | pan | August 18, 2005, inside a Wichita courtroom. | `5.01#1` |
-| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_narcissistic_throne` | still | Dennis Rader was sentenced to ten consecutive life terms, at least 175 years without parole. | `5.01#2` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | pan | August 18, 2005, inside a Wichita courtroom. | `5.01#1` |
+| `TK5.01#3` | D | neutral | -0.02 | 0.5 | `tk05_wichita_courtroom_verdict` | still | Dennis Rader was sentenced to ten consecutive life terms, at least 175 years without parole. | `5.01#2` |
 | `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk05_projection_mask` | push | Facing the court, he showed zero remorse, only endless self-pity. | `5.01#4` |
 | `TK5.01#5` | H | neutral | -0.02 | 0.5 | `tk05_solitary_confinement_cell` | pull | Today, in his eighties, he sits in solitary confinement at El Dorado prison. | `5.02#1` |
 | `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk05_darkened_house_exterior` | still | No media, no spotlight, completely cut off from the outside world. | `5.02#2` |
