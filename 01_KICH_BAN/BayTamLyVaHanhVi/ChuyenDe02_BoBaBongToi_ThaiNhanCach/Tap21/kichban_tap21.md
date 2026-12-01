@@ -96,7 +96,7 @@ Một kẻ gây ra hàng chục tội ác tày trời vẫn có thể khiến c�
 
 **CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế thần kinh học bẩm sinh)*:
 Dưới góc độ thần kinh học pháp y, Ted Bundy mang đầy đủ các dấu hiệu tổn thương bẩm sinh ở trục Vỏ não trước trán ổ mắt (Orbitofrontal Cortex) và Hạch hạnh nhân (Amygdala).
-Hạch hạnh nhân của những kẻ thái nhân cách nguyên phát thường có thể tích nhỏ hơn từ 15 đến 20% so với người bình thường.
+Hạch hạnh nhân của những kẻ thái nhân cách nguyên phát thường có thể tích nhỏ hơn từ 15 đến 20 phần trăm so với người bình thường.
 Điều này đồng nghĩa với việc: Chúng sinh ra đã bị khiếm khuyết khả năng cảm nhận nỗi sợ hãi sinh học và hoàn toàn thiếu vắng tế bào thần kinh thấu cảm (Mirror Neurons).
 Trong khi người bình thường khi nhìn thấy máu hoặc nghe tiếng la hét sẽ lập tức co rúm lại vì sợ hãi, thì hệ thần kinh tự chủ của kẻ thái nhân cách nguyên phát lại rơi vào trạng thái hưng phấn tột độ.
 Khi Ted Bundy nhìn thấy một nạn nhân khóc lóc van xin, bộ não của hắn không hề kích hoạt tín hiệu đồng cảm đau đớn.
@@ -105,6 +105,13 @@ Hắn dùng sự thấu cảm nhận thức đó như một công cụ tính to�
 Đối với Bundy, con người chỉ là những món đồ chơi vô tri phục vụ cho sự thỏa mãn cái tôi ích kỷ.
 Hắn không căm ghét nạn nhân, hắn chỉ đơn giản là không coi họ là con người có quyền được sống.
 Đó là sự tàn bạo thuần túy xuất phát từ cấu trúc sinh học lạnh lùng.
+Bằng chứng khoa học rõ nét nhất cho cơ chế này đến từ công trình nghiên cứu kéo dài nhiều năm của Tiến sĩ Kent Kiehl tại Đại học New Mexico.
+Bằng cách đưa hệ thống máy chụp cộng hưởng từ chức năng di động đặt trên xe tải trực tiếp vào các nhà tù an ninh tối đa, nhóm của ông đã quét não bộ của hàng nghìn phạm nhân.
+Kết quả cho thấy những kẻ mang điểm thái nhân cách nguyên phát cao đều có sự suy giảm hoạt động rõ rệt trên toàn bộ Hệ thống Cận viền, viết tắt là mạng lưới tích hợp cảm xúc và ra quyết định.
+Không chỉ hạch hạnh nhân bị trơ lỳ, mà cả vùng thùy đảo và vỏ não hồi đai trước cũng gần như tắt lịm khi họ tiếp xúc với các hình ảnh hoặc từ ngữ mang tính đau thương.
+Nói cách khác, đường dây truyền tín hiệu cảnh báo đạo đức và nỗi sợ giữa hạch hạnh nhân và vỏ não trước trán đã bị ngắt kết nối ngay từ cấp độ sinh học.
+Chính sự đứt gãy cấu trúc này giải thích vì sao những kẻ như Ted Bundy có thể bước qua ranh giới tội ác mà không hề trải qua bất kỳ sự giằng xé lương tâm nào.
+Với chúng, quy tắc đạo đức của xã hội chỉ là những luật lệ trên giấy, hoàn toàn không có trọng lượng cảm xúc bên trong bộ não.
 
 **ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thái độ trước án tử hình)*:
 Ngay cả trong những ngày cuối cùng trước khi bước lên ghế điện tại Nhà tù Bang Florida vào tháng 1 năm 1989, Bundy vẫn không hề có một giọt nước mắt hối hận chân thành.

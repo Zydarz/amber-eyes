@@ -132,6 +132,13 @@ Bằng cách hủy diệt sinh mạng của con, chúng tin rằng mình đã gi
 Đó là đỉnh cao của sự ích kỷ và ác độc trong tâm lý học tội phạm con người.
 Kẻ ái kỷ thà hủy diệt toàn bộ thế giới xung quanh chứ không bao giờ chấp nhận để đối phương có được sự bình yên hay chiến thắng.
 
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết bi kịch ngày 5 tháng 2 năm 2012 tại Graham, Washington)*:
+Sau khi Susan Powell mất tích bí ẩn vào ngày 6 tháng 12 năm 2009 tại Utah, tòa án đã tước quyền nuôi con của Josh Powell và giao hai bé Charlie bảy tuổi cùng Braden năm tuổi cho ông bà ngoại chăm sóc, chỉ cho phép Josh thăm nuôi có giám sát.
+Ngày 5 tháng 2 năm 2012, khi nhân viên công tác xã hội đưa hai đứa trẻ đến căn nhà thuê của Josh tại Graham, bang Washington, hai cậu bé vừa chạy vào trong thì Josh lập tức khóa trái cửa nhốt nhân viên giám sát ở bên ngoài.
+Nhân viên xã hội ngửi thấy mùi xăng nồng nặc nên vội lùi ra xa gọi cấp cứu, nhưng chỉ vài giây sau cả ngôi nhà đã nổ tung trong biển lửa.
+Kết quả khám nghiệm tử thi hé lộ một sự thật rùng mình: trước khi châm lửa đốt các can xăng năm gallon, Josh Powell đã dùng rìu nhỏ tấn công vào đầu và cổ của cả hai đứa trẻ khiến chúng bị thương nặng trước khi tử vong vì ngạt khói.
+Trước khi tự sát, hắn còn gửi email vĩnh biệt ngắn gọn cho luật sư với nội dung: "Tôi xin lỗi, tạm biệt", khép lại một trong những vụ án trả thù gia đình tàn độc nhất lịch sử nước Mỹ.
+
 ---
 
 ## HỒI 3: HỒ SƠ DAN MARKEL 2014 — HỢP ĐỒNG ÁM SÁT ĐẰNG SAU CUỘC CHIẾN GIÀNH QUYỀN NUÔI CON
@@ -192,6 +199,13 @@ Nó tước đoạt một nửa cội nguồn huyết thống của đứa trẻ
 Đứa trẻ cần cả cha lẫn mẹ để phát triển một nhân cách lành mạnh và toàn diện; việc biến con thành công cụ thù hận sẽ để lại những di chứng tâm lý kéo dài qua nhiều thế hệ.
 Khi sự thật được phơi bày, những đứa trẻ sẽ phải trải qua một cuộc khủng hoảng danh tính trầm trọng vì nhận ra mình từng bị chính những người thân yêu nhất lừa dối.
 
+**HOST** *(Bổ sung diễn biến phá án và các bản án lịch sử đối với gia đình Adelson)*:
+Ngày 18 tháng 7 năm 2014, Giáo sư luật bốn mươi mốt tuổi Dan Markel bị bắn hai phát vào đầu ngay trong gara nhà riêng tại Tallahassee, Florida và qua đời vào ngày hôm sau, đúng lúc ông đang ngăn cản vợ cũ Wendi Adelson đưa hai con nhỏ chuyển về Nam Florida.
+Cuộc điều tra kéo dài hơn một thập kỷ đã lần lượt bóc trần đường dây thuê sát thủ gồm Sigfredo Garcia, Luis Rivera cùng mắt xích trung gian là Katherine Magbanua — bạn gái cũ của Charlie Adelson, anh trai của Wendi.
+Tháng 11 năm 2023, Charlie Adelson bị kết tội giết người cấp độ một, âm mưu và xúi giục giết người với mức án tù chung thân không ân xá.
+Ngay sau đó, bà mẹ Donna Adelson bị bắt tại sân bay quốc tế Miami khi đang tìm cách lên chuyến bay một chiều sang Dubai để trốn chạy.
+Đến tháng 9 năm 2025, bồi thẩm đoàn hạt Leon đã kết tội bà Donna Adelson bảy mươi lăm tuổi phạm cả ba tội danh giết người cấp độ một, âm mưu và xúi giục giết người dựa trên các tấm séc trả lương giả mạo cho Magbanua; và vào tháng 10 năm 2025, tòa án tuyên phạt bà mức án tù chung thân không ân xá cộng thêm ba mươi năm tù liên tiếp.
+
 ---
 
 ## HỒI 4: KHOA HỌC PHÁP Y VỀ SỰ TẨY NÃO TRẺ EM VÀ KỸ THUẬT PHỎNG VẤN BẢO VỆ NHÂN CHỨNG NHÍ
@@ -241,6 +255,42 @@ Bảo vệ sự trong sáng của thế hệ tương lai là trách nhiệm thi�
 Chính xác là như vậy. Trẻ em không phải là tài sản của cha mẹ, chúng là những cá thể độc lập có quyền được yêu thương và nhận tình yêu từ cả hai phía.
 Một tình yêu thương cha mẹ thực sự là tình yêu biết tôn trọng quyền có cha, có mẹ của con mình, ngay cả khi hôn nhân không còn tồn tại.
 Hãy để con trẻ được tự do trao gửi yêu thương mà không phải mang theo bất kỳ gánh nặng tội lỗi hay sự sợ hãi nào.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - xót xa trước những đứa trẻ bị tiêm nhiễm thù hận)*:
+Thưa Chuyên gia, khi cha mẹ ly hôn và một bên cố tình nói xấu, tiêm nhiễm sự căm ghét vào đầu con trẻ đối với bên còn lại, làm sao một đứa trẻ ngây thơ có thể tự bảo vệ mình khỏi sự thao túng đó?
+Và người cha hoặc người mẹ bị xa lánh phải làm gì để không làm tổn thương con thêm nữa?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn cách ứng xử bảo vệ tâm lý trẻ em trong tranh chấp)*:
+Đứa trẻ không có lỗi và cũng không đủ khả năng tự bảo vệ mình trước sự thao túng của người lớn, nên trách nhiệm hoàn toàn thuộc về chúng ta.
+Nếu bạn là người đang bị bạn đời cũ nói xấu trước mặt con, điều quan trọng nhất là "Tuyệt đối không đáp trả bằng cách nói xấu ngược lại họ".
+Việc kéo đứa trẻ vào cuộc chiến tranh giành lòng trung thành chỉ khiến tâm hồn non nớt của chúng bị xé nát làm đôi.
+Hãy kiên nhẫn thể hiện tình yêu thương ổn định, giữ đúng lời hứa trong những lần thăm nom và tạo ra một không gian bình yên mỗi khi con ở bên bạn.
+Thời gian và sự tử tế nhất quán của bạn sẽ là câu trả lời trung thực nhất khi đứa trẻ lớn lên và có đủ nhận thức để tự đánh giá mọi chuyện.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ về quy trình bảo vệ nhân chứng nhí tại tòa án)*:
+Trong các phiên tòa gia đình hiện đại, các thẩm phán và chuyên gia tâm lý pháp y được đào tạo rất kỹ để phát hiện dấu hiệu "trẻ em bị mớm lời".
+Khi phỏng vấn trẻ, chúng tôi sử dụng các câu hỏi mở trung lập trong phòng chuyên biệt để xem đứa trẻ đang kể lại trải nghiệm thật của chính mình, hay đang đọc thuộc lòng kịch bản thù hận do người lớn nhồi nhét.
+Pháp luật luôn đặt lợi ích tốt nhất của trẻ em lên trên hết, và mọi hành vi vũ khí hóa con trẻ đều là một dạng bạo hành tinh thần nghiêm trọng cần bị lên án.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - thông điệp khép lại Chuyên đề 04)*:
+Trẻ em xứng đáng được lớn lên trong tình yêu thương trọn vẹn của cả cha lẫn mẹ, chứ không phải làm lá chắn hay vũ khí trong những cuộc trả thù ích kỷ của người lớn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về hậu quả tâm lý lâu dài đối với đứa trẻ bị xa lánh phụ huynh)*:
+Thưa Chuyên gia, khi một đứa trẻ bị ép phải ghét bỏ cha hoặc mẹ mình suốt nhiều năm tuổi thơ, điều đó sẽ ảnh hưởng như thế nào đến các mối quan hệ tình cảm của đứa trẻ ấy khi chúng trưởng thành?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích di chứng tâm lý ở tuổi trưởng thành của nạn nhân PAS)*:
+Những đứa trẻ lớn lên trong môi trường bị tiêm nhiễm thù hận thường mang theo ba vết thương tâm lý sâu sắc khi bước vào tuổi trưởng thành:
+Thứ nhất là sự mất niềm tin cơ bản vào các mối quan hệ gắn bó; chúng luôn lo sợ bị phản bội hoặc bị bỏ rơi giống như kịch bản mà người lớn từng vẽ ra.
+Thứ hai là cảm giác tội lỗi nặng nề khi trưởng thành và nhận ra mình đã từng đối xử tàn nhẫn với người cha hoặc người mẹ vô tội năm xưa.
+Thứ ba là nguy cơ lặp lại chính mô thức thao túng cảm xúc đó trong cuộc hôn nhân của bản thân chúng sau này, vì đó là cách giao tiếp duy nhất mà chúng được chứng kiến từ nhỏ.
+Chính vì vậy, việc can thiệp sớm và bảo vệ tâm hồn trẻ thơ khỏi sự thao túng của người lớn không chỉ cứu lấy một đứa trẻ, mà còn là cách chúng ta cắt đứt vòng lặp sang chấn qua nhiều thế hệ.
+
+**ĐIỀU TRA VIÊN** *(Nhấn mạnh thông điệp khép lại toàn bộ Chuyên đề 04)*:
+Từ Tập 41 đến Tập 50, chúng ta đã đi qua trọn vẹn bản đồ của những thủ đoạn thao túng và kiểm soát cưỡng chế tinh vi nhất trong tâm lý học tội phạm.
+Dù là dưới vỏ bọc tình yêu, gia đình, tôn giáo hay quyền lực tài chính, mọi hành vi tước đoạt quyền tự do và nhân phẩm của người khác đều sẽ bị ánh sáng của khoa học và công lý phơi bày.
+
+**HOST** *(Đúc kết trước khi bước vào hồi tổng kết)*:
+Kiến thức tâm lý học không phải là thứ để chúng ta phán xét lẫn nhau, mà là ngọn đèn soi sáng giúp chúng ta bảo vệ bản thân và những người thân yêu khỏi những chiếc bẫy vô hình.
 
 ---
 

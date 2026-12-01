@@ -144,6 +144,26 @@ Năm 1992, tòa án bang Wisconsin đã tuyên phạt Jeffrey Dahmer mười lă
 Hai năm sau, vào ngày 28 tháng 11 năm 1994, Dahmer đã bị một tù nhân khác tên là Christopher Scarver dùng một thanh sắt đánh tử vong trong phòng tập thể dục của Viện Cải huấn Columbia.
 Cái chết của Dahmer khép lại một trong những hồ sơ đen tối nhất về sự tha hóa của bản năng con người.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế ngưỡng dung nạp và nỗi sợ bị bỏ rơi ở Dahmer)*:
+Nhìn từ góc độ phân tâm học và tâm lý học hành vi, động lực cốt lõi thúc đẩy sự leo thang của Jeffrey Dahmer không phải là sự thù hận thuần túy, mà là nỗi sợ bị bỏ rơi đến mức bệnh hoạn.
+Ngay từ thời niên thiếu, sự cô lập xã hội và cảm giác không được yêu thương đã khiến hắn hình thành nhu cầu kiểm soát tuyệt đối đối với người khác.
+Trong tâm trí méo mó của Dahmer, một người bạn đồng hành lý tưởng là người không bao giờ có thể từ chối hay rời bỏ hắn.
+Ban đầu, những hành vi thu thập xác động vật hay theo dõi người lạ chỉ đóng vai trò là liều thuốc an thần tạm thời cho sự trống rỗng nội tâm.
+Tuy nhiên, theo quy luật của ngưỡng dung nạp kích thích, não bộ nhanh chóng thích nghi với mức độ hưng phấn cũ.
+Mỗi khi cảm giác cô độc quay trở lại, mức độ kích thích trước đó không còn đủ sức xoa dịu cơn khủng hoảng tinh thần của hắn.
+Khoảng thời gian chín năm giữa vụ án đầu tiên năm 1978 và vụ án thứ hai vào năm 1987 thực chất là giai đoạn tích tụ áp lực tâm lý âm thầm.
+Một khi ranh giới kiểm soát đã bị phá vỡ lần thứ hai, chu kỳ dung nạp diễn ra với tốc độ chóng mặt.
+Từ vài tháng một lần, khoảng cách giữa các vụ án rút ngắn xuống chỉ còn vài tuần, rồi vài ngày trong năm 1991.
+Sự hỗn loạn tại căn hộ 213 chung cư Oxford phản ánh đúng sự sụp đổ của hàng rào lý trí bên trong tâm trí hắn.
+Khi cơn nghiện tâm lý đạt đến đỉnh điểm, kẻ thủ ác mất hoàn toàn khả năng tính toán rủi ro và tự đẩy mình vào con đường bị phát giác.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - liên hệ với cơ chế nghiện hành vi)*:
+Nghe phân tích về khoảng lặng chín năm rồi sự bùng phát dồn dập sau đó, tôi thấy rõ quy luật đáng sợ của sự dung nạp.
+Một khi con người dùng hành vi lệch lạc để lấp đầy khoảng trống tinh thần, họ sẽ rơi vào một vòng xoáy không đáy.
+Càng cố gắng kiểm soát bằng những cách cực đoan, họ lại càng mất kiểm soát chính bản thân mình.
+Lời thú nhận của Dahmer rằng hắn không thể tự dừng lại là minh chứng rõ ràng nhất cho việc lý trí đã bị bản năng lệ thuộc hoàn toàn.
+Đó là lời cảnh tỉnh về việc đối diện với sự cô độc và tổn thương tâm lý bằng những phương pháp lành mạnh trước khi quá muộn.
+
 ---
 
 ## HỒI 3: HỒ SƠ ANDREI CHIKATILO — CƠN ĐIÊN LOẠN VÙNG ROSTOV VÀ SỰ LEO THANG CỦA KẺ BẤT LỰC

@@ -63,7 +63,22 @@ Thứ ba: Cảm xúc nông cạn và giả tạo (Unemotional/Shallow Affect) �
 Chúng có thể nức nở xin lỗi khi đối diện với giáo viên, nhưng ngay khi người lớn quay lưng đi, nét mặt chúng lập tức trở lại trạng thái lạnh băng vô cảm.
 Các nghiên cứu hình ảnh học não bộ cho thấy: Những đứa trẻ có chỉ số CU Traits cao có sự suy giảm hoạt động rõ rệt ở hạch hạnh nhân (amygdala) khi nhìn thấy khuôn mặt sợ hãi hoặc đau đớn của người khác.
 Khác với những đứa trẻ tăng động giảm chú ý (ADHD) hay rối loạn chống đối thách thức (ODD) thường hành động vì bốc đồng và mất kiểm soát cảm xúc, trẻ có CU Traits hành động bạo lực một cách có tính toán, lạnh lùng và hoàn toàn có chủ đích.
-Chúng là những kẻ săn mồi nhí biết kiên nhẫn chờ đợi thời cơ để ra tay.
+Chính công trình của Giáo sư Paul Frick đã đặt nền móng trực tiếp để Hiệp hội Tâm thần học Hoa Kỳ đưa thêm mục chỉ định "Với Cảm xúc Thân xã hội Hạn chế" vào Cẩm nang chẩn đoán DSM-5 năm 2013 cho Rối loạn Hành vi.
+Các nhà khoa học cố ý tránh dùng từ "thái nhân cách" cho trẻ em để không gắn nhãn kỳ thị suốt đời lên một cá nhân đang phát triển.
+Để đáp ứng tiêu chuẩn này trong DSM-5, một đứa trẻ phải bộc lộ dai dẳng ít nhất hai trong bốn biểu hiện suốt hơn mười hai tháng: thiếu hối hận, vô cảm, thờ ơ với kết quả học tập và cảm xúc nông cạn.
+Điểm mấu chốt mà Paul Frick chỉ ra là trẻ có đặc điểm lạnh lùng vô cảm gần như miễn nhiễm với nỗi sợ hãi trước hình phạt truyền thống.
+Khi cha mẹ hoặc nhà trường áp dụng các biện pháp trừng phạt nghiêm khắc, những đứa trẻ này không hề thay đổi hành vi mà ngược lại càng trở nên chai lì và thù địch hơn.
+Do đó, các liệu pháp can thiệp hiện đại buộc phải chuyển hướng sang củng cố tích cực và cơ chế khen thưởng để định hình hành vi cho trẻ.
+Chúng là những kẻ săn mồi nhí biết kiên nhẫn chờ đợi thời cơ để ra tay nếu không được nhận diện và can thiệp đúng phương pháp từ sớm.
+Thực tế lâm sàng cho thấy, không phải mọi đứa trẻ có đặc điểm lạnh lùng vô cảm đều sẽ trở thành tội phạm khi trưởng thành.
+Não bộ của trẻ em vẫn còn tính dẻo rất cao và có khả năng tái cấu trúc mạnh mẽ nếu được đặt trong một môi trường giáo dục nhất quán và giàu tính nâng đỡ.
+Tuy nhiên, điều kiện tiên quyết là cha mẹ và nhà trường phải phát hiện được những tín hiệu cảnh báo sớm thay vì phớt lờ hoặc bao biện rằng "trẻ con chưa biết gì".
+Sự thờ ơ kéo dài trước nỗi đau của người khác, thói quen nói dối không chớp mắt và việc thiếu hụt hoàn toàn cảm giác ân hận không phải là tính cách bướng bỉnh thông thường.
+Đó là những dấu hiệu cho thấy hệ thống đồng cảm của trẻ đang gặp trục trặc nghiêm trọng và cần sự hỗ trợ của chuyên gia tâm lý.
+Nếu được can thiệp kịp thời bằng các liệu pháp hành vi chuyên biệt, chúng ta hoàn toàn có thể giúp trẻ học cách kiểm soát xung động và tôn trọng ranh giới của người khác.
+Ngược lại, sự bỏ mặc hoặc bạo lực gia đình sẽ chỉ đổ thêm dầu vào lửa, biến một đứa trẻ có nguy cơ cao thành một kẻ thái nhân cách thực thụ trong tương lai.
+Nhận diện sớm không phải để kỳ thị hay trừng phạt đứa trẻ, mà là để cứu lấy tương lai của chính em và bảo vệ sự an toàn cho cộng đồng.
+Đó là trách nhiệm chung của gia đình, nhà trường và toàn xã hội trong việc ngăn chặn tội ác từ khi nó còn chưa kịp hình thành.
 
 **ĐIỀU TRA VIÊN** *(Giọng lạnh lùng, thực tế, đúc kết từ hồ sơ tội phạm vị thành niên)*:
 Trong lịch sử tư pháp hình sự, những vụ án do thủ phạm ở lứa tuổi trẻ em thực hiện luôn để lại sự bàng hoàng và tranh cãi dữ dội nhất trong xã hội.

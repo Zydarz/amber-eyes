@@ -126,7 +126,7 @@ Hắn say sưa ngắm nhìn công chúng tranh luận sôi nổi về những k�
 **CHUYÊN GIA TÂM LÝ** *(Bóc tách chứng vĩ cuồng và thông điệp giải mã Z408)*:
 Chỉ vài ngày sau khi bảng mật mã Z408 được công bố trên báo, một giáo viên trung học tên là Donald Harden cùng vợ mình là Bettye Harden tại Salinas đã giải mã thành công thông điệp này bằng phương pháp phân tích tần suất thủ công.
 Nội dung của bản mật mã đã phơi bày toàn bộ sự méo mó bệnh hoạn của một bộ não vĩ cuồng:
-"TÔI THÍCH GIẾT NGƯỜI VÌ NÓ THÚ VỊ HƠN CẢ VIỆC SĂN THÚ TRONG RỪNG... BỞI VÌ CON NGƯỜI LÀ CON THÚ NGUY HIỂM NHẤT TRÊN ĐỜI... KHI TÔI CHẾT, TÔI SẼ ĐƯỢC TÁI SINH TRÊN THIÊN ĐƯỜNG VÀ TẤT CẢ NHỮNG KẺ TÔI ĐÃ GIẾT SẼ TRỞ THÀNH NÔ LỆ CỦA TÔI..."
+"TÔI THÍCH GIẾT NGƯỜI VÌ NÓ THÚ VỊ HƠN CẢ VIỆC SĂN THÚ TRONG RỪNG, BỞI VÌ CON NGƯỜI LÀ CON THÚ NGUY HIỂM NHẤT TRÊN ĐỜI. KHI TÔI CHẾT, TÔI SẼ ĐƯỢC TÁI SINH TRÊN THIÊN ĐƯỜNG VÀ TẤT CẢ NHỮNG KẺ TÔI ĐÃ GIẾT SẼ TRỞ THÀNH NÔ LỆ CỦA TÔI."
 Zodiac tự coi mình là một vị chúa tể cai quản cõi âm, biến những nạn nhân vô tội thành tài sản nô lệ vĩnh viễn của hắn.
 Những lời lẽ hoang tưởng đó chứng minh hắn đang sống trong một ảo tưởng toàn năng bệnh lý cực đoan.
 Hắn tin rằng mình đang nắm giữ quyền năng siêu nhiên vượt lên trên mọi luật pháp của loài người.
@@ -150,6 +150,33 @@ Phải mất hơn năm mươi mốt năm, đến tháng 12 năm 2020, một nhó
 Tuy nhiên, giống như bức mật mã đầu tiên, mật mã Z340 cũng không hề tiết lộ tên thật của kẻ sát nhân.
 Zodiac đã biến sự ẩn danh và truyền thông thành chiếc mặt nạ bất tử để che giấu sự thảm hại của một tâm hồn méo mó.
 Nhưng đồng thời, nó cũng để lại một bài học cảnh tỉnh sâu sắc cho toàn bộ giới truyền thông thế giới.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích vòng lặp cộng sinh giữa kẻ vĩ cuồng và truyền thông)*:
+Nhìn từ góc độ tâm lý học truyền thông, vụ án Zodiac và sau này là Son of Sam đã phơi bày một vòng lặp cộng sinh cực kỳ nguy hiểm.
+Những kẻ mang chứng vĩ cuồng thường có cảm giác tự ti sâu kín trong đời thực, nhưng lại khao khát được công nhận như những nhân vật có tầm ảnh hưởng vĩ đại.
+Khi báo chí đăng tải nguyên văn các bức thư đe dọa hay mật mã lên trang nhất, vô tình họ đã trao cho kẻ thủ ác chiếc micro để khuếch đại nỗi sợ hãi lên toàn xã hội.
+Mỗi dòng tiêu đề giật gân, mỗi cuộc thảo luận sôi nổi trên truyền hình đều trở thành liều doping tinh thần nuôi dưỡng cái tôi bệnh hoạn của chúng.
+Cảm giác mình có thể điều khiển tâm lý của hàng triệu người dân khiến kẻ thủ ác rơi vào trạng thái hưng phấn quyền lực tột độ.
+Chính vì nhận ra cơ chế này, các chuyên gia tâm lý học tội phạm hiện đại luôn khuyến cáo giới truyền thông cần thận trọng tối đa khi đưa tin về các vụ án mạng hàng loạt.
+Việc không tôn vinh biệt danh, không đăng tải tuyên ngôn của hung thủ chính là cách hiệu quả nhất để cắt đứt nguồn nhiên liệu tâm lý mà chúng đang tìm kiếm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - trách nhiệm của công chúng và báo chí)*:
+Quả thực, sự tò mò của đám đông đôi khi lại trở thành đồng minh vô hình cho những kẻ thích thao túng.
+Nếu chúng ta không biết cách tiết chế sự chú ý, truyền thông rất dễ biến một kẻ phạm tội tầm thường thành một biểu tượng gây khiếp sợ.
+Bài học từ thập niên 1970 nhắc nhở cả người làm báo lẫn độc giả về ranh giới giữa việc đưa tin cảnh báo an toàn và việc tiếp tay cho cơn khát danh vọng lệch lạc.
+
+**HOST** *(Tổng kết về quyền lực ảo và trách nhiệm truyền thông)*:
+Nhìn lại toàn bộ hồ sơ của Zodiac và những kẻ thích thao túng truyền thông, chúng ta thấy rõ một sự thật đáng suy ngẫm:
+Sức mạnh lớn nhất của những kẻ vĩ cuồng không nằm ở vũ khí chúng cầm trên tay, mà nằm ở nỗi sợ hãi mà chúng gieo rắc vào tâm trí cộng đồng.
+Khi báo chí và dư luận bị cuốn vào trò chơi mật mã hay những bức thư khiêu khích, kẻ thủ ác nghiễm nhiên trở thành đạo diễn của cả một vở kịch xã hội.
+Việc phá vỡ được mật mã Z340 sau hơn nửa thế kỷ là một chiến thắng lớn về mặt kỹ thuật, nhưng nó cũng cho thấy sự dai dẳng của những huyền thoại do truyền thông vô tình tạo ra.
+Ngày nay, trong kỷ nguyên mạng xã hội, bài học này càng trở nên cấp thiết hơn bao giờ hết.
+Mỗi lượt chia sẻ, mỗi dòng bình luận hiếu kỳ trước những hành vi lệch lạc đều có thể trở thành chất xúc tác cho những kẻ đang tìm kiếm sự chú ý cực đoan.
+Do đó, giữ một cái đầu lạnh và thái độ đưa tin chuẩn mực chính là lá chắn vững chắc nhất để tước đi quyền lực ảo của những kẻ thủ ác.
+Khi không còn sân khấu để phô diễn, cái tôi vĩ cuồng của chúng sẽ tự khắc lụi tàn trong im lặng.
+Đó là cách văn minh và hiệu quả nhất để bảo vệ sự bình yên của xã hội hiện đại.
+Hãy luôn tỉnh táo để không trở thành khán giả bất đắc dĩ cho những vở kịch bóng tối.
+Sự im lặng đúng lúc đôi khi lại là vũ khí mạnh mẽ nhất chống lại sự thao túng.
 
 ---
 

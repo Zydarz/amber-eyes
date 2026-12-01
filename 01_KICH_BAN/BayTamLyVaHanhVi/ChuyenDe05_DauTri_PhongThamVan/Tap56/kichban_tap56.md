@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 56: ĐỌC VỊ LỜI KHAI BẰNG PHÂN TÍCH NỘI DUNG TIÊU CHUẨN (STATEMENT VALIDITY ANALYSIS & CBCA)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Verbal Lie Detection)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Casey Anthony năm 2008 tại Florida (Cái chết của bé Caylee Anthony và mạng lưới dối trá hoàn hảo bị bóc trần qua sự thiếu hụt chi tiết ngẫu nhiên trong lời khai) & Vụ án Susan Smith năm 1994 tại South Carolina (Màn kịch bắt cóc xe hơi bị lật tẩy bởi cấu trúc ngôn từ phi tự nhiên và phân tích CBCA).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -178,6 +178,27 @@ Tôi thấy vụ án này chứng minh rằng: Những chi tiết tưởng chừ
 Khoa học phân tích nội dung CBCA thực sự là một vũ khí vô cùng lợi hại giúp các điều tra viên không bị lạc lối trong mê cung của những kẻ nói dối bệnh lý.
 Nó bóc tách được hiện tượng ngôn từ xa cách khi kẻ có tội cố tình né tránh tên của nạn nhân.
 Dù bản án hình sự có thể gặp những tranh cãi về mặt kỹ thuật chứng cứ, nhưng bản án đạo đức và sự thật tâm lý học thì luôn rõ ràng như ban ngày.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thực tế vụ Susan Smith 1994 tại South Carolina)*:
+Trong vụ án Susan Smith tháng 10 năm 1994 tại Union, bang South Carolina, công chúng Mỹ từng bị đánh lừa suốt chín ngày trời bởi nước mắt trên truyền hình quốc gia.
+Susan Smith khóc lóc kể rằng một người đàn ông lạ mặt có súng đã cướp chiếc xe hơi của cô ta tại ngã tư đèn đỏ, mang theo hai con trai nhỏ là Michael ba tuổi và Alex mười bốn tháng tuổi.
+Nhưng khi các điều tra viên phân tích sâu cấu trúc lời khai của Smith, họ nhận thấy câu chuyện quá trơn tru, kịch tính theo một đường thẳng và hoàn toàn thiếu đi những chi tiết lộn xộn tự nhiên của một người mẹ vừa trải qua sang chấn thật sự.
+Ngày 3 tháng 11 năm 1994, dưới áp lực đối chất, Smith cuối cùng đã thú nhận sự thật kinh hoàng: không hề có vụ cướp xe nào cả.
+Chính cô ta đã lái chiếc Mazda Protegé ra bờ hồ John D. Long, kéo phanh tay rồi bước ra ngoài, để mặc chiếc xe lao thẳng xuống lòng hồ cùng hai đứa trẻ bị cột chặt trên ghế.
+Động cơ đằng sau màn kịch đó là vì cô ta muốn rũ bỏ gánh nặng con cái để chạy theo một mối quan hệ tình cảm mới.
+
+**CHUYÊN GIA TÂM LÝ** *(Giới thiệu tổng quan 5 nhóm trong 19 tiêu chí CBCA và Bảng kiểm định Validity Checklist)*:
+Để không bị đánh lừa bởi những màn kịch nước mắt như Susan Smith, hệ thống Phân tích Nội dung Dựa trên Tiêu chí (CBCA) — vốn được phát triển tại Đức bởi Max Steller và Günter Köhnken dựa trên Giả thuyết Undeutsch — chia 19 tiêu chí thành 5 nhóm rõ ràng:
+Nhóm 1 là Đặc điểm chung: cấu trúc logic, cách kể phi tuyến tính tự nhiên và độ phong phú chi tiết.
+Nhóm 2 là Nội dung cụ thể: gắn kết bối cảnh thời gian không gian, mô tả tương tác, tái hiện lời thoại và các biến cố bất ngờ.
+Nhóm 3 là Những nét đặc thù của nội dung: chi tiết lạ, chi tiết thừa không phục vụ cốt truyện nói dối, hoặc mô tả trạng thái tâm lý chủ quan.
+Nhóm 4 là Nội dung liên quan đến động cơ: tự sửa lời mình, thừa nhận quên chi tiết, hoặc tự nhận phần thiếu sót về mình — điều mà kẻ bịa chuyện như Susan Smith gần như không bao giờ làm.
+Và Nhóm 5 là Các yếu tố đặc thù của hành vi phạm tội.
+Đặc biệt, CBCA không bao giờ đứng một mình mà luôn đi kèm Bảng Kiểm Định Tính Hợp Lệ (Validity Checklist) để đánh giá xem người khai có động cơ nói dối hay không.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ấn tượng về tính hệ thống của CBCA)*:
+Hóa ra không chỉ có máy phát hiện nói dối hay xét nghiệm ADN, mà ngay cả từng câu chữ mình nói ra cũng có thể được giải phẫu bằng 19 tiêu chí khoa học chặt chẽ như vậy!
+Điều này giúp tôi hiểu rằng: sự thật luôn có một kết cấu tự nhiên mà trí tưởng tượng bịa đặt dù tinh vi đến đâu cũng khó lòng sao chép trọn vẹn.
 
 ---
 

@@ -2057,6 +2057,10 @@ EPISODES = {
         "master": "Tap28_EN_master" if EN else "Tap28_master",
         "srt": "Tap28_EN.srt" if EN else "Tap28.srt",
         "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
+        # A7: latency=1 mọi ngôn ngữ. JA: sample peak master -2,5 dBFS nhưng AAC đẩy TP lên -0,2 dBFS (đo 01/12/2026)
+        # => hạ trần limiter xuống -4 dBFS (0.6310) để limiter thực sự kích hoạt (A11 #114)
+        "mux_af": ("alimiter=limit=0.6310:attack=5:release=50:level=disabled:latency=1" if JA else
+                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
         "n_element": {"1.07": "N1", "4.09": "N2"},
         "acting": WORK / ("acting_tap28_EN.json" if EN else "acting_tap28.json"),
         "sfx_sheet": WORK / "sfx_tap28.json",

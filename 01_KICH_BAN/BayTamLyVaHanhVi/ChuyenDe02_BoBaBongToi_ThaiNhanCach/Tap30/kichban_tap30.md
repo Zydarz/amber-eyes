@@ -188,8 +188,22 @@ Sau đó, phóng viên kỳ cựu Meyer Berger của tờ *The New York Times* �
 Các bác sĩ kết luận Howard Unruh mắc chứng Tâm thần phân liệt hoang tưởng thể mạn tính (Chronic Paranoid Schizophrenia).
 Hắn hoàn toàn mất khả năng nhận thức tính chất sai trái của hành vi lúc gây án.
 Unruh bị tuyên bố không đủ năng lực hầu tòa và bị đưa vào Bệnh viện Tâm thần Bang Trenton — một cơ sở an ninh tối đa dành cho tội phạm tâm thần.
-Hắn đã sống tại đây suốt sáu mươi năm trong sự cô độc tuyệt đối và qua đời vào năm 2009 ở tuổi tám mươi tám, trở thành một trong những bệnh nhân tâm thần bị giam giữ lâu nhất lịch sử nước Mỹ.
+Trong suốt mười hai phút kinh hoàng sáng ngày 6 tháng 9 năm 1949 tại khu phố East Camden, khẩu súng ngắn Luger P08 của hắn đã cướp đi sinh mạng của 13 người vô tội, bao gồm cả đàn ông, phụ nữ lẫn trẻ em, và làm bị thương ba người khác trước khi hắn hết đạn.
+Vì được kết luận mất trí về mặt pháp lý, Unruh bị giam giữ vô thời hạn tại khu pháp y của bệnh viện tâm thần mà không bao giờ phải đứng trước vành móng ngựa.
+Hắn đã sống tại đây suốt hơn sáu mươi năm trong sự cô độc tuyệt đối và qua đời tại một cơ sở điều dưỡng ở Trenton vào ngày 19 tháng 10 năm 2009 ở tuổi tám mươi tám sau một thời gian dài bệnh nặng.
+Sự ra đi của Unruh đã khép lại một trong những quãng thời gian giam giữ tâm thần liên tục dài nhất đối với một hung thủ thảm sát trong lịch sử nước Mỹ.
 Cái chết của Unruh khép lại một chương đen tối nhưng bài học về sự cảnh giác phòng ngừa hoang tưởng vẫn còn nguyên giá trị.
+Nhìn lại hồ sơ của Howard Unruh, chúng ta thấy một quy luật tâm lý cực kỳ rõ nét ở những người mắc Rối loạn Nhân cách Hoang tưởng hoặc chứng hoang tưởng nặng.
+Họ không bao giờ nhìn nhận mình là kẻ tấn công, mà luôn tự coi mình là nạn nhân đang thực hiện quyền tự vệ chính đáng.
+Mọi hành động thường ngày của hàng xóm — từ tiếng đóng cửa, ánh nhìn thoáng qua cho đến một lời chào xã giao — đều bị bộ não hoang tưởng diễn giải thành âm mưu khiêu khích và hãm hại.
+Khi sự nghi kỵ tích tụ đến ngưỡng quá tải, họ tin rằng nếu không ra tay trước, chính họ sẽ là người bị tiêu diệt.
+Đó chính là cơ chế "đòn tấn công phủ đầu" đáng sợ khiến những người xung quanh hoàn toàn bất ngờ và không kịp trở tay.
+Đặc biệt, khi kết hợp với sự cô lập xã hội và khả năng tiếp cận vũ khí, tâm trí hoang tưởng có thể biến một khu phố yên bình thành hiện trường thảm kịch chỉ trong vài phút.
+Điều đáng nói là những dấu hiệu bất ổn của Unruh đã tồn tại suốt nhiều năm trước ngày 6 tháng 9 năm 1949, từ việc ghi chép sổ tay thù hận cho đến những cơn cáu giận vô cớ.
+Thế nhưng, sự thiếu hiểu biết về sức khỏe tâm thần thời bấy giờ đã khiến không một ai nhận ra mức độ nguy hiểm đang âm ỉ bên trong căn hộ nhỏ ở East Camden.
+Hồ sơ Camden năm 1949 là lời nhắc nhở đắt giá về tầm quan trọng của việc lắng nghe những tín hiệu bất thường từ người thân và hàng xóm xung quanh.
+Việc phát hiện sớm và đưa người bệnh tiếp cận điều trị tâm thần chuyên khoa có thể ngăn chặn những bi kịch không thể cứu vãn.
+Bởi vì một khi ranh giới giữa thực tại và hoang tưởng đã bị xóa nhòa, lý trí thông thường không còn đủ sức ngăn cản hành vi hủy diệt.
 
 **HOST** *(Ý nghĩa lịch sử của vụ án Camden)*:
 Vụ thảm sát của Howard Unruh đã khai sinh ra thuật ngữ "Mass Murder" trong tâm lý học tội phạm hiện đại.

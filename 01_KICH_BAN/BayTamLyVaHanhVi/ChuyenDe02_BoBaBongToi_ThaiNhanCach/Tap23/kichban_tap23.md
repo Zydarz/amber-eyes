@@ -113,7 +113,17 @@ Thậm chí khi bị giam giữ trong phòng thẩm vấn một mình, camera an
 Trong một cuộc phỏng vấn truyền hình từ trại giam vào tháng 9 năm 2008, cô ta từng tự tin tuyên bố trước ống kính theo bản ghi phát sóng: "Hãy ghi nhớ lời tôi nói, không có bồi thẩm đoàn nào sẽ kết tội tôi, bởi vì tôi vô tội."
 Khi công tố viên Juan Martinez chất vấn về câu nói ngạo mạn đó trên bục nhân chứng, cô ta lập tức quay lại vai nạn nhân đáng thương và biện minh rằng lúc đó mình định tự sát nên không nghĩ sẽ phải ra tòa.
 Khi bị công tố viên Juan Martinez bóc trần những lời dối trá trước tòa, vẻ mặt yếu đuối đáng thương của cô ta lập tức biến mất, thay vào đó là ánh mắt sắc lạnh, trừng trừng thù hận và những câu trả lời thách thức trơ trẽn.
-Tháng 4 năm 2015, bồi thẩm đoàn đã tuyên phạt Jodi Arias mức án tù chung thân không có cơ hội ân xá tại Nhà tù Perryville, bang Arizona.
+Tháng 4 năm 2015, Thẩm phán Sherry Stephens đã tuyên phạt Jodi Arias mức án tù chung thân không có cơ hội ân xá tại Nhà tù Perryville, bang Arizona.
+Trước đó, quá trình định tội và định án của vụ án này đã trở thành một trong những phiên tòa truyền hình gây chấn động nhất nước Mỹ.
+Vào ngày 8 tháng 5 năm 2013, bồi thẩm đoàn đã nhanh chóng tuyên Jodi Arias phạm tội giết người cấp độ một.
+Tuy nhiên, khi bước vào giai đoạn quyết định mức án tử hình hay tù chung thân, bồi thẩm đoàn đã rơi vào thế bế tắc không thể thống nhất, buộc tòa phải hủy bỏ phần định án đó.
+Một bồi thẩm đoàn mới được triệu tập để xét xử lại giai đoạn định án từ cuối năm 2014, nhưng đến ngày 5 tháng 3 năm 2015, họ tiếp tục bế tắc.
+Theo luật của bang Arizona, khi bồi thẩm đoàn bế tắc lần thứ hai trong phiên xét xử lại, án tử hình chính thức bị loại bỏ khỏi bàn cân.
+Quyền quyết định cuối cùng được chuyển giao cho thẩm phán, và vào ngày 13 tháng 4 năm 2015, Tòa Thượng thẩm Hạt Maricopa đã bác bỏ đề nghị cho phép ân xá sau 25 năm của bên bào chữa.
+Arias bị đưa đến khu giam giữ Lumley thuộc Tổ hợp Trại giam Bang Arizona tại Perryville, cách thành phố Phoenix khoảng ba mươi dặm.
+Trong những năm đầu thụ án, cô ta bị giam ở chế độ an ninh tối đa trước khi được chuyển sang chế độ giam giữ nghiêm ngặt.
+Hồ sơ trại giam được công bố sau này cho thấy Arias liên tục nảy sinh mâu thuẫn với cả quản giáo lẫn các nữ phạm nhân khác.
+Sự kiêu ngạo ngầm và thái độ đóng vai nạn nhân của cô ta không thể qua mắt được những bạn tù vốn hiểu rất rõ bản chất tàn bạo của vụ án.
 Cuộc chiến pháp lý kéo dài gần bảy năm kể từ ngày án mạng xảy ra đã chính thức khép lại chiếc mặt nạ ngây thơ mà cô ta dày công tô vẽ.
 Cho đến tận ngày hôm nay trong trại giam bang Arizona, cô ta vẫn duy trì các trang mạng xã hội qua trung gian, tiếp tục đóng vai một người phụ nữ bị oan sai và kêu gọi tiền quyên góp từ những người nhẹ dạ cả tin.
 Đó là minh chứng rõ ràng nhất cho thấy một kẻ ái kỷ dạng ẩn sẽ không bao giờ từ bỏ vai diễn nạn nhân, ngay cả khi cánh cửa nhà tù đã đóng sập lại phía sau.

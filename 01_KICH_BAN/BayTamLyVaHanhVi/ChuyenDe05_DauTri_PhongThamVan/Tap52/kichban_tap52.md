@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 52: NGÔN NGỮ CƠ THỂ & KỸ THUẬT SỬ DỤNG BẰNG CHỨNG CHIẾN LƯỢC (DECEPTION DETECTION & SUE TECHNIQUE)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Deception Detection)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Chris Watts sát hại vợ con năm 2018 tại Colorado (Hành vi rò rỉ vi mô và màn diễn kịch cầu xin trước ống kính truyền hình) & Vụ án Scott Peterson sát hại Laci Peterson năm 2002 tại California (Chiến lược dối trá mượt mà bị bóc trần bằng kỹ thuật SUE - Strategic Use of Evidence).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -189,6 +189,35 @@ Sự thật cuối cùng vẫn luôn tìm được cách bước ra ánh sáng �
 Scott Peterson là minh chứng sống cho "Lớp Vỏ Bọc Thái Nhân Cách" (Sociopathic Facade):
 Hắn không hề có cảm giác tội lỗi hay sự cắn rứt lương tâm thực sự; toàn bộ phản ứng của hắn chỉ là sự tính toán duy lý thuần túy để bảo vệ lợi ích cá nhân.
 Sự sụp đổ của hắn trước kỹ thuật SUE cho thấy: Điểm yếu lớn nhất của kẻ dối trá không nằm ở cơ thể, mà nằm ở sự bất tương xứng không thể hàn gắn giữa kịch bản giả tưởng và hiện thực khách quan.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thực tế hai cuộc thẩm vấn kinh điển: Chris Watts 2018 và Scott Peterson 2002)*:
+Nếu nhìn lại hồ sơ thực tế của cả hai vụ án này, chúng ta sẽ thấy cách các điều tra viên sử dụng bằng chứng chiến lược để bẻ gãy từng lớp vỏ bọc một cách ngoạn mục.
+Trong vụ Chris Watts ngày 15 tháng 8 năm 2018, chỉ hai ngày sau khi vợ và hai con gái mất tích, đặc vụ CBI Tammy Lee và đặc vụ FBI Graham Coder đã đưa Watts vào phòng thẩm vấn để thực hiện bài kiểm tra máy phát hiện nói dối.
+Kết quả cho thấy Watts trượt thảm hại với chỉ số gian dối cực cao.
+Thay vì đập bàn quát tháo ngay lập tức, Tammy Lee và Graham Coder lại dùng chiến thuật đồng cảm tâm lý: họ gọi hắn là "một người cha tốt bị dồn vào bước đường cùng" và khéo léo gợi ý rằng có thể cuộc hôn nhân đã quá ngột ngạt.
+Khi bị dồn ép bằng bằng chứng ngoại tình với Nichol Kessinger — điều mà hắn đã chối bay biến trước đó — phòng tuyến đầu tiên của Watts sụp đổ.
+Hắn xin được nói chuyện với cha mình là ông Ronnie Watts, rồi tung ra lời nói dối thứ hai nhằm giảm nhẹ tội: đổ lỗi rằng chính Shanann đã làm hại hai đứa trẻ nên hắn mới mất kiểm soát.
+Nhưng Coder và Lee lập tức dùng logic hiện trường và phản ứng tâm lý để bẻ gãy kịch bản đó, buộc hắn phải khai ra vị trí chôn cất và giấu xác tại khu giếng dầu Cervi 319.
+Còn ở vụ án Scott Peterson đêm Giáng sinh ngày 24 tháng 12 năm 2002, những chi tiết nhỏ nhặt trong lời khai ban đầu chính là sợi dây thòng lọng tự siết cổ hắn.
+Ngay khi cảnh sát tiếp cận, Peterson vội vã chìa ra tấm vé đỗ xe tại bến thuyền Berkeley Marina đóng dấu thời gian 12 giờ 54 phút trưa như một bằng chứng ngoại phạm hoàn hảo.
+Nhưng điều tra viên nhanh chóng phát hiện hắn đã bí mật mua chiếc thuyền nhôm dài 14 feet vào ngày 20 tháng 12 mà gia đình vợ hoàn toàn không hay biết.
+Hơn nữa, chỉ một ngày trước đó là ngày 23 tháng 12, hắn còn nói với em gái của Laci là Amy Rocha rằng mình định đi chơi golf ở Modesto vào sáng Giáng sinh.
+Khi bị hỏi sâu về kỹ thuật câu cá tầm — loài cá mà hắn khai mình đi câu hôm đó — Peterson lúng túng để lộ sự thiếu hiểu biết hoàn toàn: cần câu quá nhẹ, mồi câu sai và chiếc neo chỉ nặng 5 pound không thể giữ thuyền ở vùng nước đó.
+Đỉnh điểm là bốn tháng sau, vào tháng 4 năm 2003, thi thể của Laci và thai nhi Conner trôi dạt vào bờ vịnh San Francisco, chỉ cách chính bến thuyền Berkeley nơi hắn đỗ xe vài dặm đường.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngỡ ngàng trước độ chính xác của kỹ thuật SUE)*:
+Nghe những chi tiết đó mới thấy, một kẻ nói dối dù có chuẩn bị kỹ đến đâu cũng không thể lường trước được mọi câu hỏi kiểm chứng thực tế.
+Thưa Chuyên gia, theo các nghiên cứu khoa học, kỹ thuật Sử Dụng Bằng Chứng Chiến Lược SUE giúp tăng tỷ lệ phát hiện nói dối lên cao hơn nhiều so với cách hỏi cung thông thường phải không ạ?
+
+**CHUYÊN GIA TÂM LÝ** *(Cung cấp số liệu thực nghiệm về SUE của Pär-Anders Granhag và Maria Hartwig)*:
+Đúng vậy. Các nghiên cứu thực nghiệm của hai nhà tâm lý học pháp y Pär-Anders Granhag và Maria Hartwig đã chứng minh sự chênh lệch rất rõ rệt:
+Một người bình thường hoặc điều tra viên không được đào tạo bài bản thường chỉ đoán đúng thật giả ở mức 45 đến 56 phần trăm — tức là gần như tung đồng xu may rủi.
+Trong khi đó, những điều tra viên áp dụng đúng kỹ thuật SUE — giữ kín bằng chứng, để nghi phạm tự do cam kết với lời khai trước rồi mới tung bằng chứng muộn để đối chiếu — đạt tỷ lệ phát hiện nói dối từ 65 đến hơn 85 phần trăm.
+Lý do rất đơn giản: người nói thật luôn nhất quán với thực tế khách quan, còn kẻ nói dối phải liên tục vá víu kịch bản khi đối mặt với những bằng chứng mà hắn không hề biết cảnh sát đang nắm giữ.
+
+**HOST** *(Chuyển ý sang Hồi 4)*:
+Những con số thực nghiệm đó cho thấy sức mạnh của khoa học nhận thức trong phòng thẩm vấn hiện đại.
+Vậy bộ não con người phải gồng mình chịu đựng áp lực lớn đến mức nào khi cố gắng duy trì một lời nói dối? Hãy cùng bước vào Hồi 4 để giải phẫu cơ chế tải trọng nhận thức.
 
 ---
 

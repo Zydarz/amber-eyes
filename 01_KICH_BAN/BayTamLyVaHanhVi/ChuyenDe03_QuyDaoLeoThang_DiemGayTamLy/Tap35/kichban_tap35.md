@@ -148,6 +148,34 @@ Hắn qua đời trong tù vào năm 2008 ở tuổi sáu mươi ba.
 Hồ sơ Shawcross là một bài học đắt giá về việc sự leo thang tần suất gây án sẽ tất yếu dẫn đến sự hoảng loạn và hiệu ứng tuyết lở, chôn vùi toàn bộ những toan tính ngụy trang tinh vi nhất dưới chân lý của công lý.
 Không một kẻ thủ ác nào có thể chạy trốn mãi mãi khỏi sức nặng của chính tội ác do mình gây ra.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải mã cơ chế "Hiệu ứng tuyết lở" trong tâm lý tội phạm)*:
+Tại sao một kẻ từng che giấu hành vi suốt nhiều năm lại đột ngột sụp đổ nhanh chóng chỉ sau một biến cố nhỏ như việc bị trực thăng phát hiện?
+Trong tâm lý học hành vi, đây là biểu hiện điển hình của Hiệu ứng Tuyết Lở Tâm Lý.
+Khi số lượng tội ác tích tụ ngày càng nhiều, bộ não của kẻ thủ ác phải tiêu tốn một lượng năng lượng khổng lồ để duy trì sự cảnh giác và che giấu.
+Trạng thái căng thẳng mãn tính này làm suy giảm nghiêm trọng khả năng phán đoán và xử lý tình huống dưới áp lực cao.
+Chỉ cần một tác nhân bất ngờ xuất hiện — như ánh đèn trực thăng hay một câu hỏi xoáy của điều tra viên — toàn bộ hệ thống phòng vệ mong manh lập tức bị quá tải.
+Nỗi sợ hãi bị vạch trần kích hoạt phản ứng hoảng loạn dây chuyền, khiến kẻ thủ ác tự đưa ra những quyết định sai lầm nối tiếp sai lầm.
+Việc Arthur Shawcross quay lại hiện trường hay bịa đặt câu chuyện về quá khứ quân ngũ đều là những nỗ lực tuyệt vọng nhằm giành lại quyền kiểm soát đang tuột khỏi tay.
+Nhưng càng vùng vẫy trong hoảng loạn, những lời nói dối càng tự mâu thuẫn với nhau và phơi bày sự thật nhanh hơn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đúc kết về cái giá của sự dối trá)*:
+Nghe phân tích về hiệu ứng tuyết lở, tôi nhận ra rằng sự tự tin của những kẻ phạm tội thực chất rất mong manh.
+Họ có thể đánh lừa người khác trong một khoảng thời gian, nhưng không thể chạy trốn khỏi áp lực tâm lý do chính mình tạo ra.
+Một khi hòn tuyết đầu tiên bắt đầu lăn, không một lời biện minh hay kịch bản giả tạo nào có thể ngăn được sự sụp đổ toàn diện.
+Đó là quy luật tất yếu khi con người cố gắng xây dựng sự an toàn của mình trên nền tảng của tội ác và sự dối trá.
+
+**HOST** *(Tổng kết bài học từ hồ sơ Arthur Shawcross)*:
+Hồ sơ của Arthur Shawcross cho thấy một nghịch lý rõ ràng trong tâm lý học tội phạm:
+Kẻ thủ ác thường dành toàn bộ trí tuệ để che giấu hành vi của mình, nhưng lại tự đẩy bản thân vào thế bị động khi tần suất gây án tăng cao.
+Sự hoảng loạn không đến từ bên ngoài, mà nảy sinh từ chính áp lực nội tại khi bộ não không còn đủ sức kiểm soát những lời nói dối chồng chất.
+Khi hòn tuyết đầu tiên bắt đầu lăn xuống sườn dốc, mọi tính toán lý trí trước đó đều trở nên vô dụng.
+Việc Shawcross quay lại hiện trường hay cố tình bịa đặt quá khứ quân ngũ chỉ làm lộ rõ sự bất ổn và tuyệt vọng của hắn trước các điều tra viên giàu kinh nghiệm.
+Đối với lực lượng điều tra, giai đoạn hoảng loạn này chính là thời cơ vàng để phá vỡ lớp vỏ bọc của kẻ thủ ác.
+Chỉ cần một câu hỏi đúng trọng tâm hoặc một bằng chứng nhỏ được đưa ra đúng lúc, toàn bộ hệ thống phòng vệ tâm lý của chúng sẽ sụp đổ hoàn toàn.
+Bài học lớn nhất mà chúng ta rút ra từ vụ án sông Genesee là không có bất kỳ tội ác nào có thể tồn tại mãi trong bóng tối.
+Sức nặng của sự thật và quy luật tâm lý con người sớm muộn cũng sẽ kéo kẻ thủ ác ra trước ánh sáng công lý.
+Đó là cái kết tất yếu cho mọi quỹ đạo leo thang bạo lực.
+
 ---
 
 ## HỒI 3: HỒ SƠ KENDALL FRANCOIS — CĂN NHÀ KINH HOÀNG VÀ SỰ BẾ TẮC CỦA CƠN HOẢNG LOẠN

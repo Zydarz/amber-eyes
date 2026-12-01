@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 58: CHIẾN THUẬT "GIẢM NHẸ TÍNH ĐẠO ĐỨC" TRONG THẨM VẤN (THE ART OF MORAL MINIMIZATION & THE RUSSELL WILLIAMS CONFESSION)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Empathy-Based Confession)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Đại tá Không quân Hoàng gia Canada Russell Williams năm 2010 (Viên chỉ huy căn cứ quân sự hàng đầu bị Thám tử Jim Smyth bẻ gãy hoàn toàn trong buổi thẩm vấn kéo dài mười giờ đồng hồ bằng chiến thuật Giảm nhẹ tính đạo đức - Minimization kinh điển nhất lịch sử tư pháp thế giới).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -193,6 +193,19 @@ Tôi cũng rút ra một bài học đời thường rất thực tế:
 Trong cuộc sống, những người thực sự nguy hiểm nhất không phải là những người hay quát tháo, mà là những người luôn nhẹ nhàng, tỏ ra thấu hiểu và từ từ dẫn dắt bạn vào cái bẫy của họ.
 Họ biết chính xác bạn muốn nghe điều gì, họ vuốt ve lòng tự ái của bạn và làm bạn mất đi sự cảnh giác cần thiết.
 Sự đồng cảm giả tạo là một vũ khí thao túng tâm lý cực kỳ lợi hại mà chúng ta phải luôn tỉnh táo đề phòng.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thực tế cuộc thẩm vấn Đại tá Russell Williams ngày 7 tháng 2 năm 2010)*:
+Nhìn lại hồ sơ thực tế ngày Chủ nhật 7 tháng 2 năm 2010, khi Đại tá Russell Williams — chỉ huy căn cứ không quân lớn nhất Canada tại Trenton — bước vào đồn cảnh sát tỉnh Ontario OPP, ông ta hoàn toàn tự tin.
+Williams mặc chiếc áo len giản dị, nhai kẹo cao su và tin rằng đây chỉ là một buổi phỏng vấn tự nguyện thông thường.
+Thám tử Jim Smyth đã kiên nhẫn trò chuyện bằng thái độ tôn trọng cấp bậc quân đội, mời cà phê và từ từ thu hẹp vòng vây từ thói quen lái xe sang những vụ đột nhập và sát hại hai nạn nhân nữ là Hạ sĩ Marie-France Comeau và cô gái hai mươi bảy tuổi Jessica Lloyd.
+Bước ngoặt xảy ra khi Jim Smyth bình tĩnh đặt lên bàn những bằng chứng pháp y không thể chối cãi: dấu lốp chiếc xe SUV và dấu giày của chính Williams trùng khớp tuyệt đối tại hiện trường.
+Sau một khoảng lặng kéo dài đến nghẹt thở, viên chỉ huy kiêu hãnh gục đầu, khẽ gật rồi thì thầm: "Tôi không biết phải nói gì nữa".
+Ngay sau đó, Williams không chỉ thừa nhận hai vụ án mạng mà còn tự tay vẽ bản đồ chỉ nơi giấu thi thể Jessica Lloyd và nơi cất giấu chiến lợi phẩm.
+Đến tháng 10 năm 2010, trước sức nặng của cuộn băng ghi hình lời thú tội, Russell Williams đã nhận tội toàn bộ với hai tội danh giết người cấp độ một, hai tội danh giam giữ trái phép cùng tám mươi hai tội danh đột nhập và tấn công tình dục khác.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sự sụp đổ của bản ngã quân nhân)*:
+Điều khiến chiến thuật giảm nhẹ đạo đức của Jim Smyth thành công vang dội là vì ông đã đánh trúng vào "bản ngã danh dự" của một sĩ quan cao cấp:
+Khi không còn đường chối cãi trước bằng chứng vật lý, việc giữ thể diện bằng cách hợp tác và thú nhận với một điều tra viên biết tôn trọng mình trở thành lối thoát tâm lý duy nhất mà Russell Williams có thể chấp nhận.
 Đặc biệt là khi bạn đang mắc sai lầm hoặc đang gặp khó khăn, những lời an ủi quá mức ngọt ngào có thể là một cái bẫy chết người.
 Hãy luôn giữ một sự tỉnh táo để nhìn nhận bản chất thật sự phía sau những lời nói êm tai.
 

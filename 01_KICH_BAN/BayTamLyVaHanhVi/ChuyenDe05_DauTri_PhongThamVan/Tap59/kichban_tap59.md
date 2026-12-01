@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 59: THẨM VẤN VỊ THÀNH NIÊN & ĐỐI TƯỢNG DỄ TỔN THƯƠNG (INTERROGATING JUVENILES & VULNERABLE SUSPECTS)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Vulnerable Population Dynamics)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Brendan Dassey năm 2006 tại Wisconsin (Bộ phim tài liệu "Making a Murderer" chấn động toàn cầu; cậu thiếu niên 16 tuổi có chỉ số IQ 73 bị mớm cung nhận tội sát hại Teresa Halbach) & Vụ án West Memphis Three năm 1993 tại Arkansas (Jessie Misskelley Jr. - cậu thiếu niên 17 tuổi thiểu năng trí tuệ bị thẩm vấn ép cung tạo nên bản án oan 18 năm tù).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -193,6 +193,18 @@ Mười tám năm ngồi tù oan khuất của họ là một lời nhắc nhở
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - giá trị của sự kiểm soát pháp lý)*:
 Tôi thấy bài học lớn nhất là: Tuyệt đối không bao giờ được tin vào những bản thú tội mà quá trình thẩm vấn không được ghi âm ghi hình toàn bộ từ đầu đến cuối.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung số liệu thực tế về chỉ số IQ và quy trình thẩm vấn trong hai vụ án)*:
+Thực tế hồ sơ pháp y của cả hai vụ án này đều chỉ ra một điểm chung rợn người về mức độ tổn thương nhận thức của các bị cáo vị thành niên.
+Trong vụ Brendan Dassey năm 2006, hai điều tra viên Mark Wiegert và Tom Fassbender đã thẩm vấn cậu thiếu niên mười sáu tuổi suốt nhiều giờ liền mà không có luật sư hay người giám hộ bên cạnh.
+Các kết quả giám định tâm lý cho thấy chỉ số IQ của Dassey chỉ nằm ở mức khoảng 69 đến 73 — thuộc ngưỡng khuyết tật trí tuệ ranh giới, với khả năng hiểu ngôn ngữ còn thấp hơn nữa.
+Tương tự, trong vụ West Memphis Three năm 1993 tại bang Arkansas, cậu thiếu niên mười bảy tuổi Jessie Misskelley Jr. có chỉ số IQ đo được chỉ từ 65 đến 72.
+Sau nhiều giờ bị thẩm vấn căng thẳng trong phòng kín không có cha mẹ hay luật sư, Misskelley đã đọc ra một lời nhận tội đầy mâu thuẫn để rồi lập tức rút lại ngay sau đó.
+Nhưng sự tổn thương nhận thức đã khiến những thiếu niên này không đủ khả năng phản kháng trước các câu hỏi dẫn dắt và áp lực từ người có thẩm quyền.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích 2 đặc điểm thần kinh khiến người vị thành niên và người có IQ thấp dễ nhận tội oan)*:
+Ở lứa tuổi vị thành niên và những người có chỉ số IQ thấp, Thùy Trán — vùng não chịu trách nhiệm đánh giá hậu quả dài hạn — vẫn chưa phát triển hoàn thiện hoặc bị hạn chế.
+Do đó, họ thường ưu tiên giải tỏa áp lực tức thời như muốn được về nhà ngủ hoặc muốn làm vừa lòng người lớn đang hỏi cung, mà không lường trước được rằng một lời nhận tội giả sẽ đánh đổi bằng cả chục năm tù giam.
 Việc cảnh sát chỉ ghi âm bốn mươi lăm phút sau mười hai tiếng thẩm vấn kín chính là bằng chứng rõ ràng nhất cho thấy sự mờ ám và ép cung.
 Đó là khoảng tối nơi những hành vi vi phạm đạo đức và mớm cung diễn ra mà không ai kiểm soát được.
 Sự minh bạch bằng công nghệ là chiếc phao cứu sinh duy nhất bảo vệ những người yếu thế.

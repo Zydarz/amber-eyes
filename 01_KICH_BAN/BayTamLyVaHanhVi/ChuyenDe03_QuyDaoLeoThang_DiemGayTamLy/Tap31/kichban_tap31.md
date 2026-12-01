@@ -158,6 +158,26 @@ Hắn bị tuyên phạt mười bản án tù chung thân liên tiếp với th
 Sự sa lưới của BTK đã giải tỏa nỗi sợ hãi kéo dài suốt ba thập kỷ cho người dân thành phố Wichita.
 Hiện nay, ở tuổi ngoài tám mươi, Dennis Rader vẫn đang bị giam giữ biệt giam tại Nhà tù An ninh Tối đa El Dorado, bang Kansas, vĩnh viễn bị cô lập khỏi thế giới mà hắn từng tìm cách thống trị.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu mô hình Keppel - Walter về trường hợp BTK)*:
+Nếu đặt hồ sơ của Dennis Rader vào mô hình phân loại tội phạm của Robert Keppel và Richard Walter công bố năm 1999, chúng ta thấy một sự giao thoa điển hình giữa nhóm Khẳng định Quyền lực và nhóm Kích thích Cơn giận.
+Trong giai đoạn đầu, các ảo tưởng của Rader bắt nguồn từ mặc cảm tự ti sâu sắc về sự tầm thường trong công việc lẫn đời sống cá nhân.
+Để bù đắp cho cảm giác bất lực đó, hắn tự xây dựng một kịch bản nội tâm nơi bản thân nắm giữ quyền sinh sát tuyệt đối.
+Điều đáng chú ý trong tâm lý học pháp y là cách Rader gọi các vụ án của mình là những "dự án" hành chính.
+Hắn lập hồ sơ theo dõi, ghi chép nhật ký chi tiết và phân loại mục tiêu như một nhân viên văn phòng đang quản lý công việc hàng ngày.
+Chính sự lạnh lùng mang tính hành chính này cho thấy khả năng tách rời cảm xúc ở mức độ cực đoan.
+Nạn nhân trong mắt hắn không còn là con người bằng xương bằng thịt, mà chỉ là những đạo cụ phục vụ cho kịch bản tự tôn đã được diễn tập hàng nghìn lần.
+Khi cảm giác hưng phấn từ những lần gây án trước phai nhạt theo thời gian, nhu cầu tái khẳng định quyền lực lại trỗi dậy mạnh mẽ hơn.
+Đó là lý do vì sao ngay cả sau khi đã dừng tay nhiều năm, Rader vẫn không thể cưỡng lại cám dỗ gửi thông điệp khiêu khích truyền thông vào năm 2004.
+Hắn cần thế giới bên ngoài công nhận sự tồn tại của cái bóng mà hắn đã dày công tạo dựng.
+Và chính nhu cầu được công nhận ấy đã phá vỡ lớp vỏ bọc an toàn mà hắn duy trì suốt ba thập kỷ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - suy ngẫm về ranh giới giữa ảo tưởng và thực tại)*:
+Thật rùng mình khi nhận ra rằng kẻ thủ ác không hề coi hành vi của mình là tội ác, mà coi đó là một "dự án" cá nhân.
+Điều này cho thấy khi một người nuôi dưỡng ảo tưởng thống trị quá lâu, hệ thống giá trị đạo đức bên trong họ sẽ bị thay thế hoàn toàn bởi logic ích kỷ.
+Họ không còn phân biệt được đâu là sự tôn trọng thực sự và đâu là sự phục tùng cưỡng ép.
+Bài học lớn nhất từ hồ sơ này là sự nguy hiểm của việc trốn chạy thực tại vào những kịch bản quyền lực lệch lạc.
+Nếu không được nhận diện và điều chỉnh sớm, những ảo tưởng tưởng chừng vô hại trong bóng tối có thể trở thành ngòi nổ cho những bi kịch không thể cứu vãn.
+
 ---
 
 ## HỒI 3: HỒ SƠ ROBERT BERDELLA — PHÒNG TRA TẤN TẠI THÀNH PHỐ KANSAS VÀ CUỐN BIÊN NIÊN KÝ BỆNH HOẠN

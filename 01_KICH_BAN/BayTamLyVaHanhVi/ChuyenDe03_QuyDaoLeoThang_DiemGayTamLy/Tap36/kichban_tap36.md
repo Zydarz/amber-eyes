@@ -153,6 +153,32 @@ Tháng 9 năm 1946, để tránh án tử hình trên ghế điện, William Hei
 Heirens đã trải qua sáu mươi lăm năm sau song sắt nhà tù bang Illinois, trở thành một trong những tù nhân thụ án lâu nhất trong lịch sử nước Mỹ trước khi qua đời vào năm 2012 ở tuổi tám mươi ba.
 Dòng chữ son môi năm 1945 mãi mãi đi vào lịch sử tâm lý học tội phạm thế giới như một biểu tượng kinh điển của tiếng kêu cứu vô thức trước ngưỡng cửa hủy diệt.
 
+**ĐIỀU TRA VIÊN** *(Góc nhìn tranh luận pháp lý và tâm lý học về hồ sơ William Heirens)*:
+Tuy nhiên, với tư cách là những người làm công tác điều tra, chúng tôi cũng phải ghi nhận một sự thật gây nhiều tranh cãi xoay quanh hồ sơ William Heirens.
+Trong suốt sáu mươi lăm năm ngồi tù, Heirens đã liên tục rút lại lời thú tội ban đầu và khẳng định mình bị ép cung trong thời gian thẩm vấn kéo dài năm 1946.
+Nhiều luật sư và nhà nghiên cứu lịch sử tư pháp sau này đã đặt câu hỏi về việc thiếu vắng các bằng chứng vật lý trực tiếp tại hiện trường, cũng như việc sử dụng các phương pháp thẩm vấn gây áp lực tâm lý nặng nề vào thời điểm đó.
+Dù sự thật pháp lý đằng sau bản án năm 1946 vẫn còn là đề tài tranh luận, nhưng dưới góc độ phân tích hành vi, hiện tượng "tín hiệu kêu cứu vô thức" trên bức tường vẫn mang giá trị nghiên cứu rất lớn.
+Trong nhiều vụ án có thật khác, các chuyên gia FBI nhận thấy một số kẻ phạm tội thường để lại những manh mối mập mờ hoặc cố tình quay lại gần hiện trường.
+Hành vi đó phản ánh sự giằng xé dữ dội giữa nhu cầu che giấu tội ác và nỗi kiệt quệ tinh thần khi phải một mình gánh chịu bí mật khủng khiếp.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về sự lắng nghe và phòng ngừa)*:
+Dù nhìn từ góc độ nào, câu chuyện của dòng chữ trên tường năm 1945 cũng để lại một bài học sâu sắc về sức khỏe tâm thần.
+Khi một cá nhân rơi vào trạng thái mất kiểm soát hành vi, những tín hiệu bất thường mà họ phát ra thường bị người xung quanh bỏ qua hoặc hiểu sai.
+Việc nhận diện sớm các dấu hiệu khủng hoảng tâm lý không chỉ giúp ngăn chặn bi kịch cho cộng đồng, mà còn bảo vệ quy trình điều tra khỏi những sai lầm đáng tiếc dưới áp lực dư luận.
+
+**HOST** *(Tổng kết góc nhìn đa chiều về hồ sơ William Heirens)*:
+Hồ sơ của William Heirens tại Chicago năm 1945 vẫn luôn là một trong những câu chuyện gây day dứt nhất trong lịch sử tâm lý học pháp y.
+Dù nhìn nhận dòng chữ trên tường như một tiếng kêu cứu vô thức hay một phần của cuộc tranh luận pháp lý kéo dài nhiều thập kỷ, thông điệp cốt lõi vẫn không hề thay đổi.
+Tâm trí con người khi rơi vào trạng thái xung đột dữ dội giữa bản năng lệch lạc và phần nhân tính còn sót lại sẽ luôn tìm cách phát ra tín hiệu.
+Những tín hiệu ấy có thể mờ nhạt, có thể bị che lấp bởi nỗi sợ hãi, nhưng chúng luôn hiện hữu như một lời cảnh báo cuối cùng.
+Nếu xã hội và hệ thống tư pháp có đủ sự kiên nhẫn để lắng nghe và phân tích đúng bản chất của những tín hiệu đó, nhiều bi kịch có thể đã rẽ sang một hướng khác.
+Ngược lại, sự vội vàng hoặc bỏ qua các dấu hiệu tâm lý bất ổn chỉ khiến bóng tối có thêm cơ hội lan rộng.
+Câu chuyện này nhắc nhở chúng ta rằng việc thấu hiểu tâm lý con người không bao giờ là thừa thãi.
+Nó là chìa khóa để vừa bảo vệ sự an toàn của cộng đồng, vừa giữ vững sự công minh của pháp luật.
+Và đó cũng là giá trị nhân văn sâu sắc nhất mà chúng ta cần ghi nhớ khi nhìn lại những hồ sơ lịch sử đầy ám ảnh này.
+Mỗi vết nứt trong tâm hồn đều cần được soi sáng trước khi nó biến thành vực thẳm.
+Hãy luôn giữ sự tỉnh táo và lòng trắc ẩn đúng lúc.
+
 ---
 
 ## HỒI 3: HỒ SƠ DAVID BERKOWITZ — "CON TRAI CỦA SAM" VÀ NHỮNG BỨC THƯ GỬI CHO BÁO CHÍ
@@ -173,10 +199,10 @@ Những bức thư đầy rẫy những lời lẽ kỳ quái, ma mị, nhưng �
 **ĐIỀU TRA VIÊN** *(Bóc tách nội dung những bức thư nặc danh)*:
 Ngày 17 tháng 4 năm 1977, sau khi sát hại hai nạn nhân Alexander Esau và Valentina Suriani tại khu vực Bronx, kẻ thủ ác đã để lại một phong bì thư màu xanh ngay giữa lòng đường.
 Bức thư gửi cho Đội trưởng Đội Điều tra Án mạng Joseph Borrelli, được viết bằng mực đen với nét chữ in hoa sắc nhọn.
-Trong thư, hắn viết: "Tôi là một con quái vật. Tôi là 'Con trai của Sam'. Sam thích uống máu và ông ấy ra lệnh cho tôi phải đi ra ngoài giết người... Tôi không muốn giết người. Nhưng tôi phải làm điều đó để làm vui lòng ông Sam."
+Trong thư, hắn viết: "Tôi là một con quái vật. Tôi là 'Con trai của Sam'. Sam thích uống máu và ông ấy ra lệnh cho tôi phải đi ra ngoài giết người. Tôi không muốn giết người. Nhưng tôi phải làm điều đó để làm vui lòng ông Sam."
 Hắn viết về những cơn đau đầu dữ dội và những tiếng thì thầm ma quỷ không buông tha cho hắn một giây phút nào.
 Đến cuối tháng 5 năm 1977, hắn tiếp tục gửi một bức thư dài khác cho nhà báo Jimmy Breslin của tờ New York Daily News.
-Bức thư chứa đầy những câu văn thơ kỳ dị: "Xin chào từ những rãnh nước của New York City... Tôi vẫn ở đây, như một con quái vật ẩn nấp trong bóng tối. Đừng quên tôi."
+Bức thư chứa đầy những câu văn thơ kỳ dị: "Xin chào từ những rãnh nước của New York City. Tôi vẫn ở đây, như một con quái vật ẩn nấp trong bóng tối. Đừng quên tôi."
 Những bức thư này thoạt nhìn như một sự thách thức kiêu ngạo của một kẻ tự tôn bệnh lý.
 Tuy nhiên, các chuyên gia phân tích tài liệu nhận thấy hung thủ liên tục sử dụng các từ ngữ thể hiện sự mệt mỏi, bất lực và cầu xin được kết thúc:
 "Tôi yêu công việc của mình. Nhưng xin các ông, hãy dừng tôi lại. Tôi phát ốm vì những tiếng nói trong đầu."

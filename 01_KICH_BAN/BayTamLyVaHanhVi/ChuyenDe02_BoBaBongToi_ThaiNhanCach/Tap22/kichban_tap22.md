@@ -104,8 +104,13 @@ Hắn ra tay tiêu diệt Schultz không phải vì thù oán vật chất, mà 
 Tại phiên tòa xét xử năm 1997, các luật sư của du Pont đã cố gắng viện dẫn lý do mất năng lực hành vi vì bệnh tâm thần phân liệt hoang tưởng.
 Họ lập luận rằng gia tộc du Pont có tiền sử bệnh lý tâm thần và John du Pont đã không còn làm chủ được hành vi khi bóp cò.
 Tuy nhiên, bồi thẩm đoàn đã đưa ra phán quyết sáng suốt: John du Pont có bệnh lý tâm thần nhưng vẫn nhận thức được tính chất sai trái của hành vi khi gây án (Guilty but mentally ill).
+Vào ngày 25 tháng 2 năm 1997, sau bảy ngày nghị án căng thẳng, bồi thẩm đoàn gồm sáu nam và sáu nữ đã bác bỏ cả hai thái cực đối lập tại tòa.
+Họ không chấp nhận đề nghị kết tội giết người cấp độ một với án chung thân bắt buộc từ phía công tố viên, nhưng cũng kiên quyết bác bỏ yêu cầu tuyên trắng án vì mất trí của đội ngũ luật sư bào chữa.
+Phán quyết này khẳng định một nguyên tắc pháp lý quan trọng: sự lệch lạc tâm thần hay những cơn hoang tưởng vĩ cuồng không thể trở thành tấm khiên miễn trừ trách nhiệm hình sự khi hung thủ vẫn phân biệt được đúng sai.
 Hành vi cố thủ trong dinh thự, tắt đèn và sử dụng kho vũ khí chứng minh hắn hoàn toàn ý thức được mình vừa phạm tội ác và đang tìm cách trốn tránh sự trừng phạt của pháp luật.
-Hắn bị kết án giết người cấp độ ba và phải chịu mức án tù lên tới 30 năm.
+Theo luật của bang Pennsylvania, bản án này đồng nghĩa với việc du Pont phải thụ án trong một cơ sở cải huấn có trang bị chăm sóc tâm thần chứ không phải được đưa vào bệnh viện an dưỡng.
+Trong suốt thời gian thi hành án, hắn nhiều lần đệ đơn kháng cáo và xin ân xá nhưng đều bị tòa án bác bỏ thẳng thừng.
+Hắn bị kết án giết người cấp độ ba và phải chịu mức án tù từ 13 đến 30 năm.
 Hắn qua đời trong trại giam Laurel Highlands vào năm 2010 ở tuổi 72.
 Cho đến lúc chết, du Pont chưa bao giờ đưa ra một lời xin lỗi chân thành nào đối với vợ con của Dave Schultz.
 Hắn thậm chí còn để lại di chúc trao phần lớn khối tài sản tranh chấp cho Valentin Yordanov, một nhà vô địch đấu vật Olympic người Bulgaria từng thân cận với hắn và có mặt tại trang trại vào thời điểm vụ án xảy ra, gạt bỏ hoàn toàn gia đình ruột thịt của mình.

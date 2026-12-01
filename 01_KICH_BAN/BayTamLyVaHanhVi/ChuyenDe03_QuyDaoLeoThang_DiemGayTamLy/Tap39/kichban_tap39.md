@@ -143,6 +143,33 @@ Các nhà điều tra tin rằng con số nạn nhân thực sự của Alcala c
 Alcala bị kết án tử hình tại California và qua đời trong tù vào năm 2021 ở tuổi bảy mươi bảy do nguyên nhân tự nhiên.
 Nụ cười trơ trẽn của Alcala trên sóng truyền hình năm 1978 mãi mãi là một minh chứng rùng rợn cho sự kiêu ngạo mù quáng: Kẻ thủ ác tưởng rằng mình đang bước lên đỉnh cao danh vọng, nhưng thực chất chính đôi chân ngạo mạn ấy đang bước thẳng vào cánh cửa nhà tù.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải mã "Ảo tưởng bất khả chiến bại" ở những kẻ có IQ cao)*:
+Tại sao một kẻ có chỉ số thông minh cao và khả năng giao tiếp tốt như Rodney Alcala lại dám xuất hiện công khai trên sóng truyền hình quốc gia khi đang lẩn trốn pháp luật?
+Trong tâm lý học lâm sàng, đây là hệ quả của Ảo Tưởng Bất Khả Chiến Bại — một dạng sai lệch nhận thức phổ biến ở những kẻ rối loạn nhân cách tự ái.
+Sau nhiều lần gây án trót lọt mà không bị phát hiện, bộ não của kẻ thủ ác hình thành niềm tin sai lầm rằng mình sở hữu trí tuệ vượt trội hoàn toàn so với phần còn lại của thế giới.
+Chúng bắt đầu coi cảnh sát và công chúng như những đối thủ kém cỏi trong một trò chơi trí tuệ mà chúng nắm chắc phần thắng.
+Sự kiêu ngạo này làm tê liệt hoàn toàn cơ chế cảnh giác tự nhiên của con người.
+Thay vì ẩn mình trong bóng tối để bảo toàn sự an toàn, chúng lại chủ động bước ra ánh sáng để tận hưởng cảm giác chiến thắng trước mũi lực lượng chức năng.
+Và chính khoảnh khắc chúng tin rằng mình không thể bị đánh bại lại là lúc chúng dễ dàng để lộ sơ hở chết người nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về sự khiêm nhường và giới hạn)*:
+Câu chuyện của Rodney Alcala cho thấy trí thông minh mà thiếu đi nền tảng đạo đức và sự khiêm nhường sẽ trở thành con dao hai lưỡi.
+Khi một người quá tự tin vào khả năng qua mặt người khác, chính sự ngạo mạn ấy sẽ che mờ lý trí và dẫn họ đến chỗ tự hủy hoại.
+Không có bất kỳ sự tính toán tinh vi nào có thể đứng trên sự thật và quy luật công lý lâu dài.
+
+**HOST** *(Tổng kết về cạm bẫy kiêu ngạo trong tâm lý tội phạm)*:
+Hồ sơ của Rodney Alcala là một lời nhắc nhở đanh thép về cái giá của sự kiêu ngạo mù quáng.
+Khi một kẻ phạm tội tin rằng mình thông minh hơn tất cả mọi người xung quanh, hắn sẽ tự tay tháo bỏ những lớp phòng vệ cuối cùng của chính mình.
+Việc bước lên sóng truyền hình năm 1978 không phải là một tai nạn, mà là hệ quả tất yếu của ảo tưởng bất khả chiến bại đã ăn sâu vào tâm trí hắn.
+Chính sự tự mãn ấy đã khiến hắn đánh mất khả năng nhận diện rủi ro và để lại dấu vết công khai cho lực lượng điều tra.
+Trong lịch sử tội phạm học, rất nhiều kẻ thủ ác có chỉ số thông minh cao đều gục ngã theo cùng một kịch bản tương tự.
+Họ không bị đánh bại bởi sự thiếu hụt kế hoạch, mà bị đánh bại bởi chính cái tôi phình to quá mức của bản thân.
+Bài học này không chỉ đúng trong lĩnh vực điều tra hình sự, mà còn mang giá trị sâu sắc đối với mỗi người trong cuộc sống thường ngày.
+Sự tự tin lành mạnh giúp chúng ta tiến bộ, nhưng sự kiêu ngạo mù quáng sẽ luôn là chiếc bẫy nguy hiểm nhất dẫn đến sự sụp đổ.
+Giữ được sự khiêm nhường và tỉnh táo trước mọi thành công hay lợi thế tạm thời chính là cách tốt nhất để bảo vệ bản thân khỏi những sai lầm không thể cứu vãn.
+Ánh sáng công lý luôn có cách tìm đến những kẻ tự cho mình là bất khả xâm phạm.
+Và nụ cười trên sóng truyền hình năm ấy sẽ mãi là biểu tượng cho sự sụp đổ của một cái tôi ngạo mạn.
+
 ---
 
 ## HỒI 3: HỒ SƠ TED KACZYNSKI — "UNABOMBER" VÀ BẢN TUYÊN NGÔN TỰ BẪY THIÊN TÀI TOÁN HỌC

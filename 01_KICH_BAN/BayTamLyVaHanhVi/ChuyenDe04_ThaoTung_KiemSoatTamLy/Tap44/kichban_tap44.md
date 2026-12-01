@@ -125,10 +125,12 @@ Amber đã đồng ý đeo thiết bị ghi âm, chấp nhận mạo hiểm tín
 
 **HOST** *(Sự thật hé lộ từ đáy biển và phán quyết công lý)*:
 Tháng 1 năm 2003, Amber Frey phát hiện sự thật và đã dũng cảm hợp tác với cảnh sát, bí mật ghi âm hàng trăm cuộc gọi với Scott Peterson.
-Tháng 4 năm 2003, sau một cơn bão lớn, thi thể của thai nhi Conner và Laci Peterson đã dạt vào bờ biển Vịnh San Francisco — đúng tại khu vực mà Scott Peterson từng tuyên bố đến câu cá vào ngày Giáng sinh.
-Khi bị bắt giữ gần biên giới Mexico, Scott đã nhuộm tóc vàng, mang theo mười lăm ngàn đô la tiền mặt, bốn chiếc điện thoại di động và giấy phép lái xe của người anh trai.
-Năm 2004, Scott Peterson bị kết án tử hình vì tội giết người cấp độ một đối với Laci và giết người cấp độ hai đối với đứa con Conner.
-Bản án sau đó được chuyển thành tù chung thân không ân xá.
+Điều đáng kinh ngạc là ngay cả khi Laci đang mất tích và cả nước Mỹ đang sục sôi tìm kiếm, Scott vẫn nói dối Amber rằng hắn đã "mất vợ" và đang trải qua kỳ nghỉ lễ đầu tiên trong cảnh góa bụa.
+Khi Amber công khai tổ chức họp báo cùng luật sư vào tháng 1 năm 2003 để vạch trần mối quan hệ này, lớp mặt nạ người chồng hoàn hảo của Scott lập tức sụp đổ.
+Tháng 4 năm 2003, sau một cơn bão lớn, thi thể của thai nhi Conner và Laci Peterson đã dạt vào bờ biển Richmond thuộc Vịnh San Francisco — đúng tại khu vực mà Scott Peterson từng tuyên bố đến câu cá một mình vào ngày 24 tháng 12 năm 2002.
+Khi bị bắt giữ vào ngày 18 tháng 4 năm 2003 gần San Diego, Scott đã nhuộm tóc vàng, mang theo số lượng lớn tiền mặt, bốn chiếc điện thoại di động, đồ cắm trại và giấy phép lái xe của người anh trai để chuẩn bị vượt biên.
+Tháng 11 năm 2004, bồi thẩm đoàn California kết tội Scott Peterson phạm một tội danh giết người cấp độ một đối với Laci và một tội danh giết người cấp độ hai đối với đứa con trai chưa chào đời Conner.
+Năm 2005, hắn bị tuyên án tử hình bằng hình thức tiêm thuốc độc; đến năm 2020, Tòa án Tối cao California hủy bỏ án tử hình do lỗi kỹ thuật trong quá trình chọn bồi thẩm đoàn nhưng giữ nguyên phán quyết có tội, và năm 2021 hắn chính thức bị tuyên án tù chung thân không ân xá.
 Hồ sơ Scott Peterson là minh chứng kinh điển cho thấy: Khi chu kỳ vứt bỏ của một kẻ ái kỷ được kích hoạt, không có một mối ràng buộc thiêng liêng nào — kể cả tình vợ chồng hay tình mẫu tử — có thể ngăn cản bước chân tội ác của chúng.
 
 ---
@@ -194,6 +196,16 @@ Nhưng sự kìm nén đó không biến mất; nó tích tụ như một chiế
 Khi gặp một kích thích bên ngoài — như người tình mới Nichol Kessinger trao cho hắn cảm giác được ngưỡng mộ quyền lực, chiếc nồi áp suất lập tức nổ tung.
 Giai đoạn Hạ bệ và Vứt bỏ ở kẻ ái kỷ ngấm ngầm thường diễn ra vô cùng nhanh chóng và tàn khốc vì chúng không có kỹ năng giải quyết xung đột bằng đối thoại lành mạnh; chúng chọn cách tiêu diệt hoàn toàn nguồn gốc của sự căng thẳng.
 
+**ĐIỀU TRA VIÊN** *(Bổ sung dòng thời gian thực tế và quá trình phá án vụ Chris Watts)*:
+Nếu nhìn vào dòng thời gian của vụ án vào mùa hè năm 2018, sự chuyển biến lạnh lùng của Chris Watts diễn ra chỉ trong vỏn vẹn vài tuần lễ:
+Ngày 11 tháng 6 năm 2018, Shanann đăng tải đoạn video đầy hạnh phúc báo tin mang thai đứa con thứ ba, cậu bé dự định đặt tên là Nico.
+Thế nhưng chỉ vài tuần sau đó, khi Shanann và hai con gái Bella, Celeste đi nghỉ năm tuần tại Bắc Carolina vào tháng 7, Chris đã bắt đầu mối quan hệ tình cảm với đồng nghiệp Nichol Kessinger tại công ty dầu khí Anadarko.
+Rạng sáng ngày 13 tháng 8 năm 2018, lúc một giờ bốn mươi tám phút, camera an ninh nhà hàng xóm ghi lại cảnh Shanann trở về nhà sau chuyến công tác ở Arizona — đó là lần cuối cùng cô còn sống.
+Từ bốn giờ đến năm giờ sáng, Chris đã siết cổ vợ mình ngay trên giường ngủ, rồi chất thi thể cô lên sàn xe tải, đặt hai con gái nhỏ vẫn còn sống lên ghế sau và lái thẳng đến khu vực giàn khoan dầu hẻo lánh gần Hudson, Colorado.
+Tại đó, hắn sát hại cả hai đứa trẻ rồi giấu thi thể các con vào bên trong các bồn chứa dầu và chôn vùi Shanann trong một ngôi mộ nông gần đó.
+Chính sự nhạy bén của người bạn thân Nicole Atkinson — khi thấy Shanann lỡ hẹn khám thai và để lại ví tiền, điện thoại ở nhà — đã giúp cảnh sát lập tức vào cuộc ngay chiều hôm đó.
+Sau khi trượt bài kiểm tra nói dối vào ngày 15 tháng 8, Chris Watts đã thú nhận tội ác và đến tháng 11 năm 2018, hắn nhận ba bản án tù chung thân liên tiếp không ân xá để tránh án tử hình.
+
 ---
 
 ## HỒI 4: KHOA HỌC TÂM LÝ HỌC VỀ NGUỒN CUNG ÁI KỶ VÀ PHƯƠNG PHÁP BÓC TRẦN VỎ BỌC HOÀN HẢO
@@ -243,6 +255,50 @@ Một kẻ ái kỷ có thể đeo chiếc mặt nạ lịch thiệp với cả 
 **CHUYÊN GIA TÂM LÝ** *(Đúc kết chân lý)*:
 Chính xác là như vậy. Sự hoàn hảo giả tạo luôn cần những lời dối trá để duy trì, nhưng lòng chân thành thì luôn tỏa sáng tự nhiên trong sự giản dị và khiêm nhường.
 Một mối quan hệ bền vững được xây dựng trên sự chấp nhận những khiếm khuyết của nhau, chứ không phải trên sự tôn sùng một ảo ảnh hoàn mỹ.
+
+**HOST** *(Bổ sung đúc kết về sự khác biệt giữa Tình yêu và Chu kỳ Ái kỷ)*:
+Qua hai hồ sơ rúng động của Scott Peterson và Chris Watts, chúng ta thấy rõ một quy luật lạnh lùng: Kẻ ái kỷ không yêu con người thật của bạn, chúng chỉ yêu "nguồn cung cảm xúc" mà bạn mang lại cho chúng.
+Khi bạn còn trẻ đẹp, ngưỡng mộ và phục vụ cho hình ảnh hoàn hảo của chúng, bạn được đặt lên bệ thờ trong giai đoạn Lý tưởng hóa.
+Nhưng ngay khoảnh khắc bạn mang thai, mệt mỏi, đặt câu hỏi hoặc không còn mang lại giá trị tô vẽ cho cái tôi của chúng, bạn lập tức bị đẩy vào giai đoạn Hạ bệ và Vứt bỏ không thương tiếc.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nhận diện bẫy Love Bombing ngay từ đầu)*:
+Vậy làm sao để một người đang chìm đắm trong sự ngọt ngào của giai đoạn "Dội bom tình yêu" (Love Bombing) có thể tỉnh táo nhận ra mình đang rơi vào bẫy?
+Khi ai đó tặng quà đắt tiền, nhắn tin suốt ngày đêm và nói rằng bạn là định mệnh duy nhất chỉ sau vài ngày quen biết, chẳng phải điều đó rất dễ khiến người ta rung động sao?
+
+**CHUYÊN GIA TÂM LÝ** *(Chỉ ra 3 dấu hiệu phân biệt Love Bombing và Tình yêu chân thành)*:
+Sự khác biệt nằm ở "Tốc độ" và "Ranh giới", N1 ạ.
+Tình yêu chân thành phát triển từ tốn, tôn trọng không gian riêng của cả hai và chấp nhận những khuyết điểm tự nhiên của đối phương.
+Ngược lại, Love Bombing luôn diễn ra với tốc độ chóng mặt, dồn dập đến mức khiến bạn không có thời gian để suy nghĩ hay kiểm chứng.
+Kẻ thao túng sẽ liên tục đẩy nhanh tiến độ cam kết như dọn về ở chung hoặc kết hôn chỉ sau vài tuần, đồng thời tỏ ra khó chịu nếu bạn muốn dành thời gian cho gia đình hay bạn bè.
+Hãy luôn cảnh giác với bất kỳ mối quan hệ nào khiến bạn cảm thấy mọi thứ "quá hoàn hảo đến mức khó tin" ngay từ những ngày đầu tiên.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung góc nhìn về bằng chứng số và sự giả tạo trên mạng xã hội)*:
+Trong các vụ án gần đây như vụ Chris Watts, dấu vết kỹ thuật số trên mạng xã hội luôn là một nguồn thông tin quan trọng.
+Chúng tôi thường xuyên chứng kiến sự đối lập hoàn toàn giữa những bức ảnh gia đình hạnh phúc lung linh trên Facebook với những dòng tin nhắn lạnh lẽo, đầy toan tính được trích xuất từ điện thoại của hung thủ.
+Đừng bao giờ đánh giá bản chất của một con người chỉ qua lớp vỏ bọc hào nhoáng mà họ cố tình trình diễn trước công chúng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định giá trị của sự chân thật)*:
+Đúng vậy. Một mối quan hệ bền vững được xây dựng từ sự tôn trọng, trách nhiệm và lòng kiên nhẫn qua năm tháng, chứ không phải từ những màn pháo hoa rực rỡ nhưng chóng tàn của kẻ săn mồi cảm xúc.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - băn khoăn về giai đoạn Hạ bệ tinh vi)*:
+Thưa Chuyên gia, giai đoạn Lý tưởng hóa thì rất dễ nhận ra vì nó quá ngọt ngào, còn giai đoạn Vứt bỏ thì quá tàn nhẫn rồi.
+Vậy còn giai đoạn ở giữa — giai đoạn Hạ bệ (Devalue) — thường biểu hiện qua những hành vi tinh vi nào để nạn nhân có thể kịp thời dừng lại trước khi quá muộn?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích các thủ đoạn tinh vi của giai đoạn Hạ bệ)*:
+Giai đoạn Hạ bệ hiếm khi bắt đầu bằng những lời chửi mắng thô lỗ; nó bắt đầu bằng những "vết cắt nhỏ" đầy tinh vi.
+Đó là những lời chê bai ngụy trang dưới dạng góp ý chân thành hoặc đùa cợt: "Dạo này em tăng cân nhiều quá đấy, anh chỉ lo cho sức khỏe của em thôi", hay "Em nhạy cảm quá mức rồi, chẳng ai chịu nổi tính cách đó đâu."
+Tiếp theo là sự rút lại tình cảm một cách có tính toán: họ đột ngột trở nên lạnh nhạt, từ chối giao tiếp, hoặc dùng sự im lặng kéo dài để trừng phạt bạn mỗi khi bạn không làm vừa lòng họ.
+Mục đích của giai đoạn này là bào mòn dần lòng tự trọng của bạn, khiến bạn tin rằng mình đang đánh mất giá trị và phải nỗ lực gấp đôi để làm hài lòng họ như thuở ban đầu.
+Nếu bạn nhận thấy mình đang phải liên tục đi trên vỏ trứng và đánh mất niềm vui sống từng ngày, đó chính là lúc chu kỳ Hạ bệ đang vận hành hết công suất.
+
+**ĐIỀU TRA VIÊN** *(Cảnh báo về dấu hiệu nguy hiểm khi kẻ ái kỷ chuẩn bị Vứt bỏ)*:
+Trong hồ sơ các vụ án hình sự, thời điểm chuyển giao từ Hạ bệ sang Vứt bỏ là lúc rủi ro tính mạng của nạn nhân lên cao nhất.
+Khi kẻ ái kỷ đã tìm thấy một "nguồn cung mới" như Amber Frey hay Nichol Kessinger, chúng không còn bất kỳ sự kiên nhẫn nào với người bạn đời hiện tại nữa.
+Mọi sự lạnh lùng, dối trá về tài chính, hoặc việc đột ngột thay đổi lịch trình sinh hoạt một cách bí ẩn đều là những tín hiệu cảnh báo đỏ mà người trong cuộc tuyệt đối không được phép xem nhẹ.
+
+**HOST** *(Đúc kết trước khi bước vào hồi tổng kết)*:
+Hiểu rõ ba giai đoạn Lý tưởng hóa, Hạ bệ và Vứt bỏ giúp chúng ta không còn bị mê hoặc bởi những lời hứa hẹn viển vông ban đầu.
+Giá trị của bạn không bao giờ phụ thuộc vào sự công nhận hay thái độ thay đổi thất thường của một kẻ ái kỷ.
 
 ---
 

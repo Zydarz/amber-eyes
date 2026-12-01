@@ -158,6 +158,33 @@ Sự dồn nén oán hận này biến chúng thành những quả bom nổ ch�
 Khi điểm gãy xuất hiện, mọi rào cản đạo đức đều bị cuốn phăng trước cơn giận dữ báo thù.
 Lúc này, kẻ thủ ác không còn nhìn thấy con người bằng xương bằng thịt trước mặt, mà chỉ thấy những biểu tượng cho nỗi bất công mà hắn tự dựng lên.
 
+**ĐIỀU TRA VIÊN** *(Phân tích dấu hiệu cảnh báo bị bỏ lỡ trước điểm gãy tâm lý)*:
+Nhìn lại hồ sơ của George Hennard, điều đáng tiếc nhất là các dấu hiệu cảnh báo đỏ đã xuất hiện dày đặc nhiều tháng trước ngày 16 tháng 10 năm 1991.
+Những bức thư đe dọa gửi hàng xóm, thái độ thù địch công khai với phụ nữ và việc mất giấy phép hành hải đều là những tín hiệu cho thấy hệ thống kiểm soát hành vi của hắn đang rạn nứt nghiêm trọng.
+Trong tâm lý học phòng ngừa tội phạm, đây được gọi là giai đoạn rò rỉ thông tin trước điểm gãy.
+Kẻ thủ ác thường có xu hướng bộc lộ sự oán hận ra bên ngoài thông qua lời nói, thư từ hoặc các hành vi quấy rối nhằm tìm kiếm sự chú ý.
+Thế nhưng, vì các hành vi đó chưa cấu thành tội phạm nghiêm trọng tại thời điểm trình báo, hệ thống pháp luật lúc bấy giờ đã không thể can thiệp kịp thời.
+Khoảng trống giữa nhận thức rủi ro và hành động ngăn chặn đã vô tình tạo điều kiện cho kẻ thủ ác tiếp cận vũ khí hợp pháp.
+Khi tất cả các điểm tựa về nghề nghiệp, tài chính và quan hệ xã hội đồng loạt sụp đổ, cơn giận dữ dồn nén không còn nơi thoát nào khác ngoài một vụ bùng phát mang tính hủy diệt.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về nhận diện sớm điểm gãy)*:
+Từ vụ án tại nhà hàng Luby's, chúng ta thấy rằng một vụ thảm sát hiếm khi xảy ra một cách hoàn toàn bộc phát.
+Đằng sau mỗi điểm gãy tâm lý luôn là một chuỗi dài những tín hiệu cầu cứu hoặc đe dọa bị cộng đồng xem nhẹ.
+Khi một cá nhân liên tục đổ lỗi cho cả thế giới và cô lập mình trong sự oán hận, đó là lúc họ đang tiến rất gần đến ranh giới nguy hiểm.
+Việc lắng nghe, ghi nhận và có cơ chế can thiệp sớm đối với các dấu hiệu bất ổn tâm lý không chỉ giúp bảo vệ cộng đồng, mà còn có thể ngăn chặn những bi kịch không thể vãn hồi.
+
+**HOST** *(Tổng kết bài học từ vụ án George Hennard)*:
+Thảm kịch tại nhà hàng Luby's năm 1991 đã để lại một vết thương sâu sắc trong lịch sử pháp lý và an ninh cộng đồng tại bang Texas.
+Nó phơi bày lỗ hổng lớn trong việc kiểm soát vũ khí đối với những cá nhân đang trải qua khủng hoảng tâm lý nghiêm trọng và có tiền sử đe dọa người khác.
+Sau vụ án này, nhiều cuộc tranh luận gay gắt về quyền sở hữu súng và cơ chế tự vệ của người dân đã diễn ra trên khắp nước Mỹ.
+Nhưng dưới góc độ tâm lý học hành vi, bài học cốt lõi vẫn nằm ở việc nhận diện sớm "điểm gãy tâm lý" trước khi giọt nước tràn ly.
+Khi một người liên tục mất đi các điểm tựa xã hội, rơi vào trạng thái bất lực học được và nuôi dưỡng lòng thù hận cực đoan, họ đang đứng trên bờ vực của sự tự hủy diệt.
+Nếu không có sự can thiệp kịp thời từ gia đình, bạn bè hoặc các chuyên gia tâm lý, cơn giận dữ dồn nén ấy rất dễ biến thành hành động bạo lực nhắm vào những người vô tội.
+Hiểu rõ cơ chế này không phải để bao biện cho tội ác, mà để chúng ta biết cách phòng ngừa từ gốc rễ.
+Mỗi dấu hiệu cảnh báo được xử lý đúng lúc có thể cứu sống hàng chục sinh mạng vô tội.
+Đó là trách nhiệm chung của cả hệ thống pháp luật lẫn từng cá nhân trong cộng đồng.
+Đừng bao giờ xem nhẹ những lời đe dọa tưởng chừng chỉ là sự bộc phát nhất thời.
+
 **HOST** *(Bài học lịch sử và sự thay đổi luật pháp sau vụ Luby's)*:
 Vụ thảm sát Luby's đã làm rúng động toàn bộ nước Mỹ và dẫn đến một bước ngoặt lịch sử về luật pháp:
 Năm 1995, bang Texas đã thông qua đạo luật cho phép công dân mang vũ khí phòng thân kín (Concealed Carry Law).

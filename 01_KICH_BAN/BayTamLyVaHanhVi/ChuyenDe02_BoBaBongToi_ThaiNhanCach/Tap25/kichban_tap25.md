@@ -63,8 +63,14 @@ Nhưng thay vì dừng lại vì cảm giác tội lỗi, nhận thức đó l�
 Nhưng ở kẻ ác dâm, nghiên cứu của Đại học British Columbia cho thấy hình ảnh đau đớn của người khác lại kích hoạt thể vân bụng (ventral striatum) — khu vực giải phóng dopamine tạo ra cảm giác sảng khoái và hưng phấn.
 Nói một cách trần trụi, nỗi đau của nạn nhân đối với họ giống như một liều thuốc kích thích tinh thần.
 Trong công trình mang tính bước ngoặt năm 2013 đăng trên tạp chí *Psychological Science*, nhóm nghiên cứu của Erin Buckels, Daniel Jones và Delroy Paulhus đã chứng minh điều này bằng những thí nghiệm phòng thí nghiệm gây chấn động.
-Ở thí nghiệm thứ nhất, những người có điểm ác dâm cao sẵn sàng tình nguyện sử dụng một thiết bị giống máy xay cà phê để nghiền nát những con bọ sống với tỷ lệ cao vượt trội so với người bình thường.
-Đáng sợ hơn, ở thí nghiệm thứ hai, khi phải thực hiện một công việc cực kỳ nhàm chán và tốn sức, chỉ duy nhất nhóm mang đặc tính ác dâm mới sẵn sàng bỏ công sức làm việc chỉ để đổi lấy cơ hội phát tiếng ồn trắng chói tai hành hạ một người vô tội.
+Trước nghiên cứu này, giới tâm lý học nhân cách chủ yếu tập trung vào Bộ Ba Bóng Tối gồm Ái kỷ, Machiavelli và Thái nhân cách.
+Tuy nhiên, cả ba đặc điểm đó đều chỉ giải thích được sự tàn nhẫn mang tính công cụ, tức là làm hại người khác để đạt mục đích tiền bạc, quyền lực hoặc địa vị.
+Nhóm của Paulhus nhận ra một mảnh ghép còn thiếu: những người gây ra nỗi đau không phải để trục lợi, mà bởi vì bản thân sự tàn nhẫn đó mang lại cho họ khoái cảm nội tại.
+Từ đó, khái niệm Ác dâm đời thường chính thức được đưa vào để hoàn thiện mô hình Bộ Tứ Bóng Tối, viết tắt là Dark Tetrad.
+Ở thí nghiệm thứ nhất, những người có điểm ác dâm cao sẵn sàng tình nguyện sử dụng một thiết bị giống máy xay cà phê mang tên Milo để nghiền nát những con bọ sống với tỷ lệ cao vượt trội so với người bình thường.
+Đáng sợ hơn, ở thí nghiệm thứ hai, khi phải thực hiện một công việc cực kỳ nhàm chán và tốn sức là bấm phím liên tục, chỉ duy nhất nhóm mang đặc tính ác dâm mới sẵn sàng bỏ công sức làm việc chỉ để đổi lấy cơ hội phát tiếng ồn trắng chói tai hành hạ một người vô tội.
+Công trình nền tảng này đã mở đường cho việc xây dựng các thang đo chuyên biệt như Thang đo Xung động Ác dâm Ngắn và Bộ câu hỏi Bộ Tứ Bóng Tối Ngắn để nhận diện sớm nhóm tính cách này.
+Các nghiên cứu tiếp nối sau đó cho thấy ác dâm đời thường xuất hiện dày đặc trên không gian mạng dưới dạng bắt nạt trực tuyến, phá hoại trò chơi điện tử và cố ý gây tổn thương tinh thần người lạ.
 Họ tìm kiếm cảm giác hưng phấn này trong các tương tác xã hội hàng ngày mà người ngoài rất khó phát hiện.
 
 **ĐIỀU TRA VIÊN** *(Giọng lạnh lùng, thực tế, đúc kết từ hồ sơ án mạng)*:
@@ -171,7 +177,7 @@ Tháng 5 năm 2023, cơ quan cảnh sát vùng Peel, bang Ontario, Canada đã b
 
 **ĐIỀU TRA VIÊN** *(Phân tích phương thức phạm tội tinh vi)*:
 Từ cuối năm 2020, Kenneth Law sống tại thành phố Mississauga đã thiết lập hàng loạt trang web thương mại điện tử ngụy trang dưới danh nghĩa công ty cung cấp hóa chất và phụ gia thực phẩm, mang những cái tên như Imtime Cuisine, Escape Mode, AmbuCA và Academic.
-Mặt hàng chủ lực mà hắn rao bán là hợp chất Sodium Nitrite (Natri Nitrit) có độ tinh khiết lên tới trên 99%, đi kèm cả những dụng cụ phụ trợ như mặt nạ và ống dẫn.
+Mặt hàng chủ lực mà hắn rao bán là hợp chất Sodium Nitrite (Natri Nitrit) có độ tinh khiết lên tới trên 99 phần trăm, đi kèm cả những dụng cụ phụ trợ như mặt nạ và ống dẫn.
 Trong công nghiệp thực phẩm, đây là chất bảo quản thịt được kiểm soát nghiêm ngặt ở nồng độ cực thấp.
 Nhưng ở độ tinh khiết cao, hợp chất này là một chất độc cực mạnh gây ngạt tế bào và ngừng tuần hoàn máu nhanh chóng.
 Kenneth Law không bán hàng cho các nhà máy chế biến thực phẩm.
@@ -196,7 +202,7 @@ Tháng 4 năm 2023, các phóng viên điều tra bí mật của tờ nhật b�
 Khi bị đối chất về việc các sản phẩm của hắn đã cướp đi sinh mạng của hàng chục người trẻ tuổi, Law thản nhiên trả lời qua điện thoại:
 "Tôi không ép buộc ai mua hàng cả. Tôi chỉ bán một sản phẩm hóa chất hợp pháp. Những gì họ làm với sản phẩm đó hoàn toàn là quyền tự do lựa chọn của họ".
 Đó là một bức tường phòng thủ đạo đức giả tạo hoàn hảo.
-Hắn biết rõ 100% đối tượng khách hàng của mình mua chất độc để làm gì, nhưng hắn cố tình ẩn nấp sau khái niệm quyền tự do cá nhân để chối bỏ trách nhiệm và tiếp tục chuỗi hành vi tàn độc.
+Hắn biết rõ 100 phần trăm đối tượng khách hàng của mình mua chất độc để làm gì, nhưng hắn cố tình ẩn nấp sau khái niệm quyền tự do cá nhân để chối bỏ trách nhiệm và tiếp tục chuỗi hành vi tàn độc.
 Hắn thậm chí còn coi thường nỗ lực điều tra của cảnh sát quốc tế.
 Hắn tin rằng việc đặt trụ sở tại Canada và bán hàng qua mạng sẽ giúp hắn thoát khỏi sự trừng phạt của luật pháp nước ngoài.
 Cuộc điều tra bí mật của tờ *The Times* cho thấy sự lạnh lùng đến rợn người trong cách hắn vận hành chuỗi cung ứng tử thần:
@@ -210,8 +216,14 @@ Ngay sau phóng sự điều tra của The Times, cảnh sát Canada đã vào c
 Kết quả điều tra khiến toàn thế giới bàng hoàng:
 Từ năm 2020 đến khi bị bắt vào tháng 5 năm 2023, Kenneth Law đã gửi đi hơn 1.200 bưu kiện chứa chất độc đến khách hàng tại hơn 40 quốc gia.
 Tại Vương quốc Anh, nhà chức trách xác nhận ít nhất 88 người đã thiệt mạng sau khi nhận bưu phẩm từ các trang web của Law.
-Tại Canada, vào tháng 12 năm 2023, hắn bị truy tố chính thức với 14 tội danh giết người cấp độ hai và 14 tội danh tiếp tay tự sát liên quan đến 14 nạn nhân tại bang Ontario có độ tuổi từ 16 đến 36.
-Do những rào cản pháp lý phức tạp về ngưỡng chứng minh quan hệ nhân quả trong tội danh giết người đối với hành vi tiếp tay tự sát, vụ án sau đó đã đi đến thỏa thuận nhận tội đối với các cáo buộc tiếp tay và xúi giục tự sát.
+Tại Canada, sau khi bị bắt giữ ban đầu vào năm 2023 về tội tiếp tay tự sát, cảnh sát và công tố viên tại nhiều khu vực ở bang Ontario đã mở rộng điều tra.
+Đến đầu năm 2024, Kenneth Law phải đối mặt với 14 tội danh giết người cấp độ một cùng với 14 tội danh tư vấn hoặc tiếp tay tự sát liên quan đến các nạn nhân tại Ontario.
+Tuy nhiên, do những rào cản pháp lý phức tạp về ngưỡng chứng minh quan hệ nhân quả trực tiếp trong tội danh giết người đối với hành vi bán chất độc qua mạng, tiến trình tố tụng đã có sự thay đổi.
+Thay vì đưa ra xét xử về tội danh giết người, Kenneth Law đã chấp nhận nhận tội đối với 14 tội danh tiếp tay tự sát, đổi lại phía công tố đồng ý rút lại 14 cáo buộc giết người cấp độ một.
+Dù bản án pháp lý dừng lại ở khung hình phạt của tội tiếp tay tự sát, nhưng dưới góc độ tâm lý học tội phạm, hành vi của hắn vẫn mang đậm dấu ấn của sự ác dâm lạnh lùng.
+Hắn không hề có thù oán cá nhân với những con người đang tuyệt vọng ở nửa bên kia địa cầu.
+Thế nhưng hắn vẫn thản nhiên biến nỗi đau khổ tột cùng của họ thành một dây chuyền kinh doanh mang lại lợi nhuận.
+Mỗi bưu kiện được đóng gói và gửi đi là một sự xác nhận quyền lực ngầm của kẻ đứng sau màn hình máy tính.
 Hàng loạt cuộc điều tra song song cũng được mở ra tại Mỹ, Ý, Úc và New Zealand.
 Cảnh sát tại nhiều quốc gia đã phải gấp rút gõ cửa từng hộ gia đình có tên trong danh sách giao hàng để kiểm tra an toàn cho những người đã đặt mua bưu phẩm từ Kenneth Law.
 Nhờ chiến dịch truy vết khẩn cấp xuyên lục địa này, nhiều sinh mạng trẻ tuổi đang trong cơn khủng hoảng đã được lực lượng chức năng kịp thời tiếp cận và cứu sống.

@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 57: KỸ THUẬT KỂ NGƯỢC DÒNG THỜI GIAN (REVERSE-ORDER RECALL & COGNITIVE INTERVIEWING)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Cognitive Load Techniques)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Jodi Arias năm 2008 tại Arizona (Sát hại Travis Alexander; kịch bản tự vệ và hai kẻ lạ mặt đột nhập bị bẻ gãy hoàn toàn khi bị buộc phải kể ngược thời gian) & Vụ án Darlie Routier năm 1996 tại Rowlett, Texas (Kịch bản kẻ đột nhập áo đen đâm hai con trai bị vạch trần bởi sự sụp đổ nhận thức và phân tích dòng thời gian ngược).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -184,6 +184,20 @@ Họ không hiểu rằng một sự việc thực tế luôn diễn ra trong m�
 Khi bạn cố tình tạo hiện trường giả, bạn sẽ vô tình phá vỡ các quy luật chuyển động tự nhiên của đồ vật và cơ thể.
 Công lý luôn chiến thắng nhờ vào sự tỉ mỉ và khoa học chuẩn xác.
 Đó là lời cảnh báo đanh thép cho bất kỳ kẻ nào có ý định qua mặt các điều tra viên.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung mốc thời gian thực tế vụ Jodi Arias 2008 và Darlie Routier 1996)*:
+Nếu đối chiếu lại hồ sơ gốc của cả hai vụ án này, chúng ta sẽ thấy từng mốc thời gian chính là chiếc bẫy siết chặt lấy những kẻ nói dối.
+Trong vụ Jodi Arias tại Mesa, bang Arizona: ngày 4 tháng 6 năm 2008, Travis Alexander bị sát hại dã man tại nhà riêng.
+Năm ngày sau, tức ngày 9 tháng 6, bạn bè phát hiện thi thể anh, và chính Jodi Arias đã chủ động gọi cho thám tử Esteban Flores bày tỏ sự bàng hoàng, khẳng định nhiều tháng rồi không gặp nạn nhân.
+Ngày 10 tháng 6, trong cuộc gọi ghi âm với thám tử Flores, Arias vẫn khăng khăng mình đang ở California và không hề đặt chân tới Arizona.
+Nhưng đến ngày 15 tháng 7 năm 2008, khi bị bắt tại nhà ông bà ở Yreka, California và đối mặt với dữ liệu định vị điện thoại cùng những bức ảnh phục hồi từ máy ảnh của nạn nhân, toàn bộ dòng thời gian của Arias sụp đổ hoàn toàn.
+Tương tự, trong vụ Darlie Routier tại Rowlett, bang Texas: vào khoảng 2 giờ 30 phút sáng ngày 6 tháng 6 năm 1996, Routier gọi 911 báo có kẻ đột nhập tấn công hai con trai nhỏ là Devon sáu tuổi và Damon năm tuổi.
+Thế nhưng chỉ mười hai ngày sau, vào ngày 18 tháng 6 năm 1996, cảnh sát đã bắt giữ Routier vì những dấu vết dàn dựng lộ liễu như tấm lưới cửa sổ bị cắt từ bên trong và chiếc tất dính máu vứt ngoài con hẻm.
+Khi bị yêu cầu tường thuật ngược lại từng phút trước và sau cuộc gọi 911, các mảnh ghép thời gian của Routier hoàn toàn không khớp với quy luật vật lý của hiện trường.
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích nguyên lý bộ nhớ làm việc khi kể ngược)*:
+Khi bị buộc phải kể ngược dòng thời gian, não bộ không thể sử dụng "đường ray" kịch bản đã học thuộc lòng theo chiều xuôi.
+Kẻ nói dối buộc phải vừa giữ câu chuyện cũ trong bộ nhớ làm việc, vừa đảo ngược trình tự sự kiện, khiến tải trọng nhận thức tăng vọt và làm lộ ra những khoảng trống phi logic ngay lập tức.
 
 ---
 

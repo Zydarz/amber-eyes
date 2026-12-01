@@ -108,9 +108,14 @@ Nhiều người cao tuổi đã mất trắng toàn bộ tiền tiết kiệm c
 Chính sự đối lập giữa vẻ ngoài ấm áp gần gũi và sự tàn nhẫn lạnh băng trong từng con số kế toán đã biến Lou Pearlman thành một ca nghiên cứu kinh điển về Machiavellianism trong tội phạm cổ cồn trắng.
 
 **ĐIỀU TRA VIÊN** *(Bổ sung chi tiết truy bắt và kết cục)*:
+Hồ sơ điều tra liên bang cho thấy quy mô của vụ lừa đảo này vượt xa trí tưởng tượng của giới tài chính thời bấy giờ.
+Thông qua công ty Trans Continental Airlines và hàng loạt công ty vỏ bọc khác, Pearlman đã vận hành một trong những mô hình Ponzi lớn nhất và kéo dài nhất lịch sử nước Mỹ suốt hơn hai thập kỷ.
+Hắn đã chiếm đoạt hơn 300 triệu đô la từ các nhà đầu tư tư nhân, các ngân hàng, bạn bè thân thiết và cả những người về hưu bằng cách vẽ ra các chương trình tiết kiệm và đầu tư nhân viên giả mạo với mức lãi suất cam kết cao bất thường.
+Mạng lưới dối trá này chỉ thực sự sụp đổ vào năm 2006 khi các chủ nợ và thanh tra tài chính phát hiện toàn bộ báo cáo kiểm toán của hắn đều được ngụy tạo hoàn toàn.
 Sau khi mạng lưới lừa đảo bị sụp đổ vào năm 2006, Lou Pearlman đã sử dụng hộ chiếu giả bỏ trốn ra nước ngoài, sống lưu vong tại Đức và sau đó là Indonesia.
-Năm 2007, hắn bị các đặc vụ FBI phối hợp cùng cảnh sát quốc tế bắt giữ tại một khách sạn sang trọng ở đảo Bali, Indonesia, sau khi một du khách người Đức tình cờ nhận ra khuôn mặt hắn từ bản tin truyền hình về vụ truy nã.
-Năm 2008, Pearlman bị tuyên phạt mức án 25 năm tù giam về tội lừa đảo tài chính và rửa tiền.
+Tháng 6 năm 2007, hắn bị các đặc vụ FBI phối hợp cùng cảnh sát quốc tế bắt giữ tại một khách sạn sang trọng ở đảo Bali, Indonesia, sau khi một du khách người Đức tình cờ nhận ra khuôn mặt hắn từ bản tin truyền hình về vụ truy nã.
+Trước tòa án liên bang, Pearlman buộc phải nhận tội âm mưu lừa đảo, rửa tiền và khai man trong quá trình làm thủ tục phá sản.
+Tháng 5 năm 2008, thẩm phán liên bang đã tuyên phạt Pearlman mức án 25 năm tù giam.
 Hắn qua đời trong trại giam liên bang ở Miami vào năm 2016 ở tuổi 62, trong sự cô độc và sự nguyền rủa của hàng nghìn nạn nhân bị hắn đẩy vào cảnh bần cùng.
 Sau này, câu chuyện thao túng rúng động của hắn đã được kể lại trong bộ phim tài liệu *The Boy Band Con: The Lou Pearlman Story*, với lời kể trực tiếp từ chính những nạn nhân nổi tiếng như Lance Bass của nhóm 'N Sync.
 
@@ -172,6 +177,11 @@ Mọi hành động từ gài bẫy bạn thân, dàn dựng vụ đột nhập 
 Sự tàn nhẫn của Hupp đã đạt đến đỉnh điểm khi cô ta coi mạng sống của một người khuyết tật vô tội chỉ là một con tốt thí để cô ta bảo vệ tự do cho bản thân mình.
 
 **ĐIỀU TRA VIÊN** *(Bổ sung bản án và sự trừng phạt của pháp luật)*:
+Nhìn lại toàn bộ hồ sơ vụ án Betsy Faria từ năm 2011, mức độ tính toán lạnh lùng của Pamela Hupp khiến ngay cả những điều tra viên kỳ cựu nhất cũng phải rùng mình.
+Vào thời điểm tháng 12 năm 2011, Betsy Faria đang mắc bệnh ung thư giai đoạn cuối và hoàn toàn tin tưởng vào người bạn thân là Pamela Hupp.
+Chỉ vài ngày trước khi án mạng xảy ra, Hupp đã đưa Betsy đi hóa trị trở về và bằng cách nào đó đã trở thành người thụ hưởng duy nhất của hợp đồng bảo hiểm nhân thọ trị giá 150 nghìn đô la.
+Chính lời khai gian dối đầy kịch tính của Hupp đã đẩy người chồng vô tội là Russ Faria vào vòng lao lý với bản án oan sai năm 2013.
+Russ Faria đã phải ngồi tù gần bốn năm trời cho đến tháng 6 năm 2015, khi tòa phúc thẩm cuối cùng cũng cho phép luật sư bào chữa đưa ra các bằng chứng chỉ thẳng về phía Pamela Hupp và tuyên bố anh hoàn toàn vô tội.
 Năm 2019, để tránh án tử hình trong vụ sát hại Louis Gumpenberger, Pamela Hupp đã chấp nhận nhận tội theo Thỏa thuận Alford và bị kết án tù chung thân không ân xá.
 Đến tháng 7 năm 2021, Viện Kiểm sát Hạt Lincoln đã chính thức khởi tố Pamela Hupp về tội giết người cấp độ một trong vụ án sát hại Betsy Faria năm 2011.
 Toàn bộ mạng lưới dối trá kéo dài cả thập kỷ của cô ta đã được chuyển thể thành loạt phim truyền hình *The Thing About Pam* năm 2022 với diễn xuất của Renée Zellweger, trở thành bài học cảnh tỉnh về sức mạnh thao túng hệ thống tư pháp.

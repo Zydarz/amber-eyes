@@ -129,13 +129,31 @@ Một chi tiết lịch sử hiếm có trong quá trình truy lùng Sát nhân 
 Bundy khi đó đã phán đoán chính xác rằng kẻ sát nhân sông Green thường xuyên quay lại những địa điểm vứt xác, góp phần định hình chiến lược theo dõi của đội đặc nhiệm.
 
 **HOST** *(Thỏa thuận tư pháp và bản án chung thân)*:
-Để tránh án tử hình, Gary Ridgway đã chấp nhận ký vào một thỏa thuận nhận tội lịch sử với công tố viên hạt King: Dẫn cảnh sát đi tìm phần hài cốt của các nạn nhân còn mất tích.
+Để tránh án tử hình, Gary Ridgway đã chấp nhận ký vào một thỏa thuận nhận tội lịch sử với công tố viên hạt King vào tháng 6 năm 2003: Dẫn cảnh sát đi tìm phần hài cốt của các nạn nhân còn mất tích.
+Trước đó, vào tháng 11 năm 2001, người thợ sơn xe tải đến từ vùng Seattle này đã bị bắt giữ sau khi công nghệ xét nghiệm ADN tiên tiến liên kết hắn với hàng loạt vụ án dọc sông Green.
+Tại phiên điều trần nhận tội ngày 5 tháng 11 năm 2003, Ridgway đã lạnh lùng thốt lên hai chữ "có tội" đúng 48 lần liên tiếp mà không hề để lộ bất kỳ rung động cảm xúc nào.
+Những vụ án mạng kéo dài từ thập niên 1980 sang thập niên 1990 của hắn đã biến Ridgway thành một trong những kẻ sát nhân hàng loạt có số nạn nhân được xác nhận nhiều nhất lịch sử nước Mỹ.
 Hắn tỏ ra vô cùng thực dụng: Hắn hợp tác không phải vì hối hận mà chỉ để bảo toàn mạng sống của chính mình.
-Năm 2003, Ridgway bị tuyên phạt 48 bản án tù chung thân liên tiếp không có cơ hội được ân xá, và sau đó nhận thêm bản án chung thân thứ 49 vào năm 2011.
+Tháng 12 năm 2003, Ridgway bị tuyên phạt 48 bản án tù chung thân liên tiếp không có cơ hội được ân xá.
+Nhiều năm sau đó, khi hài cốt của nạn nhân Becky Marrero được tìm thấy, hắn tiếp tục nhận tội thêm một vụ án nữa vào tháng 2 năm 2011, nâng tổng số bản án lên 49 án chung thân liên tiếp.
+Mặc dù trong quá trình thẩm vấn hắn từng khoe khoang mình đã sát hại hơn 80 phụ nữ, nhưng cơ quan công tố chỉ đủ bằng chứng xác thực để truy tố 49 trường hợp.
 Tại phiên tòa tuyên án tháng 12 năm 2003, Ridgway ngồi trơ như tượng đá trước hàng loạt lời nguyền rủa phẫn nộ của gia đình các nạn nhân.
 Nhưng khoảnh khắc duy nhất làm vỡ vụn lớp vỏ băng giá đó lại đến từ ông Robert Rule, cha của nạn nhân Linda Rule, khi ông đứng lên nói bằng sự bình thản của đức tin: "Thưa ông Ridgway, có những người ở đây căm hận ông, tôi không nằm trong số đó. Ông được tha thứ."
 Trước lời tha thứ bất ngờ đó, kẻ sát nhân máu lạnh đã lần đầu tiên bật khóc nức nở ngay trước vành móng ngựa — một khoảnh khắc hiếm hoi gây nhiều tranh luận trong giới tâm lý học pháp y.
 Hắn vĩnh viễn bị giam giữ tại Nhà tù bang Washington ở Walla Walla như một vật chứng sống về sự khiếm khuyết lương tâm tột cùng.
+Nhìn lại toàn bộ thang đo PCL-R của Giáo sư Robert Hare trên hồ sơ Gary Ridgway, chúng ta thấy một sự phân hóa rất rõ rệt giữa hai nhân tố cấu thành.
+Thang đo này gồm hai mươi tiêu chí, mỗi tiêu chí được chấm từ không đến hai điểm, với tổng điểm tối đa là bốn mươi và ngưỡng chẩn đoán thái nhân cách thường bắt đầu từ ba mươi điểm.
+Trong đó, Nhân tố một đo lường các đặc điểm giao tiếp và cảm xúc cốt lõi như sự quyến rũ bề ngoài, cái tôi vĩ cuồng, nói dối bệnh lý và sự thiếu hụt thấu cảm.
+Còn Nhân tố hai lại đo lường lối sống lệch lạc và hành vi chống đối xã hội như sự bốc đồng, thiếu trách nhiệm, cần kích thích liên tục và tiền sử phạm tội từ nhỏ.
+Gary Ridgway không sở hữu vẻ ngoài hào nhoáng hay tài ăn nói khéo léo như Ted Bundy, nhưng hắn lại đạt điểm tối đa ở sự vô cảm và khả năng phân ngăn tâm lý lạnh lùng.
+Hắn có thể đi làm thợ sơn xe tải đúng giờ mỗi ngày, tham gia sinh hoạt nhà thờ cùng vợ, và ngay sau đó quay trở lại với bộ mặt vô hồn của một kẻ săn mồi.
+Chính vì không bộc lộ sự hỗn loạn ra bên ngoài, Ridgway đã lẩn tránh sự truy lùng của cảnh sát suốt gần hai thập kỷ.
+Nếu không có bước tiến của công nghệ phân tích ADN vào đầu thế kỷ hai mươi mốt, chiếc mặt nạ người đàn ông tầm thường của hắn có lẽ đã vĩnh viễn che giấu được bản chất thật.
+Hồ sơ của Ridgway chứng minh rằng một kẻ thái nhân cách không nhất thiết phải có trí thông minh siêu việt mới có thể qua mặt được hệ thống pháp luật.
+Chỉ cần một hệ thần kinh hoàn toàn miễn nhiễm với cảm giác tội lỗi và sợ hãi, chúng đủ khả năng duy trì hai cuộc đời song song trong suốt hàng chục năm.
+Điều đó khiến công tác nhận diện bằng thang đo tâm lý pháp y trở nên vô cùng cấp thiết trong điều tra hiện đại.
+Nó giúp các nhà điều tra không bị đánh lừa bởi vẻ ngoài hiền lành hay sự hợp tác giả tạo của nghi phạm trong phòng hỏi cung.
+Mỗi câu trả lời vô cảm đều là một mảnh ghép phơi bày cấu trúc nhân cách trống rỗng bên trong.
 
 ---
 
@@ -168,7 +186,7 @@ Sau đại án này, Canada đã phải cải tổ toàn diện hệ thống cơ
 
 **CHUYÊN GIA TÂM LÝ** *(Phân tích điểm số PCL-R kỷ lục 35/40 của Paul Bernardo)*:
 Khi bị bắt giữ vào năm 1993, Paul Bernardo đã trải qua cuộc đánh giá PCL-R toàn diện do các chuyên gia tâm thần học pháp y hàng đầu Canada thực hiện.
-Kết quả: Bernardo đạt điểm số gây choáng váng là 35 trên 40 điểm — nằm trong top 1% những kẻ có chỉ số thái nhân cách cao nhất từng được ghi nhận trong lịch sử y khoa.
+Kết quả: Bernardo đạt điểm số gây choáng váng là 35 trên 40 điểm — nằm trong nhóm 1 phần trăm những kẻ có chỉ số thái nhân cách cao nhất từng được ghi nhận trong lịch sử y khoa.
 Hắn đạt điểm tối đa ở hầu hết các tiêu chí thuộc Nhân tố 1:
 Tiêu chí số 1: Sự quyến rũ bề ngoài và giảo hoạt (Glibness/superficial charm) — 2 điểm tuyệt đối. Bernardo có khả năng thao túng người đối diện chỉ bằng ánh mắt và nụ cười tự tin giả tạo.
 Tiêu chí số 2: Tự đánh giá bản thân quá cao, tính ái kỷ cực đoan (Grandiose sense of self-worth) — 2 điểm. Hắn coi mình là một sinh vật thượng đẳng, xem các cô gái trẻ chỉ là những công cụ tiêu khiển thấp kém.

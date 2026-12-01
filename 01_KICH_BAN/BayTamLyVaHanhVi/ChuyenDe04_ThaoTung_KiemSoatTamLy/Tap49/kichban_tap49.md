@@ -133,6 +133,12 @@ Kẻ thủ ác coi vợ con như những món tài sản thuộc quyền sở h�
 Khi tài sản đó không còn phục vụ cho sự kiêu hãnh của hắn, hắn chọn cách tự tay tiêu hủy chúng thay vì để người khác nhìn thấy sự sụp đổ của đế chế cá nhân.
 Đây là biểu hiện cực đoan nhất của chứng ái kỷ ác tính kết hợp với bạo hành kinh tế vi mô: Kẻ độc tài thà tiêu diệt tất cả chứ không bao giờ chấp nhận để mất quyền kiểm soát.
 
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết cuộc trốn chạy 18 năm và công nghệ phục dựng pháp y năm 1989)*:
+Ngày 9 tháng 11 năm 1971, tại biệt thự mười chín phòng ở Westfield, New Jersey, John List đã sát hại vợ là Helen, mẹ ruột Alma cùng ba người con Patricia mười sáu tuổi, John Junior mười lăm tuổi và Frederick mười ba tuổi, rồi đặt thi thể họ ngay ngắn trên túi ngủ trong phòng khiêu vũ.
+Sau khi hủy giao báo, sữa, thư từ và để lại bức thư thú tội dài gửi cho mục sư, hắn lái xe ra sân bay JFK và biến mất suốt gần mười tám năm dưới cái tên giả Robert Clark tại Denver và Virginia.
+Vụ án tưởng chừng chìm vào quên lãng cho đến ngày 21 tháng 5 năm 1989, khi chương trình truyền hình America's Most Wanted phát sóng bức tượng bán thân bằng đất sét do nghệ sĩ pháp y Frank Bender điêu khắc, mô phỏng chính xác diện mạo của John List ở tuổi sáu mươi ba — từ cặp kính gọng dày đến kiểu tóc kế toán cổ điển.
+Một người hàng xóm tại Virginia đã lập tức nhận ra bức tượng giống hệt ông Robert Clark bên cạnh nhà mình, giúp FBI bắt giữ List vào ngày 1 tháng 6 năm 1989 và đưa hắn ra tòa nhận năm án tù chung thân liên tiếp.
+
 ---
 
 ## HỒI 3: HỒ SƠ CHRISTOPHER PORCO 2004 — LÒNG THAM TIỀN BẢO HIỂM VÀ TỘI ÁC NGHỊCH TỬ
@@ -196,6 +202,13 @@ Kẻ thao túng ban đầu chỉ bòn rút tiền bạc qua lừa dối và tố
 Nhưng khi nguồn chu cấp bị đe dọa cắt đứt, bản năng ái kỷ sẽ chuyển hóa thành bạo lực hủy diệt để loại bỏ "chướng ngại vật" ngáng đường lòng tham của chúng.
 Đó là quy luật tâm lý tất yếu: Kẻ quen sống bám vào người khác sẽ không bao giờ chấp nhận tự bước đi trên đôi chân của mình, chúng sẵn sàng hủy diệt vật chủ khi nguồn dinh dưỡng cạn kiệt.
 
+**HOST** *(Bổ sung chi tiết hiện trường và bản án năm 2006 của Christopher Porco)*:
+Rạng sáng ngày 15 tháng 11 năm 2004 tại Delmar, New York, Christopher Porco đã dùng chiếc rìu xây dựng dài gần một mét tấn công dã man người cha Peter năm mươi hai tuổi và người mẹ Joan năm mươi bốn tuổi ngay trên giường ngủ.
+Kinh hoàng hơn cả là người cha Peter dù chịu mười sáu nhát rìu chí mạng vẫn vô thức tỉnh dậy trong vài giờ cuối đời, thực hiện các thói quen buổi sáng như viết séc, xếp bát đĩa và ra cửa lấy báo trước khi gục ngã tử vong tại hành lang.
+Khi cảnh sát hỏi bà Joan lúc đó đang nguy kịch xem thủ phạm có phải người lạ hay anh trai Jonathan không, bà đều lắc đầu; chỉ đến khi được hỏi có phải Christopher không, bà đã gật đầu xác nhận — dù sau khi bình phục bà lại phủ nhận ký ức đó để bảo vệ con trai.
+Bằng chứng từ camera trạm thu phí và dữ liệu thẻ qua trạm E-ZPass đã lật tẩy chiếc xe Jeep Wrangler màu vàng của Christopher chạy xuyên đêm từ Đại học Rochester về Delmar đúng vào khung giờ gây án.
+Tháng 8 năm 2006, Christopher Porco bị kết tội giết người cấp độ hai và cố ý giết người, nhận mức án từ năm mươi năm tù đến chung thân.
+
 ---
 
 ## HỒI 4: KHOA HỌC PHÁP Y TÀI CHÍNH VÀ CƠ CHẾ NHẬN THỨC VỀ SỰ THỎA HIỆP TRƯỚC BẠO HÀNH KINH TẾ
@@ -246,6 +259,41 @@ Khi mọi chuyện tiền bạc đều sòng phẳng và minh bạch, không m�
 Chính xác là như vậy. Tình yêu đích thực được xây dựng trên sự tôn trọng và chia sẻ bình đẳng, chứ không bao giờ xây dựng trên sự kiểm soát và phụ thuộc kinh tế.
 Tự do tài chính chính là đôi cánh vững chãi nhất giúp bạn luôn làm chủ vận mệnh và giữ vững phẩm giá của cuộc đời mình.
 Hãy luôn trân trọng mồ hôi công sức lao động của chính mình và biết bảo vệ ranh giới tài sản hợp pháp trước mọi sự xâm phạm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ về sự cần thiết của quỹ dự phòng cá nhân)*:
+Thưa Chuyên gia, sau khi nghe hai vụ án kinh hoàng về lòng tham và sự kiểm soát tài chính, tôi nhận ra rằng việc mỗi người — dù đã kết hôn — vẫn cần có một khoản tài chính độc lập hoặc quỹ dự phòng riêng là điều vô cùng cần thiết.
+Nhưng nhiều người lại sợ rằng làm như vậy là thiếu tin tưởng bạn đời, vậy chúng ta nên ứng xử thế nào cho khéo léo?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích về sự minh bạch và tự chủ tài chính trong hôn nhân)*:
+Độc lập tài chính không có nghĩa là giấu giếm hay thiếu tin tưởng, mà là sự tôn trọng quyền tự chủ cơ bản của hai cá nhân trưởng thành.
+Một cuộc hôn nhân lành mạnh luôn có "tài khoản chung" để lo cho gia đình và "tài khoản riêng" để mỗi người tự do chi tiêu cho nhu cầu cá nhân hoặc hỗ trợ cha mẹ ruột mà không cần phải xin phép nhục nhã.
+Kẻ bạo hành kinh tế luôn muốn gộp tất cả thành một mối do chúng nắm giữ, hoặc thậm chí ép bạn nghỉ việc ở nhà để cắt đứt hoàn toàn khả năng tự nuôi sống bản thân của bạn.
+Hãy nhớ rằng: Khi bạn tự chủ được đồng tiền mình làm ra, bạn luôn giữ được tiếng nói bình đẳng và quyền lựa chọn rời đi nếu mối quan hệ trở nên độc hại.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung lời khuyên pháp lý về bảo vệ tài sản và chữ ký cá nhân)*:
+Từ góc độ điều tra tội phạm tài chính như vụ Christopher Porco, chúng tôi khuyến cáo mọi người tuyệt đối không ký tên vào các giấy tờ vay nợ, bảo lãnh hoặc mở thẻ tín dụng đứng tên mình cho người khác nếu không hiểu rõ mục đích sử dụng.
+Hãy thường xuyên kiểm tra lịch sử tín dụng cá nhân và sao kê ngân hàng để phát hiện sớm các giao dịch bất thường.
+Sự cẩn trọng về mặt tài chính không làm mất đi tình yêu, mà chính là tấm khiên bảo vệ sự bình yên cho cả gia đình bạn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đúc kết bài học về tự do kinh tế)*:
+Tự do tài chính chính là nền tảng vững chắc nhất của tự do nhân cách. Đừng bao giờ trao chiếc chìa khóa sinh kế của mình vào tay bất kỳ ai.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về bạo hành kinh tế đối với người nội trợ)*:
+Thưa Chuyên gia, trong rất nhiều gia đình, người vợ chấp nhận nghỉ việc ở nhà để chăm sóc con cái và vun vén tổ ấm, nên hoàn toàn phụ thuộc vào thu nhập của người chồng.
+Vậy làm sao để phân biệt giữa một sự phân công lao động gia đình lành mạnh và tình trạng bạo hành kinh tế?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích giá trị lao động nội trợ và quyền bình đẳng tài chính)*:
+Công việc nội trợ và chăm sóc con cái là một đóng góp lao động vô cùng to lớn, giúp người còn lại yên tâm phát triển sự nghiệp bên ngoài.
+Trong một gia đình lành mạnh, người đi làm kiếm tiền luôn trân trọng sự hy sinh đó, coi thu nhập chung là tài sản của cả hai vợ chồng và đảm bảo người ở nhà có quyền tiếp cận tiền bạc một cách thoải mái, tôn trọng.
+Ngược lại, bạo hành kinh tế xảy ra khi người kiếm tiền coi mình là "chủ nhân" duy nhất, ban phát từng đồng như bố thí, kiểm tra hóa đơn từng bó rau và dùng tiền bạc để uy hiếp tinh thần người bạn đời.
+Nếu bạn nghe thấy những câu nói như "Cô ăn bám tôi thì đừng có quyền lên tiếng", đó chính là dấu hiệu rõ ràng của bạo hành kinh tế.
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ về cách thu thập bằng chứng bạo hành kinh tế)*:
+Khi giải quyết các vụ ly hôn hoặc bạo lực gia đình có yếu tố kiểm soát tài chính, tòa án ngày càng chú trọng đến các bằng chứng về sự tước đoạt quyền tiếp cận tài sản chung.
+Việc lưu giữ bản sao các giấy tờ sở hữu tài sản, hợp đồng bảo hiểm và lịch sử giao dịch ngân hàng sẽ giúp người yếu thế bảo vệ được quyền lợi hợp pháp của mình trước pháp luật.
+
+**HOST** *(Đúc kết trước khi bước vào hồi tổng kết)*:
+Đồng tiền chỉ là công cụ phục vụ cuộc sống, đừng bao giờ để nó trở thành thước đo giá trị con người hay sợi dây xích trói buộc tự do của bất kỳ ai.
 
 ---
 

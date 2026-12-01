@@ -123,9 +123,13 @@ Ngay trong tháng đó, nữ Phó Chủ tịch phát triển doanh nghiệp Sher
 Thực chất, trước khi rời đi, Skilling đã bán tháo hàng triệu cổ phiếu Enron để bỏ túi hơn sáu mươi triệu đô la tiền mặt trước khi sự thật về các khoản nợ khổng lồ bị phơi bày.
 Sự phản bội và tháo chạy hèn nhát đó là minh chứng rõ nhất cho bản chất ký sinh và vô trách nhiệm của kẻ thái nhân cách.
 Sau một trong những cuộc điều tra phức tạp nhất lịch sử của Bộ Tư pháp Hoa Kỳ và FBI, cả người sáng lập Kenneth Lay lẫn Jeffrey Skilling đều bị đưa ra xét xử; Kenneth Lay bị kết tội nhưng qua đời vì suy tim vào tháng 7 năm 2006 trước khi tuyên án.
-Tại phiên tòa năm 2006, Skilling vẫn giữ thái độ trơ tráo, không hề nhận lỗi và khẳng định mình hoàn toàn vô tội.
-Ban đầu hắn bị kết án hai mươi tư năm tù giam và phải nộp phạt bồi thường hàng chục triệu đô la cho các nạn nhân.
-Tuy nhiên, sau nhiều năm kháng cáo và thỏa thuận tái tuyên án vào tháng 6 năm 2013, bản án của Skilling được giảm xuống còn 14 năm tù, và hắn đã chính thức được trả tự do vào tháng 2 năm 2019 ở tuổi 65.
+Tại phiên tòa tháng 5 năm 2006, bồi thẩm đoàn liên bang đã kết tội Jeffrey Skilling với 19 tội danh gồm âm mưu lừa đảo, gian lận chứng khoán, giao dịch nội gián và khai man với kiểm toán viên.
+Dù đối mặt với hàng loạt bằng chứng không thể chối cãi, Skilling vẫn giữ thái độ trơ tráo, không hề nhận lỗi và khẳng định mình hoàn toàn vô tội.
+Tháng 10 năm 2006, hắn bị tuyên phạt mức án ban đầu lên tới 24 năm bốn tháng tù giam cùng khoản tiền phạt 45 triệu đô la.
+Tuy nhiên, trong suốt nhiều năm sau đó, đội ngũ luật sư của Skilling liên tục đệ đơn kháng cáo lên tận Tòa án Tối cao Hoa Kỳ, nhắm vào những kẽ hở kỹ thuật trong quy định về tội danh lừa đảo dịch vụ trung thực.
+Sau khi tòa phúc thẩm nhận định hướng dẫn tuyên án ban đầu đã bị áp dụng sai lệch, bản án của hắn bị hủy bỏ để xem xét lại.
+Đến tháng 6 năm 2013, qua một thỏa thuận với các công tố viên nhằm giải tỏa hơn 40 triệu đô la tài sản bị đóng băng để bồi thường cho các nạn nhân Enron, Skilling được tái tuyên án xuống còn 14 năm tù.
+Cuối năm 2018, hắn được chuyển từ trại giam liên bang ở Alabama sang một cơ sở chuyển tiếp tại Houston, và chính thức được trả tự do vào ngày 21 tháng 2 năm 2019 sau khi thụ án tổng cộng 12 năm.
 
 **HOST** *(Bài học từ đống tro tàn Enron)*:
 Vụ sụp đổ Enron không chỉ xóa sổ công ty kiểm toán hàng đầu thế giới Arthur Andersen — một trong năm gã khổng lồ kiểm toán toàn cầu thời bấy giờ — mà còn buộc Quốc hội Mỹ phải ban hành Đạo luật Sarbanes-Oxley năm 2002 nhằm siết chặt quản trị doanh nghiệp.
@@ -189,10 +193,23 @@ Hắn thản nhiên nói với nhà báo Steve Fishman rằng: "Những người
 Hắn hoàn toàn chuyển hóa tội lỗi sang chính các nạn nhân của mình (Victim Blaming).
 Tháng 6 năm 2009, ở tuổi bảy mươi mốt, Bernie Madoff bị Thẩm phán Liên bang Denny Chin tuyên phạt mức án tối đa là một trăm năm mươi năm tù giam.
 Khi đọc bản án, Thẩm phán Denny Chin đã gọi tội ác của Madoff là "độc ác phi thường", nhấn mạnh rằng đây không phải là một sai phạm giấy tờ vô hại mà là hành vi tàn phá khốc liệt cuộc đời của hàng nghìn con người.
-Hắn đã qua đời trong phòng giam vào tháng 4 năm 2021 ở tuổi tám mươi hai, mang theo sự nguyền rủa của hàng vạn nạn nhân trên khắp thế giới.
+Mức án 150 năm tù giam thực chất là một bản án chung thân tuyệt đối, nhằm đảm bảo kẻ chủ mưu vụ lừa đảo lớn nhất lịch sử Phố Wall phải sống phần đời còn lại sau song sắt.
+Madoff được đưa đến thụ án tại Khu Y tế Liên bang thuộc Tổ hợp Cải huấn Butner ở bang Bắc Carolina do sức khỏe ngày càng suy giảm.
+Trong những năm cuối đời, dù mắc bệnh thận giai đoạn cuối và nhiều bệnh lý mãn tính khác, các đơn xin phóng thích vì lý do nhân đạo của hắn đều bị tòa án bác bỏ thẳng thừng.
+Ngày 14 tháng 4 năm 2021, hắn đã qua đời trong phòng giam ở tuổi tám mươi hai, mang theo sự nguyền rủa của hàng vạn nạn nhân trên khắp thế giới.
 Phải mất hơn một thập kỷ truy vết tài sản xuyên quốc gia, các cơ quan chức năng và quỹ ủy thác thanh lý mới thu hồi được phần lớn tiền gốc cho các nạn nhân bị hại.
 Tuy nhiên, không một khoản bồi thường tài chính nào có thể hàn gắn lại những mái ấm đã tan vỡ hay trả lại sinh mạng cho những người đã gục ngã vì cú sốc trắng tay năm 2008.
 Cái tên Bernie Madoff mãi mãi trở thành biểu tượng cho sức tàn phá khủng khiếp của một kẻ thái nhân cách khoác áo quý ông từ thiện.
+Nhìn chung, cả Jeffrey Skilling lẫn Bernie Madoff đều cho thấy một thực tế đáng báo động trong thế giới doanh nghiệp và tài chính hiện đại.
+Khác với những kẻ phạm tội bạo lực đường phố vốn dễ dàng bị phát hiện và loại bỏ khỏi xã hội, những kẻ thái nhân cách thành đạt lại được chính hệ thống tư bản tôn vinh và trao quyền lực.
+Sự liều lĩnh không biết sợ hãi của họ thường bị nhầm lẫn với bản lĩnh của một nhà lãnh đạo dám nghĩ dám làm.
+Khả năng giữ bình tĩnh tuyệt đối trước khủng hoảng của họ bị ca ngợi là thần kinh thép của bậc thầy quản trị.
+Và sự tàn nhẫn khi sa thải hàng nghìn nhân viên hay đẩy khách hàng vào cảnh trắng tay lại được ngụy trang dưới mỹ từ "tối ưu hóa lợi nhuận".
+Khi những cá nhân này leo lên đỉnh cao quyền lực, họ không chỉ gây thiệt hại về tiền bạc mà còn làm băng hoại văn hóa đạo đức của cả một tổ chức.
+Họ tạo ra một môi trường làm việc độc hại, nơi sự trung thực bị trừng phạt còn sự dối trá có hệ thống lại được tưởng thưởng hậu hĩnh.
+Chính vì vậy, các chuyên gia tâm lý học tổ chức ngày nay đã bắt đầu đưa các bài kiểm tra sàng lọc đặc điểm bộ ba bóng tối vào quy trình đánh giá lãnh đạo cấp cao.
+Việc nhận diện sớm những kẻ thái nhân cách thành đạt là cách duy nhất để bảo vệ doanh nghiệp và nhà đầu tư khỏi những cú sụp đổ mang tính hệ thống.
+Bởi vì khi chiếc mặt nạ thành đạt rơi xuống, thứ còn lại luôn là đống tro tàn tài chính và hàng vạn cuộc đời bị hủy hoại.
 
 ---
 

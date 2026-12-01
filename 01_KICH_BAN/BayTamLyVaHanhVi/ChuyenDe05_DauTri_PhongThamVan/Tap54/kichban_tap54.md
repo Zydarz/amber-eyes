@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 54: NGHỆ THUẬT ĐIỀU TRA NGẦM VÀ CHIẾN DỊCH "MR. BIG" (THE "MR. BIG" STING OPERATION)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Undercover Psychology)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Chiến dịch trinh sát hoàng gia Canada RCMP phá vụ án mạng gia đình Atif Rafay & Sebastian Burns năm 1994 tại Washington (Hai kẻ chủ mưu kiêu ngạo tự thú trước trùm mafia giả) & Vụ án Jason Dix năm 1994 (Sự nguy hiểm và ranh giới mong manh của bẫy dụ cung khiến người vô tội bị hủy hoại danh dự, dẫn đến phán quyết lịch sử R. v. Hart năm 2014 của Tòa án Tối cao Canada).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -164,6 +164,32 @@ Nó không cấm hoàn toàn chiến dịch Mr. Big đối với những kẻ á
 Nó buộc cảnh sát phải tìm kiếm bằng chứng vật chất độc lập thay vì chỉ dựa vào những lời huênh hoang trong phòng khách sạn.
 Mục đích tối cao không bao giờ có thể biện minh cho những phương tiện sai trái.
 Một nền tư pháp nhân bản phải luôn bảo đảm rằng quyền con người không bao giờ bị đánh đổi vì thành tích phá án.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung hồ sơ thực tế vụ án Atif Rafay & Sebastian Burns năm 1994 và cuộc chiến dẫn độ lịch sử)*:
+Nếu nhìn lại toàn bộ hồ sơ vụ án Atif Rafay và Sebastian Burns, chúng ta còn thấy một bước ngoặt pháp lý quốc tế cực kỳ quan trọng liên quan đến quyền con người.
+Tháng 7 năm 1994, tại thành phố Bellevue, bang Washington, Hoa Kỳ, cha mẹ và em gái của Atif Rafay bị sát hại dã man bằng gậy bóng chày ngay tại nhà riêng.
+Atif Rafay và người bạn thân Sebastian Burns — khi đó đều là những thiếu niên người Canada — lập tức trở thành nghi phạm số một, nhưng họ nhanh chóng quay trở về British Columbia, Canada.
+Vì cảnh sát địa phương và liên bang Mỹ không có đủ dấu vết pháp y để buộc tội trực tiếp tại hiện trường, họ đã nhờ đến lực lượng Cảnh sát Hoàng gia Canada RCMP triển khai chiến dịch ngầm Mr. Big.
+Các đặc vụ ngầm đã dụ dỗ Burns và Rafay gia nhập một băng nhóm tội phạm giả lập, dùng tiền bạc, lối sống xa hoa và áp lực tâm lý để khiến hai kẻ trẻ tuổi tự mãn thú nhận toàn bộ tội ác.
+Tuy nhiên, khi có được băng ghi âm lời thú tội và phía Mỹ yêu cầu dẫn độ, vụ án lại vướng vào một cuộc chiến pháp lý chấn động tại Tòa án Tối cao Canada.
+Năm 2001, trong phán quyết lịch sử mang tên *Minister of Justice v. Burns and Rafay*, Tòa án Tối cao Canada tuyên bố việc dẫn độ công dân sang Mỹ khi đối mặt với án tử hình là vi phạm Hiến chương Quyền và Tự do của Canada.
+Chỉ sau khi phía công tố Hoa Kỳ chính thức cam kết không đề nghị mức án tử hình, hai nghi phạm mới được dẫn độ về bang Washington.
+Đến năm 2004, cả Atif Rafay và Sebastian Burns đều bị tòa án bang Washington tuyên án có tội với ba tội danh giết người cấp độ một và phải lĩnh án tù chung thân không ân xá.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về sự khác biệt giữa hai vụ án)*:
+Như vậy cùng một chiến dịch Mr. Big, nhưng ở vụ Burns và Rafay thì lột mặt nạ được hai kẻ thủ ác thực sự, còn ở vụ Nelson Hart hay Jason Dix thì lại đẩy người yếu thế vào thảm kịch nhận tội oan.
+Thưa Chuyên gia, điều gì tạo nên sự khác biệt mong manh đến vậy trong tâm lý của người bị gài bẫy?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích 3 cơ chế tâm lý khiến con người sụp đổ trong kịch bản Mr. Big)*:
+Sự khác biệt nằm ở ba đòn bẩy tâm lý mà chiến dịch Mr. Big tác động trực tiếp lên não bộ con người:
+Đòn bẩy thứ nhất là **Ảo Giác Quyền Lực và Sự Công Nhận** (Illusion of Power & Belonging): Đối với những kẻ có xu hướng ái kỷ như Burns và Rafay, việc khoe khoang tội ác trước một "ông trùm" quyền lực là cách để chúng khẳng định bản thân không phải kẻ tầm thường.
+Đòn bẩy thứ hai là **Sự Lệ Thuộc Kinh Tế** (Financial Dependency): Đối với những người nghèo khó hoặc cô độc như Nelson Hart, những khoản tiền thưởng hậu hĩnh từ băng nhóm giả lập trở thành nguồn sống duy nhất khiến họ sợ hãi việc bị đuổi khỏi nhóm.
+Đòn bẩy thứ ba là **Nỗi Sợ Bị Trừng Phạt Ngầm** (Implicit Threat of Violence): Khi "ông trùm" ám chỉ rằng những kẻ nói dối hoặc phản bội sẽ bị xử lý theo luật giang hồ, người yếu thế sẽ chọn cách bịa ra một lời nhận tội để giữ mạng sống trước mắt.
+Chính vì ba đòn bẩy này quá mạnh, nếu không có sự kiểm soát chặt chẽ của tòa án như phán quyết R. v. Hart năm 2014, chiến dịch Mr. Big rất dễ biến từ công cụ phá án thành cỗ máy sản xuất lời khai giả.
+
+**HOST** *(Chuyển ý sang Hồi 4)*:
+Những phân tích vừa rồi cho thấy một sự thật không thể chối cãi: ranh giới giữa nghệ thuật điều tra và hành vi bẫy tội phạm luôn đòi hỏi sự giám sát nghiêm ngặt của pháp luật.
+Hãy cùng bước vào Hồi 4 để tìm hiểu sâu hơn về chuẩn mực đạo đức trinh sát quốc tế và cơ chế bảo vệ sự trong sạch của chứng cứ.
 
 ---
 

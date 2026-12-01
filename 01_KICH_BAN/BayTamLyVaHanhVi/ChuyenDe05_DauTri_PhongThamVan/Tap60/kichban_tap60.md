@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 60: PHÁ VỠ BẰNG CHỨNG NGOẠI PHẠM HOÀN HẢO (ALIBI ASSESSMENT & THE WOODCHIPPER CASE)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Alibi Verification)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án phi công Richard Crafts năm 1986 tại Newtown, Connecticut ("Vụ án máy băm gỗ" - The Woodchipper Murder; vụ án đầu tiên trong lịch sử kết tội giết người mà không tìm thấy thi thể nhờ việc bẻ gãy chứng cứ ngoại phạm hoàn hảo bằng tuyết rơi và hóa đơn thuê máy) & Vụ án Adnan Syed năm 1999 tại Baltimore, Maryland (Vụ án chấn động trong podcast "Serial"; cái chết của Hae Min Lee và sự sụp đổ của một chứng cứ ngoại phạm mong manh).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -190,6 +190,19 @@ Những dữ liệu số khách quan này chính là chiếc chìa khóa ngoại
 Nó không phụ thuộc vào trí nhớ chủ quan của con người hay sự lơ đễnh của các luật sư bào chữa.
 Dữ liệu số lưu trữ sự thật một cách trung thực và bền bỉ theo thời gian.
 Đó là một tiến bộ công nghệ vô cùng quý giá giúp bảo vệ công lý trong kỷ nguyên hiện đại.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thực tế vụ Richard Crafts 1986 và bước ngoặt giải oan Adnan Syed năm 2022)*:
+Nhìn lại hai vụ án này, chúng ta thấy hai thái cực hoàn toàn trái ngược của việc kiểm chứng bằng chứng ngoại phạm.
+Trong vụ án "Máy băm gỗ" tháng 11 năm 1986 tại Newtown, bang Connecticut, nạn nhân là nữ tiếp viên hàng không hãng Pan Am ba mươi chín tuổi Helle Crafts — người từng dặn bạn bè rằng nếu có chuyện gì xảy ra với cô thì chồng cô, phi công Richard Crafts, chính là thủ phạm.
+Dưới sự chỉ đạo của chuyên gia pháp y lừng danh Tiến sĩ Henry Lee, các điều tra viên đã sàng lọc từng mẩu vụn gỗ ven sông Housatonic giữa cơn bão tuyết để tìm ra những mảnh xương nhỏ li ti, sợi tóc và một chiếc mão răng kim loại.
+Đó là vụ án đầu tiên trong lịch sử bang Connecticut kết tội giết người thành công mà không cần tìm thấy thi thể nguyên vẹn, bởi mọi bằng chứng ngoại phạm của Richard Crafts đều bị hóa đơn thuê máy băm gỗ và dấu vết thời tiết bẻ gãy.
+Ngược lại, ở vụ án của cô nữ sinh mười tám tuổi Hae Min Lee tại Woodlawn, bang Maryland năm 1999, bạn trai cũ là Adnan Syed bị kết án chung thân cộng ba mươi năm tù vào năm 2000 chủ yếu dựa trên lời khai của một người quen tên Jay Wilds.
+Sau khi podcast điều tra *Serial* phát sóng năm 2014 làm rúng động dư luận toàn cầu và phơi bày những vi phạm trong việc che giấu chứng cứ của công tố viên, vụ án đã có bước ngoặt lịch sử:
+Tháng 9 năm 2022, tòa án chính thức hủy bỏ bản án của Adnan Syed, và chỉ một tháng sau đó là tháng 10 năm 2022, toàn bộ cáo buộc chống lại anh đã được rút lại sau khi xét nghiệm ADN mới hoàn toàn loại trừ sự liên quan của Syed.
+
+**CHUYÊN GIA TÂM LÝ** *(Tổng kết bài học về sự khiêm nhường của người làm án trước thời gian và chứng cứ)*:
+Dù là phá vỡ một chứng cứ ngoại phạm giả tạo như của Richard Crafts hay giải oan cho một chứng cứ ngoại phạm bị bỏ quên như của Adnan Syed, nguyên tắc tối thượng vẫn không đổi:
+Khoa học pháp y và sự thật khách quan luôn phải đứng trên mọi định kiến chủ quan của con người.
 
 ---
 

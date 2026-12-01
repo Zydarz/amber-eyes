@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 51: KỸ THUẬT THẨM VẤN REID VS. PEACE (THE REID TECHNIQUE VS. PEACE MODEL)
 **Kênh:** Amber Eyes (Phân tích tâm lý học tội phạm & Bẫy tâm lý hành vi)
 **Chuyên đề 05:** Đấu Trí Tại Phòng Thẩm Vấn (Forensic Interrogation & Deception Detection)
-**Thời lượng dự kiến:** ~25–26 phút video chuẩn (200 câu thoại)
+**Thời lượng dự kiến:** ~28–30 phút video chuẩn (240 câu thoại)
 **Cấu trúc:** 5 Hồi chuẩn hóa Amber Eyes
 **Hồ sơ vụ án thực tế đối chiếu (K1):** Vụ án Central Park Five (Năm thiếu niên vô tội bị ép cung nhận tội oan năm 1989 tại New York dưới sức ép kỹ thuật Reid) & Vụ án Damián Delgadillo / Đổi mới tư pháp của Cảnh sát Anh Quốc với Mô hình PEACE (Thẩm vấn hòa bình truy tìm sự thật khách quan).
 **Hệ thống 5 vai (4 tầng nhận thức):**
@@ -188,6 +188,46 @@ Nó giúp chúng ta đưa ra những quyết định sáng suốt và tránh đ�
 Sự chuyển đổi từ Reid sang PEACE đại diện cho bước chuyển mình từ "Mô Hình Tố Tụng Đối Tụng Ép Tội" sang "Mô Hình Điều Tra Hợp Tác Nhận Thức" (Cognitive Investigative Interviewing):
 Nó chứng minh rằng: Mục tiêu cao nhất của người làm án không phải là chiến thắng trong một cuộc tranh cãi, mà là tìm ra bản chất chân thực của sự việc để bảo vệ sự thật và nhân phẩm con người.
 Chỉ khi sự thật được tôn trọng tuyệt đối, công lý mới thực sự được thực thi một cách trọn vẹn và bền vững.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung bối cảnh lịch sử ra đời của PACE 1984 và 5 bước cốt lõi của PEACE)*:
+Thực tế, cuộc cách mạng này tại Anh Quốc không tự nhiên mà có, nó được đánh đổi bằng những vết sẹo tư pháp rất đau đớn trong thập niên 1970 và 1980.
+Sau hàng loạt vụ án oan chấn động như vụ Birmingham Six hay Guildford Four, nơi những người vô tội bị kết án chung thân chỉ vì những lời thú tội bị ép buộc dưới áp lực tâm lý, Quốc hội Anh đã buộc phải ban hành Đạo luật Cảnh sát và Chứng cứ Hình sự năm 1984, gọi tắt là PACE 1984.
+PACE 1984 lần đầu tiên đặt ra ranh giới pháp lý nghiêm ngặt: mọi cuộc thẩm vấn nghi phạm đều phải được ghi âm hoặc ghi hình đầy đủ, và nghi phạm có quyền được tư vấn pháp lý miễn phí, độc lập trước khi trả lời bất kỳ câu hỏi nào.
+Tuy nhiên, luật pháp chỉ vẽ ra đường biên, còn cảnh sát lúc đó vẫn thiếu một phương pháp khoa học thống nhất để hỏi cung hiệu quả mà không cần dọa nạt.
+Chính vì vậy, đến năm 1992, Hiệp hội Cảnh sát trưởng và Bộ Nội vụ Anh đã phối hợp cùng các nhà tâm lý học nhận thức cho ra đời Mô hình PEACE.
+Năm chữ cái P-E-A-C-E đại diện cho năm giai đoạn tuần tự của một cuộc thẩm vấn chuẩn mực:
+Chữ P đầu tiên là Planning and Preparation — Lập kế hoạch và chuẩn bị: điều tra viên phải nghiên cứu kỹ hồ sơ, đánh giá điểm yếu tâm lý của người được hỏi và xác định rõ những tình tiết cần làm sáng tỏ trước khi bước vào phòng.
+Chữ E thứ hai là Engage and Explain — Kết nối và giải thích: tạo không khí tôn trọng, giải thích rõ quyền lợi pháp lý và mục đích buổi làm việc để giảm bớt sự hoảng loạn không cần thiết.
+Chữ A là Account, Clarification, and Challenge — Thu thập lời kể, làm rõ và đối chất: đây là trái tim của mô hình, nơi điều tra viên sử dụng kỹ thuật câu hỏi mở TED — viết tắt của Tell (Hãy kể), Explain (Hãy giải thích), và Describe (Hãy mô tả) — để nghi phạm tự do trình bày câu chuyện không bị ngắt lời.
+Chỉ sau khi nghi phạm đã cam kết hoàn toàn với lời kể của mình, điều tra viên mới nhẹ nhàng đưa ra các mâu thuẫn với chứng cứ khách quan để đối chất, thay vì quát tháo hay bịa đặt bằng chứng giả.
+Chữ C là Closure — Kết thúc: tóm tắt lại toàn bộ nội dung đã trao đổi, cho phép người được hỏi bổ sung hoặc đính chính, và thông báo rõ các bước tố tụng tiếp theo.
+Và chữ E cuối cùng là Evaluation — Đánh giá: sau khi buổi làm việc khép lại, điều tra viên phải tự rà soát lại xem thông tin thu được khớp hay lệch với bức tranh toàn cảnh của vụ án đến đâu.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - tò mò về vụ án Central Park Five năm 1989)*:
+Nghe về quy trình bài bản của PEACE, tôi lại càng thấy xót xa cho năm thiếu niên trong vụ án Central Park Five năm 1989 tại New York.
+Thưa Chuyên gia và Điều tra viên, cụ thể trong căn phòng thẩm vấn năm đó, năm cậu bé tuổi từ mười bốn đến mười sáu đã phải trải qua những gì mà đến bốn em đã tự nhận mình tham gia vào một tội ác tày trời như vậy?
+
+**ĐIỀU TRA VIÊN** *(Kể lại hồ sơ thực tế vụ Central Park Five 1989 và bước ngoặt ADN năm 2002)*:
+Đó là đêm ngày 19 tháng 4 năm 1989, khi một nữ nhân viên ngân hàng hai mươi tám tuổi bị hành hung và xâm hại dã man trong lúc chạy bộ tại Công viên Trung tâm New York.
+Dưới sức ép khủng khiếp của truyền thông và dư luận đòi phải bắt được hung thủ ngay lập tức, cảnh sát đã gom nhiều thiếu niên có mặt trong công viên tối hôm đó, trong đó có năm em: Antron McCray, Kevin Richardson, Yusef Salaam, Raymond Santana và Korey Wise.
+Cả năm em đều bị tách khỏi cha mẹ và không hề có luật sư bên cạnh trong phần lớn thời gian thẩm vấn kéo dài liên tục từ mười bốn đến ba mươi tiếng đồng hồ.
+Trong tình trạng thiếu ngủ, đói lả và sợ hãi tột độ, các em bị điều tra viên gây áp lực theo lối quy kết có tội: liên tục nói rằng những người bạn khác đã khai ra em, và hứa hẹn ngầm rằng chỉ cần nhận có tham gia thì sẽ được cho về nhà ngay.
+Kết quả là bốn thiếu niên đã đọc lời nhận tội trước máy quay.
+Điều đáng nói là lời khai của bốn em mâu thuẫn hoàn toàn với nhau về mốc thời gian, địa điểm gây án, thậm chí cả việc ai là người trực tiếp thực hiện hành vi.
+Nghiêm trọng hơn nữa, toàn bộ mẫu ADN và dấu vết sinh học thu được trên người nạn nhân đều không khớp với bất kỳ ai trong số năm thiếu niên này.
+Thế nhưng tại phiên tòa năm 1990, sức nặng của những cuộn băng nhận tội đã đè bẹp mọi chứng cứ ngoại phạm, đẩy cả năm em vào tù với mức án từ năm đến mười ba năm.
+Phải mất mười ba năm sau, vào năm 2002, sự thật mới được phơi bày khi Matias Reyes — một kẻ sát nhân và hiếp dâm hàng loạt đang thụ án chung thân — bất ngờ tự thú rằng chính hắn đã hành động một mình trong đêm hôm đó.
+Reyes cung cấp những chi tiết hiện trường chính xác đến rợn người mà báo chí chưa từng công bố, và kết quả giám định ADN đã khớp hoàn toàn với hắn, giải oan cho cả năm người đàn ông trẻ tuổi.
+Tháng 12 năm 2002, tòa án New York chính thức hủy bỏ bản án oan, và đến năm 2014, thành phố New York đã phải chi trả bốn mươi mốt triệu đô la tiền bồi thường cho năm nạn nhân của bản án oan nghiệt này.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - suy ngẫm về cái giá của sự nóng vội)*:
+Bốn mươi mốt triệu đô la và mười ba năm tuổi trẻ bị đánh mất — đó là cái giá quá đắt cho một phương pháp thẩm vấn chỉ đi tìm lời nhận tội bằng mọi giá.
+Điều đáng sợ nhất là trong suốt mười ba năm năm thiếu niên đó ngồi tù, kẻ thủ ác thực sự là Matias Reyes vẫn nhởn nhơ ngoài vòng pháp luật và tiếp tục gây thêm tội ác.
+Như vậy, ép cung không chỉ hủy hoại cuộc đời người vô tội, mà còn trực tiếp làm suy yếu an toàn của cả cộng đồng.
+
+**HOST** *(Chuyển ý sang Hồi 4)*:
+Đó chính là bi kịch kép của những cuộc thẩm vấn sai lầm: người vô tội mất tự do, còn kẻ có tội thực sự lại thoát tội.
+Và câu hỏi đặt ra là: vì sao bộ não con người lại dễ dàng bị bẻ gãy đến thế trong căn phòng kín? Chúng ta hãy cùng bước vào Hồi 4 để giải mã cơ chế thần kinh học đằng sau hiện tượng này.
 
 ---
 
