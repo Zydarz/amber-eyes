@@ -151,6 +151,10 @@ Lòng tốt bẫy mồi luôn để lại một sự bất an mơ hồ, cảm gi
 Điểm khác biệt 3: Hóa Đơn Trả Sau (The Hidden Invoice).
 Lòng tốt chân thành không đi kèm điều kiện ràng buộc. Người tốt giúp bạn xong sẽ rời đi và không đòi hỏi bất kỳ sự đền đáp nào.
 Kẻ bẫy mồi sẽ nhanh chóng "xuất trình hóa đơn": Hắn đòi hỏi thời gian trò chuyện, đòi số điện thoại, đòi bạn phải đi cùng hắn đến một nơi khác, hoặc dùng ánh mắt trách móc nếu bạn không tỏ ra vồn vã với hắn!
+Gavin de Becker gọi cơ chế này là "Cho Vay Ân Huệ Kiểu Xã Hội Đen" (Loan Sharking):
+Kẻ săn mồi tự ý ném cho bạn một ân huệ nhỏ mà bạn không hề yêu cầu, rồi ngay lập tức coi đó là một khoản nợ tâm lý buộc bạn phải trả bằng sự tin tưởng và hạ thấp cảnh giác!
+Song hành với nó là chiêu thức "Liên Minh Cưỡng Ép" (Forced Teaming): Hắn liên tục dùng từ "chúng ta" hoặc "hai đứa mình" để tạo ảo giác rằng hai người đang cùng chung một chiến tuyến hoặc cùng một cảnh ngộ.
+Nhưng hãy nhớ: Một người hoàn toàn xa lạ không bao giờ có quyền nhân danh "chúng ta" để tước đoạt ranh giới cá nhân của bạn!
 
 **ĐIỀU TRA VIÊN** *(Chia sẻ kinh nghiệm thực tế về bẫy lòng tốt tại các địa điểm công cộng)*:
 Trong thực tế phòng chống tội phạm, chúng tôi ghi nhận rất nhiều kịch bản "Bẫy Lòng Tốt" kinh điển:
@@ -223,6 +227,93 @@ Kỹ thuật "đĩa hát bị xước" và "thanh toán sòng phẳng ngay lập
 Tôi sẽ áp dụng ngay để bảo vệ bản thân và chia sẻ cho bạn bè cùng biết!
 Sự rõ ràng và dứt khoát chính là cách tốt nhất để bảo vệ bản thân và cảnh báo kẻ xấu rằng chúng ta không phải là mục tiêu dễ bị thao túng!
 Không có sự cả nể nào đáng giá bằng sự an toàn và phẩm giá của một con người!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về cách xử lý khi đã lỡ nhận sự giúp đỡ của kẻ xấu)*:
+Thưa điều tra viên, giả sử trong một khoảnh khắc mất cảnh giác, tôi đã lỡ để một người lạ xách giúp túi đồ hoặc trả tiền giúp một món nhỏ, và bây giờ họ bắt đầu dùng việc đó để ép tôi phải đi theo họ hoặc cho số điện thoại.
+Lúc đó tôi phải làm sao để thoát ra mà không bị kẹt vào "món nợ tâm lý" kia?
+
+**ĐIỀU TRA VIÊN** *(Hướng dẫn kỹ thuật "Cắt Đứt Khoản Nợ Giả Tạo" — Breaking the Debt Illusion)*:
+Nếu bạn đã lỡ rơi vào tình huống đó, hãy thực hiện ngay ba bước dứt khoát sau:
+Bước 1: Trả lại ngay vật chất hoặc từ chối quyền kiểm soát ngay lập tức. Nếu họ đang cầm túi đồ của bạn, hãy nắm chặt quai túi, kéo về phía mình và nói to: "Cảm ơn, tôi tự cầm được rồi!". Nếu họ tự ý trả tiền một ly nước, hãy đặt tiền mặt lên bàn hoặc bỏ lại ly nước đó và bước đi ngay.
+Bước 2: Tuyệt đối không dùng lời xin lỗi. Đừng nói "Em xin lỗi vì làm phiền anh", hãy chỉ nói "Cảm ơn" một cách lạnh lùng và chấm dứt giao tiếp mắt.
+Bước 3: Di chuyển ngay về phía có đông người, bảo vệ hoặc camera an ninh.
+Hãy nhớ: Bạn không bao giờ nợ bất kỳ ai quyền kiểm soát thân thể hay thông tin cá nhân của mình chỉ vì một sự giúp đỡ mà bạn chưa từng yêu cầu!
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích thêm về cơ chế "Nghĩa Vụ Đáp Trả" của Robert Cialdini)*:
+Điều tra viên nói rất chính xác! Trong tâm lý học xã hội, Giáo sư Robert Cialdini gọi đây là "Nguyên Lý Đáp Trả" (Rule of Reciprocity).
+Con người được lập trình tiến hóa để cảm thấy khó chịu nếu nhận một ân huệ mà không trả lại điều gì đó.
+Kẻ săn mồi lợi dụng chính cơ chế này bằng cách trao cho bạn một ân huệ trị giá mười đồng, để rồi đòi hỏi bạn phải trả lại bằng sự tin tưởng trị giá một ngàn đồng — thậm chí là cả tính mạng của bạn!
+Khi bạn nhận thức được rằng đây là một "món nợ cưỡng ép" chứ không phải lòng tốt thật sự, sợi dây trói buộc tâm lý sẽ lập tức đứt gãy!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học thực tế cho cuộc sống hàng ngày)*:
+Tôi thấy kiến thức về Nguyên Lý Đáp Trả này cực kỳ hữu ích, không chỉ để phòng tránh tội phạm đường phố mà còn để tránh các bẫy lừa đảo tinh vi!
+Bất cứ khi nào có ai đó tự nhiên quá nhiệt tình ban phát ân huệ miễn phí, tôi sẽ lập tức đặt câu hỏi: "Hóa đơn thực sự đằng sau sự tử tế này là gì?".
+
+**HOST** *(Đúc kết phần thực hành Hồi 4)*:
+Quý vị thân mến, lòng tốt chân thành luôn đi kèm với sự tôn trọng và tự do.
+Nó không bao giờ đi kèm với áp lực, sự ép buộc hay những hóa đơn ẩn giấu phía sau.
+Hãy tỉnh táo nhận diện và dũng cảm từ chối mọi sự tử tế cưỡng ép, để không bao giờ phải trả giá bằng chính sự an toàn của bản thân mình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về việc dạy trẻ em và thanh thiếu niên nhận diện bẫy lòng tốt)*:
+Thưa chuyên gia, người lớn chúng ta nghe phân tích còn thấy giật mình trước sự tinh vi của bẫy tử tế cưỡng ép, vậy còn trẻ em và các bạn học sinh thì sao?
+Các em rất dễ bị dụ dỗ bởi một món quà nhỏ, một lời khen ngợi hay một sự giúp đỡ nhiệt tình từ người lạ. Chúng ta nên dạy con em mình như thế nào?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn 3 nguyên tắc giáo dục an toàn cho trẻ em trước bẫy lòng tốt)*:
+Đây là điều vô cùng cấp thiết! Các bậc phụ huynh cần dạy cho con em mình ba nguyên tắc cốt lõi sau:
+Thứ nhất: Quy tắc "Không Nhận Bất Kỳ Thứ Gì Từ Người Lạ Khi Chưa Có Sự Đồng Ý Của Bố Mẹ" — dù đó là kẹo, đồ chơi hay một chuyến đi nhờ xe khi trời mưa.
+Thứ hai: Dạy trẻ phân biệt giữa "Bí mật vui" (như chuẩn bị quà sinh nhật cho mẹ) và "Bí mật xấu" (những điều khiến con sợ hãi, khó chịu và bị người lớn dặn không được kể với ai).
+Bất kỳ ai bảo con "giữ bí mật này với bố mẹ" đều là người không an toàn!
+Thứ ba: Thực hành đóng vai tình huống ngay tại nhà để trẻ quen với việc nói "KHÔNG" thật to và chạy ngay về phía người bảo vệ hoặc cô giáo nếu có người lạ cố tình nắm tay hay kéo đi!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung cảnh báo về bẫy tử tế trong các giao dịch mua bán và tuyển dụng)*:
+Ngoài đời sống thường nhật, bẫy "Cho vay ân huệ" còn xuất hiện dày đặc trong các đường dây lừa đảo tuyển dụng việc nhẹ lương cao và lừa đảo tài chính!
+Ban đầu, đối tượng tỏ ra vô cùng hào phóng: Tặng quà làm quen, mời đi ăn sang trọng, hoặc chuyển trước cho nạn nhân những khoản hoa hồng nhỏ không cần điều kiện.
+Khi nạn nhân đã mang tâm lý "mang ơn" và tin tưởng tuyệt đối, chúng mới bắt đầu tung ra cú lừa lớn, ép nạn nhân nộp tiền đặt cọc hoặc dụ dỗ sang bên kia biên giới!
+Hãy luôn nhớ câu ngạn ngữ kinh điển của giới điều tra: "Miếng pho mát miễn phí chỉ có trong chiếc bẫy chuột!".
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - sự đồng tình sâu sắc)*:
+Câu nói "Miếng pho mát miễn phí chỉ có trong chiếc bẫy chuột" thật sự quá đắt giá!
+Tỉnh táo trước những món quà và sự tử tế bất thường chính là cách bảo vệ cả tính mạng lẫn tài sản của chính mình!
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và bây giờ, hãy cùng chúng tôi bước vào Hồi 5 để đúc kết toàn bộ bộ cẩm nang nhận diện lòng tốt giả tạo trong Tập 86!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về việc từ chối sự giúp đỡ của người lạ mà không gây thù địch)*:
+Thưa chuyên gia, tôi vẫn hơi băn khoăn một chút: Khi một người lạ cố tình giúp đỡ mình ở nơi công cộng, mình từ chối thế nào để vừa dứt khoát bảo vệ ranh giới, vừa không khiến họ cảm thấy bị xúc phạm rồi nổi nóng?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn kỹ thuật "Từ Chối Kiên Định Nhưng Trung Tính")*:
+Bí quyết nằm ở sự bình tĩnh và dứt khoát trong giọng nói, không cần phải tỏ ra giận dữ hay mỉa mai.
+Bạn chỉ cần nhìn thẳng vào đối phương, giữ khoảng cách hai bước chân và nói rõ ràng: "Cảm ơn anh, tôi tự làm được".
+Nếu họ vẫn cố tình tiến tới, hãy nâng tông giọng lên một bậc và lặp lại đúng câu đó bằng kỹ thuật Đĩa Hát Vỡ: "Tôi đã nói là tôi tự làm được, anh vui lòng lùi lại!".
+Lúc này, sự kiên quyết của bạn sẽ gửi đi tín hiệu rằng bạn hoàn toàn tỉnh táo và không dễ bị thao túng.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung lưu ý về các chiêu trò lừa đảo từ thiện hoặc nhờ chuyển tiền hộ)*:
+Ngoài các tình huống tiếp cận trực tiếp, hiện nay còn xuất hiện nhiều biến tướng của bẫy lòng tốt như nhờ quét mã chuyển tiền hộ, nhờ cầm hộ hành lý qua cửa an ninh sân bay, hoặc giả vờ hết tiền đổ xăng để xin đi nhờ xe.
+Nguyên tắc bất di bất dịch của cơ quan công an là: Tuyệt đối KHÔNG cầm hộ đồ của người lạ, KHÔNG cho người lạ mượn điện thoại để gọi hoặc chuyển khoản hộ.
+Rất nhiều người chỉ vì một phút cả tin giúp đỡ mà vô tình trở thành người vận chuyển hàng cấm hoặc nạn nhân của tội phạm công nghệ cao!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định bài học cảnh giác)*:
+Đúng là lòng tốt luôn phải đi kèm với sự tỉnh táo và trí tuệ!
+Giúp đỡ đúng người, đúng lúc là việc thiện; nhưng cảnh giác trước những cái bẫy ngụy trang là trách nhiệm bảo vệ chính mình!
+
+**HOST** *(Dẫn vào Hồi 5)*:
+Cảm ơn những góc nhìn vô cùng thực tế của hai bạn khách mời, chuyên gia và điều tra viên.
+Bây giờ, hãy cùng Amber Eyes bước vào phần tổng kết cuối cùng của Tập 86!
+Những bài học hôm nay sẽ là lá chắn vững chắc nhất cho bạn trên mọi nẻo đường.
+Xin mời quý vị cùng theo dõi!
+Hãy luôn nhớ rằng lòng tốt thực sự không bao giờ đi kèm với sự ép buộc.
+Sự tỉnh táo của bạn chính là rào cản lớn nhất đối với mọi kẻ thao túng.
+Đừng bao giờ đánh đổi sự an toàn của mình lấy những lời khen ngợi giả tạo.
+Mỗi khi cảm thấy bất an trước một sự nhiệt tình bất thường, hãy tin vào trực giác của bạn.
+Quyền từ chối luôn nằm trong tay bạn, không ai có thể tước đoạt được.
+Hãy dũng cảm nói "Không" với những món nợ ân huệ vô hình.
+Sự tự do và bình an của bạn quan trọng hơn mọi phép lịch sự xã giao.
+Hãy cùng nhau xây dựng một cộng đồng tỉnh táo và an toàn hơn mỗi ngày.
+Chia sẻ kiến thức này cũng là cách bạn bảo vệ những người thân yêu xung quanh mình.
+Bởi vì tri thức sinh tồn là món quà quý giá nhất chúng ta có thể trao cho nhau.
+Hãy lắng nghe thật kỹ phần tổng kết ngay sau đây.
+Tất cả những điểm mấu chốt nhất sẽ được gói gọn trong bộ cẩm nang cuối tập.
+Chúc quý vị luôn vững vàng và sáng suốt!
 
 ---
 

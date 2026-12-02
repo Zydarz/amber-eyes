@@ -227,6 +227,66 @@ Hãy để tên tuổi của chúng bị xóa bỏ vĩnh viễn khỏi ký ức 
 Chúng ta hãy cùng nhau tôn vinh những giá trị tốt đẹp, những tấm gương dũng cảm và những nghiên cứu khoa học bảo vệ cuộc sống!
 Đó mới là những điều xứng đáng nhận được sự chú ý của toàn thể nhân loại!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ liệu thực chứng từ nghiên cứu của Sherry Towers 2015 và Đạo luật Chống Giả Mạo Liên Bang 1983)*:
+Để chứng minh sự lây lan của tội ác bắt chước không chỉ là giả thuyết, chúng ta cần nhìn vào hai cột mốc lịch sử và khoa học cực kỳ thuyết phục.
+Thứ nhất, sau thảm họa đầu độc thuốc Tylenol tại Chicago năm 1982 cướp đi sinh mạng của 7 người vô tội, hãng Johnson & Johnson đã phải thu hồi 31 triệu lọ thuốc trên toàn quốc và thay đổi hoàn toàn tiêu chuẩn đóng gói bằng màng niêm phong chống mở.
+Ngay sau đó, Quốc hội Mỹ đã nhanh chóng thông qua Đạo luật Chống Giả Mạo Liên Bang năm 1983 (Federal Anti-Tampering Act), chính thức biến hành vi can thiệp vào thực phẩm và dược phẩm tiêu dùng thành trọng tội liên bang với mức án tối đa lên tới chung thân nếu gây chết người.
+Thứ hai, về mặt toán học dịch tễ, năm 2015, tiến sĩ Sherry Towers tại Đại học Bang Arizona đã công bố một nghiên cứu mang tính bước ngoặt mang tên "Sự lây lan trong các vụ giết người hàng loạt và xả súng trường học".
+Nhóm của bà đã áp dụng mô hình toán học vốn dùng để theo dõi dịch bệnh truyền nhiễm vào dữ liệu tội phạm học tại Mỹ.
+Kết quả cho thấy một vụ xả súng hay giết người hàng loạt được truyền thông đưa tin dày đặc sẽ làm tăng đáng kể xác suất xảy ra các vụ việc tương tự trong vòng trung bình khoảng 13 ngày kế tiếp!
+Con số 13 ngày đó chính là "cửa sổ lây lan" nguy hiểm mà giới truyền thông và cơ quan an ninh phải đặc biệt cảnh giác.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "Hiệu ứng Werther" và sự đồng nhất hóa với kẻ thủ ác)*:
+Nghiên cứu của tiến sĩ Sherry Towers đã cung cấp bằng chứng định lượng rõ ràng cho điều mà xã hội học gọi là Hiệu ứng Werther — thuật ngữ đặt theo tiểu thuyết của Goethe khi làn sóng tự tử bắt chước bùng phát vào thế kỷ 18.
+Khi một cá nhân đang mang sẵn tâm lý bất ổn, cô lập và khao khát được chú ý nhìn thấy kẻ thủ ác xuất hiện liên tục trên trang nhất báo chí, não bộ của họ không tiếp nhận đó là một bi kịch.
+Họ tiếp nhận đó là một "tấm vé" để bước từ bóng tối vô danh ra ánh sáng của sự nổi tiếng tức thì!
+Chính vì vậy, các tổ chức nạn nhân học và tâm lý học hiện đại đã khởi xướng chiến dịch "No Notoriety" — kêu gọi truyền thông tuyệt đối không đăng tên, không đăng ảnh chân dung và không trích dẫn tuyên ngôn của hung thủ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nhận thức về trách nhiệm của người xem tin tức)*:
+Nghe đến con số cửa sổ lây lan 13 ngày, tôi thực sự rùng mình vì nhận ra sự tò mò của khán giả cũng vô tình tiếp tay cho thuật toán đưa tin giật gân.
+Nếu chúng ta ngừng bấm vào những bài viết khai thác đời tư kẻ thủ ác, các tòa soạn cũng sẽ thay đổi cách đưa tin.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về phòng ngừa xã hội)*:
+Từ sự thay đổi bao bì thuốc sau năm 1982 cho đến chiến dịch không nhắc tên hung thủ ngày nay, rõ ràng xã hội luôn có cách tự bảo vệ mình nếu biết lắng nghe khoa học.
+
+**HOST** *(Kết nối sang phần tổng kết)*:
+Tri thức khoa học giúp chúng ta nhìn thấy những sợi dây vô hình nối liền giữa một bản tin giật gân và một tội ác mới.
+Hãy cùng bước vào hồi cuối để đúc kết những nguyên tắc bảo vệ cộng đồng khỏi hiệu ứng lây lan nguy hiểm này.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về trách nhiệm của nền tảng thuật toán)*:
+Trong kỷ nguyên mạng xã hội, hiệu ứng lây lan tội ác không chỉ đến từ báo chí truyền thống mà còn bị khuếch đại bởi các thuật toán đề xuất nội dung.
+Khi một người tìm kiếm hoặc xem một video về vụ án gây chấn động, thuật toán sẽ liên tục đẩy thêm hàng loạt nội dung tương tự, tạo ra một "buồng vang" (echo chamber) khép kín.
+Đối với những cá nhân đang có tâm lý bất ổn, việc bị ngâm mình quá lâu trong buồng vang bạo lực đó càng làm tăng nguy cơ thúc đẩy hành vi bắt chước.
+
+**ĐIỀU TRA VIÊN** *(Ghi nhận nỗ lực kiểm soát nội dung độc hại)*:
+Hiện nay, nhiều quốc gia và tổ chức quốc tế đã yêu cầu các nền tảng số phải gỡ bỏ nhanh chóng các video phát trực tiếp hành vi bạo lực cũng như các bản tuyên ngôn của hung thủ.
+Đây là biện pháp kỹ thuật bắt buộc nhằm cắt đứt "cửa sổ lây lan" 13 ngày mà tiến sĩ Sherry Towers đã cảnh báo.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nhận thức)*:
+Hóa ra thuật toán mạng xã hội cũng có thể vô tình trở thành chất xúc tác cho hiệu ứng bắt chước nếu không được kiểm soát chặt chẽ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hành động)*:
+Mỗi người dùng chúng ta cũng có thể tự bảo vệ mình bằng cách bấm "Không quan tâm" hoặc báo cáo những nội dung tôn vinh tội phạm.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về "Hiệu ứng Papageno" — liều thuốc giải cho Hiệu ứng Werther)*:
+Nếu Hiệu ứng Werther là mặt tối của sự lây lan truyền thông, thì tâm lý học hiện đại cũng đã tìm ra mặt sáng đối lập mang tên **Hiệu ứng Papageno** — đặt theo tên nhân vật trong vở opera *Cây sáo thần* của Mozart.
+Các nghiên cứu tại Đại học Y Vienna cho thấy: khi truyền thông không tập trung mô tả chi tiết phương thức gây hại hay tiểu sử hung thủ, mà thay vào đó kể câu chuyện về những người từng rơi vào khủng hoảng nhưng đã tìm được lối thoát và sự giúp đỡ, tỷ lệ hành vi tiêu cực bắt chước lập tức giảm xuống rõ rệt!
+Điều đó chứng minh rằng truyền thông không hề vô can, nhưng truyền thông cũng có sức mạnh chữa lành to lớn nếu biết chọn đúng góc nhìn để kể chuyện.
+
+**ĐIỀU TRA VIÊN** *(Ghi nhận sự thay đổi tích cực trong quy chuẩn báo chí quốc tế)*:
+Chính nhờ bằng chứng từ Hiệu ứng Papageno, Tổ chức Y tế Thế giới (WHO) và nhiều hiệp hội báo chí lớn hiện nay đã ban hành bộ quy tắc đưa tin có trách nhiệm: không giật tít mô tả chi tiết hành vi, luôn đính kèm đường dây nóng hỗ trợ tâm lý ở cuối bài viết.
+Đó là cách xã hội biến thông tin từ mồi lửa thành chiếc phao cứu sinh.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ấn tượng với khái niệm mới)*:
+Tôi rất thích cái tên Hiệu ứng Papageno. Hóa ra cách chúng ta kể một câu chuyện có thể quyết định việc nó gieo rắc bóng tối hay thắp lên hy vọng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Từ giờ tôi sẽ ưu tiên chia sẻ những câu chuyện về sự kiên cường của các nạn nhân và những tấm gương cứu người thay vì tò mò về kẻ thủ ác.
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Khi ánh đèn sân khấu được chiếu đúng vào những điều tử tế, bóng tối của sự bắt chước tội ác sẽ tự khắc bị đẩy lùi.
+Hãy cùng bước vào phần tổng kết của Tập 74.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG NGĂN CHẶN TỘI ÁC BẮT CHƯỚC

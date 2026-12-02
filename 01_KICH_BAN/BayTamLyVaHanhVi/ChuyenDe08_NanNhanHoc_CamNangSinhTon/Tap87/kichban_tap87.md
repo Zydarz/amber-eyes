@@ -144,6 +144,10 @@ Gavin de Becker gọi đây là "Chiếc Khiên Chi Tiết" (The Shield of Detai
 Chỉ dấu 3: Đánh Giá Thấp Trực Giác Của Bạn (Discounting the "No").
 Khi bạn nói: "Tôi không muốn", "Tôi phải đi ngay", kẻ săn mồi sẽ lập tức gạt phăng đi: "Có gì đâu mà sợ", "Làm gì mà nghiêm trọng thế, chỉ mất một phút thôi mà!".
 Hành vi coi thường lời từ chối của bạn chính là bằng chứng xác thực nhất cho thấy hắn hoàn toàn không tôn trọng sự an toàn và ý chí của bạn!
+Trong Phân Tích Ngôn Từ Pháp Y (Forensic Statement Analysis), các chuyên gia còn đặc biệt chú ý đến "Sự Chuyển Dịch Đại Từ" và "Lời Thề Thốt Dư Thừa":
+Một người không có ý định làm hại bạn sẽ không bao giờ tự nhiên thốt lên rằng "Tôi thề tôi không làm hại bạn đâu" hay "Tôi không có ý đồ gì xấu cả".
+Câu nói đó chứng tỏ chính trong tâm trí của hắn, hình ảnh về việc làm hại bạn đã xuất hiện và hắn đang cố gắng phủ nhận nó để trấn an bạn!
+Hãy tin vào dữ liệu ngôn từ, đừng tin vào lời hứa!
 
 **ĐIỀU TRA VIÊN** *(Quy trình chuẩn khi chạm trán cảnh sát nghi vấn hoặc cảnh phục giả)*:
 Trả lời câu hỏi sống còn của bạn N2: Khi bạn bị một người tự xưng là cảnh sát chìm hoặc mặc thường phục chặn xe tại một đoạn đường vắng vào ban đêm:
@@ -219,6 +223,79 @@ Tôi sẽ luôn ghi nhớ phản xạ này để bảo vệ bản thân trong c�
 Chúng ta thường hay ngại ngùng sợ làm ầm ĩ nơi công cộng nếu chẳng may hiểu lầm.
 Nhưng thà chịu một chút xấu hổ vì hiểu lầm còn hơn là mất mạng vì im lặng chịu trận!
 Bảo vệ sự sống của mình phải luôn được đặt lên trên hết!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về những lời hứa qua tin nhắn hoặc mạng xã hội)*:
+Thưa chuyên gia, ngày nay tội phạm không chỉ tiếp cận ngoài đường mà còn qua mạng xã hội và ứng dụng hẹn hò.
+Khi một người mới quen trên mạng liên tục nhắn những câu như "Anh thề anh là người đàng hoàng, không bao giờ lừa dối em đâu", đó có phải là cùng một dạng "Lời hứa chưa từng được yêu cầu" không?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích Lời hứa bẫy mồi trên không gian mạng)*:
+Hoàn toàn chính xác! Thậm chí trên không gian mạng, chiêu trò này còn được sử dụng với tần suất dày đặc hơn gấp nhiều lần!
+Khi một người bạn chưa từng gặp mặt ngoài đời nhưng lại vội vã thề thốt về sự chung thủy, sự giàu có hay lòng tốt của bản thân mà bạn chưa hề hỏi tới:
+Đó là dấu hiệu của sự bù đắp giả tạo (Overcompensation).
+Trong tâm lý học hành vi, người thật thà chứng minh bản thân bằng thời gian và hành động nhất quán; chỉ có kẻ lừa đảo hoặc kẻ săn mồi mới cần dùng những lời thề thốt hoa mỹ để rút ngắn thời gian xây dựng lòng tin!
+Hãy coi mọi lời hứa chưa từng được yêu cầu trên mạng là một lá cờ đỏ báo động cấp độ cao!
+
+**ĐIỀU TRA VIÊN** *(Hướng dẫn quy tắc an toàn khi gặp gỡ người quen qua mạng)*:
+Nếu bạn quyết định gặp mặt một người quen qua mạng lần đầu tiên, hãy tuân thủ tuyệt đối ba nguyên tắc sau:
+Thứ nhất: Luôn chọn địa điểm công cộng đông người vào ban ngày, như quán cà phê lớn hoặc trung tâm thương mại.
+Thứ hai: Tự đi bằng phương tiện của mình và không bao giờ để đối phương biết địa chỉ nhà riêng ngay trong buổi gặp đầu tiên.
+Thứ ba: Chia sẻ thông tin người đó và vị trí trực tiếp của bạn cho ít nhất một người bạn thân hoặc người thân trong gia đình!
+Nếu đối phương liên tục tìm cách thay đổi địa điểm sang nơi vắng vẻ hoặc nói "Anh hứa sẽ đưa em về tận nhà an toàn", hãy lập tức hủy cuộc hẹn và rời đi ngay!
+
+**HOST** *(Đúc kết phần thực hành Hồi 4)*:
+Quý vị thân mến, ngôn từ có thể được dùng để kết nối yêu thương, nhưng cũng có thể là tấm màn khói che giấu dã tâm của kẻ săn mồi.
+Hãy luôn lắng nghe không chỉ điều người ta nói, mà cả lý do vì sao họ phải nói điều đó vào lúc này.
+Sự tỉnh táo trước những lời thề thốt dư thừa chính là chìa khóa giúp bạn thoát khỏi những cái bẫy vô hình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về cách phản ứng khi nghe một lời hứa bất thường trong không gian kín)*:
+Thưa điều tra viên, nếu tôi đang ở trong một không gian kín như thang máy hoặc hành lang vắng, và một người lạ bỗng nhiên nói "Đừng sợ, tôi không làm hại cô đâu", lúc đó tôi nên đáp lại như thế nào để vừa giữ bình tĩnh, vừa tìm đường thoát thân?
+
+**ĐIỀU TRA VIÊN** *(Hướng dẫn kỹ thuật phản ứng nhanh khi nghe lời hứa bẫy mồi)*:
+Trong tình huống đó, tuyệt đối không tranh cãi hay hỏi lại "Tại sao anh lại nói thế?".
+Hãy giữ vẻ mặt bình thản, không tỏ ra hoảng loạn kích động đối phương, nhưng cơ thể phải hành động ngay lập tức:
+Bước 1: Đưa tay về phía bảng điều khiển thang máy và bấm nút tầng gần nhất, hoặc bước nhanh về phía cửa thoát hiểm sáng đèn.
+Bước 2: Nếu đối phương tiến lại gần, hãy giơ tay ra hiệu dừng lại và nói to, dứt khoát: "Anh vui lòng đứng lùi lại, tôi đang gọi điện cho người thân xuống đón!".
+Bước 3: Ngay khi cửa mở, hãy bước ra ngoài thật nhanh và đi thẳng về phía khu vực có bảo vệ hoặc đông người!
+Đừng bao giờ đứng lại để kiểm chứng xem lời hứa của hắn là thật hay giả!
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh lại quy luật tâm lý của "Lời Hứa Chưa Từng Được Yêu Cầu")*:
+Hãy ghi nhớ quy luật vàng của Gavin de Becker:
+Một người có ý định tốt sẽ chứng minh bằng việc tôn trọng không gian của bạn, không phải bằng lời thề thốt!
+Khi một người tự nhiên thề rằng mình sẽ không làm hại bạn, chính tiềm thức của họ đang thú nhận rằng ý nghĩ làm hại bạn đã xuất hiện trong đầu họ!
+Tin vào tín hiệu ngôn từ này chính là cách bạn đi trước kẻ săn mồi một bước.
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và ngay sau đây, chúng ta hãy cùng bước vào Hồi 5 để tổng kết lại bộ cẩm nang giải mã lời thề bẫy mồi trong Tập 87!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ về việc nhận diện lời hứa bẫy mồi trong giao dịch tài chính)*:
+Tôi chợt nhận ra những lời hứa chưa từng được yêu cầu không chỉ xuất hiện trong các vụ tấn công thể xác, mà còn tràn lan trong các vụ lừa đảo tiền bạc!
+Mỗi khi có ai đó tự nhiên thề thốt "Tôi lấy uy tín gia đình ra đảm bảo không bao giờ lỗ", đó chính là lúc chúng ta phải lập tức rút lui!
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích tâm lý của sự trấn an quá mức)*:
+Đúng vậy! Khi một người liên tục lặp lại các từ như "thề", "chắc chắn 100 phần trăm", "tin tôi đi", họ đang cố gắng lấp đầy khoảng trống của sự thiếu tin cậy bằng áp lực ngôn từ.
+Người trung thực hiểu rằng lòng tin phải được xây dựng qua thời gian, không phải qua một câu thề vội vã.
+Hãy luôn giữ cho mình một bộ lọc lý trí sắc bén trước mọi lời cam kết không có cơ sở!
+
+**ĐIỀU TRA VIÊN** *(Nhắc nhở về giá trị của trực giác ngôn từ)*:
+Trong công tác điều tra, chúng tôi luôn tin vào dữ liệu thực tế hơn là những lời thề thốt hoa mỹ.
+Khi bạn biết cách lắng nghe những gì ẩn sau câu chữ, bạn sẽ không bao giờ bị ru ngủ bởi những lời hứa hẹn giả tạo.
+Hãy luôn tỉnh táo và bảo vệ chính mình!
+
+**HOST** *(Dẫn vào Hồi 5)*:
+Và bây giờ, mời quý vị cùng đến với phần tổng kết cuối cùng của Tập 87!
+Những nguyên tắc hôm nay sẽ là kim chỉ nam vững chắc cho sự an toàn của bạn!
+Xin mời quý vị cùng lắng nghe!
+Đừng bao giờ để những lời thề thốt hoa mỹ làm lu mờ lý trí và trực giác của bạn.
+Người tử tế luôn chứng minh bằng hành động tôn trọng ranh giới, không phải bằng lời hứa suông.
+Mỗi lần bạn phát hiện ra một lời hứa chưa từng được yêu cầu, hãy coi đó là tín hiệu cảnh báo đỏ.
+Sự cảnh giác kịp thời sẽ giúp bạn tránh xa những cái bẫy nguy hiểm nhất.
+Hãy luôn giữ cho mình một cái đầu lạnh và một trái tim tỉnh táo.
+Bảo vệ bản thân là trách nhiệm thiêng liêng nhất của mỗi con người.
+Đừng ngần ngại rời khỏi bất kỳ không gian nào khiến bạn cảm thấy bất an.
+Sự an toàn của bạn không cần sự cho phép của bất kỳ ai.
+Hãy cùng theo dõi phần tổng kết chi tiết ngay sau đây.
+Những nguyên tắc vàng này sẽ đồng hành cùng bạn suốt cuộc đời.
+Chúc quý vị luôn bình an và sáng suốt!
 
 ---
 

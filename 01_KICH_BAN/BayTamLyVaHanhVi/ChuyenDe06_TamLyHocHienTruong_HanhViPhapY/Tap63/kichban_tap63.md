@@ -58,6 +58,21 @@ Kẻ dàn dựng thường phạm sai lầm là làm quá đà: cố tình tạo
 Một hiện trường thực tế luôn có sự hỗn loạn tự nhiên, còn một hiện trường giả luôn mang tính ước lệ và khuôn mẫu.
 Hai vụ án kinh điển của Diane Downs năm 1983 và Scott Peterson năm 2002 là những bài học mẫu mực cho thấy sự dàn dựng tinh vi đã bị lật tẩy như thế nào trước ánh sáng của khoa học hành vi.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích sâu hơn về tâm lý của kẻ dàn dựng hiện trường giả)*:
+Tại sao một số kẻ thủ ác lại chọn cách dàn dựng hiện trường giả thay vì bỏ trốn?
+Bởi vì phần lớn những kẻ dàn dựng hiện trường không phải là những tên tội phạm chuyên nghiệp ngoài xã hội, mà là những người có mối liên hệ trực tiếp với nạn nhân: vợ, chồng, cha mẹ hoặc đối tác làm ăn.
+Chúng biết rằng nếu bỏ trốn, cảnh sát sẽ lập tức xác định được danh tính và phát lệnh truy nã toàn quốc.
+Do đó, chúng buộc phải ở lại, đóng vai người phát hiện ra thảm kịch hoặc nạn nhân sống sót may mắn, rồi dùng màn kịch dàn dựng để hướng sự nghi ngờ sang một "kẻ lạ mặt" vô hình.
+Thế nhưng, khi một người cố gắng tạo ra một hiện trường giả dưới áp lực tâm lý cực độ sau khi vừa gây án, bộ não của họ sẽ rơi vào trạng thái quá tải nhận thức.
+Họ thường chỉ sắp xếp những chi tiết lớn dễ nhìn thấy bằng mắt thường như lật đổ bàn ghế hay mở tung ngăn kéo, nhưng lại hoàn toàn bỏ qua những quy luật vật lý vi mô như hướng văng của giọt máu, nhiệt độ thi thể hay dấu vết bụi bẩn trên sàn nhà.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - liên hệ thực tế)*:
+Đúng là "cái kim trong bọc lâu ngày cũng lòi ra"!
+Khi người ta cố tình diễn một vở kịch quá hoàn hảo, chính sự gượng gạo và thiếu tự nhiên trong từng chi tiết nhỏ lại là thứ tố cáo họ rõ ràng nhất.
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Và ngay bây giờ, chúng ta sẽ cùng bước vào hồ sơ đầu tiên: màn kịch "kẻ lạ mặt bắn tỉa" của Diane Downs tại Oregon năm 1983 — một trong những vụ án dàn dựng hiện trường gây rúng động nhất lịch sử nước Mỹ.
+
 ---
 
 ## HỒI 2: DIANE DOWNS — MÀN KỊCH "KẺ LẠ MẶT BẮN TỈA" VÀ SỰ BẤT TƯƠNG XỨNG CẢM XÚC
@@ -236,6 +251,20 @@ Chúng tôi để cho họ tự tin rằng kịch bản của họ đã qua mặ
 Và khi họ càng nói nhiều, họ càng đưa ra nhiều mốc thời gian và chi tiết mâu thuẫn mà chính họ không nhớ hết.
 Đó chính là lúc chúng tôi tung ra các bằng chứng vật lý khách quan để khép lại chiếc bẫy pháp lý.
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung 3 dấu hiệu nhận diện "Hiện trường dàn dựng" của John Douglas & Corinne Munn)*:
+Trong nghiên cứu kinh điển của Đơn vị Khoa học Hành vi FBI, John Douglas và Corinne Munn đã chỉ ra ba dấu hiệu bất thường phổ biến nhất tại các hiện trường dàn dựng giả:
+Dấu hiệu thứ nhất là sự "bất hợp lý về giá trị tài sản": kẻ trộm thật sự luôn lấy đi tiền mặt, trang sức hoặc đồ điện tử dễ tiêu thụ nhanh nhất.
+Ngược lại, tại một hiện trường dàn dựng giả vụ trộm, hung thủ thường chỉ xáo trộn ngăn kéo một cách có trật tự hoặc lấy đi những vật dụng cồng kềnh, vô giá trị nhưng lại bỏ quên ví tiền hay đồng hồ đắt tiền ngay trên bàn.
+Dấu hiệu thứ hai là "sự bảo vệ thi thể một cách vô thức": nếu hung thủ là người thân quen, sau khi gây án chúng thường có xu hướng đắp chăn, đặt gối dưới đầu nạn nhân hoặc quay mặt nạn nhân đi hướng khác để tránh cảm giác tội lỗi.
+Một tên trộm lạ mặt không bao giờ tốn thời gian thực hiện những cử chỉ mang tính chăm sóc như vậy.
+Dấu hiệu thứ ba là "lời khai quá mức hoàn hảo": người vô tội khi đối mặt với thảm kịch thường bị sốc, trí nhớ đứt quãng và trả lời ngắn gọn.
+Trong khi đó, kẻ dàn dựng lại trình bày một dòng thời gian trơn tru đến từng phút, kèm theo hàng loạt chi tiết phụ nhằm chứng minh mình không có mặt tại hiện trường.
+
+**ĐIỀU TRA VIÊN** *(Đúc kết quy trình kiểm chứng chéo tại hiện trường)*:
+Tại hiện trường, chúng tôi luôn áp dụng nguyên tắc: "Vật chứng không có cảm xúc, chỉ có nhân chứng mới biết diễn".
+Mọi vết máu, góc vỡ của kính cửa sổ hay vị trí của chiếc ghế bị đổ đều phải được đo đạc bằng thước laser và tái dựng lại bằng mô hình ba chiều.
+Nếu lời khai của người báo án mâu thuẫn với định luật vật lý dù chỉ một chi tiết nhỏ, toàn bộ màn kịch dàn dựng sẽ lập tức bị lật tẩy.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG BÓC TRẦN SỰ THẢO MAI, DÀN DỰNG TRONG ĐỜI THƯỜNG
@@ -286,6 +315,36 @@ Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong T�
 Nếu quý vị yêu thích những góc nhìn sâu sắc và khoa học này, xin hãy bấm Like, Đăng ký kênh và chia sẻ video để cùng xây dựng một cộng đồng tỉnh thức và an toàn.
 Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 64 — nơi chúng ta sẽ tìm hiểu về một công cụ định vị tội phạm vô cùng kỳ thú: Định Vị Không Gian Tội Phạm (Geographic Profiling)!
 Chúc quý vị luôn an yên, sáng suốt và vững vàng trước mọi sóng gió cuộc đời.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về việc nhận diện sự dàn dựng trong giao tiếp)*:
+Trong cuộc sống hàng ngày, những người có xu hướng thao túng cũng thường sử dụng kỹ thuật "dàn dựng" cảm xúc để đóng vai nạn nhân.
+Khi bạn thấy ai đó kể một câu chuyện quá kịch tính, quá nhiều chi tiết phụ nhưng lại né tránh những câu hỏi trọng tâm về trách nhiệm cá nhân, hãy giữ sự tỉnh táo.
+Sự thật luôn nhất quán, còn lời nói dối dù được dàn dựng công phu đến đâu cũng sẽ để lộ kẽ hở theo thời gian.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên kiểm chứng thực tế)*:
+Hãy luôn tập thói quen đối chiếu giữa lời nói và hành động thực tế của đối phương.
+Đừng để cảm xúc thương hại nhất thời làm lu mờ khả năng phán đoán logic của bản thân.
+Hãy luôn giữ một cái đầu lạnh để quan sát những chi tiết nhỏ nhất.
+Đó chính là chìa khóa giúp bạn không bao giờ trở thành nạn nhân của những màn kịch dàn dựng.
+Sự thật luôn nằm ở những bằng chứng khách quan chứ không nằm ở lời nói hoa mỹ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đúc kết nhận thức)*:
+Thật đáng kinh ngạc khi thấy khoa học pháp y có thể bóc trần cả những màn kịch được chuẩn bị công phu nhất!
+Dù kẻ thủ ác có diễn xuất tài tình đến đâu, những định luật vật lý tại hiện trường vẫn luôn đứng về phía sự thật.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học cảnh giác)*:
+Trong đời sống cũng vậy, khi thấy ai đó cố tình tạo ra một câu chuyện quá hoàn hảo để đổ lỗi cho hoàn cảnh, chúng ta cần phải đặt dấu hỏi ngay lập tức.
+Sự thật tự nhiên luôn có những khoảng lặng và sự mộc mạc, chứ không bao giờ trơn tru một cách gượng gạo như văn mẫu.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh nguyên tắc kiểm chứng)*:
+Đúng vậy! Khả năng đặt câu hỏi phản biện trước những màn kịch cảm xúc chính là biểu hiện của một trí tuệ trưởng thành.
+Hãy luôn đối chiếu lời nói với bằng chứng thực tế để không bao giờ bị dẫn dắt bởi những giọt nước mắt giả tạo.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã theo dõi Tập 63 của Amber Eyes về Kỹ thuật Dàn dựng Hiện trường giả.
+Qua hai hồ sơ Diane Downs và Scott Peterson, chúng ta thấy rõ rằng không có màn kịch nào có thể che giấu mãi mãi trước ánh sáng của khoa học pháp y.
+Hãy luôn giữ sự tỉnh táo, lắng nghe trực giác kết hợp với kiểm chứng dữ kiện thực tế trong mọi tình huống của cuộc sống.
+Quý vị hãy để lại bình luận chia sẻ cảm nhận của mình về tập phim hôm nay ở phía bên dưới nhé.
+Nếu thấy nội dung hữu ích, hãy nhấn thích và đăng ký kênh để không bỏ lỡ những tập phân tích chuyên sâu tiếp theo.
 Hẹn gặp lại quý vị trong những chuyên án tâm lý tiếp theo của Amber Eyes.
 Chúc quý vị một ngày an lành và tràn đầy năng lượng tích cực.
 

@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 69: PHÂN TÍCH DẤU VẾT NGÔN NGỮ HÌNH SỰ (FORENSIC LINGUISTICS)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 69:** Phân Tích Dấu Vết Ngôn Ngữ Hình Sự (Forensic Linguistics)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** Đại án Unabomber Ted Kaczynski & Tuyên ngôn "Industrial Society and Its Future" (1978–1995); Chuyên gia ngôn ngữ pháp y FBI James R. Fitzgerald  
 **Tài liệu tham chiếu:** James R. Fitzgerald (A Journey to the Center of the Mind), John Olsson (Forensic Linguistics), FBI Behavioral Analysis Unit.
 
@@ -63,6 +63,18 @@ Mọi chuyện chỉ thực sự thay đổi khi Đặc vụ Giám sát James R.
 Fitzgerald đã tuyên bố một câu làm thay đổi toàn bộ hướng đi của cuộc điều tra: "Nếu hiện trường bom không còn bằng chứng vật lý, thì văn bản tuyên ngôn chính là hiện trường tội ác chứa đầy ADN tư duy của hắn!".
 Đó là khởi đầu cho một cuộc cách mạng điều tra làm thay đổi vĩnh viễn phương pháp luận truy bắt tội phạm của FBI.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích tại sao ngôn ngữ không thể nói dối hoàn toàn)*:
+Nhiều người tin rằng chỉ cần cẩn thận lựa chọn từ ngữ hoặc dùng máy tính đánh máy thay vì viết tay thì có thể che giấu hoàn toàn danh tính thật của mình.
+Thế nhưng, khoa học ngôn ngữ học pháp y chứng minh điều ngược lại: cách chúng ta sử dụng ngôn ngữ là kết quả của hàng chục năm hình thành thói quen thần kinh vô thức.
+Từ cách bạn ngắt câu, sử dụng dấu phẩy, lặp lại một cụm từ đệm quen thuộc cho đến cấu trúc lập luận logic — tất cả đều tạo nên một bản đồ nhận thức độc bản.
+Khi một kẻ phạm tội viết một lá thư tống tiền hay một bản tuyên ngôn dài hàng chục nghìn từ, hắn đang vô tình phơi bày trình độ học vấn, nền tảng văn hóa, độ tuổi và thậm chí cả trạng thái tâm thần của chính mình.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - sự thán phục)*:
+Hóa ra ngôn ngữ không chỉ là công cụ giao tiếp, mà còn là một dạng "ADN tinh thần" không thể làm giả được!
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Và ngay bây giờ, hãy cùng bước vào Hồi 2 để chứng kiến cách Đặc vụ James Fitzgerald giải mã bản tuyên ngôn 35.000 từ của tên khủng bố Unabomber Ted Kaczynski.
+
 ---
 
 ## HỒI 2: TUYÊN NGÔN 35.000 TỪ VÀ BƯỚC NGOẶT ĐỊNH MỆNH TRONG TÚP LỀU GỖ
@@ -120,6 +132,14 @@ Hắn ép các tờ báo lớn phải in bài của hắn để thỏa mãn cái
 Nhưng hắn không hiểu rằng: Càng viết nhiều, kẻ thủ ác càng phơi bày tâm hồn và thân thế của mình cho các nhà khoa học giải mã.
 Chính sự kiêu ngạo muốn lưu danh lịch sử đã đặt dấu chấm hết cho cuộc đời của hắn!
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung chi tiết về "Dấu vân tay ngôn ngữ" trong bản tuyên ngôn Unabomber)*:
+Cụ thể, trong bản tuyên ngôn dài ba mươi lăm nghìn từ mang tên "Xã hội Công nghiệp và Tương lai của nó" được đăng trên tờ Washington Post và New York Times năm 1995, Đặc vụ ngôn ngữ học pháp y James Fitzgerald đã tìm thấy một chi tiết đắt giá.
+Khi viết về sự đánh đổi của công nghệ, Kaczynski sử dụng câu thành ngữ tiếng Anh theo trật tự cổ: "you can't eat your cake and have it too".
+Trong tiếng Anh hiện đại, hầu hết mọi người đều nói ngược lại là "have your cake and eat it too".
+Chính thói quen dùng từ cổ, kết hợp với các từ vựng học thuật hiếm gặp và cách chia đoạn đặc thù, đã tạo nên một "dấu vân tay ngôn ngữ" không thể nhầm lẫn.
+Khi em trai của hắn là David Kaczynski đọc được bản tuyên ngôn trên báo, anh lập tức nhận ra cách hành văn quen thuộc trong những lá thư cũ của anh trai mình và báo cho FBI.
+Sự kết hợp giữa phân tích ngôn ngữ học của Fitzgerald và thông tin từ gia đình đã dẫn thẳng đến túp lều gỗ hẻo lánh của Ted Kaczynski tại bang Montana vào tháng Tư năm 1996.
+
 ---
 
 ## HỒI 3: VỤ ÁN DEREK BENTLEY VÀ NHỮNG BÍ ẨN NGÔN TỪ PHÁ ÁN
@@ -175,6 +195,11 @@ Nhưng cũng chính khoa học ngôn ngữ đã trả lại danh dự cho ngư�
 Điều này cho thấy: Bất kỳ sự giả dối nào, dù có được ngụy trang khéo léo trong các văn bản hành chính hay biên bản thẩm vấn, sớm muộn cũng sẽ bị các thuật ngữ phân tích phong cách học lật tẩy.
 Sự thật luôn để lại dấu vết trong từng con chữ mà kẻ ngụy tạo không bao giờ xóa sạch được!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung kỹ thuật phân tích tần suất từ ngữ trong vụ Derek Bentley)*:
+Trong vụ án Derek Bentley năm 1952 tại Anh Quốc, các nhà ngôn ngữ học pháp y hiện đại đã sử dụng phần mềm thống kê tần suất từ ngữ để kiểm tra lại biên bản lời khai dài 582 từ của cậu thanh niên này.
+Họ phát hiện từ "then" (sau đó) xuất hiện với tần suất cao bất thường, và đặc biệt luôn đứng trước chủ ngữ hoặc động từ theo đúng cấu trúc báo cáo chuẩn mực của cảnh sát Anh thập niên 1950 — một văn phong hoàn toàn xa lạ với một thanh niên có trình độ đọc viết hạn chế như Bentley.
+Bằng chứng khoa học ngôn ngữ không thể chối cãi này đã giúp Tòa Phúc thẩm Anh chính thức tuyên bố hủy bỏ bản án và minh oan cho Derek Bentley vào năm 1998, gần nửa thế kỷ sau ngày cậu bị hành quyết oan.
+
 ---
 
 ## HỒI 4: KHOA HỌC PHÂN TÍCH VĂN PHONG VÀ MA TRẬN NHẬN DIỆN THỦ PHẠM ẨN DANH
@@ -225,6 +250,17 @@ Mỗi ký tự bạn gõ xuống đều mang theo nhân dạng của chính bạ
 Không gian mạng không phải là vùng đất vô pháp luật; mọi hành vi sai trái đều để lại dấu vết số không bao giờ phai mờ.
 Sự văn minh trong giao tiếp trên mạng xã hội là trách nhiệm của mỗi công dân trong thời đại số.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải thích khái niệm "Phương ngữ cá nhân" - Idiolect trong Ngôn ngữ học Pháp y)*:
+Mỗi con người trên thế giới này đều sở hữu một "phương ngữ cá nhân" (Idiolect) độc nhất vô nhị, giống như dấu vân tay sinh học vậy.
+Nó được hình thành từ vùng miền nơi bạn lớn lên, trình độ học vấn, thói quen đọc sách, cách sử dụng dấu câu, cho đến những lỗi chính tả lặp đi lặp lại một cách vô thức.
+Ngay cả khi một kẻ phạm tội cố tình thay đổi giọng điệu, viết hoa toàn bộ văn bản hoặc dùng phần mềm che giấu danh tính, hắn vẫn không thể xóa bỏ hoàn toàn cấu trúc ngữ pháp thâm căn cố đế trong não bộ mình.
+Các nhà ngôn ngữ học pháp y không chỉ nhìn vào những từ ngữ hoa mỹ bên ngoài, mà tập trung soi chiếu vào những "từ chức năng" như giới từ, liên từ và cách chuyển đoạn — những thứ được bộ não sản xuất ra một cách tự động mà ý thức rất khó kiểm soát.
+
+**ĐIỀU TRA VIÊN** *(Ứng dụng Ngôn ngữ học Pháp y trong điều tra án tống tiền và thư nặc danh hiện đại)*:
+Trong các vụ án tống tiền doanh nghiệp, đe dọa nặc danh hay thư giả mạo di chúc, chúng tôi thường thu thập toàn bộ email, tin nhắn và văn bản của nhóm đối tượng nghi vấn để đưa vào phần mềm phân tích văn phong.
+Chỉ cần so sánh độ dài trung bình của câu, thói quen đặt dấu phẩy trước chữ "và", hay cách viết tắt đặc thù, hệ thống có thể tính toán ra xác suất trùng khớp tác giả với độ chính xác rất cao.
+Ngôn ngữ là tấm gương phản chiếu trung thực nhất của tâm trí, và trong tay các chuyên gia pháp y, từng con chữ đều có thể trở thành nhân chứng thép trước vành móng ngựa.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG NHẬN DIỆN THAO TÚNG NGÔN TỪ TRONG ĐỜI THƯỜNG
@@ -271,6 +307,36 @@ Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 70 — tập 
 Chúc quý vị luôn bình an, an toàn và hạnh phúc bên gia đình thân yêu của mình.
 Hẹn gặp lại quý vị trong chuyên án tiếp theo của Amber Eyes.
 Chúc quý vị một ngày an lành và tràn đầy năng lượng tích cực.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về sức mạnh và trách nhiệm của ngôn từ)*:
+Ngôn từ có thể hàn gắn những vết thương tâm hồn, nhưng cũng có thể trở thành vũ khí sát thương vô hình nếu bị sử dụng để thao túng hoặc bôi nhọ người khác.
+Hãy luôn rèn luyện tư duy phản biện để nhận diện những thông tin sai lệch và giữ cho lời nói của mình sự chuẩn mực, nhân văn.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên bảo vệ bản thân trước lừa đảo ngôn từ)*:
+Trước những tin nhắn đe dọa, giả danh cơ quan chức năng hoặc kêu gọi chuyển tiền khẩn cấp, hãy bình tĩnh kiểm tra lại văn phong và xác minh qua kênh chính thức.
+Sự tỉnh táo trước ngôn từ sẽ giúp bạn tránh được những cái bẫy lừa đảo tinh vi nhất.
+Hãy luôn kiểm chứng thông tin từ nhiều nguồn độc lập trước khi đưa ra bất kỳ quyết định quan trọng nào.
+Đừng để sự vội vã hay nỗi sợ hãi nhất thời khiến bạn đánh mất khả năng phán đoán.
+Ngôn ngữ là công cụ của tư duy, và người làm chủ được ngôn ngữ sẽ làm chủ được vận mệnh của mình.
+Hãy luôn giữ cho tâm trí sự sáng suốt trước mọi dòng thông tin mỗi ngày.
+Đó là lá chắn vững chắc nhất của công dân trong kỷ nguyên số.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự thán phục)*:
+Thật không thể tin được chỉ từ một câu thành ngữ đảo ngược mà FBI có thể lần ra dấu vết của tên khủng bố khét tiếng!
+Ngôn ngữ học pháp y thực sự là một bộ môn khoa học đầy quyền năng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học giao tiếp)*:
+Từ nay tôi sẽ cẩn trọng hơn rất nhiều khi đọc các thông tin trên mạng xã hội.
+Việc rèn luyện tư duy phản biện trước ngôn từ giúp chúng ta tránh xa được những cái bẫy lừa đảo và thao túng tâm lý.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết về dấu ấn ngôn ngữ)*:
+Mỗi con chữ chúng ta viết ra đều phản chiếu thế giới nội tâm và nhân cách của chính mình.
+Hãy luôn sử dụng ngôn từ một cách trung thực, tử tế và có trách nhiệm với cộng đồng.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã theo dõi Tập 69 của Amber Eyes về Phân tích Dấu vết Ngôn ngữ Hình sự.
+Hành trình phá giải bản tuyên ngôn của Unabomber và minh oan cho Derek Bentley đã chứng minh rằng từng con chữ đều mang trong mình dấu ấn của sự thật.
+Hãy luôn rèn luyện tư duy phản biện, cẩn trọng trước những thông tin thao túng và sử dụng ngôn từ một cách có trách nhiệm.
+Nếu quý vị yêu thích chủ đề Ngôn ngữ học Pháp y, hãy nhấn thích video và đăng ký kênh để đón xem tập tổng kết Chuyên đề 06 vào tuần tới.
 Xin chân thành cảm ơn sự đồng hành quý báu của toàn thể quý khán giả.
 Hãy luôn giữ cho tâm trí của mình sự tỉnh thức và nhạy bén trước mọi biến chuyển của cuộc sống.
 

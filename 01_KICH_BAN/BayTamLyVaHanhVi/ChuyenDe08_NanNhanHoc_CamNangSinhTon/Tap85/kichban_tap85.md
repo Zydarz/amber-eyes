@@ -151,6 +151,12 @@ Bước 1: Mô tả hành vi khách quan không phán xét: "Khi bạn tự ý c
 Bước 2: Nêu rõ cảm xúc và ranh giới: "...tôi cảm thấy không thoải mái và tôi không đồng ý tiếp tục".
 Bước 3: Đưa ra hậu quả dứt khoát nếu tái phạm: "Nếu bạn tiếp tục làm như vậy, tôi sẽ lập tức rời khỏi đây và báo cáo sự việc cho cơ quan chức năng!".
 Một câu tuyên bố ngắn gọn, rõ ràng, không vòng vo, không xin lỗi và không tranh luận!
+Bên cạnh đó, trong tâm lý học giao tiếp quyết đoán còn có hai kỹ thuật phòng vệ ngôn từ cực kỳ hiệu quả trước những kẻ dai dẳng:
+Kỹ thuật thứ nhất là "Đĩa Hát Vỡ" (Broken Record Technique):
+Khi đối phương liên tục tìm cách bẻ cong lý lẽ hoặc gây áp lực, bạn chỉ cần giữ thái độ bình tĩnh và lặp đi lặp lại đúng một câu từ chối ngắn gọn mà không giải thích thêm bất kỳ lý do nào.
+Vì bạn không đưa ra lý do mới, kẻ thao túng sẽ không có kẽ hở nào để bẻ gãy lập luận của bạn!
+Kỹ thuật thứ hai là "Tảng Đá Xám" (Gray Rock Method):
+Khi buộc phải tiếp xúc với người có xu hướng kiểm soát, hãy trả lời ngắn gọn, khô khan, không bộc lộ cảm xúc tức giận hay sợ hãi — giống như một tảng đá xám vô vị khiến đối phương chán nản mà rút lui!
 
 **ĐIỀU TRA VIÊN** *(Chiến thuật phát hiện kẻ xâm lấn ranh giới qua "Bài Kiểm Tra Từ Chối Nhỏ")*:
 Trong nghiệp vụ điều tra và bảo vệ mục tiêu, chúng tôi có một quy tắc vàng để nhận diện kẻ nguy hiểm:
@@ -225,6 +231,81 @@ Tôi đã học thuộc tín hiệu bàn tay SOS và sẽ hướng dẫn lại c
 Đây là những kỹ năng sống còn mà bất kỳ công dân nào trong xã hội hiện đại cũng cần phải nắm vững!
 Chúng ta cũng cần phải rèn luyện sự tinh tường để nhận biết các tín hiệu cầu cứu từ những người xung quanh.
 Biết đâu một ngày nào đó, ánh mắt tinh tế của bạn có thể cứu sống một mạng người đang lâm nguy!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - băn khoăn về việc áp dụng Ranh Giới Thép với người thân hoặc người yêu)*:
+Thưa chuyên gia, tôi thấy kỹ thuật Đĩa Hát Vỡ và Ranh Giới Thép rất hiệu quả với người lạ hoặc đồng nghiệp.
+Nhưng nếu người đang liên tục xâm phạm ranh giới của tôi lại là người yêu, vợ chồng, hoặc người thân trong gia đình thì sao?
+Họ thường dùng tình cảm và sự tổn thương để trách móc tôi rằng "Sao anh lại lạnh lùng với người nhà như vậy?".
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích ranh giới lành mạnh trong các mối quan hệ thân thiết)*:
+Đây là câu hỏi chạm đúng vào điểm mù tâm lý phổ biến nhất trong các mối quan hệ gia đình!
+Nhiều người nhầm lẫn rằng yêu thương nhau nghĩa là không có ranh giới, là phải chấp nhận mọi sự kiểm soát và xâm lấn của đối phương.
+Sự thật hoàn toàn ngược lại: Ranh giới lành mạnh chính là nền tảng để tình yêu thương tồn tại bền vững mà không biến thành sự ngột ngạt hay bạo hành tinh thần!
+Nếu một người thực sự yêu thương bạn, họ sẽ tôn trọng cảm xúc và không gian riêng của bạn khi bạn lên tiếng.
+Còn nếu một người dùng nước mắt, sự giận dỗi hoặc lời đe dọa chia tay để ép bạn phải xóa bỏ ranh giới cá nhân, đó không phải là tình yêu — đó là sự kiểm soát nhân danh tình yêu!
+Hãy nhớ câu nói này: "Ranh giới của tôi không phải để đẩy bạn ra xa, mà để chúng ta có thể ở bên nhau một cách lành mạnh và tôn trọng".
+
+**ĐIỀU TRA VIÊN** *(Cảnh báo về dấu hiệu leo thang từ kiểm soát tinh thần sang bạo lực gia đình)*:
+Trong rất nhiều vụ án bạo lực gia đình nghiêm trọng mà chúng tôi thụ lý, mọi thứ đều bắt đầu từ những hành vi xâm phạm ranh giới nhỏ nhặt bị bỏ qua:
+Ban đầu chỉ là kiểm tra tin nhắn điện thoại, cấm đoán gặp gỡ bạn bè, rồi đến kiểm soát tài chính và cô lập nạn nhân khỏi gia đình ruột thịt.
+Khi nạn nhân vì "ngại mất hòa khí" mà liên tục nhượng bộ, kẻ kiểm soát sẽ nhận được tín hiệu rằng hắn có toàn quyền chi phối cuộc đời nạn nhân.
+Vì vậy, việc thiết lập Ranh Giới Thép ngay từ những dấu hiệu kiểm soát đầu tiên không phải là sự ích kỷ, mà là hành động tự vệ thiết yếu để ngăn chặn thảm kịch leo thang!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định giá trị của sự tự tôn)*:
+Đúng vậy! Một mối quan hệ mà bạn phải đánh đổi sự an toàn và quyền tự do cá nhân để giữ lấy hòa khí thì đó không còn là mái ấm nữa!
+Tôi sẽ luôn giữ vững ranh giới của mình, dù là với người lạ hay người thân cận nhất!
+
+**HOST** *(Đúc kết phần thực hành Hồi 4)*:
+Quý vị thân mến, Ranh Giới Thép không phải là bức tường băng giá ngăn cách con người với con người.
+Nó là hàng rào bảo vệ khu vườn tâm hồn của bạn, để những người tử tế biết cách gõ cửa bước vào, và những kẻ có dã tâm phải dừng bước ở bên ngoài.
+Hãy dũng cảm bảo vệ pháo đài của chính mình ngay từ hôm nay!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về cách xử lý khi đối phương cố tình bóp méo ranh giới bằng sự im lặng hoặc giận dỗi)*:
+Thưa chuyên gia, khi tôi áp dụng Ranh Giới Thép và từ chối một yêu cầu vô lý, có những người không quát tháo mà lại dùng "Chiến tranh lạnh" — họ im lặng, tỏ vẻ bị tổn thương sâu sắc để ép tôi phải xuống nước xin lỗi trước. Lúc đó tôi phải làm sao?
+
+**CHUYÊN GIA TÂM LÝ** *(Giải mã chiến thuật "Im Lặng Trừng Phạt" — Silent Treatment)*:
+Trong tâm lý học thao túng, đây gọi là "Sự Im Lặng Trừng Phạt" (Silent Treatment) — một dạng bạo hành tinh thần tinh vi nhằm kích hoạt cảm giác tội lỗi ở người có ranh giới xốp!
+Khi đối phương dùng sự im lặng để trừng phạt việc bạn bảo vệ bản thân:
+Nguyên tắc vàng là: KHÔNG chạy theo dỗ dành, KHÔNG xin lỗi vì đã đặt ranh giới đúng đắn!
+Hãy giữ thái độ bình thản, tiếp tục công việc và cuộc sống của bạn một cách bình thường.
+Khi họ nhận ra chiến thuật im lặng không còn tác dụng kiểm soát bạn nữa, họ sẽ buộc phải thay đổi thái độ — hoặc tự rời khỏi cuộc đời bạn, và đó chính là một sự thanh lọc cần thiết!
+
+**ĐIỀU TRA VIÊN** *(Nhắc nhở về ranh giới an toàn trong môi trường công sở và học đường)*:
+Tại nơi làm việc hoặc trường học, nếu bạn gặp phải một người liên tục xâm phạm không gian cá nhân, gửi tin nhắn quấy rối ngoài giờ hoặc có hành vi đe dọa ngầm:
+Hãy ghi chép lại toàn bộ bằng chứng một cách có hệ thống: Chụp ảnh màn hình tin nhắn, ghi lại ngày giờ, địa điểm và tên những người chứng kiến.
+Sau đó, hãy báo cáo trực tiếp bằng văn bản cho bộ phận nhân sự, ban giám hiệu hoặc cơ quan công an gần nhất.
+Đừng bao giờ im lặng chịu đựng vì sợ ảnh hưởng đến công việc, bởi vì sự im lặng của nạn nhân chính là mảnh đất màu mỡ nhất nuôi dưỡng sự liều lĩnh của kẻ quấy rối!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định tinh thần chủ động)*:
+Lưu giữ bằng chứng và báo cáo kịp thời chính là cách biến "Ranh Giới Thép" thành hành động pháp lý vững chắc!
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và ngay sau đây, chúng ta hãy cùng bước vào Hồi 5 để tổng kết lại toàn bộ bộ cẩm nang bảo vệ pháo đài tâm lý trong Tập 85!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ về sự thay đổi khi bắt đầu thực hành Ranh Giới Thép)*:
+Tôi nhận ra rằng việc thiết lập ranh giới không chỉ giúp mình tránh xa những kẻ có ý đồ xấu, mà còn giúp mình tiết kiệm được rất nhiều năng lượng tinh thần.
+Trước đây tôi cứ hay ôm đồm việc của người khác vì sợ mất lòng, kết quả là lúc nào cũng mệt mỏi và kiệt sức.
+Khi biết nói "Không" đúng lúc, tôi có thêm thời gian để chăm sóc bản thân và những người thực sự trân trọng mình!
+
+**CHUYÊN GIA TÂM LÝ** *(Khẳng định lợi ích lâu dài của ranh giới lành mạnh)*:
+Chính xác! Ranh giới lành mạnh là liều vắc-xin tốt nhất chống lại sự kiệt sức cảm xúc và các mối quan hệ độc hại.
+Bạn không thể bảo vệ được ai nếu chính pháo đài nội tâm của bạn đang bị bỏ ngỏ.
+Hãy nhớ rằng: Người duy nhất có trách nhiệm bảo vệ giá trị và sự bình an của bạn chính là bạn!
+
+**ĐIỀU TRA VIÊN** *(Chốt lại thông điệp an ninh cá nhân)*:
+Trong mọi tình huống, sự dứt khoát ngay từ đầu luôn dễ dàng hơn rất nhiều so với việc phải giải quyết hậu quả về sau.
+Đừng bao giờ ngần ngại dựng lên Ranh Giới Thép khi trực giác của bạn lên tiếng cảnh báo.
+
+**HOST** *(Dẫn vào Hồi 5)*:
+Hãy cùng chúng tôi đúc kết lại những nguyên tắc cốt lõi nhất của Tập 85 ngay trong phần cuối cùng này!
+Mỗi nguyên tắc đều là một viên gạch vững chắc xây nên sự bình an cho cuộc đời bạn.
+Xin mời quý vị cùng lắng nghe!
+Mỗi ranh giới bạn dựng lên hôm nay là một lời cam kết bảo vệ tương lai của chính mình.
+Đừng bao giờ cảm thấy có lỗi khi giữ gìn sự an toàn và phẩm giá cá nhân.
+Hãy luôn kiên định, tỉnh táo và tự tin trong mọi mối quan hệ.
+Bởi vì bạn xứng đáng được tôn trọng và bình an tuyệt đối.
+Hãy cùng theo dõi phần tổng kết cuối cùng!
+Chắc chắn quý vị sẽ ghi nhớ trọn vẹn bộ công cụ Ranh Giới Thép!
 
 ---
 

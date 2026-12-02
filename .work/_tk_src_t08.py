@@ -130,12 +130,14 @@ SCENE = {
         "sign in the scene is completely blank and unmarked with no writing, numbers or symbols at all"
     ),
     "tk08_moral_rationalization_books": (
-        "a still life of heavy academic textbooks stacked beside thick rolled occult scrolls on a "
-        "dark wooden desk, a single melting wax candle throwing hard light across the scene, "
-        "the cold machinery of a mind learning to justify murder with logic. Every visible surface "
-        "is completely blank and unmarked with no writing at all: the book covers and spines are "
-        "plain bare material, the scrolls are blank unmarked sheets, and no paper carries any "
-        "marks, symbols or characters whatsoever"
+        "a still life on a dark wooden desk lit by one melting wax candle: one heavy academic hardcover book "
+        "lying completely FLAT with its plain front cover facing straight up, its spine turned away from view "
+        "and hidden, beside two thick rolled occult scrolls and an open notebook with empty unmarked pages, a "
+        "fountain pen, an inkwell and a pocket watch. The cold machinery of a mind learning to justify murder "
+        "with logic. Every visible surface is completely blank and unmarked with no writing at all: the book "
+        "cover is plain bare material with no title, no lettering, no emblem and no ornament, no book spine is "
+        "visible anywhere, the scrolls are blank unmarked sheets, the notebook pages are entirely empty, and no "
+        "paper, cover or object carries any marks, symbols or characters whatsoever"
     ),
     "tk08_fragile_boundary_mirror": (
         "a tall clean plate glass mirror reflecting a calm Tokyo skyline, the glass cracked straight "
@@ -289,9 +291,10 @@ NO_REFERENCE = {
 # Script sinh: xoa file tho cu (vao .work/_cu/) roi sinh lai bang prompt da sua.
 # --------------------------------------------------------------------------
 REGEN = {
-    "tk08_moral_rationalization_books",     # chu AI (thuoc tinh nhac toi) tren giay
-    "tk08_apocalypse_prophecy_scroll",      # chu AI (thu phap) tren cuon
-    "tk08_weapons_of_mass_destruction",      # vet chu nho tren bang keo
+    # vong 3 (01/12/2026 18:5x): gáy 2 cuốn sách da có nét chữ giả (vụn ~25 px,
+    # lộ rõ ở bản QC tăng sáng) -> đổi bố cục theo A11 #188 (sách nằm ngửa,
+    # gáy quay đi / ẩn) rồi sinh lại.
+    "tk08_moral_rationalization_books",
 }
 
 

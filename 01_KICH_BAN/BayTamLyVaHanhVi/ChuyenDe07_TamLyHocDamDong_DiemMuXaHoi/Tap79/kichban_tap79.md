@@ -229,6 +229,67 @@ Một tập thể dung dưỡng cho cái xấu sẽ sớm muộn gì cũng bị 
 Minh bạch và dám đối diện với sự thật chính là con đường an toàn nhất cho tất cả mọi người!
 Tôi sẽ luôn giữ cho mình sự kiên định để không bị cuốn vào những cái bẫy đồng lõa tinh vi chốn công sở!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện lịch sử về Joe Valachi 1963 và hậu quả vụ bê bối Rampart LAPD)*:
+Lịch sử tội phạm học ghi nhận rằng bức tường im lặng dù kiên cố đến đâu cũng có ngày sụp đổ khi lợi ích cá nhân bị đe dọa hoặc lương tri thức tỉnh.
+Năm 1963, Joe Valachi — một thành viên cấp thấp của gia tộc tội phạm Genovese — đã trở thành người đầu tiên trong lịch sử Mafia Mỹ công khai phá vỡ lời thề im lặng Omertà trước Tiểu ban Điều tra Thượng viện do Thượng nghị sĩ John McClellan chủ trì.
+Được truyền hình trực tiếp trên toàn quốc, lời khai của Valachi lần đầu tiên vén màn bí mật về cấu trúc "Năm gia tộc" tại New York và đưa khái niệm "Cosa Nostra" ra ánh sáng công lý.
+Hơn ba thập kỷ sau, một bức tường im lặng khác — lần này nằm ngay trong lực lượng thực thi pháp luật — cũng sụp đổ tại Los Angeles trong vụ bê bối Rampart cuối thập niên 1990.
+Khi sĩ quan Rafael Pérez thuộc đơn vị chống băng đảng CRASH bị bắt quả tang đánh cắp ma túy từ kho tang vật, anh ta đã chọn hợp tác với công tố viên để đổi lấy mức án nhẹ hơn.
+Những lời thú tội của Pérez về việc dàn dựng chứng cứ giả, bắn người vô cớ và khai man trước tòa đã gây ra một cơn địa chấn tư pháp thực sự.
+Hậu quả là hơn 100 bản án hình sự liên quan đến đơn vị này đã buộc phải hủy bỏ, và thành phố Los Angeles phải chi trả khoảng 125 triệu đô la tiền bồi thường dân sự cho các nạn nhân bị oan sai!
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "Lòng trung thành độc hại" - Toxic Loyalty)*:
+Cả Omertà trong thế giới ngầm lẫn "Bức tường xanh im lặng" trong ngành cảnh sát đều vận hành dựa trên một loại keo dán tâm lý gọi là "Lòng trung thành độc hại".
+Nhóm người trong cuộc tự xây dựng một bộ quy tắc đạo đức riêng biệt, tách rời khỏi pháp luật xã hội: kẻ tố giác cái sai không bị coi là người bảo vệ công lý, mà bị gắn mác "kẻ phản bội" (rat / snitch).
+Nỗi sợ bị cô lập, bị tước đoạt danh dự nghề nghiệp hoặc bị trả thù khiến những người vốn ban đầu chỉ muốn làm tròn bổn phận dần dần trở thành đồng lõa thụ động.
+Khi một tổ chức đặt sự bảo vệ nội bộ lên trên sự thật và công lý, sự mục ruỗng từ bên trong là điều không thể tránh khỏi.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - cái giá của sự bao che)*:
+Con số hơn 100 bản án bị hủy và 125 triệu đô la tiền bồi thường ở vụ Rampart cho thấy cái giá phải trả cho sự im lặng đồng lõa là quá khủng khiếp.
+Người dân mất niềm tin vào pháp luật, còn những người vô tội thì mất đi cả cuộc đời.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - phân biệt trung thành và bao che)*:
+Chúng ta cần dạy cho thế hệ trẻ hiểu rõ ranh giới giữa lòng trung thành chân chính và sự bao che tội ác.
+Bảo vệ một người bạn khi họ làm sai không phải là tình nghĩa, mà là đẩy họ lún sâu hơn vào vũng lầy.
+
+**HOST** *(Kết nối sang phần tổng kết)*:
+Ánh sáng của sự minh bạch luôn là liều thuốc duy nhất chữa lành những tổ chức bị che phủ bởi bức tường im lặng.
+Hãy cùng bước vào hồi cuối để đúc kết những nguyên tắc bảo vệ sự liêm chính của mỗi cá nhân.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về áp lực tâm lý đối với người tố giác - Whistleblower)*:
+Các nghiên cứu tâm lý học tổ chức cho thấy những người dám phá vỡ bức tường im lặng thường phải đối mặt với sự căng thẳng tâm lý cực độ.
+Họ không chỉ chịu áp lực từ cấp trên mà còn từ chính những đồng nghiệp từng thân thiết — những người quay lưng vì sợ liên lụy.
+Tuy nhiên, về dài hạn, những người chọn đứng về phía sự thật lại có mức độ bình an nội tâm cao hơn hẳn so với những người sống trong sự dằn vặt của đồng lõa.
+
+**ĐIỀU TRA VIÊN** *(Ghi nhận giá trị của sự minh bạch trong hệ thống tư pháp)*:
+Sau vụ bê bối Rampart, sở cảnh sát Los Angeles và nhiều cơ quan thực thi pháp luật tại Mỹ đã phải áp dụng hệ thống giám sát độc lập, camera gắn trên người (body-worn cameras) và quy trình kiểm tra chéo nghiêm ngặt.
+Công nghệ minh bạch chính là công cụ hữu hiệu nhất để ngăn chặn sự hình thành của những "bức tường im lặng" mới.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đồng tình)*:
+Camera gắn người và cơ chế giám sát độc lập thực sự bảo vệ cả người dân lẫn những sĩ quan cảnh sát chân chính.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - ghi nhớ)*:
+Sự minh bạch luôn là người bạn đồng hành tin cậy nhất của công lý.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung hồ sơ biểu tượng Frank Serpico và Ủy ban Knapp 1971 tại NYPD)*:
+Nếu Joe Valachi phá vỡ Omertà vì sợ bị trả thù, còn Rafael Pérez khai báo để đổi lấy thỏa thuận giảm án, thì lịch sử ngành cảnh sát Mỹ còn ghi nhớ một biểu tượng hoàn toàn khác: sĩ quan **Frank Serpico** của Sở Cảnh sát New York (NYPD) đầu thập niên 1970.
+Serpico là một cảnh sát chìm từ chối nhận tiền hối lộ có hệ thống và quyết định đưa toàn bộ sự thật ra trước báo chí cùng Ủy ban điều tra Knapp năm 1971.
+Cái giá ông phải trả vô cùng khắc nghiệt: bị đồng nghiệp xa lánh, đe dọa, thậm chí bị thương nặng trong một vụ đột kích ma túy khi không nhận được sự hỗ trợ kịp thời từ đồng đội.
+Thế nhưng, sự kiên định đơn độc của Frank Serpico đã phơi bày nạn tham nhũng hệ thống và buộc NYPD phải thực hiện cuộc cải tổ lịch sử về kỷ luật nội bộ.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích động lực đạo đức của người tố giác chân chính)*:
+Câu chuyện của Frank Serpico cho thấy sự khác biệt giữa "lòng trung thành với nhóm" và "lòng trung thành với nguyên tắc".
+Những người dám phá vỡ bức tường im lặng vì công lý không phải là kẻ phản bội đồng đội; ngược lại, họ đang cứu lấy danh dự thực sự của nghề nghiệp mà mình đã tuyên thệ bảo vệ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - xúc động)*:
+Câu chuyện về Frank Serpico thực sự truyền cảm hứng mạnh mẽ. Phải có bản lĩnh lớn đến thế nào mới dám đứng một mình đối đầu với cả một hệ thống bao che như vậy.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Nhờ những người như ông mà chúng ta hiểu rằng sự liêm chính dù cô độc lúc đầu, nhưng cuối cùng luôn là thứ được lịch sử tôn vinh.
+
+**HOST** *(Chuyển tiếp tự nhiên sang Hồi 5)*:
+Từ bóng tối của Omertà đến ánh sáng của sự minh bạch, hãy cùng bước vào phần tổng kết của Tập 79.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG BẢO VỆ DANH DỰ TRƯỚC SỰ THA HÓA

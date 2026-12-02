@@ -62,6 +62,16 @@ Mỗi vết đâm thừa thãi là một tiếng thét của một mối quan h�
 Và nếu hung khí là vật dụng có sẵn trong nhà, xác suất người quen gây án lên tới hơn 95%.
 Hai vụ án kinh điển — vụ thảm sát bằng rìu của gia đình Borden năm 1892 và chuỗi tội ác của Edmund Kemper đầu thập niên 1970 — là hai ví dụ điển hình nhất về việc giải mã hiện trường Overkill để vạch trần những bi kịch gia đình chôn giấu suốt nhiều năm.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải thích cơ chế "Ngòi nổ cảm xúc" trong hiện trường Overkill)*:
+Khi nhìn thấy một hiện trường bạo lực thừa thãi, câu hỏi lớn nhất đặt ra là: Điều gì khiến một con người mất kiểm soát đến mức đó?
+Câu trả lời nằm ở sự tích tụ áp lực tâm lý kéo dài kết hợp với một "ngòi nổ" (Trigger) tức thời.
+Nạn nhân thường không phải là người lạ ngẫu nhiên, mà là người mang tính biểu tượng cho toàn bộ nỗi đau, sự sỉ nhục hoặc sự kiểm soát mà hung thủ phải chịu đựng suốt nhiều năm.
+Trong khoảnh khắc ngòi nổ kích hoạt, phần vỏ não trước trán — nơi kiểm soát lý trí và đạo đức — bị vô hiệu hóa hoàn toàn, nhường chỗ cho cơn bão thịnh nộ nguyên thủy.
+Đó là lý do tại sao ngay cả khi nạn nhân đã không còn khả năng phản kháng, hung thủ vẫn tiếp tục ra tay như thể đang chiến đấu với một bóng ma tâm lý bên trong chính mình.
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Hãy cùng ngược dòng thời gian về năm 1892 tại thị trấn Fall River để mở hồ sơ vụ án gia đình Borden — một trong những hiện trường Overkill bí ẩn nhất lịch sử tư pháp Mỹ.
+
 ---
 
 ## HỒI 2: VỤ ÁN MẠNG GIA ĐÌNH BORDEN NĂM 1892 — BÍ ẨN 40 NHÁT RÌU VÀ SỰ CĂM HỜN NÉN TRONG LÒNG NỮ NHI
@@ -244,6 +254,18 @@ Bạo lực gia đình luôn có xu hướng leo thang theo hình xoắn ốc: t
 Nếu bạn nhận thấy người bạn đời của mình có xu hướng bạo lực ngày càng tăng, hãy tìm kiếm sự giúp đỡ của chính quyền, các tổ chức bảo vệ phụ nữ và gia đình ngay lập tức.
 Đừng bao giờ đợi đến khi hiện trường biến thành thảm kịch Overkill mới tìm đường chạy trốn.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "Phi cá nhân hóa" và sự xóa nhòa khuôn mặt nạn nhân)*:
+Một trong những dấu hiệu đặc trưng nhất tại hiện trường bạo lực thừa thãi là việc hung thủ tập trung tấn công vào vùng mặt của nạn nhân hoặc dùng vải che kín mặt họ lại sau khi gây án.
+Trong tâm lý học pháp y, hành vi này phản ánh hai trạng thái cảm xúc sâu sắc:
+Thứ nhất, nếu hung thủ tấn công dồn dập vào khuôn mặt, điều đó cho thấy hắn có mối quan hệ cá nhân sâu sắc với nạn nhân và muốn xóa bỏ hoàn toàn danh tính của người đó.
+Thứ hai, nếu hắn che mặt nạn nhân lại, đó là dấu hiệu của cảm giác tội lỗi hoặc sự né tránh ánh nhìn phán xét từ người quen biết.
+Ngược lại, một tên cướp lạ mặt chỉ cần khống chế nạn nhân để lấy tài sản và bỏ chạy càng nhanh càng tốt, hoàn toàn không có nhu cầu cảm xúc để thực hiện những hành vi thừa thãi đó.
+
+**ĐIỀU TRA VIÊN** *(Ứng dụng thực tế trong việc khoanh vùng nghi phạm)*:
+Chính vì vậy, khi bước vào một hiện trường có dấu hiệu Overkill, câu hỏi đầu tiên của chúng tôi luôn là: "Ai là người có mối liên hệ tình cảm, mâu thuẫn tài chính hoặc ân oán sâu sắc nhất với nạn nhân?".
+Thống kê thực tế cho thấy phần lớn các vụ án bạo lực thừa thãi đều xuất phát từ người thân, người yêu cũ hoặc người quen biết lâu năm.
+Việc nhận diện đúng bản chất của Overkill giúp lực lượng điều tra không bị lạc hướng sang giả thuyết cướp của ngẫu nhiên và nhanh chóng tìm ra hung thủ thực sự.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG HÓA GIẢI "NGỌN NÚI LỬA CẢM XÚC" TRONG ĐỜI THƯỜNG
@@ -293,6 +315,33 @@ Nếu thấy những kiến thức này mang lại giá trị nhân văn sâu s�
 Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 68 — nơi chúng ta sẽ tìm hiểu về một dạng tội phạm vô cùng quái dị: Tâm Lý Kẻ Phóng Hỏa Có Hệ Thống (Serial Arson Profiling)!
 Chúc quý vị luôn an yên, sáng suốt và ngập tràn tình yêu thương trong cuộc sống.
 Hẹn gặp lại quý vị trong chuyên án tiếp theo của Amber Eyes.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về việc quản trị cơn giận và nhận diện dấu hiệu bạo lực)*:
+Bạo lực thừa thãi không bao giờ xuất hiện chỉ sau một đêm; nó luôn là kết quả của những cơn giận bị dồn nén và những ranh giới bị xâm phạm lặp đi lặp lại.
+Học cách lắng nghe cảm xúc của bản thân và tìm kiếm sự hỗ trợ tâm lý kịp thời là cách tốt nhất để ngăn chặn ngọn núi lửa cảm xúc bùng phát.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên phòng vệ)*:
+Khi nhận thấy bất kỳ dấu hiệu mất kiểm soát hành vi nào từ người xung quanh, hãy ưu tiên sự an toàn của bản thân lên hàng đầu và rời khỏi khu vực nguy hiểm ngay lập tức.
+Đừng bao giờ cố gắng tranh cãi tay đôi với một người đang ở trong trạng thái kích động cực độ.
+Sự bình tĩnh và khoảng cách an toàn luôn là lựa chọn khôn ngoan nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự đồng cảm và cảnh giác)*:
+Nhìn vào những hiện trường Overkill, tôi mới thấy sức tàn phá khủng khiếp của những cơn giận bị dồn nén quá lâu.
+Việc học cách giải tỏa cảm xúc lành mạnh không chỉ tốt cho bản thân mà còn bảo vệ những người xung quanh.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học nhận diện)*:
+Và quan trọng hơn, khi thấy ai đó có xu hướng bạo lực leo thang, chúng ta tuyệt đối không được chủ quan hay hy vọng họ sẽ tự thay đổi.
+Sự can thiệp kịp thời từ gia đình và pháp luật là cách duy nhất để ngăn chặn bi kịch.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh thông điệp chữa lành)*:
+Đúng vậy! Mỗi người đều cần học cách nhận diện ngọn núi lửa cảm xúc bên trong mình và tìm đến sự hỗ trợ chuyên môn khi cần thiết.
+Bạo lực không bao giờ là giải pháp cho bất kỳ nỗi đau nào.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã theo dõi Tập 67 của Amber Eyes.
+Qua vụ án gia đình Borden và hồ sơ của Edmund Kemper, chúng ta đã hiểu rõ cơ chế tâm lý đằng sau những hiện trường bạo lực thừa thãi.
+Hãy luôn quan tâm đến sức khỏe tinh thần của bản thân và những người thân yêu, đồng thời kiên quyết nói không với mọi hình thức bạo lực gia đình.
+Nếu quý vị thấy tập phim hôm nay mang lại nhiều giá trị, đừng quên nhấn thích và đăng ký kênh Amber Eyes nhé.
+Hãy chia sẻ tập phim này để lan tỏa thông điệp sống an toàn và tỉnh thức đến mọi người.
 Chúc quý vị một ngày an lành và bình an trong tâm hồn.
 Xin chào và hẹn gặp lại quý vị.
 

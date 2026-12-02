@@ -1,7 +1,7 @@
 # KỊCH BẢN CHI TIẾT TẬP 70: SỰ TIẾN HÓA CỦA HỒ SƠ TÂM LÝ HỌC HIỆN ĐẠI (EVOLUTION OF BEHAVIORAL PROFILING)
 **Chuyên đề 06:** Tâm Lý Học Hiện Trường & Dấu Vết Hành Vi Pháp Y  
 **Tập 70:** Sự Tiến Hóa Của Hồ Sơ Tâm Lý Học Hiện Đại (Evolution of Behavioral Profiling)  
-**Thời lượng dự kiến:** ~25–26 phút (~200 câu thoại chuẩn)  
+**Thời lượng dự kiến:** ~30 phút (~240 câu thoại chuẩn)  
 **Hồ sơ án trọng điểm:** John E. Douglas, Robert K. Ressler & Tiến sĩ Ann Wolbert Burgess; Hành trình hình thành Đơn vị Khoa học Hành vi FBI (BSU Quantico); Phân loại Tội phạm Giết người Hàng loạt & Tương lai Trí tuệ Nhân tạo Pháp y  
 **Tài liệu tham chiếu:** John Douglas & Mark Olshaker (Mindhunter), Robert Ressler (Whoever Fights Monsters), Ann Burgess (Sexual Homicide: Patterns and Motives), FBI BSU/BAU Archives.
 
@@ -60,6 +60,20 @@ Cách kẻ thủ ác tiếp cận nạn nhân, cách hắn kiểm soát không g
 Hồ sơ tâm lý không nhằm mục đích chỉ đích danh họ tên hay số chứng minh thư của thủ phạm; nó giúp thu hẹp diện tình nghi từ hàng ngàn người xuống một nhóm đối tượng cụ thể nhất để lực lượng trinh sát thực địa tập trung vây bắt.
 Nó tiết lộ độ tuổi, nghề nghiệp, tình trạng hôn nhân và thậm chí cả loại phương tiện mà kẻ thủ ác đang sử dụng.
 
+**CHUYÊN GIA TÂM LÝ** *(Nhìn lại chặng đường 50 năm của ngành lập hồ sơ tâm lý)*:
+Trước thập niên 1970, khái niệm "lập hồ sơ tâm lý tội phạm" gần như không tồn tại trong từ điển của cảnh sát truyền thống.
+Các điều tra viên thời đó chỉ dựa vào bằng chứng vật lý hữu hình như dấu vân tay, vết máu hoặc lời khai nhân chứng trực tiếp.
+Khi đối mặt với những kẻ sát nhân hàng loạt không có động cơ tư lợi rõ ràng, hệ thống điều tra truyền thống hoàn toàn rơi vào bế tắc.
+Sự ra đời của Đơn vị Khoa học Hành vi FBI tại tầng hầm Quantico đã mở ra một kỷ nguyên mới: kỷ nguyên đọc vị tâm trí kẻ thủ ác thông qua chính những hành vi chúng để lại tại hiện trường.
+Từ những cuộc phỏng vấn đầu tiên đầy tranh cãi với các tử tù khét tiếng, các đặc vụ đã xây dựng nên một hệ thống lý luận khoa học vững chắc được áp dụng trên toàn thế giới ngày nay.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự háo hức trước tập tổng kết)*:
+Nghe thật sự truyền cảm hứng!
+Tôi rất muốn biết những người tiên phong ở Quantico đã vượt qua sự hoài nghi của đồng nghiệp như thế nào để biến tâm lý học hành vi thành vũ khí phá án lợi hại đến vậy.
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Hãy cùng bước vào Hồi 2 để chứng kiến cuộc đối thoại lịch sử giữa Đặc vụ John Douglas và Edmund Kemper — bước ngoặt định hình toàn bộ phương pháp luận của ngành Mindhunter.
+
 ---
 
 ## HỒI 2: EDMUND KEMPER VÀ BƯỚC NGOẶT ĐỐI THOẠI ĐỊNH HÌNH PHƯƠNG PHÁP LUẬN
@@ -116,6 +130,13 @@ Khoa học hành vi giúp các điều tra viên đứng vững trước sức �
 Đó là giá trị nhân văn và thực tiễn to lớn nhất của ngành tâm lý học tội phạm!
 Khi chúng ta phán xét bằng cảm xúc, kẻ thủ ác sẽ luôn tìm thấy nơi ẩn náu an toàn nhất sau lưng những định kiến xã hội.
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung vai trò lịch sử của Tiến sĩ Ann Wolbert Burgess tại Quantico)*:
+Nhắc đến sự ra đời của Đơn vị Khoa học Hành vi FBI tại Quantico vào thập niên 1970, sẽ là thiếu sót lớn nếu không nhắc đến Tiến sĩ Ann Wolbert Burgess — nữ giáo sư chuyên ngành điều dưỡng tâm thần đến từ Boston.
+Khi John Douglas và Robert Ressler mang những cuộn băng phỏng vấn tù nhân thô sơ từ các nhà tù về tầng hầm Quantico, chính Tiến sĩ Burgess là người đã nhận ra kho báu dữ liệu này cần một khung phương pháp luận khoa học chặt chẽ.
+Bà đã cùng hai đặc vụ thiết kế bộ câu hỏi phỏng vấn tiêu chuẩn dài năm mươi bảy trang để thu thập dữ liệu đồng nhất về tuổi thơ, động cơ, cách chọn nạn nhân và hành vi tại hiện trường của các phạm nhân.
+Không chỉ vậy, bà còn giúp nhóm xin được nguồn tài trợ từ Viện Tư pháp Quốc gia Mỹ và đưa các phát hiện của họ lên các tạp chí khoa học y khoa uy tín.
+Nhờ sự kết hợp giữa kinh nghiệm thực địa của cảnh sát và tư duy học thuật của Tiến sĩ Burgess, hồ sơ tâm lý tội phạm đã chính thức thoát khỏi cái bóng của "trực giác cá nhân" để trở thành một ngành khoa học thực chứng.
+
 ---
 
 ## HỒI 3: ROBERT RESSLER VÀ NGHỆ THUẬT PHỎNG VẤN TÂM LÝ TÙ NHÂN
@@ -169,6 +190,11 @@ Nếu chúng ta không có đủ sự tỉnh táo và bản lĩnh để nhìn th
 Sự thật luôn giản dị, nhưng cần một cái đầu lạnh để nhận diện nó!
 Chúng ta cần học cách quan sát hành vi thực tế hơn là lắng nghe những lời thêu dệt hoa mỹ đầy kịch tính.
 
+**ĐIỀU TRA VIÊN** *(Bổ sung bước chuyển mình từ BSU đến NCAVC năm 1984)*:
+Từ những cuộc phỏng vấn đầy căng thẳng trong phòng giam của Robert Ressler và John Douglas, thành quả lớn nhất đã ra đời vào năm 1984: Trung tâm Phân tích Tội phạm Bạo lực Quốc gia (NCAVC) chính thức được thành lập tại Quantico.
+Trung tâm này đóng vai trò là bộ não điều phối quốc gia, kết nối dữ liệu từ hệ thống Vi-CAP với các chuyên gia phân tích hành vi để hỗ trợ điều tra những vụ án phức tạp nhất trên toàn thế giới.
+Ngày nay, di sản của họ vẫn tiếp tục sống mãi, kết hợp cùng công nghệ trí tuệ nhân tạo và phân tích dữ liệu lớn để giải mã những dấu vết tâm lý tinh vi nhất của tội phạm hiện đại.
+
 ---
 
 ## HỒI 4: KHOA HỌC HỒ SƠ TÂM LÝ TƯƠNG LAI — TỪ QUANTICO ĐẾN TRÍ TUỆ NHÂN TẠO VÀ THẦN KINH PHÁP Y
@@ -212,6 +238,18 @@ Mỗi bước tiến của khoa học chính là một rào chắn vững chắc
 Công nghệ phải luôn phục vụ cho công lý và bảo vệ phẩm giá con người, chứ không được phép biến thành công cụ định kiến hay áp bức.
 Đó là thông điệp đẹp đẽ nhất mà hành trình lịch sử của các bậc tiền bối Mindhunter để lại cho thế hệ mai sau!
 Khoa học chỉ thực sự tỏa sáng rực rỡ nhất khi nó được dẫn đường bởi lòng trắc ẩn và đạo đức con người.
+
+**CHUYÊN GIA TÂM LÝ** *(Tổng kết sự chuyển dịch từ "Trực giác" sang "Khoa học Hành vi Thực chứng")*:
+Nhìn lại suốt chiều dài lịch sử hơn nửa thế kỷ của ngành lập hồ sơ tâm lý tội phạm, chúng ta thấy một cuộc cách mạng nhận thức vĩ đại:
+Từ những ngày đầu tiên tại tầng hầm Quantico vào năm 1972, khi John Douglas và Robert Ressler chỉ có những cuốn sổ tay ghi chép và máy ghi âm băng cassette, cho đến ngày nay với hệ thống dữ liệu Vi-CAP, phần mềm định vị không gian Rigel và trí tuệ nhân tạo.
+Nhưng có một chân lý cốt lõi chưa bao giờ thay đổi: máy móc chỉ là công cụ hỗ trợ, còn khả năng thấu hiểu bản chất con người mới là linh hồn của công tác phá án.
+Mười tập phim của Chuyên đề 06 đã đưa chúng ta đi qua mọi ngóc ngách của hiện trường: từ phân loại Có tổ chức hay Vô tổ chức, phân biệt Thủ đoạn và Chữ ký, bóc trần Hiện trường giả, cho đến giải mã Ngôn ngữ học pháp y.
+Tất cả đều hướng tới một mục đích duy nhất: không để bất kỳ nạn nhân nào phải ra đi trong im lặng, và không để bất kỳ kẻ thủ ác nào có thể ẩn mình mãi mãi sau lớp mặt nạ.
+
+**ĐIỀU TRA VIÊN** *(Lời nhắn nhủ nghề nghiệp khép lại Chuyên đề 06)*:
+Đối với những người làm công tác điều tra, mỗi hiện trường là một lời cầu cứu thầm lặng của sự thật.
+Khi chúng ta giữ được cái đầu lạnh để phân tích dữ kiện khách quan và trái tim nóng để kiên trì đi đến tận cùng công lý, ánh sáng sự thật chắc chắn sẽ chiến thắng bóng tối.
+Và đối với quý vị khán giả, việc trang bị tư duy quan sát hiện trường và nhận diện hành vi chính là chiếc khiên vững chắc nhất để bảo vệ bản thân và gia đình mình.
 
 ---
 
@@ -262,6 +300,41 @@ Xin chào tạm biệt và hẹn gặp lại quý vị trong Chuyên đề 07 �
 Chúc quý vị luôn bình an, an toàn, hạnh phúc và tràn đầy năng lượng tích cực bên những người thân yêu.
 Hẹn gặp lại quý vị trong chuyên án tiếp theo của Amber Eyes.
 Chúc quý vị một ngày an lành và tràn ngập niềm vui bên gia đình.
+**CHUYÊN GIA TÂM LÝ** *(Lời tri ân và nhắn nhủ khép lại Chuyên đề 06)*:
+Khép lại mười tập phim của Chuyên đề 06, điều quý giá nhất mà chúng ta nhận được không chỉ là những câu chuyện phá án ly kỳ.
+Đó là khả năng thấu hiểu sâu sắc hơn về tâm lý con người, về ranh giới mong manh giữa thiện và ác, và về giá trị của sự đồng cảm.
+Khoa học tâm lý hành vi ra đời không phải để gieo rắc nỗi sợ hãi, mà để giúp chúng ta sống tỉnh táo hơn, nhân ái hơn và an toàn hơn.
+
+**ĐIỀU TRA VIÊN** *(Lời chào tạm biệt Chuyên đề 06)*:
+Dù công nghệ điều tra có tiến xa đến đâu trong tương lai, trái tim và khối óc của người chiến sĩ bảo vệ công lý vẫn luôn là yếu tố quyết định.
+Xin cảm ơn quý vị đã luôn tin tưởng và đồng hành cùng chúng tôi suốt chặng đường vừa qua.
+Mỗi tập phim là một nỗ lực không ngừng nghỉ của toàn thể đội ngũ nhằm mang lại những kiến thức chuẩn xác và nhân văn nhất.
+Chúng tôi tin rằng sự hiểu biết về tâm lý học tội phạm sẽ giúp xã hội ngày càng trở nên an toàn và tốt đẹp hơn.
+Hãy luôn giữ vững ngọn lửa tri thức và tinh thần cảnh giác trong cuộc sống hàng ngày.
+Sự đồng hành của quý vị chính là nguồn động lực quý giá nhất đối với chúng tôi.
+Chúc quý vị luôn bình an, hạnh phúc và thành công trên mọi nẻo đường.
+Một lần nữa, xin chân thành cảm ơn và hẹn gặp lại quý vị ở những hành trình tiếp theo.
+Trân trọng kính chào tạm biệt!
+Hẹn gặp lại quý vị!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - cảm xúc khép lại chuyên đề)*:
+Mười tập phim của Chuyên đề 06 trôi qua thật nhanh nhưng để lại quá nhiều bài học sâu sắc!
+Từ một người hoàn toàn mù mờ về hiện trường vụ án, giờ đây tôi đã hiểu được cách các chuyên gia đọc vị tâm trí tội phạm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - sự biết ơn)*:
+Xin cảm ơn Host, Chuyên gia và Điều tra viên đã mang đến những kiến thức khoa học vừa chuẩn xác vừa gần gũi với đời sống.
+Những kỹ năng tự vệ tâm lý học được từ chuyên đề này chắc chắn sẽ giúp ích cho chúng tôi rất nhiều.
+
+**CHUYÊN GIA TÂM LÝ** *(Lời nhắn nhủ cuối chuyên đề)*:
+Chính sự ham học hỏi và tinh thần cảnh giác của quý vị khán giả là thành công lớn nhất của Chuyên đề 06.
+Hãy luôn giữ vững ngọn lửa tri thức và lòng nhân ái trên mọi hành trình phía trước.
+
+**HOST** *(Lời chào kết)*:
+Hành trình của Chuyên đề 06 xin phép được khép lại tại đây, mở ra những chuyên đề mới sâu sắc và hấp dẫn hơn nữa trên kênh Amber Eyes.
+Từ tầng hầm Quantico năm 1972 cho đến kỷ nguyên trí tuệ nhân tạo ngày nay, ngọn lửa đam mê tìm kiếm sự thật của những người làm công tác phân tích hành vi vẫn chưa bao giờ tắt.
+Chúng tôi xin gửi lời tri ân sâu sắc đến quý khán giả đã luôn lắng nghe, suy ngẫm và lan tỏa những giá trị nhân văn của kênh suốt mười tập phim vừa qua.
+Mỗi lượt thích, mỗi bình luận góp ý và mỗi lượt chia sẻ của quý vị chính là động lực to lớn nhất để đội ngũ Amber Eyes tiếp tục sản xuất những nội dung chất lượng hơn nữa.
+Đừng quên nhấn đăng ký kênh và bật chuông thông báo để cùng chúng tôi bước vào Chuyên đề 07 đầy hứa hẹn trong thời gian tới.
 Xin chân thành cảm ơn sự đồng hành quý báu của toàn thể quý khán giả.
 Hãy luôn giữ vững sự tỉnh thức và lòng trắc ẩn trong trái tim mình.
 

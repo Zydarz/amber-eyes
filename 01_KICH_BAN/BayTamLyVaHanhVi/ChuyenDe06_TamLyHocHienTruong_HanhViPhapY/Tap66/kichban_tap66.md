@@ -61,6 +61,19 @@ Dù hắn có giấu kỹ đến đâu dưới gầm sàn hay trong ngăn kéo b
 Bởi vì đối với một điều tra viên giàu kinh nghiệm, chiếc hộp đó chính là bản cáo trạng không thể chối cãi.
 Hai vụ án kinh điển của Jeffrey Dahmer tại Milwaukee và Dennis Rader — tức sát thủ BTK — là hai bức tranh tâm lý hoàn hảo minh chứng cho sức mạnh chi phối khủng khiếp của Souvenir và Trophy.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân biệt rõ ranh giới tâm lý giữa Souvenir và Trophy)*:
+Nhiều khán giả thường gộp chung vật lưu niệm và chiến tích làm một, nhưng trong tâm lý học pháp y FBI, chúng đại diện cho hai nhu cầu cảm xúc khác nhau:
+Vật lưu niệm (Souvenir) thường là những đồ vật cá nhân gắn với ký ức về nạn nhân, giúp hung thủ duy trì ảo tưởng về một mối quan hệ hoặc sự sở hữu tinh thần.
+Trong khi đó, Chiến tích (Trophy) lại mang ý nghĩa của một cuộc chinh phục, giống như chiếc cúp chiến thắng của thợ săn treo trên tường để khẳng định quyền lực tối thượng.
+Dù ở dạng nào, sự hiện diện của những món đồ này trong nhà riêng của nghi phạm luôn là dấu hiệu của một nhân cách lệch lạc sâu sắc, nơi con người bị vật hóa thành công cụ thỏa mãn bản ngã.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - rùng mình trước sự ám ảnh)*:
+Thật đáng sợ khi nghĩ rằng có những kẻ giữ lại đồ vật của nạn nhân như giữ một báu vật quý giá!
+Chính sự ám ảnh bệnh hoạn đó lại trở thành bằng chứng không thể chối cãi tố cáo chúng trước tòa.
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Hãy cùng bước vào Hồi 2 để giải mã căn hộ 213 của Jeffrey Dahmer — nơi nỗi sợ bị bỏ rơi đã biến thành một bảo tàng ký ức kinh hoàng nhất lịch sử nước Mỹ.
+
 ---
 
 ## HỒI 2: JEFFREY DAHMER — VƯƠNG QUỐC CỦA NHỮNG KÝ ỨC VÀ NỖI SỢ BỊ BỎ RƠI TỘT CÙNG
@@ -238,6 +251,19 @@ Thủ phạm thường hứa hẹn sẽ xóa bỏ nếu nạn nhân nghe lời, 
 Chúng giữ lại những bức ảnh đó giống như Dennis Rader giữ lại những chiếc hộp kho báu để tiếp tục gieo rắc nỗi sợ hãi.
 Lời khuyên duy nhất của chúng tôi là: Tuyệt đối không thỏa hiệp với kẻ tống tiền; hãy dũng cảm cắt đứt và nhờ pháp luật can thiệp ngay lập tức.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải thích cơ chế tâm lý "Tái hiện ảo tưởng" qua vật lưu niệm)*:
+Tại sao những kẻ sát nhân lại sẵn sàng chấp nhận rủi ro bị cảnh sát phát hiện chỉ để giữ lại một chiếc nhẫn rẻ tiền hay một tấm thẻ căn cước của nạn nhân?
+Câu trả lời nằm ở cơ chế tâm lý học gọi là "Tái hiện ảo tưởng" (Fantasy Re-enactment).
+Trong khoảng thời gian giữa các vụ án, khi cảm giác quyền lực bắt đầu phai nhạt và thực tại nhàm chán quay trở lại, kẻ thủ ác cần một vật neo hữu hình để kích hoạt lại toàn bộ cảm giác hưng phấn lúc gây án.
+Mỗi lần chạm vào vật lưu niệm hoặc ngắm nhìn chiến tích trong chiếc hộp bí mật, não bộ của chúng lại tiết ra một lượng lớn dopamine giống hệt như lúc đang khống chế nạn nhân.
+Nói cách khác, vật lưu niệm chính là "liều thuốc phiện tinh thần" giúp chúng kéo dài cơn say quyền lực mà không cần phải ra tay ngay lập tức.
+Tuy nhiên, cũng chính vì sự phụ thuộc tâm lý này mà chúng không bao giờ dám vứt bỏ những bằng chứng tố cáo chính mình.
+
+**ĐIỀU TRA VIÊN** *(Kinh nghiệm khám xét và truy tìm nơi cất giấu chiến tích)*:
+Khi nhận được lệnh khám xét nhà một nghi phạm trong các vụ án nghiêm trọng, các điều tra viên luôn đặc biệt chú ý đến những không gian riêng tư nhất: tầng hầm, gác mái, tủ khóa cá nhân tại nơi làm việc hoặc thậm chí là khoang lốp dự phòng trong xe hơi.
+Bởi vì chúng tôi hiểu rằng kẻ thủ ác có thể vứt bỏ hung khí ngay sau khi gây án, nhưng chúng gần như không bao giờ vứt bỏ chiến tích của mình.
+Khi tìm thấy những vật dụng cá nhân của nạn nhân nằm gọn gàng trong một chiếc hộp kín, đó chính là bản án đanh thép nhất khép lại mọi lời chối tội của hung thủ.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG NHẬN DIỆN "KẺ THU THẬP ĐỘC HẠI" TRONG ĐỜI THƯỜNG
@@ -290,6 +316,34 @@ Nếu thấy tập phim hôm nay mang lại những giá trị hữu ích cho cu
 Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 67 — nơi chúng ta sẽ tìm hiểu về một hiện trường tội ác vô cùng khốc liệt: Hiện Trường Bạo Lực Thừa Thãi (Overkill & Depersonalization)!
 Chúc quý vị luôn bình an, sáng suốt và trân trọng những giá trị đích thực của cuộc đời.
 Hẹn gặp lại quý vị trong chuyên án tiếp theo của Amber Eyes.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về ranh giới cá nhân)*:
+Trong các mối quan hệ hiện đại, sự kiểm soát và chiếm hữu thường được ngụy trang dưới danh nghĩa của tình yêu thương.
+Khi ai đó cố tình giữ lại những hình ảnh nhạy cảm, tin nhắn riêng tư hoặc đồ vật cá nhân của bạn như một công cụ đe dọa, đó không còn là tình cảm mà là biểu hiện của tâm lý chiếm hữu độc hại.
+Hãy luôn bảo vệ dữ liệu cá nhân và thiết lập ranh giới rõ ràng ngay từ những dấu hiệu đầu tiên.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên pháp lý)*:
+Nếu bạn đang bị đe dọa hoặc tống tiền bằng những "vật lưu niệm" riêng tư, hãy lưu giữ toàn bộ bằng chứng tin nhắn và trình báo ngay cho cơ quan công an.
+Pháp luật luôn đứng về phía những người dũng cảm lên tiếng.
+Đừng bao giờ im lặng chịu đựng sự đe dọa chỉ vì sợ hãi hay xấu hổ.
+Sự bảo vệ tốt nhất luôn bắt đầu từ hành động quyết đoán của chính bạn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự tỉnh thức)*:
+Thật sự tập phim hôm nay đã giúp tôi hiểu rõ ranh giới giữa tình cảm chân thành và sự chiếm hữu bệnh hoạn!
+Không ai có quyền coi người khác là một món đồ vật hay một chiến tích để cất giữ cả.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học bảo vệ dữ liệu)*:
+Trong thời đại số, việc bảo vệ hình ảnh và thông tin cá nhân lại càng quan trọng hơn bao giờ hết.
+Hãy luôn nói không với những yêu cầu kiểm soát quá mức ngay từ những ngày đầu tiên.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết giá trị tự do cá nhân)*:
+Tình yêu lành mạnh luôn mang lại cảm giác an toàn và tự do phát triển cho cả hai phía.
+Bất kỳ mối quan hệ nào khiến bạn cảm thấy sợ hãi, bị kiểm soát hoặc bị đe dọa bằng quá khứ đều là dấu hiệu cần phải rời bỏ ngay lập tức.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã đồng hành cùng Amber Eyes trong Tập 66.
+Hy vọng những phân tích về tâm lý vật lưu niệm và chiến tích qua hai hồ sơ Jeffrey Dahmer và Dennis Rader đã giúp quý vị nhận diện rõ hơn những dấu hiệu chiếm hữu độc hại.
+Hãy luôn trân trọng giá trị bản thân và kiên quyết bảo vệ ranh giới an toàn của mình trong mọi mối quan hệ.
+Đừng quên nhấn thích, bình luận và đăng ký kênh Amber Eyes để đồng hành cùng chúng tôi trong những tập tiếp theo.
 Chúc quý vị một ngày an lành, tràn đầy năng lượng tích cực và luôn làm chủ cuộc sống của chính mình.
 Xin chào và hẹn gặp lại.
 

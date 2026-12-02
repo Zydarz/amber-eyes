@@ -117,10 +117,16 @@ Mary Vincent đã sống sót sau một vết thương mà 99% các bác sĩ ngo
 Bị chặt đứt hai cánh tay mà vẫn có thể dùng bùn đất để tự cầm máu và trèo lên vách núi cao 10 mét!
 Đó không chỉ là một phép màu; đó là sức mạnh vĩ đại của ý chí muốn sống và khát khao đòi lại công lý!
 Một cô bé 15 tuổi đã làm được điều mà ngay cả những người lính dạn dày chiến trường cũng khó lòng làm được!
+Và điều làm tôi rùng mình nhất là khoảnh khắc đầu tiên khi chiếc xe van dừng lại: Chỉ vì người đàn ông kia trông giống một người ông hiền từ, Mary đã sợ rằng từ chối sẽ là bất lịch sự!
+Chính xã hội đã vô tình dạy cho những đứa trẻ ngoan rằng "phải biết nghe lời người lớn", và kẻ săn mồi đã lợi dụng chính bài học đạo đức đó làm vũ khí giết người!
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học đắt giá về sự cảnh giác trước người lạ)*:
 Nhưng cái giá phải trả cho một lần cả nể bước lên xe người lạ là quá đắt!
 Lawrence Singleton sau đó đã bị bắt giữ và bị kết án 14 năm tù nhờ chính lời khai dũng cảm của Mary Vincent trước tòa.
+Điều khiến dư luận nước Mỹ phẫn nộ tột cùng là vì cải tạo tốt, tên ác quỷ này chỉ ngồi tù hơn 8 năm rồi được ân xá vào năm 1987.
+Và đúng như các chuyên gia tâm lý tội phạm cảnh báo, bản chất săn mồi không bao giờ tự biến mất: đến năm 1997, Singleton lại tiếp tục sát hại một phụ nữ tại bang Florida và lần này mới phải nhận án tử hình.
+Còn Mary Vincent, cô gái bước ra từ vực thẳm của cái chết, đã từ chối để bi kịch định nghĩa cuộc đời mình.
+Cô lắp tay giả, trở thành một họa sĩ tài năng và là nhà hoạt động kiên cường bảo vệ quyền lợi cho các nạn nhân bị bạo hành.
 Bi kịch của Mary Vincent là lời cảnh tỉnh đanh thép nhất cho tất cả chúng ta: Đừng bao giờ đánh cược mạng sống của mình cho sự lịch thiệp với một người xa lạ!
 
 ---
@@ -221,6 +227,71 @@ Không có sự lịch thiệp nào đáng giá bằng mạng sống của các 
 Tôi sẽ hướng dẫn các con và em gái của mình cách từ chối một cách dứt khoát mà không cần phải áy náy hay xấu hổ.
 Dũng khí nói "Không" chính là tấm khiên vững chắc nhất bảo vệ các bạn trẻ bước vào đời!
 Sự an toàn phải luôn luôn được đặt lên trên sự lễ phép mù quáng trong các tình huống tiếp xúc với người lạ!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - băn khoăn về áp lực từ người quen và đồng nghiệp)*:
+Nhưng thưa chuyên gia, với người lạ ngoài đường thì tôi có thể lạnh lùng quay lưng bỏ đi.
+Còn nếu người đang ép tôi vào "Cạm Bẫy Sự Lịch Thiệp" lại là một người hàng xóm, một đồng nghiệp mới, hoặc một người quen sơ vừa mới gặp thì sao?
+Tôi rất sợ nếu mình từ chối thẳng thừng thì sẽ bị mang tiếng là kiêu căng, khó gần, rồi sau này khó nhìn mặt nhau!
+
+**CHUYÊN GIA TÂM LÝ** *(Giải mã tâm lý sợ bị cô lập và cách từ chối khéo léo nhưng kiên quyết)*:
+Đây chính là điểm yếu mà rất nhiều kẻ săn mồi quen biết tận dụng!
+Thống kê tội phạm học cho thấy: Phần lớn các vụ xâm hại và bạo lực xảy ra không phải từ một người lạ hoàn toàn trong con hẻm tối, mà từ những người có quen biết sơ giao hoặc người trong cùng cộng đồng.
+Họ lợi dụng chính nỗi sợ "mất lòng" và "khó nhìn mặt nhau" của bạn để từng bước vượt qua ranh giới.
+Để phá vỡ cái bẫy này, bạn hãy sử dụng kỹ thuật "Từ Chối Kèm Ranh Giới Cứng" (Firm Boundary Refusal):
+Bạn không cần phải gào thét hay xúc phạm đối phương; bạn chỉ cần giữ giọng nói bình tĩnh, ánh mắt thẳng thắn và nói: "Cảm ơn anh đã có ý tốt, nhưng tôi có nguyên tắc riêng là không đi chung xe vào buổi tối".
+Hoặc: "Tôi không cảm thấy thoải mái với việc này, anh vui lòng dừng lại".
+Nếu đối phương là người đàng hoàng, họ sẽ lập tức xin lỗi và lùi lại vì họ tôn trọng nguyên tắc của bạn.
+Ngược lại, nếu họ bắt đầu chế giễu, giận dữ, hoặc nói rằng bạn "làm quá lên rồi đấy":
+Đó chính là bằng chứng rõ ràng nhất cho thấy họ chưa từng tôn trọng bạn, và việc bạn giữ khoảng cách với họ là hoàn toàn chính xác!
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ bài học từ các vụ án lợi dụng lòng tin quen biết)*:
+Trong hồ sơ điều tra của chúng tôi, có rất nhiều nạn nhân đã bước lên xe của người quen sơ chỉ vì "ngại từ chối sợ người ta tự ái".
+Và cũng có rất nhiều người bị dụ vào phòng riêng chỉ vì "sợ mang tiếng là bất lịch sự với cấp trên hoặc đối tác".
+Hãy nhớ một quy tắc an ninh bất di bất dịch:
+Không một mối quan hệ xã giao, công việc hay hàng xóm nào có giá trị ngang bằng với sự an toàn thân thể của bạn!
+Nếu một người chỉ vì bạn từ chối đi nhờ xe hay từ chối uống thêm một ly rượu mà trở mặt thù ghét bạn, thì người đó vốn dĩ không xứng đáng nằm trong mạng lưới quan hệ của bạn.
+Ngoài ra, khi đi gặp gỡ đối tác hoặc người mới quen, hãy luôn chủ động phương tiện di chuyển của riêng mình.
+Đừng bao giờ giao quyền kiểm soát tay lái và lộ trình di chuyển của bạn vào tay người khác!
+Khi bạn tự lái xe hoặc tự gọi xe công nghệ có chia sẻ hành trình cho người thân, bạn đang nắm giữ 80 phần trăm quyền chủ động thoát hiểm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - chia sẻ cách áp dụng ngay trong đời sống)*:
+Tôi thấy nguyên tắc "chủ động phương tiện di chuyển của riêng mình" cực kỳ thiết thực!
+Trước đây mỗi lần đi liên hoan hay gặp gỡ, tôi hay nể lời đi nhờ xe người khác cho tiện.
+Từ nay tôi sẽ tự đi xe của mình hoặc tự đặt xe riêng, vừa thoải mái giờ giấc, vừa không bao giờ rơi vào thế bị động như trường hợp đáng tiếc của các nạn nhân!
+
+**HOST** *(Tổng kết phần thực hành Hồi 4)*:
+Quý vị và các bạn thân mến, sự lịch thiệp đích thực là sự tôn trọng lẫn nhau giữa hai con người tự do.
+Nó không phải là sợi dây xích trói buộc bạn phải phục tùng những yêu cầu khiến bạn bất an.
+Hãy học cách mỉm cười, nói lời cảm ơn, nhưng vẫn giữ vững cánh cửa ranh giới của mình đóng chặt trước mọi sự xâm lấn.
+Khi bạn dám từ chối không cả nể, bạn đang gửi đi một thông điệp mạnh mẽ rằng: Bạn là người làm chủ cuộc đời mình, không phải một con mồi dễ bị thao túng.
+Và đó chính là tấm khiên vững chắc nhất bảo vệ bạn trước mọi cạm bẫy của sự lịch thiệp giả tạo.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - tổng kết thêm các tình huống đời thường hay gặp)*:
+Tôi nhận ra cạm bẫy lịch thiệp còn xuất hiện ở những nơi rất quen thuộc như trong thang máy, trên xe khách đường dài, hoặc thậm chí ngay tại quán cà phê.
+Nhiều khi một người lạ ngồi xuống bàn bên cạnh và bắt chuyện quá thân mật, hỏi han đủ thứ về công việc, chỗ ở, rồi mời đồ uống.
+Trước đây tôi hay ngại ngùng trả lời cho qua chuyện vì sợ người ta bảo mình chảnh chọe.
+Bây giờ tôi biết mình hoàn toàn có quyền đeo tai nghe vào, nói ngắn gọn "Xin lỗi, tôi đang bận làm việc" rồi chuyển sang bàn khác gần quầy thu ngân.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung nguyên tắc "Quyền Im Lặng Trong Giao Tiếp Xã Giao")*:
+Hoàn toàn đúng! Bạn không bao giờ có nghĩa vụ phải cung cấp thông tin cá nhân hay duy trì cuộc trò chuyện với bất kỳ người lạ nào chỉ để làm hài lòng họ.
+Sự riêng tư của bạn là tài sản bất khả xâm phạm.
+Nếu ai đó cố tình hỏi sâu về lịch trình sinh hoạt, nơi ở hay tình trạng sống một mình của bạn:
+Hãy lập tức sử dụng câu trả lời mơ hồ hoặc từ chối thẳng thắn.
+Một người tôn trọng bạn sẽ không bao giờ tò mò quá mức về những thông tin nhạy cảm đó ngay từ lần gặp đầu tiên.
+
+**ĐIỀU TRA VIÊN** *(Nhắc nhở thêm về thói quen chia sẻ thông tin trên mạng)*:
+Ngoài giao tiếp trực tiếp, các bạn cũng cần đặc biệt cảnh giác với việc đăng tải lịch trình cá nhân theo thời gian thực lên mạng xã hội.
+Đừng check-in địa điểm quán cà phê bạn đang ngồi một mình, đừng chụp ảnh lộ số nhà, biển số xe hay thẻ nhân viên công ty.
+Những mẩu thông tin tưởng chừng vô hại đó lại là mảnh ghép quý giá giúp kẻ xấu xây dựng hồ sơ theo dõi bạn.
+Bảo vệ sự an toàn bắt đầu từ việc giữ kín những thông tin định vị cá nhân!
+
+**HOST** *(Nhấn mạnh thông điệp chuyển tiếp)*:
+Sự tỉnh táo trong cả đời thực lẫn không gian mạng sẽ giúp bạn luôn đi trước kẻ săn mồi một bước.
+Đừng bao giờ để sự cả nể nhất thời đánh đổi lấy sự bình an dài lâu của chính mình.
+Hãy luôn giữ vững quyền kiểm soát không gian và thông tin cá nhân của bạn!
+Đừng bao giờ để nỗi sợ bị đánh giá làm lu mờ tiếng nói cảnh báo của trực giác.
+Mỗi lần bạn dám nói "Không" đúng lúc, bạn đang tự tay bảo vệ tương lai của chính mình.
+Và bây giờ, hãy cùng chúng tôi bước vào Hồi 5 để tổng kết lại bộ cẩm nang thoát khỏi bẫy lịch thiệp trong Tập 82!
 
 ---
 

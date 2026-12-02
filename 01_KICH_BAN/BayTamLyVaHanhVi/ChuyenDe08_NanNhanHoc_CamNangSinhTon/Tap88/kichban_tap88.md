@@ -151,6 +151,10 @@ Cấp độ 3: Rủi Ro Cao (High Risk Victim).
 Là những người thường xuyên làm việc trong môi trường rủi ro (quán bar, vũ trường, sòng bạc), lạm dụng rượu bia, đi nhờ xe người lạ, có lịch trình sống thất thường, sống cô lập và không có người thân liên lạc thường xuyên.
 Kẻ săn mồi cơ hội (Opportunistic Predator) luôn tìm kiếm nạn nhân Cấp độ 3!
 Bởi vì việc tiếp cận và khống chế một nạn nhân Cấp độ 3 đòi hỏi ít công sức nhất và mang lại rủi ro bị bắt thấp nhất cho kẻ thủ ác!
+Cơ sở khoa học của Ma trận này bắt nguồn từ "Thuyết Hoạt Động Thường Nhật" (Routine Activity Theory) do hai nhà tội phạm học Lawrence Cohen và Marcus Felson công bố năm 1979:
+Họ chứng minh rằng một tội ác chỉ xảy ra khi ba yếu tố cùng hội tụ tại một thời điểm và không gian: Thứ nhất là Kẻ phạm tội có động cơ; Thứ hai là Mục tiêu phù hợp; và Thứ ba là Sự vắng mặt của Người giám hộ có khả năng bảo vệ (như ánh sáng, camera, cảnh sát, hoặc người đi đường).
+Chúng ta không thể tự tay xóa bỏ hoàn toàn kẻ phạm tội có động cơ khỏi xã hội.
+Nhưng chúng ta hoàn toàn có quyền chủ động giảm thiểu "Tính phù hợp của mục tiêu" và gia tăng "Sự hiện diện của người giám hộ" thông qua lịch trình an toàn và mạng lưới kết nối!
 
 **ĐIỀU TRA VIÊN** *(Rà soát 4 điểm mù an ninh cá nhân phổ biến nhất hiện nay)*:
 Từ thực tiễn điều tra các vụ án mất tích và tấn công cá nhân trong thời đại số, chúng tôi cảnh báo bốn điểm mù an ninh nguy hiểm nhất:
@@ -224,6 +228,74 @@ Tôi sẽ cài đặt ngay tính năng SOS khẩn cấp trên điện thoại ch
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - thay đổi tư duy an ninh)*:
 Việc làm ngẫu nhiên hóa lịch trình đi lại là một ý tưởng cực kỳ thông minh.
 Nó không chỉ giúp mình an toàn hơn mà còn làm cho cuộc sống mỗi ngày trở nên mới mẻ và thú vị hơn nữa!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về việc cân bằng giữa cảnh giác và tận hưởng cuộc sống)*:
+Thưa chuyên gia, khi nghe về Ma trận Đánh giá Rủi ro Nạn nhân, tôi thấy hơi lo lắng:
+Liệu việc lúc nào cũng phải thay đổi lịch trình, kiểm tra cửa nẻo và đề phòng xung quanh có khiến cuộc sống của mình trở nên căng thẳng và mệt mỏi quá mức không?
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích sự khác biệt giữa "Cảnh giác tỉnh táo" và "Hoang tưởng mệt mỏi")*:
+Đây là một băn khoăn rất tự nhiên!
+Sự khác biệt nằm ở chỗ: Hoang tưởng là khi bạn sống trong nỗi sợ hãi vô căn cứ và luôn nghĩ cả thế giới đang rình rập hại mình.
+Còn Cảnh giác tỉnh táo (Situational Awareness) giống như việc bạn thắt dây an toàn mỗi khi lên xe ô tô:
+Bạn thắt dây an toàn không phải vì bạn sợ hãi phát điên rằng mình sắp gặp tai nạn, mà là để bạn có thể yên tâm lái xe và tận hưởng chuyến đi!
+Khi những thói quen an toàn — như khóa cửa, không đi đường tối một mình, thay đổi lộ trình chạy bộ — đã trở thành phản xạ tự nhiên, não bộ bạn sẽ không còn tốn năng lượng để lo âu nữa.
+Ngược lại, bạn sẽ cảm thấy tự tin và bình an hơn rất nhiều vì biết mình đang làm chủ rủi ro!
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ về sức mạnh của "Mạng Lưới Giám Sát Xã Hội" — Social Guardianship)*:
+Ngoài việc tự bảo vệ mình, đừng bao giờ đánh giá thấp sức mạnh của cộng đồng xung quanh bạn!
+Theo Thuyết Hoạt Động Thường Nhật, sự hiện diện của "Người giám hộ có khả năng bảo vệ" là yếu tố răn đe tội phạm hiệu quả nhất.
+Hãy xây dựng thói quen chào hỏi hàng xóm, bảo vệ tòa nhà và nhân viên cửa hàng gần nơi bạn sống.
+Khi bạn có một mạng lưới quen biết tại khu vực mình sinh sống, bạn không còn là một cá nhân cô lập dễ bị tấn công nữa.
+Kẻ xấu luôn tránh xa những khu vực mà cư dân có sự kết nối và để ý lẫn nhau!
+
+**HOST** *(Đúc kết phần thực hành Hồi 4)*:
+Quý vị thân mến, an toàn cá nhân không phải là một gánh nặng, mà là nền tảng của sự tự do.
+Khi bạn biết cách quản trị rủi ro thông minh, bạn đang tự tay đóng lại những cánh cửa cơ hội của tội phạm.
+Hãy biến sự cảnh giác thành một thói quen nhẹ nhàng nhưng vững chắc mỗi ngày!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - chia sẻ về việc tự đánh giá rủi ro cho bản thân và gia đình)*:
+Nghe xong Ma trận Đánh giá Rủi ro và Thuyết Hoạt động Thường nhật, tôi bỗng nhận ra mình cần phải rà soát lại ngay thói quen sinh hoạt của chính mình!
+Ví dụ như thói quen đi làm về khuya nhưng lại hay đi tắt qua con hẻm tối cho gần, hoặc sống một mình nhưng ít khi khóa chốt an toàn bên trong cửa.
+Chỉ cần thay đổi vài thói quen nhỏ đó thôi là mình đã tự giảm được rất nhiều rủi ro rồi!
+
+**CHUYÊN GIA TÂM LÝ** *(Gợi ý bài tập "Kiểm Toán An Ninh Cá Nhân" — Personal Security Audit)*:
+Rất tuyệt vời! Mỗi tháng một lần, quý vị hãy dành mười phút để thực hiện bài "Kiểm Toán An Ninh Cá Nhân":
+Hãy tự hỏi ba câu hỏi:
+Câu 1: Lộ trình đi lại hàng ngày của mình có đoạn nào quá vắng vẻ, thiếu ánh sáng hoặc camera không?
+Câu 2: Có ai trong gia đình hoặc bạn bè thân thiết biết lịch trình cơ bản và nơi ở hiện tại của mình không?
+Câu 3: Mình đã cài đặt sẵn phím tắt gọi khẩn cấp trên điện thoại và chia sẻ vị trí cho người tin cậy khi đi xa chưa?
+Chỉ cần trả lời tốt ba câu hỏi này, bạn đã tự động hạ thấp Chỉ số Rủi ro Nạn nhân của mình xuống mức tối thiểu!
+
+**ĐIỀU TRA VIÊN** *(Nhắc nhở về sự chủ động trong mọi hoàn cảnh)*:
+Hãy nhớ: Kẻ săn mồi luôn tìm kiếm con đường ít kháng cự nhất.
+Khi bạn chủ động nâng cao hàng rào bảo vệ xung quanh mình, bạn đã tự động loại tên mình ra khỏi danh sách mục tiêu của chúng!
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và bây giờ, hãy cùng chúng tôi bước vào Hồi 5 để tổng kết bộ cẩm nang làm chủ ma trận an toàn trong Tập 88!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ về việc áp dụng Ma trận Rủi ro cho cả gia đình)*:
+Sau tập hôm nay, tôi sẽ cùng gia đình ngồi lại để rà soát toàn bộ các thói quen sinh hoạt hàng ngày: Từ việc lắp thêm đèn cảm biến ở cổng, thống nhất giờ giấc báo tin khi về khuya, cho đến việc lưu số điện thoại khẩn cấp của công an khu vực.
+An toàn không phải là việc của riêng một cá nhân, mà là sự phối hợp của cả gia đình!
+
+**CHUYÊN GIA TÂM LÝ** *(Khẳng định sức mạnh của thói quen an toàn tập thể)*:
+Hoàn toàn chính xác! Khi cả gia đình cùng chia sẻ nhận thức về an toàn, mỗi thành viên sẽ trở thành một "Người giám hộ có khả năng bảo vệ" cho nhau.
+Sự gắn kết đó không chỉ làm giảm thiểu rủi ro xuống mức thấp nhất, mà còn mang lại cảm giác bình an và tin cậy sâu sắc trong mái ấm của bạn!
+
+**ĐIỀU TRA VIÊN** *(Chốt lại thông điệp phòng ngừa)*:
+Phòng ngừa chủ động luôn là chiến thắng vĩ đại nhất trước tội phạm!
+Đừng đợi đến khi biến cố xảy ra mới bắt đầu xây dựng hàng rào bảo vệ.
+
+**HOST** *(Dẫn vào Hồi 5)*:
+Hãy cùng Amber Eyes bước vào phần tổng kết cuối cùng của Tập 88 ngay sau đây!
+Xin mời quý vị cùng theo dõi!
+Quản trị rủi ro cá nhân không phải là sống trong sợ hãi, mà là sống một cách thông minh và chủ động.
+Khi bạn giảm thiểu những điểm mù an ninh, bạn đang tự tay bảo vệ tương lai của chính mình.
+Hãy biến sự cảnh giác thành một thói quen tự nhiên như hơi thở mỗi ngày.
+Đừng bao giờ giao phó sự an toàn của bản thân cho sự may rủi.
+Mỗi bước chuẩn bị nhỏ hôm nay đều có thể cứu mạng bạn trong những tình huống bất ngờ nhất.
+Hãy luôn kết nối chặt chẽ với gia đình và cộng đồng xung quanh.
+Sự chủ động chính là chìa khóa vàng của mọi cẩm nang sinh tồn.
+Hãy cùng lắng nghe phần tổng kết cuối cùng ngay sau đây!
 
 ---
 

@@ -78,6 +78,14 @@ Khi bước vào hiện trường, điều tra viên không chỉ nhìn bằng �
 Hung thủ đến từ hướng nào, đứng ở đâu lâu nhất, phản ứng ra sao khi có tiếng động bất ngờ, và tâm trạng của hắn lúc rời đi là bình tĩnh hay hoảng loạn.
 Tất cả những câu hỏi đó đều được giải đáp thông qua lăng kính của tâm lý học hiện trường.
 
+**HOST** *(Đặt vấn đề kết nối vào Hồi 2)*:
+Và để thấy rõ sự đối lập kinh ngạc giữa hai thái cực tâm lý này, chúng ta không thể chỉ dừng lại ở lý thuyết suông.
+Chúng ta cần bước thẳng vào hai hồ sơ vụ án có thật đã làm rúng động nước Mỹ thập niên 1970.
+Một bên là kẻ sát nhân có học thức, lịch thiệp, biến chiếc xe hơi của mình thành cỗ máy săn mồi di động với sự tính toán lạnh lùng đến từng chi tiết.
+Bên kia là một tâm trí vỡ vụn vì hoang tưởng, hành động bộc phát trong cơn cuồng loạn và bỏ lại hiện trường ngập tràn dấu vết sinh học.
+Sự tương phản giữa Ted Bundy và Richard Chase chính là minh chứng sống động nhất cho thấy: mỗi hiện trường tội ác đều mang dấu vân tay tâm lý độc bản của kẻ đã tạo ra nó.
+Nào, hãy cùng mở hồ sơ đầu tiên trong Hồi 2 ngay sau đây.
+
 ---
 
 ## HỒI 2: HỒ SƠ TED BUNDY — HIỆN TRƯỜNG CÓ TỔ CHỨC CỦA KẺ ÁI KỶ QUYẾN RŨ
@@ -270,6 +278,35 @@ Tôi thấy bài học lớn nhất là: Hiểu được sự khác nhau giữa 
 Đối với kẻ có tổ chức: Phải luôn cảnh giác trước những lời đường mật và những cái bẫy nhờ vả lịch thiệp.
 Đối với kẻ vô tổ chức: Phải luôn chủ động khóa cửa, tránh xa những khu vực tối tăm và không bao giờ tạo cơ hội cho những kẻ điên loạn tiếp cận mình.
 Mỗi người dân trang bị thêm một chút kiến thức này chính là tự dựng lên một lá chắn thép bảo vệ chính mình.
+
+**CHUYÊN GIA TÂM LÝ** *(Mở rộng góc nhìn về "Điểm mù xã hội" đối với kẻ có tổ chức)*:
+Tuy nhiên, phòng vệ trước kẻ có tổ chức lại đòi hỏi một kỹ năng tâm lý tinh tế hơn nhiều: đó là vượt qua "Hiệu ứng Hào quang".
+Trong đời sống thường nhật, chúng ta có xu hướng tin tưởng ngay lập tức những người ăn mặc chỉn chu, nói năng lịch thiệp, có học vấn cao hoặc tỏ ra yếu thế cần giúp đỡ.
+Ted Bundy đã khai thác triệt để điểm mù này của tâm lý con người.
+Khi một người lạ mặt tiếp cận bạn ở bãi đỗ xe hoặc khu vực vắng người và nhờ bạn giúp đỡ một việc gì đó — dù họ có vẻ ngoài tử tế đến đâu — nguyên tắc vàng là giữ khoảng cách an toàn ít nhất hai mét.
+Bạn hoàn toàn có thể từ chối khéo léo hoặc đề nghị gọi bảo vệ, nhân viên an ninh gần nhất đến hỗ trợ thay vì tự mình bước lại gần xe của họ.
+Lòng tốt là điều đáng quý, nhưng lòng tốt thiếu sự cảnh giác trước người lạ trong không gian khép kín chính là cái bẫy nguy hiểm nhất.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung quy tắc quan sát môi trường xung quanh)*:
+Hãy tập thói quen quan sát "360 độ" mỗi khi bước ra khỏi tòa nhà, trung tâm thương mại hay bãi đỗ xe vào buổi tối.
+Kẻ có tổ chức luôn tìm kiếm những nạn nhân đang mất tập trung — chẳng hạn như vừa đi vừa cắm cúi nhìn vào màn hình điện thoại hoặc đeo tai nghe chống ồn.
+Chỉ cần bạn ngẩng cao đầu, quan sát xung quanh và thể hiện sự chủ động, bạn đã tự động loại mình ra khỏi danh sách mục tiêu dễ dàng của kẻ săn mồi.
+Đó là cách ứng dụng trực tiếp tâm lý học hiện trường vào việc tự bảo vệ bản thân mỗi ngày.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - tổng kết nhận thức)*:
+Thật sự qua tập mở màn Chuyên đề 06 này, tôi đã thay đổi hoàn toàn cách nhìn về hiện trường vụ án.
+Trước đây tôi chỉ thấy sự hỗn loạn và đáng sợ, nhưng bây giờ tôi hiểu rằng mỗi chi tiết đều là một thông điệp tâm lý rõ ràng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học thực tiễn)*:
+Điều quan trọng nhất đối với người dân bình thường là nhận diện được sự khác biệt giữa hai kiểu mối nguy hiểm:
+Một bên là sự bộc phát mất kiểm soát từ những khu vực thiếu an toàn, bên kia là sự tiếp cận ngọt ngào nhưng đầy toan tính.
+Biết cách giữ ranh giới và khóa chặt cửa nhà chính là hai lớp khiên bảo vệ cơ bản nhất.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết cuối cùng)*:
+Đúng như vậy! Tâm lý học hiện trường không phải là môn khoa học xa vời chỉ nằm trong phòng thí nghiệm của FBI.
+Nó là công cụ giúp chúng ta đọc vị môi trường xung quanh, nhận diện rủi ro sớm hơn và bảo vệ sự bình yên cho chính gia đình mình.
+Khi bạn hiểu cách kẻ xấu tư duy và hành động, bạn sẽ không bao giờ trở thành mục tiêu thụ động của chúng nữa.
+Hãy luôn giữ sự tỉnh táo và lòng tin vào trực giác cảnh báo của bản thân.
 
 ---
 

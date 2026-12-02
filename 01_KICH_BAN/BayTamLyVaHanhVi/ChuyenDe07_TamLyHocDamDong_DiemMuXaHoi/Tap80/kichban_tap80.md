@@ -231,6 +231,67 @@ Nếu chúng ta chỉ nhìn vào những hạt bụi đen, chúng ta sẽ bỏ l
 Chúng ta không thể để những kẻ thao túng truyền thông cướp đi niềm tin và tình yêu thương của chúng ta đối với cuộc đời!
 Tôi sẽ chọn cách tập trung vào những tấm gương người tốt việc tốt và lan tỏa những năng lượng tích cực cho những người xung quanh!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung bối cảnh Thuyết Gieo Mầm George Gerbner và chiến dịch Willie Horton 1988)*:
+Để khép lại Chuyên đề 07 bằng một góc nhìn toàn diện, chúng ta hãy điểm lại nền tảng khoa học và chính trị của việc thao túng nỗi sợ hãi.
+Từ những năm 1970, giáo sư George Gerbner cùng các cộng sự đã phát triển Thuyết Gieo Mầm (Cultivation Theory), chỉ ra rằng việc tiếp xúc lâu dài với các nội dung bạo lực trên truyền hình sẽ âm thầm định hình lại nhận thức của khán giả về thực tại.
+Hệ quả trực tiếp là "Hội chứng Thế giới Đáng sợ" (Mean World Syndrome): người xem tin rằng xã hội ngoài kia đầy rẫy hiểm nguy và tội ác rình rập ở mọi góc phố, cao hơn gấp nhiều lần so với số liệu thống kê thực tế.
+Và trong cuộc bầu cử Tổng thống Mỹ năm 1988 giữa George H.W. Bush và Michael Dukakis, chiến dịch quảng cáo xoay quanh trường hợp của Willie Horton đã biến nỗi sợ hãi đó thành vũ khí chính trị sắc bén.
+Willie Horton là một tù nhân đang thụ án chung thân tại Massachusetts nhưng đã bỏ trốn và gây án nghiêm trọng trong thời gian được nghỉ phép cuối tuần theo một chương trình có từ trước nhiệm kỳ của Dukakis.
+Những đoạn quảng cáo phát sóng liên tục với hình ảnh gương mặt của Horton đã đánh trúng vào tâm lý bất an của cử tri, khiến cuộc tranh luận chính sách bị thu hẹp thành nỗi sợ hãi về an ninh đường phố.
+Hiệu ứng Willie Horton sau đó đã kéo dài hàng thập kỷ, thúc đẩy làn sóng ban hành các đạo luật trừng phạt cứng rắn và gia tăng tỷ lệ giam giữ hàng loạt tại Mỹ.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế khai thác nỗi sợ trong truyền thông hiện đại)*:
+Não bộ con người tiến hóa để ưu tiên chú ý đến các mối đe dọa sinh tồn — đó gọi là "Thiên kiến tiêu cực" (Negativity Bias).
+Những nhà sản xuất nội dung giật gân hay các chiến lược gia truyền thông hiểu rất rõ điểm yếu này: một bản tin gieo rắc nỗi sợ luôn có tỷ lệ nhấp chuột và chia sẻ cao gấp nhiều lần một bản tin bình an.
+Khi chúng ta sống trong trạng thái lo âu thường trực do Hội chứng Thế giới Đáng sợ gây ra, khả năng tư duy phản biện bị suy giảm, và chúng ta dễ dàng chấp nhận những giải pháp cực đoan hoặc đánh mất sự tin tưởng vào đồng loại.
+Nhận diện được cơ chế này chính là bước đầu tiên để chúng ta giành lại quyền làm chủ tâm trí của mình.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học về chế độ "ăn kiêng thông tin")*:
+Từ nay tôi sẽ áp dụng chế độ "ăn kiêng thông tin" cho chính mình: hạn chế xem các tin tức giật gân, câu view trước khi đi ngủ để không bị rơi vào Hội chứng Thế giới Đáng sợ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khép lại hành trình Chuyên đề 07)*:
+Đi qua suốt 10 tập của Chuyên đề 07, từ Kitty Genovese đến George Gerbner, tôi nhận ra kẻ thù lớn nhất đôi khi không phải là tội phạm ngoài kia, mà là sự tê liệt và hoảng loạn trong chính tâm trí đám đông.
+
+**HOST** *(Kết nối sang phần tổng kết Chuyên đề 07)*:
+Đó cũng là thông điệp xuyên suốt mà Amber Eyes muốn gửi gắm qua toàn bộ hành trình Chuyên đề 07: Tâm Lý Học Đám Đông và Điểm Mù Xã Hội.
+Hãy cùng bước vào hồi cuối để tổng kết lại Tập 80 và khép lại chuyên đề đầy ý nghĩa này.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về cách xây dựng "Hệ miễn dịch thông tin")*:
+Để không bị thao túng bởi nỗi sợ hãi trên truyền thông, mỗi người cần xây dựng cho mình một "Hệ miễn dịch thông tin" gồm ba lớp:
+Lớp thứ nhất là tách biệt giữa "cảm xúc giật gân" của tiêu đề và "dữ liệu thống kê thực tế" của xã hội.
+Lớp thứ hai là đa dạng hóa nguồn tin, không chỉ đọc những trang chuyên khai thác mặt tối và bi kịch.
+Lớp thứ ba là kết nối nhiều hơn với cộng đồng thực tế ngoài đời, nơi lòng tốt và sự bình yên vẫn diễn ra mỗi ngày.
+
+**ĐIỀU TRA VIÊN** *(Ghi nhận góc nhìn thực tế từ số liệu an ninh)*:
+Thực tế thống kê tội phạm học tại nhiều quốc gia cho thấy tỷ lệ tội phạm bạo lực trong nhiều thập kỷ qua có xu hướng giảm hoặc ổn định, trái ngược hoàn toàn với cảm giác bất an mà các bản tin giật gân tạo ra.
+Hiểu đúng con số thực tế sẽ giúp chúng ta cảnh giác vừa đủ để tự bảo vệ mình, mà không rơi vào hoang mang cực đoan.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ghi nhớ)*:
+Ba lớp miễn dịch thông tin thực sự rất dễ áp dụng trong cuộc sống hàng ngày.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Tỉnh táo trước tin tức cũng chính là cách bảo vệ sức khỏe tinh thần cho cả gia đình.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung "Thiên kiến Sẵn có" của Daniel Kahneman & Amos Tversky)*:
+Lý do khoa học sâu xa khiến Thuyết Gieo Mầm của George Gerbner hiệu quả đến vậy nằm ở một cơ chế nhận thức do hai nhà tâm lý học đoạt giải Nobel — Daniel Kahneman và Amos Tversky — phát hiện: đó là **Thiên kiến Sẵn có** (Availability Heuristic).
+Não bộ con người đánh giá mức độ nguy hiểm của một sự việc không dựa trên xác suất thống kê lạnh lùng, mà dựa trên việc hình ảnh về sự việc đó có "dễ dàng bật lên trong trí nhớ" hay không!
+Nếu tối nào bạn cũng xem ba bản tin về cướp giật hay bạo lực trên mạng xã hội, những hình ảnh đó nằm sẵn ngay trên bề mặt ký ức của bạn.
+Khi bước ra đường, não bộ lập tức kết luận rằng rủi ro đang ở mức báo động đỏ — dù thực tế xác suất thống kê có thể thấp hơn rất nhiều so với những rủi ro đời thường như tai nạn giao thông hay bệnh tim mạch.
+
+**ĐIỀU TRA VIÊN** *(Ghi nhận tác động đến chính sách an ninh)*:
+Điều nguy hiểm là Thiên kiến Sẵn có không chỉ ảnh hưởng đến người dân bình thường mà còn tác động ngược lại vào các quyết định chính sách công.
+Khi dư luận hoảng loạn vì một vụ án cá biệt được phát đi phát lại như trường hợp Willie Horton năm 1988, các nhà làm luật thường chịu áp lực phải ban hành những biện pháp cứng rắn theo cảm tính thay vì đầu tư vào phòng ngừa tội phạm bền vững từ gốc rễ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngộ ra)*:
+Thiên kiến Sẵn có giải thích đúng y chang cảm giác của tôi mỗi lần đọc báo mạng buổi tối: đọc xong cứ thấy ra đường đâu đâu cũng nguy hiểm, dù khu phố mình sống bao năm nay vẫn rất yên bình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết hành trình)*:
+Hiểu được cách não bộ bị đánh lừa bởi hình ảnh lặp đi lặp lại giúp tôi biết cách tự kiểm soát "thực đơn thông tin" mỗi ngày để giữ tâm trí sáng suốt.
+
+**HOST** *(Chuyển tiếp sang hồi kết của Chuyên đề 07)*:
+Và khi chúng ta làm chủ được thông tin mình tiếp nhận, chúng ta cũng làm chủ được nỗi sợ hãi của chính mình.
+Hãy cùng bước vào phần tổng kết cuối cùng của Tập 80 để khép lại Chuyên đề 07 đầy cảm xúc này.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG BẢO VỆ TÂM TRÍ TRƯỚC BÃO TRUYỀN THÔNG

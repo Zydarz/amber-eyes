@@ -218,6 +218,73 @@ Sự tỉnh táo và thói quen chờ đợi thông tin chính thống từ côn
 Chúng ta không thể để lòng nhân ái và sự quan tâm đến xã hội của mình bị lợi dụng bởi những kẻ trục lợi truyền thông giật gân.
 Im lặng trước những tin đồn vô căn cứ và chỉ chia sẻ sự thật đã được kiểm chứng chính là hành động văn minh nhất của một cư dân mạng thời đại số!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung số liệu thực tế của đại án McMartin và bước ngoặt Alford plea năm 2011)*:
+Để hình dung hết mức độ tàn phá của một cơn hoảng loạn đạo đức, chúng ta hãy nhìn vào những con số lạnh lùng của hồ sơ tư pháp.
+Vụ án trường mầm non McMartin tại Manhattan Beach, California kéo dài suốt 7 năm trời, từ 1983 đến 1990, tiêu tốn khoảng 15 triệu đô la ngân sách công và trở thành phiên tòa hình sự dài nhất, tốn kém nhất lịch sử nước Mỹ thời điểm đó.
+Hàng trăm cáo buộc rùng rợn về đường hầm bí mật và nghi lễ ma quỷ được đưa ra, nhưng cuối cùng không có bất kỳ bằng chứng vật lý nào được tìm thấy; tháng 1 năm 1990, toàn bộ các cáo buộc còn lại đối với Ray Buckey và mẹ ông là Peggy McMartin Buckey đều kết thúc bằng phán quyết trắng án hoặc hủy bỏ.
+Tương tự, ở vụ án West Memphis Three năm 1993, ba thiếu niên Damien Echols, Jason Baldwin và Jessie Misskelley Jr. bị kết án nặng nề dù không có một mẫu ADN nào tại hiện trường khớp với họ.
+Phải mất 18 năm ngồi tù oan, đến ngày 19 tháng 8 năm 2011, cả ba mới được trả tự do thông qua một thỏa thuận pháp lý đặc biệt gọi là "Alford plea".
+Theo cơ chế này, họ vẫn được quyền khẳng định mình hoàn toàn vô tội trước công chúng, nhưng trên giấy tờ pháp lý phải thừa nhận rằng cơ quan công tố có đủ chứng cứ để có thể kết tội họ nếu mở lại phiên tòa mới.
+Đó là một cái kết đầy cay đắng: họ được tự do, nhưng vết nhơ hồ sơ và 18 năm tuổi trẻ bị đánh cắp bởi định kiến đám đông thì không bao giờ lấy lại được.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "mớm cung" và sự lây lan ký ức giả)*:
+Một trong những bài học tâm lý học pháp y lớn nhất từ vụ McMartin chính là sự nguy hiểm của kỹ thuật thẩm vấn dẫn dắt đối với trẻ nhỏ.
+Khi người lớn — dù với thiện chí bảo vệ trẻ em — liên tục đặt những câu hỏi gợi ý, khen thưởng khi trẻ trả lời theo kịch bản có sẵn và tỏ ra thất vọng khi trẻ nói "không có gì xảy ra", trí nhớ non nớt của trẻ sẽ tự động kiến tạo nên những ký ức giả.
+Trong tâm lý học xã hội, Stanley Cohen đã chỉ ra rằng mọi cơn hoảng loạn đạo đức đều cần một "con quỷ dân gian" (folk devil) — một nhóm người yếu thế hoặc khác biệt để xã hội trút toàn bộ nỗi sợ hãi vô hình lên đó.
+Ở McMartin là những người trông trẻ; ở West Memphis là những thiếu niên nghe nhạc heavy metal và mặc đồ đen.
+Khi đám đông đã chọn xong "con quỷ", mọi bằng chứng ngoại phạm đều bị phớt lờ, và mọi sự hoài nghi khoa học đều bị chụp mũ là vô cảm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về cái giá của sự vội vàng)*:
+Mười tám năm tuổi trẻ của ba con người bị chôn vùi chỉ vì cộng đồng tin vào tin đồn và định kiến về trang phục, âm nhạc.
+Con số 15 triệu đô la ở vụ McMartin cũng cho thấy khi hệ thống tư pháp bị cảm xúc đám đông dẫn dắt, cả xã hội đều phải trả giá đắt.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về tư duy phản biện)*:
+Điều đáng sợ nhất là những người tham gia vào cơn hoảng loạn đó đều tin rằng mình đang làm điều đúng đắn.
+Chính vì vậy, chúng ta càng phải giữ cho mình một cái đầu lạnh, luôn đòi hỏi chứng cứ thực nghiệm trước khi tin vào bất kỳ câu chuyện giật gân nào.
+
+**HOST** *(Kết nối sang phần tổng kết)*:
+Lịch sử đã trả giá quá đắt để dạy cho nhân loại bài học về sự tỉnh táo trước những cơn bão cảm xúc tập thể.
+Bây giờ, chúng ta hãy cùng nhìn lại toàn bộ bức tranh của Tập 73 và trang bị những nguyên tắc bảo vệ lý trí cho chính mình.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về cơ chế "Thiên kiến xác nhận" trong hoảng loạn đạo đức)*:
+Một khi cơn hoảng loạn đạo đức đã bùng phát, cộng đồng sẽ rơi vào cái bẫy của "Thiên kiến xác nhận" (Confirmation Bias).
+Mọi chi tiết mơ hồ nhất — từ một bức vẽ nguệch ngoạc của trẻ em cho đến một chiếc áo phông màu đen — đều bị diễn giải theo hướng khẳng định cho nỗi sợ hãi có sẵn.
+Ngược lại, mọi bằng chứng khoa học hay lời khai ngoại phạm đều bị gạt bỏ vì không khớp với kịch bản mà đám đông đang tin tưởng.
+Khi cảm xúc sợ hãi lấn át tư duy phân tích, con người không còn đi tìm sự thật nữa, mà chỉ đi tìm sự xác nhận cho nỗi tức giận của mình.
+
+**ĐIỀU TRA VIÊN** *(Nhấn mạnh vai trò của quy trình tố tụng độc lập)*:
+Chính vì lý do đó, trong tố tụng hình sự hiện đại, nguyên tắc suy đoán vô tội và sự độc lập của hội đồng xét xử trước áp lực dư luận là bức tường thành bảo vệ công lý.
+Một nền tư pháp chạy theo tiếng gào thét của đám đông ngoài phòng xử án chắc chắn sẽ tạo ra những bản án oan sai lịch sử như McMartin hay West Memphis Three.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm)*:
+Thiên kiến xác nhận thực sự đáng sợ vì nó khiến chúng ta tự tin tuyệt đối vào những điều hoàn toàn sai lầm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Giữ được sự hoài nghi lành mạnh và tôn trọng quy trình điều tra khoa học chính là cách bảo vệ những người vô tội.
+
+**HOST** *(Nhấn mạnh chuyển tiếp)*:
+Hãy cùng ghi nhớ những nguyên tắc cốt lõi sau đây để không bao giờ trở thành nạn nhân hay tác nhân của một cơn hoảng loạn đạo đức.
+
+**ĐIỀU TRA VIÊN** *(Bổ sung về ngòi nổ truyền thông "Michelle Remembers" 1980 và tiền lệ Salem 1692)*:
+Nếu truy ngược lại nguồn gốc của làn sóng "Satanic Panic" thập niên 1980, giới sử học đều chỉ vào một ngòi nổ truyền thông cụ thể: cuốn sách *Michelle Remembers* xuất bản năm 1980.
+Cuốn sách kể về những ký ức bị kìm nén của một bệnh nhân thông qua liệu pháp thôi miên, mô tả các nghi lễ tà giáo rùng rợn mà sau này nhiều cuộc điều tra độc lập đã chứng minh là không có bất kỳ bằng chứng lịch sử nào.
+Thế nhưng, các chương trình truyền hình thời đó đã liên tục mời tác giả lên sóng, biến một câu chuyện chưa kiểm chứng thành nỗi ám ảnh quốc gia.
+Nhìn rộng hơn, kịch bản này lặp lại gần như nguyên vẹn vụ án săn phù thủy Salem năm 1692 — nơi hàng chục người vô tội bị kết tội chỉ dựa trên lời khai cảm tính và nỗi sợ hãi tập thể.
+Công nghệ truyền thông thay đổi sau ba thế kỷ, nhưng tâm lý hoảng loạn của con người thì gần như không đổi.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh sự nguy hiểm của "Ký ức được phục hồi" thiếu kiểm chứng)*:
+Chính từ những thảm họa tư pháp như vụ McMartin, Hiệp hội Tâm lý học Hoa Kỳ sau này đã phải đưa ra cảnh báo nghiêm ngặt về kỹ thuật phỏng vấn dẫn dắt và liệu pháp "phục hồi ký ức".
+Trí nhớ con người không phải là một chiếc máy quay phim lưu giữ nguyên vẹn dữ liệu; nó là một quá trình tái cấu trúc rất dễ bị bóp méo bởi nỗi sợ và sự gợi ý từ người đối diện.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngỡ ngàng)*:
+Không ngờ cả một thập kỷ hoảng loạn và hàng loạt vụ án oan sai lại bắt nguồn từ một cuốn sách không có bằng chứng xác thực.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Từ Salem 1692 đến McMartin 1983, bài học vẫn chỉ có một: khi nỗi sợ thay thế bằng chứng, công lý sẽ chết.
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và giờ đây, hãy cùng đúc kết những nguyên tắc giữ vững lý trí để không bao giờ bị cuốn vào những cuộc săn phù thủy thời hiện đại.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG GIỮ VỮNG LÝ TRÍ GIỮA ĐÁM ĐÔNG

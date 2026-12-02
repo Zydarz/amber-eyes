@@ -227,6 +227,67 @@ Một hành động dũng cảm nhỏ bé có thể cứu vãn cả một tập 
 Từ nay, tôi sẽ luôn ghi nhớ rằng không có bất kỳ chiếc áo đồng phục hay chức danh quyền lực nào có thể tước đi quyền phán xét đúng sai của chính bản thân mình!
 Sự phục tùng chỉ có giá trị khi nó phục vụ cho những điều lương thiện và đúng đắn!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ liệu thực nghiệm của Stanley Milgram 1961–1963 và phiên tòa Jerusalem)*:
+Để thấy rõ sức nặng của những con số trong phòng thí nghiệm Yale, chúng ta hãy điểm lại chi tiết thực nghiệm của giáo sư Stanley Milgram khởi đầu từ năm 1961 và công bố năm 1963.
+Trong thiết lập cơ bản, người tham gia được yêu cầu nhấn các công tắc điện áp tăng dần từ 15 vôn lên đến mức tối đa là 450 vôn mỗi khi "người học" trả lời sai.
+Điều gây chấn động toàn thế giới không phải là có vài cá nhân tàn nhẫn nhấn đến cùng, mà là có tới 65% những công dân bình thường đã đi hết thang đo đến mức 450 vôn — mức được ghi rõ là nguy hiểm chết người — chỉ vì người mặc áo blouse trắng đứng bên cạnh nói rằng "thí nghiệm đòi hỏi anh phải tiếp tục".
+Song song với kết quả thực nghiệm đó, tại Jerusalem năm 1961, triết gia Hannah Arendt đã ngồi dự phiên tòa xét xử Adolf Eichmann — một trong những kiến trúc sư hậu cần chủ chốt của thảm họa diệt chủng.
+Trong cuốn sách xuất bản năm 1963 mang tên "Eichmann tại Jerusalem: Báo cáo về sự tầm thường của cái ác", bà nhận xét rằng Eichmann không hề giống một con quái vật điên loạn như người ta tưởng tượng.
+Hắn trông giống một viên chức bàn giấy nhạt nhẽo, luôn tự bào chữa rằng mình chỉ đang "tuân thủ mệnh lệnh" và hoàn thành chỉ tiêu vận chuyển đúng tiến độ.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "Trạng thái Tác nhân" - Agentic State)*:
+Stanley Milgram gọi trạng thái tâm lý này là "Trạng thái Tác nhân" (Agentic State).
+Khi một người bước vào hệ thống phân cấp quyền lực, họ tự động chuyển giao quyền tự chủ đạo đức của mình cho người đứng trên.
+Họ không còn nhìn bản thân là người chịu trách nhiệm cho hậu quả của hành động, mà chỉ tự coi mình là "công cụ" thực thi ý chí của cấp trên.
+Chính sự đứt gãy trách nhiệm cá nhân này giải thích vì sao những người bình thường, yêu thương gia đình vào buổi sáng vẫn có thể ký những văn bản gây đau thương cho hàng nghìn người vào buổi chiều.
+Cái ác tầm thường không cần sự thù hận bùng nổ; nó chỉ cần sự lười biếng tư duy và thói quen phục tùng mù quáng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về trách nhiệm cá nhân trong công việc)*:
+Con số 65% thực sự đáng sợ, bởi vì nó cho thấy phần lớn chúng ta đều có nguy cơ rơi vào cái bẫy phục tùng nếu không đủ tỉnh táo.
+Trong môi trường công sở hay tập thể, câu nói "tôi chỉ làm theo chỉ đạo" hóa ra lại là lời bào chữa nguy hiểm nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về quyền từ chối)*:
+Đúng vậy, sự tử tế đôi khi đòi hỏi chúng ta phải dám nói "Không" với một yêu cầu sai trái, ngay cả khi yêu cầu đó đến từ người có chức quyền cao hơn mình.
+
+**HOST** *(Kết nối sang phần tổng kết)*:
+Giữa phòng thí nghiệm Yale và phòng xử án Jerusalem, bài học về sự tỉnh thức lương tri vẫn vang vọng nguyên vẹn giá trị.
+Chúng ta hãy cùng tổng kết lại những dấu hiệu cảnh báo và nguyên tắc vàng để không bao giờ đánh mất la bàn đạo đức của chính mình.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về sức mạnh của sự phản kháng từ bên trong)*:
+Điều thú vị trong các biến thể thí nghiệm của Stanley Milgram là tỷ lệ phục tùng 65% không phải là bất biến.
+Khi Milgram đặt hai người tham gia khác vào cùng phòng và để họ công khai từ chối nhấn nút điện, tỷ lệ người tham gia chính dám đứng lên phản đối tăng vọt lên tới 90%!
+Điều này chứng minh một sự thật đầy hy vọng: lòng dũng cảm cũng có tính lây lan mạnh mẽ không kém gì sự phục tùng.
+Chỉ cần một người dám đặt câu hỏi trước một mệnh lệnh phi lý, sự mê hoặc của quyền lực lập tức bị phá vỡ.
+
+**ĐIỀU TRA VIÊN** *(Liên hệ với nguyên tắc pháp lý hiện đại)*:
+Trong luật pháp quốc tế và quy chuẩn đạo đức công vụ hiện đại, câu nói "tôi chỉ làm theo mệnh lệnh" không còn được chấp nhận là lý do miễn trừ trách nhiệm đối với các hành vi vi phạm nhân quyền hoặc pháp luật.
+Mỗi cá nhân đều có nghĩa vụ từ chối thực thi những mệnh lệnh trái pháp luật một cách rõ ràng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - khích lệ)*:
+Con số 90% dám phản kháng khi có người đi trước thực sự mang lại rất nhiều niềm tin vào bản chất tốt đẹp của con người.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Đừng bao giờ đánh giá thấp sức mạnh của một lời từ chối thẳng thắn trước cái sai.
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung thí nghiệm tái lập của Jerry Burger năm 2009)*:
+Nhiều người thường tự trấn an rằng thí nghiệm của Milgram diễn ra từ năm 1961 — thời kỳ xã hội còn nặng tính khuôn phép — còn con người hiện đại ngày nay độc lập và phản biện hơn nhiều.
+Thế nhưng, vào năm 2009, nhà tâm lý học Jerry Burger tại Đại học Santa Clara đã tái lập lại thí nghiệm này với những điều chỉnh đạo đức nghiêm ngặt, dừng ở ngưỡng 150 vôn — ngưỡng mà trong thí nghiệm gốc của Milgram, 79% người vượt qua đều đi thẳng đến mức tối đa 450 vôn.
+Kết quả năm 2009 khiến giới khoa học phải giật mình: có tới 70% người tham gia thế kỷ 21 vẫn sẵn sàng nhấn nút vượt qua mốc 150 vôn theo lệnh của người điều phối, gần như không khác biệt đáng kể so với tỷ lệ 82,5% ở mốc tương đương năm 1961!
+Điều đó chứng minh rằng công nghệ và giáo dục có thể tiến bộ vượt bậc sau nửa thế kỷ, nhưng phản xạ phục tùng quyền lực mù quáng vẫn nằm sâu trong bản năng xã hội của chúng ta.
+
+**ĐIỀU TRA VIÊN** *(Liên hệ với thực tế tổ chức hiện đại)*:
+Đó là lý do vì sao trong các vụ đại án tài chính, gian lận doanh nghiệp hay sai phạm môi trường ngày nay, chúng ta vẫn thường xuyên nghe lại đúng điệp khúc cũ: "Tôi biết là sai, nhưng sếp yêu cầu ký nên tôi đành làm".
+Sự tầm thường của cái ác không hề biến mất trong lịch sử; nó chỉ đổi từ bộ quân phục sang bộ vest công sở.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - giật mình)*:
+Con số 70% ở năm 2009 thực sự làm tôi tỉnh ngộ. Hóa ra chúng ta không hề miễn nhiễm với bẫy phục tùng như mình vẫn tự hào.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - kiên định)*:
+Biết mình dễ bị tổn thương trước quyền lực chính là cách tốt nhất để ta luôn giữ một khoảng lùi tỉnh táo trước mọi mệnh lệnh bất thường.
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và sự tỉnh táo ấy sẽ được đúc kết thành những nguyên tắc vàng ngay trong hồi cuối của Tập 75.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG BẢO VỆ LƯƠNG TRI TRƯỚC ÁP LỰC QUYỀN LỰC

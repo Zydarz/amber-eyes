@@ -60,6 +60,20 @@ Nó giúp lực lượng phá án không phải mò kim đáy bể trong một t
 Hai đại án của Peter Sutcliffe tại Anh và Derrick Todd Lee tại Mỹ là những minh chứng sống động nhất cho sức mạnh cũng như những bài học đắt giá của công nghệ định vị không gian.
 Chúng chứng minh rằng dữ liệu không gian khi được giải mã đúng cách sẽ nói lên sự thật mà không một lời khai man nào có thể chối cãi.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải thích thêm về Bản đồ Nhận thức - Mental Map của tội phạm)*:
+Trong tâm lý học môi trường, mỗi con người đều mang trong đầu một "Bản đồ Nhận thức" (Mental Map) riêng biệt.
+Bản đồ này được vẽ nên từ những con đường bạn đi làm hàng ngày, khu chợ bạn hay ghé qua, quán cà phê bạn hay ngồi và những khu vực bạn cảm thấy an toàn nhất.
+Kẻ phạm tội cũng không ngoại lệ: khi đi săn mồi, chúng hiếm khi mạo hiểm tiến vào những vùng đất hoàn toàn xa lạ vì nỗi sợ bị lạc đường hoặc không kiểm soát được tình huống bất ngờ.
+Thay vào đó, chúng hoạt động dọc theo những hành lang giao thông quen thuộc, nơi chúng biết rõ từng ngõ ngách tẩu thoát và từng điểm mù của camera an ninh.
+Chính thói quen tìm kiếm sự an toàn trong không gian quen thuộc này đã vô tình biến chuỗi hiện trường tội ác thành những mảnh ghép chỉ thẳng về ngôi nhà của hung thủ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự ngạc nhiên trước tính quy luật)*:
+Trước đây tôi cứ nghĩ tội phạm hàng loạt thường lái xe đi thật xa để cảnh sát không lần ra dấu vết.
+Hóa ra càng muốn ẩn mình, chúng lại càng bị trói chặt vào chính những cung đường quen thuộc hàng ngày của bản thân.
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Hãy cùng kiểm chứng quy luật không gian này qua hai đại án lịch sử ở Hồi 2 và Hồi 3: vụ án Yorkshire Ripper tại Anh Quốc và cuộc truy lùng sát thủ Baton Rouge tại Mỹ.
+
 ---
 
 ## HỒI 2: PETER SUTCLIFFE "YORKSHIRE RIPPER" — THẢM HỌA ĐIỀU TRA VÌ THIẾU TƯ DUY KHÔNG GIAN
@@ -236,6 +250,20 @@ Chính vì vậy, trong công tác bảo đảm an ninh địa bàn, chúng tôi
 Một khu vực thường xuyên xảy ra cướp giật không phải vì người dân ở đó sơ hở hơn nơi khác, mà vì cấu trúc không gian ở đó đang tạo điều kiện quá thuận lợi cho kẻ cướp tẩu thoát.
 Thay đổi cấu trúc không gian — dù chỉ là đặt thêm một chốt bảo vệ hay lắp thêm một bóng đèn cao áp — chính là cách triệt tiêu cơ hội phạm tội ngay từ trong trứng nước.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải thích khái niệm "Vùng đệm an toàn" và "Suy giảm khoảng cách" của Kim Rossmo)*:
+Để hiểu tại sao phần mềm Rigel lại có độ chính xác cao đến vậy, chúng ta cần nắm vững hai quy luật tâm lý không gian cốt lõi:
+Quy luật thứ nhất là "Sự suy giảm khoảng cách" (Distance Decay): con người nói chung và tội phạm nói riêng đều có xu hướng hoạt động trong phạm vi gần nơi mình sinh sống hoặc làm việc để tiết kiệm thời gian và năng lượng.
+Họ ít khi lái xe hàng trăm kilomet chỉ để tìm kiếm một mục tiêu ngẫu nhiên, trừ khi họ có mối liên hệ đặc biệt với địa điểm đó.
+Quy luật thứ hai là "Vùng đệm an toàn" (Buffer Zone): mặc dù thích gây án gần nhà, nhưng kẻ thủ ác lại tuyệt đối tránh ra tay ngay sát cửa nhà mình vì sợ bị hàng xóm nhận diện.
+Kết quả là các vụ án thường phân bố thành một hình vành khuyên bao quanh "điểm neo" (Anchor Point) — nơi ở hoặc nơi làm việc của hung thủ.
+Khi kết hợp hai quy luật này vào thuật toán xác suất, bản đồ nhiệt sẽ tự động loại bỏ các khu vực nhiễu và chỉ thẳng vào tâm điểm nơi kẻ săn mồi đang ẩn náu.
+
+**ĐIỀU TRA VIÊN** *(Ứng dụng thực tế vào việc bảo vệ an toàn cá nhân)*:
+Hiểu được quy luật không gian của tội phạm cũng giúp mỗi người dân tự xây dựng "bản đồ an toàn" cho riêng mình.
+Hãy chú ý đến những khu vực giao thoa giữa đường lớn và các con hẻm tối ít người qua lại, hoặc những bãi đỗ xe thiếu ánh sáng và camera giám sát.
+Đó chính là những "điểm nóng không gian" mà tội phạm cơ hội luôn ưu tiên lựa chọn vì chúng dễ dàng tiếp cận và rút lui nhanh chóng.
+Chỉ cần thay đổi lộ trình di chuyển sang những tuyến đường sáng sủa và đông người, bạn đã vô hiệu hóa hoàn toàn lợi thế địa hình của kẻ xấu.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG THIẾT LẬP "BẢN ĐỒ AN TOÀN" TRONG ĐỜI THƯỜNG
@@ -287,6 +315,35 @@ Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong T�
 Nếu thấy những kiến thức này hữu ích và thiết thực, xin hãy nhấn Like, Đăng ký kênh và chia sẻ video đến bạn bè, người thân để cùng nhau lan tỏa tri thức tự vệ thông minh.
 Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 65 — nơi chúng ta sẽ khám phá bộ não trung tâm của FBI: Ngân Hàng Dữ Liệu Hành Vi Vi-CAP & Phân Tích Mối Liên Hệ Chuỗi (Vi-CAP & Linkage Analysis)!
 Chúc quý vị luôn bình an, tỉnh táo và an toàn trên mọi nẻo đường cuộc sống.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về ý thức không gian trong đời sống)*:
+Việc hiểu về Định vị Không gian không chỉ dành cho các điều tra viên hình sự.
+Mỗi người chúng ta đều có thể áp dụng tư duy này để thiết lập "vùng an toàn" cho bản thân và gia đình.
+Hãy luôn để ý đến những thay đổi bất thường trong khu vực bạn sinh sống và làm việc, đặc biệt là vào những khung giờ vắng người.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên phòng vệ)*:
+Khi di chuyển một mình vào buổi tối, hãy ưu tiên những tuyến đường có ánh sáng tốt, có camera an ninh và tránh đi sát các góc khuất.
+Sự chủ động quan sát không gian xung quanh chính là cách phòng vệ hiệu quả nhất.
+Hãy biến việc đánh giá rủi ro môi trường thành một phản xạ tự nhiên mỗi ngày.
+An toàn không phải là sự may mắn, mà là kết quả của sự chuẩn bị kỹ lưỡng.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự thán phục)*:
+Không ngờ toán học và bản đồ lại có thể vạch mặt những kẻ sát nhân ẩn mình kỹ đến vậy!
+Từ vụ án Yorkshire Ripper cho đến phần mềm Rigel, mọi thứ đều cho thấy tội phạm luôn để lại quy luật không gian.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - ứng dụng cá nhân)*:
+Từ hôm nay tôi sẽ chú ý hơn đến lộ trình đi lại hàng ngày của mình và gia đình.
+Tránh xa những điểm mù ánh sáng và luôn chọn những tuyến đường đông người là cách tự bảo vệ đơn giản mà hiệu quả nhất.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết quy luật môi trường)*:
+Môi trường xung quanh luôn tác động trực tiếp đến hành vi của con người.
+Khi chúng ta chủ động thiết lập một không gian sống sáng sủa, minh bạch và có sự kết nối cộng đồng, chúng ta đã triệt tiêu phần lớn cơ hội của kẻ xấu.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã đồng hành cùng Amber Eyes trong Tập 64 về Định vị Không gian Tội phạm.
+Từ bài học của Peter Sutcliffe cho đến bước đột phá của phần mềm Rigel trong vụ Derrick Todd Lee, toán học và tâm lý môi trường đã chứng minh sức mạnh phi thường của mình.
+Hãy áp dụng ngay những nguyên tắc thiết lập bản đồ an toàn vào lộ trình di chuyển hàng ngày của bạn và gia đình.
+Đừng quên nhấn nút đăng ký kênh và bật chuông thông báo để đón xem Tập 65 vào tuần tới.
+Hãy chia sẻ tập phim này đến người thân và bạn bè để cùng nhau nâng cao ý thức an toàn.
 Hẹn gặp lại quý vị trong tập phim tiếp theo của Amber Eyes.
 Chúc quý vị một ngày tràn đầy năng lượng tích cực và sự an yên trong tâm hồn.
 

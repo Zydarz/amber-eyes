@@ -151,6 +151,9 @@ Giai đoạn 3: Tái Kết Nối Và Hội Nhập Cuộc Sống (Reconnection an
 Nạn nhân bước ra khỏi ốc đảo cô đơn để tái kết nối với cuộc đời:
 Xây dựng những mối quan hệ mới dựa trên sự tin tưởng lành mạnh, tham gia vào các hoạt động cộng đồng, tìm kiếm những sở thích mới và biến trải nghiệm đau thương thành sức mạnh phụng sự xã hội!
 Ở giai đoạn này, sang chấn không còn là thứ định nghĩa cuộc đời bạn nữa. Nó chỉ là một chương trong cuốn sách cuộc đời mà bạn đã dũng cảm lật qua!
+Khoa học tâm lý hiện đại còn ghi nhận một hiện tượng đầy hy vọng mang tên "Tăng Trưởng Sau Sang Chấn" (Post-Traumatic Growth — PTG), được hai nhà tâm lý học Richard Tedeschi và Lawrence Calhoun nghiên cứu từ thập niên 1990:
+Khác với sự phục hồi đơn thuần, PTG là bước chuyển hóa tích cực giúp người sống sót đạt đến một tầng nhận thức sâu sắc hơn trước khi bi kịch xảy ra, thể hiện qua năm lĩnh vực: Trân trọng cuộc sống hơn, gắn kết sâu sắc hơn với người thân, nhận ra sức mạnh nội tại phi thường, mở ra những hướng đi mới như hoạt động bảo vệ nạn nhân, và trưởng thành về mặt tinh thần.
+Điều quan trọng là PTSD và Tăng trưởng sau sang chấn có thể cùng tồn tại song song: Nỗi đau vẫn có thể còn đó, nhưng nó không còn là toàn bộ câu chuyện của bạn nữa!
 
 **ĐIỀU TRA VIÊN** *(Kinh nghiệm thực tiễn về sự đồng hành của gia đình và người thân)*:
 Đối với gia đình, bạn bè và những người xung quanh nạn nhân:
@@ -213,6 +216,89 @@ Tôi sẽ thực hành những bài tập này mỗi ngày!
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - cam kết lan tỏa tri thức chữa lành)*:
 Kỹ thuật 5-4-3-2-1 và viết nhật ký giải tỏa cảm xúc thực sự là những công cụ cứu cánh cho bất kỳ ai đang phải đối mặt với căng thẳng hay sang chấn trong cuộc sống hiện đại.
 Đây không chỉ là bài học cho nạn nhân tội phạm, mà là cẩm nang chữa lành cho tất cả chúng ta!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về cách người thân nên cư xử với nạn nhân đang phục hồi)*:
+Thưa chuyên gia, nếu trong gia đình hoặc bạn bè của tôi có một người vừa trải qua sang chấn tội phạm, tôi rất muốn giúp đỡ họ nhưng lại sợ nói sai làm họ đau lòng thêm.
+Chúng tôi nên nói gì và tuyệt đối không nên nói gì với họ?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn nghệ thuật làm "Người Đồng Hành Chuyên Môn" — Expert Companion)*:
+Đây là một câu hỏi vô cùng nhân văn! Trong mô hình Tăng trưởng sau sang chấn, Tedeschi và Calhoun nhấn mạnh vai trò của "Người đồng hành biết lắng nghe".
+Điều tuyệt đối KHÔNG nên nói là những câu thúc ép hoặc phủ nhận nỗi đau như: "Thôi chuyện qua rồi, quên đi cho nhẹ lòng", "Ít ra bạn vẫn còn may mắn hơn nhiều người khác", hay "Sao lúc đó bạn không làm thế này thế kia?".
+Những câu nói đó vô tình đẩy người sống sót vào cảm giác cô đơn và tự trách.
+Thay vào đó, hãy nói những câu đơn giản nhưng đầy sức mạnh nâng đỡ: "Mình ở đây bên cạnh bạn", "Những gì bạn trải qua thật sự quá khó khăn, bạn không có lỗi gì cả", và "Bạn có muốn mình ngồi cùng bạn một lúc không?".
+Đôi khi, sự hiện diện tĩnh lặng và không phán xét của bạn chính là liều thuốc chữa lành hiệu quả nhất!
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ góc nhìn về công lý và sự khép lại quá khứ)*:
+Từ góc độ của những người làm án, chúng tôi luôn hiểu rằng: Một bản án thích đáng dành cho kẻ thủ ác là điều cần thiết để thực thi công lý, nhưng nó không tự động chữa lành vết thương lòng cho nạn nhân.
+Sự hồi phục thực sự chỉ đến khi người sống sót lấy lại được quyền làm chủ cuộc đời mình và không còn để kẻ thủ ác kiểm soát giấc ngủ hay tương lai của họ nữa.
+Khi một nạn nhân dám đứng lên chia sẻ câu chuyện của mình để cảnh báo cộng đồng, đó là khoảnh khắc họ chính thức chuyển hóa từ "nạn nhân" thành "người chiến thắng"!
+
+**HOST** *(Đúc kết phần thực hành Hồi 4)*:
+Quý vị thân mến, vết sẹo không phải là dấu hiệu của sự yếu đuối.
+Vết sẹo là bằng chứng cho thấy bạn đã từng đối diện với bóng tối tàn khốc nhất, và bạn đã sống sót bước ra ngoài ánh sáng!
+Hãy kiên nhẫn với hành trình chữa lành của chính mình và của những người xung quanh bạn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về việc đối diện với những ngày kỷ niệm hoặc tác nhân gợi nhớ sang chấn)*:
+Thưa chuyên gia, nhiều người sống sót chia sẻ rằng dù họ đã ổn định trở lại, nhưng cứ đến gần ngày xảy ra bi kịch năm xưa hoặc khi nghe một bản nhạc, ngửi thấy một mùi hương quen thuộc, cơn ác mộng lại ùa về.
+Làm thế nào để vượt qua những "tác nhân kích hoạt" (Triggers) đó?
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn kỹ thuật "Lập Kế Hoạch Cho Ngày Nhạy Cảm")*:
+Hiện tượng này được gọi là "Phản ứng Kỷ niệm" (Anniversary Reaction) — cơ thể ghi nhớ thời điểm xảy ra sang chấn ngay cả khi ý thức cố gắng quên đi.
+Để vượt qua, bạn hãy chủ động lập một kế hoạch bảo vệ bản thân trước khi ngày đó đến:
+Thứ nhất: Đừng ở một mình trong ngày nhạy cảm đó; hãy hẹn gặp một người bạn tin cậy hoặc ở bên gia đình.
+Thứ hai: Chuẩn bị sẵn một hoạt động mang tính chữa lành và khẳng định sự sống, như đi dạo ở nơi có nhiều cây xanh, viết nhật ký biết ơn chính mình vì đã sống sót, hoặc làm một việc thiện nguyện nhỏ.
+Thứ ba: Nhắc nhở bản thân rằng cảm giác bất an lúc đó chỉ là "tiếng vọng của quá khứ", không phải mối nguy hiểm đang thực sự diễn ra ở hiện tại!
+
+**ĐIỀU TRA VIÊN** *(Lời tri ân dành cho những người sống sót dũng cảm)*:
+Với tư cách là những người bảo vệ pháp luật, chúng tôi luôn dành sự kính trọng sâu sắc nhất cho những nạn nhân đã dũng cảm bước ra ánh sáng.
+Chính lời khai của các bạn, chính sự kiên cường của các bạn đã giúp chúng tôi đưa những kẻ thủ ác ra trước vành móng ngựa, ngăn chặn chúng gây thêm đau thương cho những người vô tội khác!
+
+**HOST** *(Chuyển tiếp sang Hồi 5)*:
+Và bây giờ, hãy cùng chúng tôi bước vào Hồi 5 — hồi kết đầy tự hào để khép lại toàn bộ Chuyên đề 08: Nạn Nhân Học & Cẩm Nang Sinh Tồn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ cảm xúc khi đi hết chặng đường 10 tập của Chuyên đề 08)*:
+Nhìn lại chặng đường từ Tập 81 đến Tập 90, tôi thực sự cảm thấy mình đã trưởng thành lên rất nhiều về mặt nhận thức an toàn.
+Từ việc biết lắng nghe trực giác, dám từ chối sự lịch thiệp giả tạo, cho đến việc hiểu về cơ chế đóng băng và hành trình chữa lành sau sang chấn.
+Tất cả đã ghép lại thành một bức tranh hoàn chỉnh giúp tôi tự tin hơn và biết yêu thương, bảo vệ bản thân mình đúng cách hơn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời nhắn gửi đến cộng đồng)*:
+Tôi hy vọng rằng chuỗi chuyên đề này sẽ được lan tỏa đến thật nhiều người, đặc biệt là các bạn trẻ và phụ nữ.
+Khi mỗi người đều được trang bị tri thức nạn nhân học, xã hội của chúng ta sẽ trở nên an toàn và nhân văn hơn rất nhiều!
+
+**CHUYÊN GIA TÂM LÝ** *(Lời nhắn nhủ sâu sắc trước khi khép lại chuyên đề)*:
+Hãy nhớ rằng: Mục đích tối thượng của tâm lý học sinh tồn không phải là khiến bạn sợ hãi thế giới, mà là trao cho bạn đôi cánh của sự tự tin để bước đi vững vàng giữa cuộc đời!
+Dù quá khứ có từng mang đến cho bạn những vết thương nào, bạn vẫn luôn có đủ sức mạnh nội tại để tái thiết và tỏa sáng!
+
+**ĐIỀU TRA VIÊN** *(Lời chào và cam kết của những người bảo vệ công lý)*:
+Hãy luôn giữ vững sự tỉnh táo, tôn trọng trực giác và bảo vệ ranh giới của chính mình.
+Công lý và sự bình an luôn đứng về phía những người biết tự bảo vệ bản thân!
+
+**HOST** *(Lời dẫn vào phần tổng kết cuối cùng)*:
+Và ngay sau đây, mời quý vị cùng đến với Hồi 5 của Tập 90!
+Hãy cùng chúng tôi khép lại Chuyên đề 08 bằng những thông điệp rực rỡ nhất của niềm tin và sự tái sinh!
+Xin mời quý vị cùng theo dõi!
+
+**HOST** *(Chia sẻ thêm lời tri ân sâu sắc trước khi tổng kết toàn chuyên đề)*:
+Chuyên đề 08 là một hành trình dài đầy cảm xúc, từ những giây phút nghẹt thở của bản năng sinh tồn cho đến ánh sáng dịu dàng của sự chữa lành.
+Chúng ta đã cùng nhau đi qua mười tập phim, mổ xẻ hàng loạt hồ sơ có thật và những công trình khoa học vĩ đại nhất về tâm lý nạn nhân.
+Mỗi tập phim không chỉ là một câu chuyện, mà là một viên gạch xây nên bức tường bảo vệ cho cộng đồng.
+Chúng tôi xin gửi lời cảm ơn chân thành đến tất cả quý khán giả đã luôn đồng hành, lắng nghe và lan tỏa những giá trị nhân văn này.
+Nếu bạn hoặc người thân đang phải đối mặt với những vết thương tâm lý sau biến cố, xin hãy nhớ rằng bạn không hề đơn độc.
+Hãy cho phép bản thân được nghỉ ngơi, được tìm kiếm sự giúp đỡ chuyên môn và được chữa lành theo nhịp độ của riêng mình.
+Thời gian và sự thấu cảm sẽ giúp bạn biến những mảnh vỡ của quá khứ thành sức mạnh của hiện tại.
+Đừng bao giờ để bất kỳ kẻ xấu nào tước đoạt đi quyền được sống hạnh phúc và bình an của bạn.
+Vết thương có thể để lại sẹo, nhưng chính vết sẹo đó chứng minh bạn đã mạnh mẽ hơn nỗi đau rất nhiều.
+Hãy bước tiếp với niềm tin vững chắc vào bản thân và vào những điều tốt đẹp vẫn luôn tồn tại trên thế gian này.
+Sự tỉnh táo, lòng dũng cảm và tình yêu thương sẽ luôn là ngọn hải đăng dẫn lối cho chúng ta.
+Và bây giờ, hãy cùng Amber Eyes bước vào phần tổng kết cuối cùng của Tập 90.
+Chúng ta sẽ cùng nhau đúc kết lại những bài học quý giá nhất để khép lại Chuyên đề 08 một cách trọn vẹn.
+Mỗi thông điệp đều là lời chúc bình an sâu sắc nhất mà ekip thực hiện muốn gửi gắm đến quý vị.
+Hãy cùng lắng nghe thật kỹ những lời khuyên cuối cùng từ chuyên gia tâm lý và điều tra viên.
+Chắc chắn hành trình sắp tới của quý vị sẽ tràn đầy sự tự tin và ánh sáng.
+Xin mời quý vị cùng đến với Hồi 5 của Tập 90!
+Hãy cùng nhau khép lại chuyên đề này bằng tất cả sự trân trọng và niềm tin yêu cuộc sống!
+Chúc quý vị luôn bình an, mạnh mẽ và tràn đầy ánh sáng!
+Bắt đầu ngay thôi nào!
 
 ---
 

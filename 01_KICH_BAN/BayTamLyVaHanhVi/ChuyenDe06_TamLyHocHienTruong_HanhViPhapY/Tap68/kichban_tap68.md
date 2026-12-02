@@ -59,6 +59,19 @@ Mọi hành vi toan tính xảo quyệt của kẻ thủ ác đều bị vạch 
 Nó chứng minh rằng kẻ thù nguy hiểm nhất đôi khi lại chính là người mang chiếc huy hiệu bảo vệ công lý.
 Và nó nhắc nhở mọi điều tra viên không bao giờ được phép để lòng tin cảm tính làm mờ đi các chứng cứ vật chất khách quan.
 
+**CHUYÊN GIA TÂM LÝ** *(Giải mã sức hút bệnh hoạn của ngọn lửa đối với kẻ phóng hỏa)*:
+Trong tâm lý học tội phạm, ngọn lửa không chỉ là một công cụ hủy diệt vật chất, mà còn là biểu tượng tối thượng của quyền lực và sự thanh tẩy.
+Đối với những kẻ phóng hỏa có hệ thống, khoảnh khắc quẹt diêm châm ngòi một đám cháy lớn mang lại cho chúng cảm giác như một vị thần đang nắm giữ sự sống và cái chết trong tay.
+Đặc biệt, đối với những kẻ mang "Hội chứng Người Hùng" (Hero Syndrome), việc tự tay tạo ra hiểm họa rồi lao vào dập tắt nó giúp chúng nhận được sự ngưỡng mộ của cộng đồng — thứ mà chúng luôn khao khát nhưng không thể đạt được bằng năng lực bình thường.
+Sự kết hợp giữa quyền lực hủy diệt và hào quang cứu rỗi tạo nên một vòng lặp gây nghiện tâm lý cực kỳ nguy hiểm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự bàng hoàng trước tâm lý hai mặt)*:
+Thật không thể tin nổi lại có những người sẵn sàng đánh đổi tính mạng của người dân vô tội chỉ để đổi lấy vài lời khen ngợi và cảm giác làm người hùng!
+
+**HOST** *(Dẫn dắt vào Hồi 2)*:
+Và nhân vật chính trong Hồi 2 hôm nay — Đội trưởng cứu hỏa John Leonard Orr tại California — chính là hiện thân rợn người nhất của hội chứng này.
+Hãy cùng mở hồ sơ ngay sau đây.
+
 ---
 
 ## HỒI 2: JOHN LEONARD ORR — ĐỘI TRƯỞNG CỨU HỎA MANG LINH HỒN CỦA QUỶ LỬA
@@ -231,6 +244,20 @@ Sự cảnh giác của người dân trong việc phát hiện những người
 Nếu thấy ai đó xuất hiện bất thường ở nhiều vụ cháy hoặc có hành vi lén lút gần các bãi tập kết vật liệu dễ cháy, chúng ta cần báo ngay cho lực lượng chức năng.
 Sự chủ động lên tiếng của người dân chính là tai mắt đắc lực nhất giúp cơ quan điều tra ngăn chặn những thảm kịch hỏa hoạn tiếp theo.
 
+**CHUYÊN GIA TÂM LÝ** *(Phân tích 6 nhóm động cơ của kẻ phóng hỏa theo chuẩn FBI & ATF)*:
+Trong Cẩm nang Phân loại Tội phạm của FBI, các chuyên gia chia kẻ phóng hỏa thành sáu nhóm động cơ chính để phục vụ công tác lập hồ sơ:
+Nhóm thứ nhất là phóng hỏa vì phá hoại (Vandalism), thường do thanh thiếu niên bồng bột thực hiện theo nhóm.
+Nhóm thứ hai là phóng hỏa vì hưng phấn (Excitement), giống như trường hợp của John Leonard Orr — kẻ muốn được làm người hùng hoặc thỏa mãn cảm giác quyền lực khi nhìn thấy xe cứu hỏa hú còi lao tới.
+Nhóm thứ ba là phóng hỏa để trả thù (Revenge), thường nhắm vào một cá nhân, người yêu cũ hoặc chủ doanh nghiệp cụ thể.
+Nhóm thứ tư là phóng hỏa để che giấu tội ác khác (Crime Concealment), nhằm xóa sạch dấu vết ADN, vân tay sau một vụ trộm hoặc án mạng.
+Nhóm thứ năm là phóng hỏa vì lợi nhuận (Profit), chẳng hạn như đốt kho hàng để trục lợi tiền bảo hiểm.
+Và nhóm thứ sáu là phóng hỏa mang tính cực đoan (Extremism), nhằm mục đích khủng bố chính trị hoặc xã hội.
+
+**ĐIỀU TRA VIÊN** *(Kỹ thuật tìm "Điểm khởi phát" giữa đống tro tàn)*:
+Nhiều người nghĩ rằng ngọn lửa sẽ thiêu rụi mọi bằng chứng, nhưng thực tế tại hiện trường cháy, lửa luôn để lại "dấu vết chữ V" trên tường chỉ thẳng về điểm khởi phát ban đầu.
+Các chuyên gia pháp y của ATF có thể phân biệt chính xác đâu là đám cháy do chập điện tự nhiên và đâu là đám cháy có sử dụng chất xúc tác như xăng dầu thông qua vết cháy xém trên sàn bê tông.
+Kết hợp giữa dấu vết vật lý tại điểm khởi phát và hồ sơ tâm lý động cơ, kẻ phóng hỏa dù tinh vi đến đâu cũng sẽ bị lôi ra ánh sáng.
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC THỨC TỈNH VÀ BỘ CẨM NANG AN TOÀN PHÒNG CHÁY THOÁT HIỂM TRONG ĐỜI THƯỜNG
@@ -287,6 +314,35 @@ Nếu thấy tập phim hôm nay mang lại những kiến thức hữu ích và
 Xin chào tạm biệt và hẹn gặp lại quý vị trong Tập 69 — nơi chúng ta sẽ tìm hiểu về một công cụ phá án vô cùng độc đáo: Phân Tích Dấu Vết Ngôn Ngữ Hình Sự (Forensic Linguistics) qua đại án Unabomber!
 Chúc quý vị luôn bình an, an toàn và hạnh phúc bên gia đình thân yêu của mình.
 Hẹn gặp lại quý vị trong chuyên án tiếp theo của Amber Eyes.
+**CHUYÊN GIA TÂM LÝ** *(Nhắn nhủ về nhận diện Hội chứng Người Hùng)*:
+Trong công việc và cuộc sống, hãy luôn tỉnh táo trước những người luôn cố tình tạo ra khủng hoảng rồi tự mình đứng ra giải quyết để nhận công trạng.
+Sự chân thành thật sự luôn đi kèm với tinh thần trách nhiệm thầm lặng, chứ không phải sự phô trương hào nhoáng trên nỗi đau của người khác.
+
+**ĐIỀU TRA VIÊN** *(Lời khuyên an toàn phòng cháy)*:
+Mỗi gia đình hãy tự kiểm tra lại hệ thống điện, trang bị bình chữa cháy mini và thiết kế sẵn ít nhất hai lối thoát hiểm an toàn.
+Kiến thức phòng cháy chữa cháy không bao giờ là thừa trong cuộc sống hiện đại.
+Hãy thường xuyên diễn tập kỹ năng thoát hiểm cho cả gia đình, đặc biệt là trẻ nhỏ và người lớn tuổi.
+Sự chuẩn bị kỹ lưỡng hôm nay có thể cứu sống cả gia đình bạn vào ngày mai.
+Đừng bao giờ chủ quan trước những nguy cơ cháy nổ tiềm ẩn xung quanh nơi ở.
+An toàn của bạn bắt đầu từ những hành động phòng ngừa nhỏ nhất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - sự bàng hoàng)*:
+Vụ án của John Leonard Orr thực sự là một cú sốc lớn đối với tôi!
+Hóa ra kẻ mặc đồng phục cứu người đôi khi lại chính là người châm ngòi cho thảm họa chỉ để thỏa mãn cái tôi.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học thực tiễn)*:
+Điều đó nhắc nhở chúng ta phải luôn đánh giá con người dựa trên hành động nhất quán lâu dài, chứ không chỉ qua chức danh hay vẻ bề ngoài.
+Và mỗi gia đình cũng phải tự trang bị kỹ năng phòng cháy thoát hiểm cho chính mình.
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết về Hội chứng Người Hùng)*:
+Khi chúng ta biết cách nhận diện những kẻ khao khát hào quang giả tạo, chúng ta sẽ không dễ dàng bị thao túng bởi những màn kịch cứu rỗi.
+Sự tỉnh táo của cộng đồng luôn là liều thuốc giải độc tốt nhất.
+
+**HOST** *(Lời chào kết)*:
+Cảm ơn quý vị đã đồng hành cùng Amber Eyes trong Tập 68.
+Từ câu chuyện của Đội trưởng cứu hỏa John Leonard Orr cho đến vụ án Peter Dinsdale tại Anh Quốc, chúng ta thấy rằng ngọn lửa trong tay kẻ lệch lạc tâm lý luôn là mối hiểm họa khôn lường.
+Hãy luôn trang bị kiến thức phòng cháy chữa cháy và giữ sự tỉnh táo trước những kẻ mang Hội chứng Người Hùng giả tạo.
+Đừng quên nhấn đăng ký kênh và để lại bình luận chia sẻ suy nghĩ của quý vị về tập phim hôm nay.
 Chúc quý vị một ngày an lành và tràn đầy năng lượng tích cực.
 Xin chân thành cảm ơn sự ủng hộ quý báu của toàn thể quý khán giả.
 

@@ -6,8 +6,8 @@ import subprocess, sys, time, zipfile, os
 from pathlib import Path
 W = Path(__file__).parent
 USER = "chiduong2026"
-QUEUE = [50, 51, 52, 53, 54, 55]
-running = [50, 51]          # đã push tay
+QUEUE = [int(a) for a in sys.argv[1:]] or [50, 51, 52, 53, 54, 55]
+running = []
 done, failed = [], []
 env = dict(os.environ, PYTHONIOENCODING="utf-8")
 
@@ -27,6 +27,10 @@ def log(m): print(time.strftime("[%H:%M:%S] ") + m, flush=True)
 
 
 nxt = [t for t in QUEUE if t not in running]
+while len(running) < 2 and nxt:          # khởi động tối đa 2 kernel cùng lúc
+    t2 = nxt.pop(0)
+    log(f"push T{t2}: {kg('kernels', 'push', '-p', str(W / '_kaggle_push' / f't{t2}')).strip()[:90]}")
+    running.append(t2)
 while running or nxt:
     for t in list(running):
         s = status(t)
