@@ -4395,15 +4395,33 @@
    "end": 2424.57,
    "role": null,
    "sentences": [],
-   "template": null,
+   "template": "T2",
    "variant": "",
    "bg": "t32_a5_25_closing_amber_eyes_over_closed_folder",
    "bg2": null,
    "inset": null,
    "camera": "still",
-   "segments": [],
+   "segments": [
+    {
+     "at_sentence": null,
+     "elems": [
+      [
+       "ital",
+       "事件ファイル · 終結"
+      ],
+      [
+       "bold",
+       "第32話"
+      ],
+      [
+       "ital",
+       "AMBER EYES · 実録の事件記録から読み解く犯罪心理学"
+      ]
+     ]
+    }
+   ],
    "beats": [],
-   "beat_text": "",
+   "beat_text": "—",
    "flags": {
     "bust": false,
     "nobust": false,

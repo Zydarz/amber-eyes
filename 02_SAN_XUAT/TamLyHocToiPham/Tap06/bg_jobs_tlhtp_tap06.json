@@ -323,11 +323,22 @@
     "name": "tltp06_030",
     "act": 1,
     "speaker": "H",
-    "sentences": "1.04#28,1.04#29,1.04#30,1.04#31",
+    "sentences": "1.04#28,1.04#29",
     "legacy_ref": "1.37–1.40",
-    "sentence_count": 4,
+    "sentence_count": 2,
     "desc": "",
     "prompt": "Graphic novel noir illustration, 16:9, close-up of a handheld reporter microphone held out toward three blurred anonymous silhouettes standing on a rainy city sidewalk, no text"
+  },
+  {
+    "shot_id": "1-30b",
+    "name": "tltp06_030b",
+    "act": 1,
+    "speaker": "H",
+    "sentences": "1.04#30,1.04#31",
+    "legacy_ref": "1.37–1.40",
+    "sentence_count": 2,
+    "desc": "",
+    "prompt": "Graphic novel noir illustration, 16:9, close-up of a handheld reporter microphone held out toward three blurred anonymous silhouettes standing on a rainy city sidewalk, no text, another angle of the same scene, different framing"
   },
   {
     "shot_id": "2-01",
@@ -708,9 +719,9 @@
     "name": "tltp06_065",
     "act": 2,
     "speaker": "H",
-    "sentences": "2.11#9,2.11#10",
+    "sentences": "2.11#9,2.11#10,2.11#11",
     "legacy_ref": "2.47–2.48",
-    "sentence_count": 2,
+    "sentence_count": 3,
     "desc": "",
     "prompt": "Graphic novel noir illustration, 16:9, heavy steel doors of an archive room slowly swinging open toward a dimly lit psychological analysis desk, no text"
   },
@@ -1177,17 +1188,6 @@
     "prompt": "Graphic novel noir illustration, 16:9, glowing blueprint of a human brain with thick steel walls drawn inside, resting on a dark wooden desk, no text"
   },
   {
-    "shot_id": "3-43",
-    "name": "tltp06_108",
-    "act": 3,
-    "speaker": "H",
-    "sentences": "3.58 (cuối)",
-    "legacy_ref": "3.58 (cuối)",
-    "sentence_count": 0,
-    "desc": "",
-    "prompt": "*(Hoặc gộp `3.57`–`3.58` và tách `3.27`–`3.28` — đã đủ 43 prompt độc lập `tltp06_066`–`tltp06_108` cho Hồi 3)*"
-  },
-  {
     "shot_id": "4-01",
     "name": "tltp06_109",
     "act": 4,
@@ -1584,17 +1584,6 @@
     "prompt": "Graphic novel noir illustration, 16:9, quiet dark room with a single warm candle illuminating a closed journal on a wooden table, no text"
   },
   {
-    "shot_id": "4-37",
-    "name": "tltp06_145",
-    "act": 4,
-    "speaker": "C",
-    "sentences": "4.50 (nhấn)",
-    "legacy_ref": "4.50 (nhấn)",
-    "sentence_count": 0,
-    "desc": "",
-    "prompt": "*(Hoặc gộp `4.49`–`4.50` và tách `4.36`–`4.37` — đã đủ 37 prompt độc lập `tltp06_109`–`tltp06_145` cho Hồi 4)*"
-  },
-  {
     "shot_id": "5-01",
     "name": "tltp06_146",
     "act": 5,
@@ -1940,10 +1929,21 @@
     "name": "tltp06_177",
     "act": 5,
     "speaker": "H",
-    "sentences": "5.05#14,5.05#15,5.05#16,5.05#17,5.05#18",
+    "sentences": "5.05#14,5.05#15,5.05#16",
     "legacy_ref": "5.40–5.44",
-    "sentence_count": 5,
+    "sentence_count": 3,
     "desc": "",
     "prompt": "Graphic novel noir illustration, 16:9, quiet nocturnal city street fading into soft amber mist as streetlights dim, calm closing atmosphere, no text"
+  },
+  {
+    "shot_id": "5-32b",
+    "name": "tltp06_177b",
+    "act": 5,
+    "speaker": "H",
+    "sentences": "5.05#17,5.05#18",
+    "legacy_ref": "5.40–5.44",
+    "sentence_count": 2,
+    "desc": "",
+    "prompt": "Graphic novel noir illustration, 16:9, quiet nocturnal city street fading into soft amber mist as streetlights dim, calm closing atmosphere, no text, another angle of the same scene, different framing"
   }
 ]

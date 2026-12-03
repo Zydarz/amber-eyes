@@ -75,3 +75,77 @@
 ## Việc bạn cần quyết
 - Chốt quy ước ảnh: **1 shot = 1 ảnh** (~10,041 ảnh) hay **chuẩn H25** (~6,147 ảnh). Chênh ~3,894 ảnh.
 - Cho phép lập bảng shot cho tập còn thiếu và viết lại bảng Tập 42.
+
+
+---
+
+## CẬP NHẬT 03/12/2026 (sau khi xử lý) — số liệu thật từ file JSON
+
+Các mục "Shot (ước)" và "Ảnh (ước)" ở trên đã **lỗi thời**: nay **mọi tập đều có file `bg_jobs_*.json` và `Bang_Shot_Anh_*.md` cùng định dạng** (cả Tập 41, 42, 44, 45 và Chuyên đề). Số ảnh cần sinh = số job thật.
+
+### Đã làm
+- Viết lại / mở rộng prompt cho Tập 07–28, 39, 43 (113–140 job/tập), sửa Tập 06 và 29–34 (thêm câu thiếu, tách job quá 3 câu, sửa prompt trùng).
+- Tập 41, 42, 44, 45: JSON gốc ở `.work/bg_jobs_tapNN.json` (qua `qc_bg_mapping.py` và `map_shot_anh.py --check`: ĐẠT, 0 lỗi mapping). Đã chép vào thư mục TamLyHocToiPham và sinh bảng.
+- **Tập 42 không còn là 10 prompt như báo cáo trên:** bg_jobs thật có 151 job, 151 prompt khác nhau.
+- Tạo lại 46 bảng `Bang_Shot_Anh_*.md` cùng định dạng; xóa 3 bảng trùng trong `01_KICH_BAN/TamLyHocToiPham/` (bản sao ở `.work/_cu/bang_shot_old_20261203/`).
+- Kiểm bằng `validate.py` (tự viết): Tập 06–34, 39, 43 đều 0 câu thiếu, 0 trùng, 0 prompt trùng, 0 từ cấm V9.
+
+### Số job thật (= số ảnh cần sinh)
+**Tổng 47 file JSON · 6,855 job.**
+
+| Tập | Job (ảnh) | Prompt khác nhau | Số câu phủ |
+|---|---:|---:|---:|
+| CĐ | 176 | 176 | 240 |
+| 01 | 177 | 177 | 238 |
+| 02 | 171 | 171 | 229 |
+| 03 | 187 | 187 | 224 |
+| 04 | 167 | 167 | 215 |
+| 05 | 162 | 162 | 221 |
+| 06 | 177 | 177 | 241 |
+| 07 | 129 | 129 | 242 |
+| 08 | 121 | 121 | 241 |
+| 09 | 115 | 115 | 243 |
+| 10 | 115 | 115 | 242 |
+| 11 | 114 | 114 | 243 |
+| 12 | 113 | 113 | 242 |
+| 13 | 114 | 114 | 241 |
+| 14 | 113 | 113 | 242 |
+| 15 | 114 | 114 | 242 |
+| 16 | 115 | 115 | 242 |
+| 17 | 121 | 121 | 242 |
+| 18 | 123 | 123 | 247 |
+| 19 | 120 | 120 | 240 |
+| 20 | 122 | 122 | 243 |
+| 21 | 120 | 120 | 240 |
+| 22 | 120 | 120 | 240 |
+| 23 | 123 | 123 | 244 |
+| 24 | 121 | 121 | 242 |
+| 25 | 121 | 121 | 241 |
+| 26 | 120 | 120 | 241 |
+| 27 | 122 | 122 | 242 |
+| 28 | 122 | 122 | 242 |
+| 29 | 175 | 175 | 242 |
+| 30 | 175 | 175 | 245 |
+| 31 | 175 | 175 | 240 |
+| 32 | 175 | 175 | 244 |
+| 33 | 175 | 175 | 242 |
+| 34 | 175 | 175 | 243 |
+| 35 | 166 | 166 | 240 |
+| 36 | 139 | 139 | 230 |
+| 37 | 140 | 140 | 227 |
+| 38 | 208 | 208 | 220 |
+| 39 | 140 | 140 | 222 |
+| 40 | 175 | 175 | 240 |
+| 40 | 175 | 175 | 240 |
+| 41 | 157 | 157 | 227 |
+| 42 | 151 | 151 | 215 |
+| 43 | 126 | 126 | 242 |
+| 44 | 231 | 231 | 240 |
+| 45 | 162 | 162 | 240 |
+
+### Còn tồn đọng
+- Prompt Tập 29–34 trùng được tách bằng đuôi góc máy tự động, cảnh vẫn gần lặp → nên viết lại tay.
+- Tập 29–34 (175 job) và 06 (177) vẫn theo mẫu cũ, cao hơn mặt bằng 113–140.
+- Chưa soi bằng mắt prompt nào; chưa sinh ảnh (chưa tốn credit).
+- `qc_bg_mapping.py` / `map_shot_anh.py` chưa chạy cho bộ TamLyHocToiPham ngoài 41/42/44/45.
+- Quyết định quy ước ảnh (1 shot = 1 ảnh hay H25) vẫn chờ anh.

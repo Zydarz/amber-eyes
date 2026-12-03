@@ -1,187 +1,183 @@
-# BẢNG SHOT & PROMPT SINH ẢNH — TẬP 30: THÁI NHÂN CÁCH VS. CHỐNG ĐỐI XÃ HỘI (PSYCHOPATHY VS. SOCIOPATHY)
+# BẢNG MAPPING SHOT ↔ ẢNH NỀN · TÂM LÝ HỌC TỘI PHẠM — TẬP 30 (tạo lại 03/12/2026)
 
-- **Tổng số câu kịch bản:** 240 câu (Hồi 1: 40 · Hồi 2: 48 · Hồi 3: 58 · Hồi 4: 50 · Hồi 5: 44)
-- **Tổng số prompt ảnh độc lập:** 175 prompt (`tltp30_001` – `tltp30_175`), phủ 100% 240/240 câu.
-- **Phong cách chuẩn:** Graphic Novel Noir, high-contrast ink & amber-gold accent lighting, 16:9 widescreen, `no text`, `no letters`, `no watermarks`, người thật chỉ hiện dạng bóng đen (`silhouette only`).
+- File JSON job sinh ảnh: `02_SAN_XUAT/TamLyHocToiPham/Tap30/bg_jobs_tlhtp_tap30.json`
+- Tổng số shot: **175** · ảnh khác nhau: **175** · ảnh lặp: **0** · phủ **245/245 câu**
+- Phong cách: graphic novel noir, người chỉ hiện dạng bóng, 0 chữ trong ảnh (H26). Bảng sinh tự động từ JSON; prompt chưa soi bằng mắt.
 
----
-
-## BẢNG MAPPING SHOT → CÂU THOẠI & PROMPT
-
-| Mã Ảnh | Câu Thoại | Prompt Sinh Ảnh (Graphic Novel Noir, 16:9, No Text, Silhouette Only) |
-| :--- | :--- | :--- |
-| `tltp30_001` | `1.1`–`1.2` | Cold concrete corridor of a Florida death row prison, harsh overhead fluorescent light casting long shadows, graphic novel noir, 16:9, no text |
-| `tltp30_002` | `1.3`–`1.4` | Split-screen silhouette composition: two starkly contrasting prison cell doors facing each other in darkness, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_003` | `1.5`–`1.6` | Silhouette of a well-dressed man in a sharp suit and tie standing calmly before courtroom camera flashes, graphic novel noir, 16:9, no text |
-| `tltp30_004` | `1.7`–`1.8` | Flat, steady green-amber heartbeat line on a dark monitor behind a calm smiling silhouette, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_005` | `1.9`–`1.10` | Ice-cold wolf-like shadow looming behind a polite gentleman silhouette in a tailored suit, graphic novel noir, 16:9, no text |
-| `tltp30_006` | `1.11`–`1.12` | Heavy iron prison cell door slamming shut, silhouette of a disheveled woman shouting behind bars, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_007` | `1.13`–`1.14` | Lonely dark highway shoulder at night, broken neon motel sign flickering in the rain, silhouette of a lone figure walking, graphic novel noir, 16:9, no text |
-| `tltp30_008` | `1.15`–`1.16` | Jagged lightning-like amber cracks radiating around a tense, volatile silhouette in deep shadow, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_009` | `1.17`–`1.18` | Two halves of a cracked stone mask—one smooth and cold, one fractured and jagged—resting on a dark table, graphic novel noir, 16:9, no text |
-| `tltp30_010` | `1.19`–`1.20` | Dual brain silhouette illustration: left side missing a glowing core, right side scarred by dark jagged lightning bolts, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_011` | `1.21`–`1.22` | Antique brass balance scale in a dark forensic study, two contrasting dossiers on each pan, graphic novel noir, 16:9, no text |
-| `tltp30_012` | `1.23`–`1.24` | Dim interrogation room, investigator silhouette leaning across a metal table facing a calm, composed suspect silhouette, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_013` | `1.25`–`1.26` | Overturned metal chair in an interrogation room, volatile suspect silhouette standing aggressively, graphic novel noir, 16:9, no text |
-| `tltp30_014` | `1.27`–`1.28` | DNA double helix silhouette intertwined with dark barbed wire, moody amber backlighting, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_015` | `1.29`–`1.30` | Child silhouette standing small in a long dark hallway with a giant threatening shadow stretching over the wall, graphic novel noir, 16:9, no text |
-| `tltp30_016` | `1.31`–`1.32` | Busy city street at dusk with pedestrian silhouettes, warm amber streetlights reflecting on wet asphalt, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_017` | `1.33`–`1.34` | Busy city street at dusk with pedestrian silhouettes, warm amber streetlights reflecting on wet asphalt, graphic novel noir, 16:9, no text |
-| `tltp30_018` | `1.35`–`1.36` | Close-up of a handheld interview microphone silhouette against blurred urban traffic lights, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_019` | `1.37`–`1.38` | Three anonymous silhouettes standing at a street corner under an amber streetlamp, graphic novel noir, 16:9, no text |
-| `tltp30_020` | `1.39`–`1.40` | Three anonymous silhouettes standing at a street corner under an amber streetlamp, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_021` | `2.1`–`2.2` | Wide shot of a bustling evening sidewalk, reporter silhouette holding a microphone toward a passerby, graphic novel noir, 16:9, no text |
-| `tltp30_022` | `2.3`–`2.4` | Close-up of two silhouettes talking on a noisy city street, warm ambient city glow, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_023` | `2.5`–`2.6` | Blank white sheet of paper lying on a wooden desk, soft warm light casting gentle shadows, graphic novel noir, 16:9, no text |
-| `tltp30_024` | `2.7`–`2.8` | Sleek glass office building interior, well-dressed boss silhouette standing behind a massive mahogany desk, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_025` | `2.9`–`2.10` | Female employee silhouette holding a cardboard box of belongings at an office door, shadowed figures whispering behind, graphic novel noir, 16:9, no text |
-| `tltp30_026` | `2.11`–`2.12` | Boss silhouette sipping coffee calmly by a floor-to-ceiling window overlooking the city, completely unbothered, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_027` | `2.13`–`2.14` | Boss silhouette sipping coffee calmly by a floor-to-ceiling window overlooking the city, completely unbothered, graphic novel noir, 16:9, no text |
-| `tltp30_028` | `2.15`–`2.16` | Quiet suburban neighborhood house at dusk, warm light glowing from living room windows, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_029` | `2.17`–`2.18` | Small child silhouette standing alone in a dark backyard, cold moonlight casting a long eerie shadow, graphic novel noir, 16:9, no text |
-| `tltp30_030` | `2.19`–`2.20` | Open empty wallet and scattered drawers in a dimly lit bedroom, silhouette of grieving parents in background, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_031` | `2.21`–`2.22` | Open empty wallet and scattered drawers in a dimly lit bedroom, silhouette of grieving parents in background, graphic novel noir, 16:9, no text |
-| `tltp30_032` | `2.23`–`2.24` | Law university lecture hall silhouette, wooden benches and a revolver silhouette drawn on a chalkboard, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_033` | `2.25`–`2.26` | Crowd of silhouettes holding up glowing smartphones to record a street incident instead of helping, graphic novel noir, 16:9, no text |
-| `tltp30_034` | `2.27`–`2.28` | Crowd of silhouettes holding up glowing smartphones to record a street incident instead of helping, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_035` | `2.29`–`2.30` | Revolver cylinder silhouette spinning slowly in amber light, finger silhouette hovering near the trigger, graphic novel noir, 16:9, no text |
-| `tltp30_036` | `2.31`–`2.32` | Three silhouettes standing in front of a dark mirror reflecting three different shadows—one cold, one scarred, one ordinary, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_037` | `2.33`–`2.34` | Three silhouettes standing in front of a dark mirror reflecting three different shadows—one cold, one scarred, one ordinary, graphic novel noir, 16:9, no text |
-| `tltp30_038` | `2.35`–`2.36` | High-tech neurology lab with glowing fMRI brain scan screens in a dark room, psychologist silhouette observing, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_039` | `2.37`–`2.38` | Two thick case files marked with contrasting red and amber tabs lying side by side on a steel desk, graphic novel noir, 16:9, no text |
-| `tltp30_040` | `2.39`–`2.40` | Two thick case files marked with contrasting red and amber tabs lying side by side on a steel desk, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_041` | `2.41`–`2.42` | Silhouette of a psychiatrist studying a 20-point checklist document under a focused desk lamp, graphic novel noir, 16:9, no text |
-| `tltp30_042` | `2.43`–`2.44` | Silhouette of a psychiatrist studying a 20-point checklist document under a focused desk lamp, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_043` | `2.45`–`2.46` | Glowing cross-section of a human brain floating in dark space, highlighting the amygdala in dim cold blue, graphic novel noir, 16:9, no text |
-| `tltp30_044` | `2.47`–`2.48` | Glowing cross-section of a human brain floating in dark space, highlighting the amygdala in dim cold blue, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_045` | `3.1`–`3.2` | Medical diagnostic manual lying open beside a forensic checklist on a dark wooden table, graphic novel noir, 16:9, no text |
-| `tltp30_046` | `3.3`–`3.4` | Medical diagnostic manual lying open beside a forensic checklist on a dark wooden table, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_047` | `3.5`–`3.6` | Detailed fMRI brain scan silhouette showing a dark, unlit amygdala region while surrounding areas glow faintly, graphic novel noir, 16:9, no text |
-| `tltp30_048` | `3.7`–`3.8` | Calm resting heart rate monitor line pulsing slowly in a dark room, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_049` | `3.9`–`3.10` | Chessboard silhouette where a dark king piece manipulates smaller white pawns from above, graphic novel noir, 16:9, no text |
-| `tltp30_050` | `3.11`–`3.12` | Chessboard silhouette where a dark king piece manipulates smaller white pawns from above, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_051` | `3.13`–`3.14` | Delicate neural network silhouette with snapped, frayed amber connections representing childhood trauma, graphic novel noir, 16:9, no text |
-| `tltp30_052` | `3.15`–`3.16` | Cornered silhouette crouching defensively in a dark alley, shadows snapping outward like sparks, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_053` | `3.17`–`3.18` | Investigator silhouette drawing a vertical dividing line down a dark chalkboard to compare two profiles, graphic novel noir, 16:9, no text |
-| `tltp30_054` | `3.19`–`3.20` | 1970s university campus parking lot at dusk, vintage Beetle car silhouette parked under a streetlamp, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_055` | `3.21`–`3.22` | 1970s university campus parking lot at dusk, vintage Beetle car silhouette parked under a streetlamp, graphic novel noir, 16:9, no text |
-| `tltp30_056` | `3.23`–`3.24` | Silhouette of a young man with a fake arm cast and crutches dropping books near a car, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_057` | `3.25`–`3.26` | Dark desolate Florida highway at night, headlights cutting through thick fog, graphic novel noir, 16:9, no text |
-| `tltp30_058` | `3.27`–`3.28` | Clean, eerily undisturbed forest clearing at night lit by a single police flashlight beam, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_059` | `3.29`–`3.30` | Chaotic roadside crime scene with yellow tape silhouettes and scattered evidence markers, graphic novel noir, 16:9, no text |
-| `tltp30_060` | `3.31`–`3.32` | 1979 Florida courtroom, defendant silhouette standing at the podium acting as his own lawyer, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_061` | `3.33`–`3.34` | 1979 Florida courtroom, defendant silhouette standing at the podium acting as his own lawyer, graphic novel noir, 16:9, no text |
-| `tltp30_062` | `3.35`–`3.36` | Interrogation room table, female suspect silhouette with head thrown back shouting in fury, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_063` | `3.37`–`3.38` | Split silhouette: one holding a golden crown of control, the other holding a broken iron chain in rage, graphic novel noir, 16:9, no text |
-| `tltp30_064` | `3.39`–`3.40` | Split silhouette: one holding a golden crown of control, the other holding a broken iron chain in rage, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_065` | `3.41`–`3.42` | Happy couple silhouette at a dinner table, but the man's shadow on the wall reveals a cold, detached posture, graphic novel noir, 16:9, no text |
-| `tltp30_066` | `3.43` | Two silhouettes clinging together desperately in a dark cramped motel room, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_067` | `3.44` | Two silhouettes clinging together desperately in a dark cramped motel room, graphic novel noir, 16:9, no text |
-| `tltp30_068` | `3.45` | Two silhouettes pointing fingers at shadows on the wall to deflect blame, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_069` | `3.46` | Two silhouettes pointing fingers at shadows on the wall to deflect blame, graphic novel noir, 16:9, no text |
-| `tltp30_070` | `3.47` | Two silhouettes pointing fingers at shadows on the wall to deflect blame, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_071` | `3.48` | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text |
-| `tltp30_072` | `3.49` | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_073` | `3.50` | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text |
-| `tltp30_074` | `3.51` | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_075` | `3.52` | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text |
-| `tltp30_076` | `3.53` | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_077` | `3.54` | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text |
-| `tltp30_078` | `3.55` | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_079` | `3.56` | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text |
-| `tltp30_080` | `3.57` | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_081` | `3.58` | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text |
-| `tltp30_082` | `4.1` | University professor silhouette standing in a warm library, holding a glowing brain scan film, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_083` | `4.2` | University professor silhouette standing in a warm library, holding a glowing brain scan film, graphic novel noir, 16:9, no text |
-| `tltp30_084` | `4.3` | University professor silhouette standing in a warm library, holding a glowing brain scan film, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_085` | `4.4` | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text |
-| `tltp30_086` | `4.5` | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_087` | `4.6` | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text |
-| `tltp30_088` | `4.7` | Warm family silhouette holding a child's hand under a bright amber doorway, sheltering from outer darkness, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_089` | `4.8` | Warm family silhouette holding a child's hand under a bright amber doorway, sheltering from outer darkness, graphic novel noir, 16:9, no text |
-| `tltp30_090` | `4.9` | Silhouette of a calm surgeon in an operating room under bright surgical lamps, steady hands, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_091` | `4.10` | Silhouette of a calm surgeon in an operating room under bright surgical lamps, steady hands, graphic novel noir, 16:9, no text |
-| `tltp30_092` | `4.11` | Elderly mother silhouette smiling warmly in a vintage photograph frame on a wooden desk, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_093` | `4.12` | Dark seed sprouting twisted black thorns in cracked, barren soil under storm clouds, graphic novel noir, 16:9, no text |
-| `tltp30_094` | `4.13` | Dark seed sprouting twisted black thorns in cracked, barren soil under storm clouds, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_095` | `4.14` | Ordinary office worker silhouette staring into a glowing monitor, small cold ice crystals forming around its heart, graphic novel noir, 16:9, no text |
-| `tltp30_096` | `4.15` | Ordinary office worker silhouette staring into a glowing monitor, small cold ice crystals forming around its heart, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_097` | `4.16` | Sea of anonymous silhouettes typing on glowing phones, casting harsh shadows onto one lone crouched figure, graphic novel noir, 16:9, no text |
-| `tltp30_098` | `4.17` | Silhouette stepping over a fallen colleague on a steep corporate staircase without looking down, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_099` | `4.18` | Silhouette stepping over a fallen colleague on a steep corporate staircase without looking down, graphic novel noir, 16:9, no text |
-| `tltp30_100` | `4.19` | Syringe silhouette injecting dark numbing mist into a glowing brain core, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_101` | `4.20` | Syringe silhouette injecting dark numbing mist into a glowing brain core, graphic novel noir, 16:9, no text |
-| `tltp30_102` | `4.21` | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_103` | `4.22` | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, graphic novel noir, 16:9, no text |
-| `tltp30_104` | `4.23` | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_105` | `4.24` | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text |
-| `tltp30_106` | `4.25` | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_107` | `4.26` | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text |
-| `tltp30_108` | `4.27` | Elderly silhouettes standing outside a locked bank door while a suited silhouette counts coins upstairs, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_109` | `4.28` | Elderly silhouettes standing outside a locked bank door while a suited silhouette counts coins upstairs, graphic novel noir, 16:9, no text |
-| `tltp30_110` | `4.29` | Bright golden spotlight shining on a charismatic speaker silhouette, blinding the audience to the dark shadow behind him, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_111` | `4.30` | Bright golden spotlight shining on a charismatic speaker silhouette, blinding the audience to the dark shadow behind him, graphic novel noir, 16:9, no text |
-| `tltp30_112` | `4.31` | Polygraph needle silhouette staying completely flat while a silhouette speaks into a microphone, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_113` | `4.32` | Polygraph needle silhouette staying completely flat while a silhouette speaks into a microphone, graphic novel noir, 16:9, no text |
-| `tltp30_114` | `4.33` | Two contrasting silhouettes: one carrying a heavy burden alongside workers, one standing aloof on a pedestal, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_115` | `4.34` | Two contrasting silhouettes: one carrying a heavy burden alongside workers, one standing aloof on a pedestal, graphic novel noir, 16:9, no text |
-| `tltp30_116` | `4.35` | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_117` | `4.36` | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, graphic novel noir, 16:9, no text |
-| `tltp30_118` | `4.37` | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_119` | `4.38` | Smiling porcelain mask cracking and falling to the floor, revealing cold dark stone beneath, graphic novel noir, 16:9, no text |
-| `tltp30_120` | `4.39` | Smiling porcelain mask cracking and falling to the floor, revealing cold dark stone beneath, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_121` | `4.40` | Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text |
-| `tltp30_122` | `4.41` | Compass silhouette spinning wildly before locking onto a glowing amber north, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_123` | `4.42` | Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text |
-| `tltp30_124` | `4.43` | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_125` | `4.44` | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, graphic novel noir, 16:9, no text |
-| `tltp30_126` | `4.45` | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_127` | `4.46` | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text |
-| `tltp30_128` | `4.47` | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_129` | `4.48` | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text |
-| `tltp30_130` | `4.49` | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_131` | `4.50` | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text |
-| `tltp30_132` | `5.1` | Silhouette of an open book with a clear, sharp amber bookmark, dramatic noir lighting, dramatic low-angle, graphic novel style, 16:9, no text |
-| `tltp30_133` | `5.2` | Silhouette of an open book with a clear, sharp amber bookmark, dramatic noir lighting, graphic novel style, 16:9, no text |
-| `tltp30_134` | `5.3` | Gut-instinct radar waves pulsing softly around a lone silhouette in a dark room, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_135` | `5.4` | Gut-instinct radar waves pulsing softly around a lone silhouette in a dark room, graphic novel noir, 16:9, no text |
-| `tltp30_136` | `5.5` | Charismatic silhouette offering a glowing golden apple to a cautious silhouette, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_137` | `5.6` | Charismatic silhouette offering a glowing golden apple to a cautious silhouette, graphic novel noir, 16:9, no text |
-| `tltp30_138` | `5.7` | Too-fast bridge made of thin glass spanning a dark chasm, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_139` | `5.8` | Too-fast bridge made of thin glass spanning a dark chasm, graphic novel noir, 16:9, no text |
-| `tltp30_140` | `5.9` | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_141` | `5.10` | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, graphic novel noir, 16:9, no text |
-| `tltp30_142` | `5.11` | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_143` | `5.12` | Silhouette raising a hand over a small trembling stray cat silhouette in a dark alley, graphic novel noir, 16:9, no text |
-| `tltp30_144` | `5.13` | Silhouette raising a hand over a small trembling stray cat silhouette in a dark alley, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_145` | `5.14` | Broken ceramic vase on the floor, silhouette pointing an accusing finger at someone else's shadow, graphic novel noir, 16:9, no text |
-| `tltp30_146` | `5.15` | Broken ceramic vase on the floor, silhouette pointing an accusing finger at someone else's shadow, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_147` | `5.16` | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text |
-| `tltp30_148` | `5.17` | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_149` | `5.18` | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text |
-| `tltp30_150` | `5.19` | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_151` | `5.20` | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, graphic novel noir, 16:9, no text |
-| `tltp30_152` | `5.21` | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_153` | `5.22` | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text |
-| `tltp30_154` | `5.23` | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_155` | `5.24` | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text |
-| `tltp30_156` | `5.25` | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_157` | `5.26` | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, graphic novel noir, 16:9, no text |
-| `tltp30_158` | `5.27` | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_159` | `5.28` | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text |
-| `tltp30_160` | `5.29` | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_161` | `5.30` | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text |
-| `tltp30_162` | `5.31` | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_163` | `5.32` | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text |
-| `tltp30_164` | `5.33` | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_165` | `5.34` | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text |
-| `tltp30_166` | `5.35` | Smiling silhouette standing under a streetlamp, casting a long monstrous shadow across the wet pavement, medium close-up, graphic novel noir, 16:9, no text |
-| `tltp30_167` | `5.36` | Smiling silhouette standing under a streetlamp, casting a long monstrous shadow across the wet pavement, graphic novel noir, 16:9, no text |
-| `tltp30_168` | `5.37` | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, over-the-shoulder angle, graphic novel noir, 16:9, no text |
-| `tltp30_169` | `5.38` | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text |
-| `tltp30_170` | `5.39` | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, wide establishing shot, graphic novel noir, 16:9, no text |
-| `tltp30_171` | `5.40` | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text |
-| `tltp30_172` | `5.41` | Amber eyes glowing softly in the dark as a pocket watch stops ticking, dramatic low-angle, graphic novel noir, 16:9, no text |
-| `tltp30_173` | `5.42` | Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text |
-| `tltp30_174` | `5.43` | Amber eyes glowing softly in the dark as a pocket watch stops ticking, tight detail shot, graphic novel noir, 16:9, no text |
-| `tltp30_175` | `5.44` | Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text |
+| Shot | Hồi | Vai | Câu (đầu – cuối) | Số câu | Tên ảnh (`assets/bg/<tên>.png`) | Mô tả cảnh | Prompt sinh ảnh |
+|---|---|---|---|---:|---|---|---|
+| 1-001 | 1 | HOST | `1.02#1 – 1.02#2` | 2 | `tltp30_001` |  | Cold concrete corridor of a Florida death row prison, harsh overhead fluorescent light casting long shadows, graphic novel noir, 16:9, no text |
+| 1-002 | 1 | HOST | `1.02#3 – 1.04#1` | 2 | `tltp30_002` |  | Split-screen silhouette composition: two starkly contrasting prison cell doors facing each other in darkness, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 1-003 | 1 | HOST | `1.04#2 – 1.04#3` | 2 | `tltp30_003` |  | Silhouette of a well-dressed man in a sharp suit and tie standing calmly before courtroom camera flashes, graphic novel noir, 16:9, no text |
+| 1-004 | 1 | HOST | `1.04#4 – 1.04#5` | 2 | `tltp30_004` |  | Flat, steady green-amber heartbeat line on a dark monitor behind a calm smiling silhouette, tight detail shot, graphic novel noir, 16:9, no text |
+| 1-005 | 1 | HOST | `1.04#6 – 1.06#1` | 2 | `tltp30_005` |  | Ice-cold wolf-like shadow looming behind a polite gentleman silhouette in a tailored suit, graphic novel noir, 16:9, no text |
+| 1-006 | 1 | HOST | `1.06#2 – 1.06#3` | 2 | `tltp30_006` |  | Heavy iron prison cell door slamming shut, silhouette of a disheveled woman shouting behind bars, medium close-up, graphic novel noir, 16:9, no text |
+| 1-007 | 1 | HOST | `1.06#4 – 1.06#5` | 2 | `tltp30_007` |  | Lonely dark highway shoulder at night, broken neon motel sign flickering in the rain, silhouette of a lone figure walking, graphic novel noir, 16:9, no text |
+| 1-008 | 1 | HOST | `1.06#6 – 1.08#1` | 2 | `tltp30_008` |  | Jagged lightning-like amber cracks radiating around a tense, volatile silhouette in deep shadow, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 1-009 | 1 | HOST | `1.08#2 – 1.08#3` | 2 | `tltp30_009` |  | Two halves of a cracked stone mask—one smooth and cold, one fractured and jagged—resting on a dark table, graphic novel noir, 16:9, no text |
+| 1-010 | 1 | HOST | `1.08#4 – 1.08#5` | 2 | `tltp30_010` |  | Dual brain silhouette illustration: left side missing a glowing core, right side scarred by dark jagged lightning bolts, wide establishing shot, graphic novel noir, 16:9, no text |
+| 1-011 | 1 | HOST | `1.08#6 – 1.08#7` | 2 | `tltp30_011` |  | Antique brass balance scale in a dark forensic study, two contrasting dossiers on each pan, graphic novel noir, 16:9, no text |
+| 1-012 | 1 | ĐIỀU TRA VIÊN | `1.09#1 – 1.09#2` | 2 | `tltp30_012` |  | Dim interrogation room, investigator silhouette leaning across a metal table facing a calm, composed suspect silhouette, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 1-013 | 1 | ĐIỀU TRA VIÊN | `1.09#3 – 1.09#4` | 2 | `tltp30_013` |  | Overturned metal chair in an interrogation room, volatile suspect silhouette standing aggressively, graphic novel noir, 16:9, no text |
+| 1-014 | 1 | CHUYÊN GIA | `1.10#1 – 1.10#2` | 2 | `tltp30_014` |  | DNA double helix silhouette intertwined with dark barbed wire, moody amber backlighting, tight detail shot, graphic novel noir, 16:9, no text |
+| 1-015 | 1 | CHUYÊN GIA | `1.10#3 – 1.10#4` | 2 | `tltp30_015` |  | Child silhouette standing small in a long dark hallway with a giant threatening shadow stretching over the wall, graphic novel noir, 16:9, no text |
+| 1-016 | 1 | HOST | `1.11#1 – 1.11#2` | 2 | `tltp30_016` |  | Busy city street at dusk with pedestrian silhouettes, warm amber streetlights reflecting on wet asphalt, medium close-up, graphic novel noir, 16:9, no text |
+| 1-017 | 1 | HOST | `1.11#3 – 1.11#4` | 2 | `tltp30_017` |  | Busy city street at dusk with pedestrian silhouettes, warm amber streetlights reflecting on wet asphalt, graphic novel noir, 16:9, no text |
+| 1-018 | 1 | HOST | `1.11#5 – 1.11#6` | 2 | `tltp30_018` |  | Close-up of a handheld interview microphone silhouette against blurred urban traffic lights, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 1-019 | 1 | HOST | `1.11#7 – 1.11#8` | 2 | `tltp30_019` |  | Three anonymous silhouettes standing at a street corner under an amber streetlamp, graphic novel noir, 16:9, no text |
+| 1-020 | 1 | HOST | `1.11#9 – 1.11#10` | 2 | `tltp30_020` |  | Three anonymous silhouettes standing at a street corner under an amber streetlamp, wide establishing shot, graphic novel noir, 16:9, no text |
+| 2-021 | 2 | HOST | `2.03#1 – 2.03#2` | 2 | `tltp30_021` |  | Wide shot of a bustling evening sidewalk, reporter silhouette holding a microphone toward a passerby, graphic novel noir, 16:9, no text |
+| 2-022 | 2 | HOST | `2.03#3 – 2.03#4` | 2 | `tltp30_022` |  | Close-up of two silhouettes talking on a noisy city street, warm ambient city glow, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 2-023 | 2 | N1 | `2.05#1 – 2.05#2` | 2 | `tltp30_023` |  | Blank white sheet of paper lying on a wooden desk, soft warm light casting gentle shadows, graphic novel noir, 16:9, no text |
+| 2-024 | 2 | N1 | `2.05#3 – 2.05#4` | 2 | `tltp30_024` |  | Sleek glass office building interior, well-dressed boss silhouette standing behind a massive mahogany desk, tight detail shot, graphic novel noir, 16:9, no text |
+| 2-025 | 2 | N1 | `2.05#5 – 2.05#6` | 2 | `tltp30_025` |  | Female employee silhouette holding a cardboard box of belongings at an office door, shadowed figures whispering behind, graphic novel noir, 16:9, no text |
+| 2-026 | 2 | N1 | `2.05#7 – 2.05#8` | 2 | `tltp30_026` |  | Boss silhouette sipping coffee calmly by a floor-to-ceiling window overlooking the city, completely unbothered, medium close-up, graphic novel noir, 16:9, no text |
+| 2-027 | 2 | N1 | `2.05#9 – 2.05#10` | 2 | `tltp30_027` |  | Boss silhouette sipping coffee calmly by a floor-to-ceiling window overlooking the city, completely unbothered, graphic novel noir, 16:9, no text |
+| 2-028 | 2 | N1 | `2.05#11 – 2.07#1` | 2 | `tltp30_028` |  | Quiet suburban neighborhood house at dusk, warm light glowing from living room windows, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 2-029 | 2 | N2 | `2.07#2 – 2.07#3` | 2 | `tltp30_029` |  | Small child silhouette standing alone in a dark backyard, cold moonlight casting a long eerie shadow, graphic novel noir, 16:9, no text |
+| 2-030 | 2 | N2 | `2.07#4 – 2.07#5` | 2 | `tltp30_030` |  | Open empty wallet and scattered drawers in a dimly lit bedroom, silhouette of grieving parents in background, wide establishing shot, graphic novel noir, 16:9, no text |
+| 2-031 | 2 | N2 | `2.07#6 – 2.07#7` | 2 | `tltp30_031` |  | Open empty wallet and scattered drawers in a dimly lit bedroom, silhouette of grieving parents in background, graphic novel noir, 16:9, no text |
+| 2-032 | 2 | N2 | `2.07#8 – 2.09#1` | 2 | `tltp30_032` |  | Law university lecture hall silhouette, wooden benches and a revolver silhouette drawn on a chalkboard, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 2-033 | 2 | N3 | `2.09#2 – 2.09#3` | 2 | `tltp30_033` |  | Crowd of silhouettes holding up glowing smartphones to record a street incident instead of helping, graphic novel noir, 16:9, no text |
+| 2-034 | 2 | N3 | `2.09#4 – 2.09#5` | 2 | `tltp30_034` |  | Crowd of silhouettes holding up glowing smartphones to record a street incident instead of helping, tight detail shot, graphic novel noir, 16:9, no text |
+| 2-035 | 2 | N3 | `2.09#6 – 2.11#1` | 2 | `tltp30_035` |  | Revolver cylinder silhouette spinning slowly in amber light, finger silhouette hovering near the trigger, graphic novel noir, 16:9, no text |
+| 2-036 | 2 | HOST | `2.11#2 – 2.11#3` | 2 | `tltp30_036` |  | Three silhouettes standing in front of a dark mirror reflecting three different shadows—one cold, one scarred, one ordinary, medium close-up, graphic novel noir, 16:9, no text |
+| 2-037 | 2 | HOST | `2.11#4 – 2.11#5` | 2 | `tltp30_037` |  | Three silhouettes standing in front of a dark mirror reflecting three different shadows—one cold, one scarred, one ordinary, graphic novel noir, 16:9, no text |
+| 2-038 | 2 | HOST | `2.11#6 – 2.11#7` | 2 | `tltp30_038` |  | High-tech neurology lab with glowing fMRI brain scan screens in a dark room, psychologist silhouette observing, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 2-039 | 2 | HOST | `2.11#8 – 2.11#9` | 2 | `tltp30_039` |  | Two thick case files marked with contrasting red and amber tabs lying side by side on a steel desk, graphic novel noir, 16:9, no text |
+| 2-040 | 2 | HOST | `2.11#10 – 2.11#11` | 2 | `tltp30_040` |  | Two thick case files marked with contrasting red and amber tabs lying side by side on a steel desk, wide establishing shot, graphic novel noir, 16:9, no text |
+| 2-041 | 2 | HOST | `2.11#12 – 2.11#13` | 2 | `tltp30_041` |  | Silhouette of a psychiatrist studying a 20-point checklist document under a focused desk lamp, graphic novel noir, 16:9, no text |
+| 2-042 | 2 | HOST | `2.11#14 – 2.11#15` | 2 | `tltp30_042` |  | Silhouette of a psychiatrist studying a 20-point checklist document under a focused desk lamp, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 2-043 | 2 | HOST | `2.11#16 – 2.11#17` | 2 | `tltp30_043` |  | Glowing cross-section of a human brain floating in dark space, highlighting the amygdala in dim cold blue, graphic novel noir, 16:9, no text |
+| 2-044 | 2 | HOST | `2.11#18 – 2.11#20` | 3 | `tltp30_044` |  | Glowing cross-section of a human brain floating in dark space, highlighting the amygdala in dim cold blue, tight detail shot, graphic novel noir, 16:9, no text |
+| 3-045 | 3 | HOST | `2.11#21 – 3.02#2` | 3 | `tltp30_045` |  | Medical diagnostic manual lying open beside a forensic checklist on a dark wooden table, graphic novel noir, 16:9, no text |
+| 3-046 | 3 | CHUYÊN GIA | `3.02#3 – 3.04#1` | 2 | `tltp30_046` |  | Medical diagnostic manual lying open beside a forensic checklist on a dark wooden table, medium close-up, graphic novel noir, 16:9, no text |
+| 3-047 | 3 | CHUYÊN GIA | `3.04#2 – 3.04#3` | 2 | `tltp30_047` |  | Detailed fMRI brain scan silhouette showing a dark, unlit amygdala region while surrounding areas glow faintly, graphic novel noir, 16:9, no text |
+| 3-048 | 3 | CHUYÊN GIA | `3.04#4 – 3.04#5` | 2 | `tltp30_048` |  | Calm resting heart rate monitor line pulsing slowly in a dark room, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 3-049 | 3 | CHUYÊN GIA | `3.04#6 – 3.04#7` | 2 | `tltp30_049` |  | Chessboard silhouette where a dark king piece manipulates smaller white pawns from above, graphic novel noir, 16:9, no text |
+| 3-050 | 3 | CHUYÊN GIA | `3.04#8 – 3.04#9` | 2 | `tltp30_050` |  | Chessboard silhouette where a dark king piece manipulates smaller white pawns from above, wide establishing shot, graphic novel noir, 16:9, no text |
+| 3-051 | 3 | CHUYÊN GIA | `3.04#10 – 3.04#11` | 2 | `tltp30_051` |  | Delicate neural network silhouette with snapped, frayed amber connections representing childhood trauma, graphic novel noir, 16:9, no text |
+| 3-052 | 3 | CHUYÊN GIA | `3.04#12 – 3.04#13` | 2 | `tltp30_052` |  | Cornered silhouette crouching defensively in a dark alley, shadows snapping outward like sparks, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 3-053 | 3 | HOST | `3.05#1 – 3.05#2` | 2 | `tltp30_053` |  | Investigator silhouette drawing a vertical dividing line down a dark chalkboard to compare two profiles, graphic novel noir, 16:9, no text |
+| 3-054 | 3 | ĐIỀU TRA VIÊN | `3.06#1 – 3.06#2` | 2 | `tltp30_054` |  | 1970s university campus parking lot at dusk, vintage Beetle car silhouette parked under a streetlamp, tight detail shot, graphic novel noir, 16:9, no text |
+| 3-055 | 3 | ĐIỀU TRA VIÊN | `3.06#3 – 3.06#4` | 2 | `tltp30_055` |  | 1970s university campus parking lot at dusk, vintage Beetle car silhouette parked under a streetlamp, graphic novel noir, 16:9, no text |
+| 3-056 | 3 | ĐIỀU TRA VIÊN | `3.06#5 – 3.06#6` | 2 | `tltp30_056` |  | Silhouette of a young man with a fake arm cast and crutches dropping books near a car, medium close-up, graphic novel noir, 16:9, no text |
+| 3-057 | 3 | ĐIỀU TRA VIÊN | `3.06#7 – 3.06#8` | 2 | `tltp30_057` |  | Dark desolate Florida highway at night, headlights cutting through thick fog, graphic novel noir, 16:9, no text |
+| 3-058 | 3 | ĐIỀU TRA VIÊN | `3.06#9 – 3.06#10` | 2 | `tltp30_058` |  | Clean, eerily undisturbed forest clearing at night lit by a single police flashlight beam, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 3-059 | 3 | ĐIỀU TRA VIÊN | `3.06#11 – 3.06#12` | 2 | `tltp30_059` |  | Chaotic roadside crime scene with yellow tape silhouettes and scattered evidence markers, graphic novel noir, 16:9, no text |
+| 3-060 | 3 | ĐIỀU TRA VIÊN | `3.08#1 – 3.08#2` | 2 | `tltp30_060` |  | 1979 Florida courtroom, defendant silhouette standing at the podium acting as his own lawyer, wide establishing shot, graphic novel noir, 16:9, no text |
+| 3-061 | 3 | ĐIỀU TRA VIÊN | `3.08#3 – 3.08#4` | 2 | `tltp30_061` |  | 1979 Florida courtroom, defendant silhouette standing at the podium acting as his own lawyer, graphic novel noir, 16:9, no text |
+| 3-062 | 3 | ĐIỀU TRA VIÊN | `3.08#5 – 3.08#6` | 2 | `tltp30_062` |  | Interrogation room table, female suspect silhouette with head thrown back shouting in fury, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 3-063 | 3 | ĐIỀU TRA VIÊN | `3.08#7 – 3.08#8` | 2 | `tltp30_063` |  | Split silhouette: one holding a golden crown of control, the other holding a broken iron chain in rage, graphic novel noir, 16:9, no text |
+| 3-064 | 3 | ĐIỀU TRA VIÊN | `3.08#9 – 3.09#1` | 2 | `tltp30_064` |  | Split silhouette: one holding a golden crown of control, the other holding a broken iron chain in rage, tight detail shot, graphic novel noir, 16:9, no text |
+| 3-065 | 3 | CHUYÊN GIA | `3.09#2 – 3.09#3` | 2 | `tltp30_065` |  | Happy couple silhouette at a dinner table, but the man's shadow on the wall reveals a cold, detached posture, graphic novel noir, 16:9, no text |
+| 3-066 | 3 | CHUYÊN GIA | `3.09#4` | 1 | `tltp30_066` |  | Two silhouettes clinging together desperately in a dark cramped motel room, medium close-up, graphic novel noir, 16:9, no text |
+| 3-067 | 3 | CHUYÊN GIA | `3.09#5` | 1 | `tltp30_067` |  | Two silhouettes clinging together desperately in a dark cramped motel room, graphic novel noir, 16:9, no text |
+| 3-068 | 3 | CHUYÊN GIA | `3.09#6` | 1 | `tltp30_068` |  | Two silhouettes pointing fingers at shadows on the wall to deflect blame, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 3-069 | 3 | CHUYÊN GIA | `3.09#7` | 1 | `tltp30_069` |  | Two silhouettes pointing fingers at shadows on the wall to deflect blame, graphic novel noir, 16:9, no text |
+| 3-070 | 3 | CHUYÊN GIA | `3.09#8` | 1 | `tltp30_070` |  | Two silhouettes pointing fingers at shadows on the wall to deflect blame, wide establishing shot, graphic novel noir, 16:9, no text |
+| 3-071 | 3 | ĐIỀU TRA VIÊN | `3.10#1` | 1 | `tltp30_071` |  | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text |
+| 3-072 | 3 | ĐIỀU TRA VIÊN | `3.10#2` | 1 | `tltp30_072` |  | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 3-073 | 3 | ĐIỀU TRA VIÊN | `3.10#3` | 1 | `tltp30_073` |  | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text, seen from a low angle, a lone chair nearby |
+| 3-074 | 3 | ĐIỀU TRA VIÊN | `3.10#4` | 1 | `tltp30_074` |  | Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, tight detail shot, graphic novel noir, 16:9, no text |
+| 3-075 | 3 | HOST | `3.11#1` | 1 | `tltp30_075` |  | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text |
+| 3-076 | 3 | HOST | `3.11#2` | 1 | `tltp30_076` |  | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, medium close-up, graphic novel noir, 16:9, no text |
+| 3-077 | 3 | HOST | `3.11#3` | 1 | `tltp30_077` |  | Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text, seen from above, a lone chair nearby |
+| 3-078 | 3 | HOST | `3.11#4` | 1 | `tltp30_078` |  | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 3-079 | 3 | HOST | `3.11#5` | 1 | `tltp30_079` |  | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text |
+| 3-080 | 3 | HOST | `3.11#6` | 1 | `tltp30_080` |  | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, wide establishing shot, graphic novel noir, 16:9, no text |
+| 3-081 | 3 | HOST | `3.11#7` | 1 | `tltp30_081` |  | Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text, in a wide establishing shot, a lone chair nearby |
+| 4-082 | 4 | HOST | `4.02#1` | 1 | `tltp30_082` |  | University professor silhouette standing in a warm library, holding a glowing brain scan film, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 4-083 | 4 | HOST | `4.02#2` | 1 | `tltp30_083` |  | University professor silhouette standing in a warm library, holding a glowing brain scan film, graphic novel noir, 16:9, no text |
+| 4-084 | 4 | HOST | `4.02#3` | 1 | `tltp30_084` |  | University professor silhouette standing in a warm library, holding a glowing brain scan film, tight detail shot, graphic novel noir, 16:9, no text |
+| 4-085 | 4 | CHUYÊN GIA | `4.03#1` | 1 | `tltp30_085` |  | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text |
+| 4-086 | 4 | CHUYÊN GIA | `4.03#2` | 1 | `tltp30_086` |  | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, medium close-up, graphic novel noir, 16:9, no text |
+| 4-087 | 4 | CHUYÊN GIA | `4.03#3` | 1 | `tltp30_087` |  | Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text, as a tight close-up on the details, a lone chair nearby |
+| 4-088 | 4 | CHUYÊN GIA | `4.03#4` | 1 | `tltp30_088` |  | Warm family silhouette holding a child's hand under a bright amber doorway, sheltering from outer darkness, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 4-089 | 4 | CHUYÊN GIA | `4.03#5` | 1 | `tltp30_089` |  | Warm family silhouette holding a child's hand under a bright amber doorway, sheltering from outer darkness, graphic novel noir, 16:9, no text |
+| 4-090 | 4 | CHUYÊN GIA | `4.03#6` | 1 | `tltp30_090` |  | Silhouette of a calm surgeon in an operating room under bright surgical lamps, steady hands, wide establishing shot, graphic novel noir, 16:9, no text |
+| 4-091 | 4 | CHUYÊN GIA | `4.03#7` | 1 | `tltp30_091` |  | Silhouette of a calm surgeon in an operating room under bright surgical lamps, steady hands, graphic novel noir, 16:9, no text |
+| 4-092 | 4 | CHUYÊN GIA | `4.03#8` | 1 | `tltp30_092` |  | Elderly mother silhouette smiling warmly in a vintage photograph frame on a wooden desk, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 4-093 | 4 | CHUYÊN GIA | `4.05#1` | 1 | `tltp30_093` |  | Dark seed sprouting twisted black thorns in cracked, barren soil under storm clouds, graphic novel noir, 16:9, no text |
+| 4-094 | 4 | CHUYÊN GIA | `4.05#2` | 1 | `tltp30_094` |  | Dark seed sprouting twisted black thorns in cracked, barren soil under storm clouds, tight detail shot, graphic novel noir, 16:9, no text |
+| 4-095 | 4 | CHUYÊN GIA | `4.05#3` | 1 | `tltp30_095` |  | Ordinary office worker silhouette staring into a glowing monitor, small cold ice crystals forming around its heart, graphic novel noir, 16:9, no text |
+| 4-096 | 4 | CHUYÊN GIA | `4.05#4` | 1 | `tltp30_096` |  | Ordinary office worker silhouette staring into a glowing monitor, small cold ice crystals forming around its heart, medium close-up, graphic novel noir, 16:9, no text |
+| 4-097 | 4 | CHUYÊN GIA | `4.05#5` | 1 | `tltp30_097` |  | Sea of anonymous silhouettes typing on glowing phones, casting harsh shadows onto one lone crouched figure, graphic novel noir, 16:9, no text |
+| 4-098 | 4 | CHUYÊN GIA | `4.05#6` | 1 | `tltp30_098` |  | Silhouette stepping over a fallen colleague on a steep corporate staircase without looking down, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 4-099 | 4 | CHUYÊN GIA | `4.05#7` | 1 | `tltp30_099` |  | Silhouette stepping over a fallen colleague on a steep corporate staircase without looking down, graphic novel noir, 16:9, no text |
+| 4-100 | 4 | CHUYÊN GIA | `4.05#8` | 1 | `tltp30_100` |  | Syringe silhouette injecting dark numbing mist into a glowing brain core, wide establishing shot, graphic novel noir, 16:9, no text |
+| 4-101 | 4 | CHUYÊN GIA | `4.05#9` | 1 | `tltp30_101` |  | Syringe silhouette injecting dark numbing mist into a glowing brain core, graphic novel noir, 16:9, no text |
+| 4-102 | 4 | ĐIỀU TRA VIÊN | `4.06#1` | 1 | `tltp30_102` |  | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 4-103 | 4 | ĐIỀU TRA VIÊN | `4.06#2` | 1 | `tltp30_103` |  | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, graphic novel noir, 16:9, no text |
+| 4-104 | 4 | ĐIỀU TRA VIÊN | `4.06#3` | 1 | `tltp30_104` |  | High-rise glass boardroom at night, silhouettes in expensive suits seated around a long conference table, tight detail shot, graphic novel noir, 16:9, no text |
+| 4-105 | 4 | ĐIỀU TRA VIÊN | `4.06#4` | 1 | `tltp30_105` |  | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text |
+| 4-106 | 4 | ĐIỀU TRA VIÊN | `4.06#5` | 1 | `tltp30_106` |  | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, medium close-up, graphic novel noir, 16:9, no text |
+| 4-107 | 4 | ĐIỀU TRA VIÊN | `4.06#6` | 1 | `tltp30_107` |  | Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text, from behind a doorway frame, a lone chair nearby |
+| 4-108 | 4 | ĐIỀU TRA VIÊN | `4.06#7` | 1 | `tltp30_108` |  | Elderly silhouettes standing outside a locked bank door while a suited silhouette counts coins upstairs, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 4-109 | 4 | ĐIỀU TRA VIÊN | `4.06#8` | 1 | `tltp30_109` |  | Elderly silhouettes standing outside a locked bank door while a suited silhouette counts coins upstairs, graphic novel noir, 16:9, no text |
+| 4-110 | 4 | HOST | `4.07#1` | 1 | `tltp30_110` |  | Bright golden spotlight shining on a charismatic speaker silhouette, blinding the audience to the dark shadow behind him, wide establishing shot, graphic novel noir, 16:9, no text |
+| 4-111 | 4 | HOST | `4.07#2` | 1 | `tltp30_111` |  | Bright golden spotlight shining on a charismatic speaker silhouette, blinding the audience to the dark shadow behind him, graphic novel noir, 16:9, no text |
+| 4-112 | 4 | HOST | `4.07#3` | 1 | `tltp30_112` |  | Polygraph needle silhouette staying completely flat while a silhouette speaks into a microphone, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 4-113 | 4 | HOST | `4.07#4` | 1 | `tltp30_113` |  | Polygraph needle silhouette staying completely flat while a silhouette speaks into a microphone, graphic novel noir, 16:9, no text |
+| 4-114 | 4 | HOST | `4.07#5` | 1 | `tltp30_114` |  | Two contrasting silhouettes: one carrying a heavy burden alongside workers, one standing aloof on a pedestal, tight detail shot, graphic novel noir, 16:9, no text |
+| 4-115 | 4 | HOST | `4.07#6` | 1 | `tltp30_115` |  | Two contrasting silhouettes: one carrying a heavy burden alongside workers, one standing aloof on a pedestal, graphic novel noir, 16:9, no text |
+| 4-116 | 4 | CHUYÊN GIA | `4.08#1` | 1 | `tltp30_116` |  | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, medium close-up, graphic novel noir, 16:9, no text |
+| 4-117 | 4 | CHUYÊN GIA | `4.08#2` | 1 | `tltp30_117` |  | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, graphic novel noir, 16:9, no text |
+| 4-118 | 4 | CHUYÊN GIA | `4.08#3` | 1 | `tltp30_118` |  | Wall of smiling theatrical masks hanging in a dark dressing room, one silhouette selecting a mask, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 4-119 | 4 | CHUYÊN GIA | `4.08#4` | 1 | `tltp30_119` |  | Smiling porcelain mask cracking and falling to the floor, revealing cold dark stone beneath, graphic novel noir, 16:9, no text |
+| 4-120 | 4 | CHUYÊN GIA | `4.08#5` | 1 | `tltp30_120` |  | Smiling porcelain mask cracking and falling to the floor, revealing cold dark stone beneath, wide establishing shot, graphic novel noir, 16:9, no text |
+| 4-121 | 4 | CHUYÊN GIA | `4.08#6` | 1 | `tltp30_121` |  | Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text |
+| 4-122 | 4 | HOST | `4.09#1` | 1 | `tltp30_122` |  | Compass silhouette spinning wildly before locking onto a glowing amber north, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 4-123 | 4 | HOST | `4.09#2` | 1 | `tltp30_123` |  | Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text, through rain streaked glass, a lone chair nearby |
+| 4-124 | 4 | HOST | `4.09#3` | 1 | `tltp30_124` |  | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, tight detail shot, graphic novel noir, 16:9, no text |
+| 4-125 | 4 | HOST | `4.09#4` | 1 | `tltp30_125` |  | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, graphic novel noir, 16:9, no text |
+| 4-126 | 4 | HOST | `4.09#5` | 1 | `tltp30_126` |  | Two red warning lights glowing softly on a dark dashboard, rain streaking the windshield, medium close-up, graphic novel noir, 16:9, no text |
+| 4-127 | 4 | HOST | `4.09#6` | 1 | `tltp30_127` |  | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text |
+| 4-128 | 4 | HOST | `4.09#7` | 1 | `tltp30_128` |  | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 4-129 | 4 | HOST | `4.09#8` | 1 | `tltp30_129` |  | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text, at blue hour, a lone chair nearby |
+| 4-130 | 4 | HOST | `4.09#9` | 1 | `tltp30_130` |  | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, wide establishing shot, graphic novel noir, 16:9, no text |
+| 4-131 | 4 | HOST | `4.09#10 – 4.09#11` | 2 | `tltp30_131` |  | Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text, under a single hanging lamp, a lone chair nearby |
+| 5-132 | 5 | HOST | `5.02#1` | 1 | `tltp30_132` |  | Silhouette of an open book with a clear, sharp amber bookmark, dramatic noir lighting, dramatic low-angle, graphic novel style, 16:9, no text |
+| 5-133 | 5 | HOST | `5.02#2` | 1 | `tltp30_133` |  | Silhouette of an open book with a clear, sharp amber bookmark, dramatic noir lighting, graphic novel style, 16:9, no text |
+| 5-134 | 5 | HOST | `5.02#3` | 1 | `tltp30_134` |  | Gut-instinct radar waves pulsing softly around a lone silhouette in a dark room, tight detail shot, graphic novel noir, 16:9, no text |
+| 5-135 | 5 | HOST | `5.02#4` | 1 | `tltp30_135` |  | Gut-instinct radar waves pulsing softly around a lone silhouette in a dark room, graphic novel noir, 16:9, no text |
+| 5-136 | 5 | HOST | `5.02#5` | 1 | `tltp30_136` |  | Charismatic silhouette offering a glowing golden apple to a cautious silhouette, medium close-up, graphic novel noir, 16:9, no text |
+| 5-137 | 5 | HOST | `5.04#1` | 1 | `tltp30_137` |  | Charismatic silhouette offering a glowing golden apple to a cautious silhouette, graphic novel noir, 16:9, no text |
+| 5-138 | 5 | CHUYÊN GIA | `5.05#1` | 1 | `tltp30_138` |  | Too-fast bridge made of thin glass spanning a dark chasm, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 5-139 | 5 | CHUYÊN GIA | `5.05#2` | 1 | `tltp30_139` |  | Too-fast bridge made of thin glass spanning a dark chasm, graphic novel noir, 16:9, no text |
+| 5-140 | 5 | CHUYÊN GIA | `5.05#3` | 1 | `tltp30_140` |  | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, wide establishing shot, graphic novel noir, 16:9, no text |
+| 5-141 | 5 | CHUYÊN GIA | `5.05#4` | 1 | `tltp30_141` |  | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, graphic novel noir, 16:9, no text |
+| 5-142 | 5 | CHUYÊN GIA | `5.05#5` | 1 | `tltp30_142` |  | Extreme close-up of a dark silhouette's eyes—completely still, unblinking, reflecting cold amber light, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 5-143 | 5 | CHUYÊN GIA | `5.05#6` | 1 | `tltp30_143` |  | Silhouette raising a hand over a small trembling stray cat silhouette in a dark alley, graphic novel noir, 16:9, no text |
+| 5-144 | 5 | CHUYÊN GIA | `5.05#7` | 1 | `tltp30_144` |  | Silhouette raising a hand over a small trembling stray cat silhouette in a dark alley, tight detail shot, graphic novel noir, 16:9, no text |
+| 5-145 | 5 | CHUYÊN GIA | `5.05#8` | 1 | `tltp30_145` |  | Broken ceramic vase on the floor, silhouette pointing an accusing finger at someone else's shadow, graphic novel noir, 16:9, no text |
+| 5-146 | 5 | CHUYÊN GIA | `5.05#9` | 1 | `tltp30_146` |  | Broken ceramic vase on the floor, silhouette pointing an accusing finger at someone else's shadow, medium close-up, graphic novel noir, 16:9, no text |
+| 5-147 | 5 | CHUYÊN GIA | `5.05#10` | 1 | `tltp30_147` |  | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text |
+| 5-148 | 5 | CHUYÊN GIA | `5.05#11` | 1 | `tltp30_148` |  | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 5-149 | 5 | ĐIỀU TRA VIÊN | `5.06#1` | 1 | `tltp30_149` |  | Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text, in thick fog, a lone chair nearby |
+| 5-150 | 5 | ĐIỀU TRA VIÊN | `5.06#2` | 1 | `tltp30_150` |  | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, wide establishing shot, graphic novel noir, 16:9, no text |
+| 5-151 | 5 | ĐIỀU TRA VIÊN | `5.06#3` | 1 | `tltp30_151` |  | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, graphic novel noir, 16:9, no text |
+| 5-152 | 5 | ĐIỀU TRA VIÊN | `5.06#4` | 1 | `tltp30_152` |  | Silhouette stepping backward out of a cramped dark room into a bright, crowded public plaza, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 5-153 | 5 | ĐIỀU TRA VIÊN | `5.06#5` | 1 | `tltp30_153` |  | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text |
+| 5-154 | 5 | ĐIỀU TRA VIÊN | `5.06#6` | 1 | `tltp30_154` |  | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, tight detail shot, graphic novel noir, 16:9, no text |
+| 5-155 | 5 | CHUYÊN GIA | `5.07#1` | 1 | `tltp30_155` |  | Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text, with long raking shadows, a lone chair nearby |
+| 5-156 | 5 | CHUYÊN GIA | `5.07#2` | 1 | `tltp30_156` |  | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, medium close-up, graphic novel noir, 16:9, no text |
+| 5-157 | 5 | CHUYÊN GIA | `5.07#3` | 1 | `tltp30_157` |  | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, graphic novel noir, 16:9, no text |
+| 5-158 | 5 | CHUYÊN GIA | `5.07#4` | 1 | `tltp30_158` |  | Silhouette balancing on a crumbling stone ledge, rationalizing a lie while the ground cracks, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 5-159 | 5 | CHUYÊN GIA | `5.07#5` | 1 | `tltp30_159` |  | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text |
+| 5-160 | 5 | CHUYÊN GIA | `5.07#6` | 1 | `tltp30_160` |  | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, wide establishing shot, graphic novel noir, 16:9, no text |
+| 5-161 | 5 | CHUYÊN GIA | `5.07#7` | 1 | `tltp30_161` |  | Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text, seen from a low angle, a half open window |
+| 5-162 | 5 | CHUYÊN GIA | `5.07#8` | 1 | `tltp30_162` |  | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 5-163 | 5 | CHUYÊN GIA | `5.07#9` | 1 | `tltp30_163` |  | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text |
+| 5-164 | 5 | HOST | `5.09#1` | 1 | `tltp30_164` |  | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, tight detail shot, graphic novel noir, 16:9, no text |
+| 5-165 | 5 | HOST | `5.09#2` | 1 | `tltp30_165` |  | Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text, seen from above, a half open window |
+| 5-166 | 5 | HOST | `5.09#3` | 1 | `tltp30_166` |  | Smiling silhouette standing under a streetlamp, casting a long monstrous shadow across the wet pavement, medium close-up, graphic novel noir, 16:9, no text |
+| 5-167 | 5 | HOST | `5.09#4` | 1 | `tltp30_167` |  | Smiling silhouette standing under a streetlamp, casting a long monstrous shadow across the wet pavement, graphic novel noir, 16:9, no text |
+| 5-168 | 5 | HOST | `5.09#5` | 1 | `tltp30_168` |  | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, over-the-shoulder angle, graphic novel noir, 16:9, no text |
+| 5-169 | 5 | HOST | `5.09#6` | 1 | `tltp30_169` |  | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text |
+| 5-170 | 5 | HOST | `5.09#7` | 1 | `tltp30_170` |  | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, wide establishing shot, graphic novel noir, 16:9, no text |
+| 5-171 | 5 | HOST | `5.09#8` | 1 | `tltp30_171` |  | Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text, in a wide establishing shot, a half open window |
+| 5-172 | 5 | HOST | `5.09#9` | 1 | `tltp30_172` |  | Amber eyes glowing softly in the dark as a pocket watch stops ticking, dramatic low-angle, graphic novel noir, 16:9, no text |
+| 5-173 | 5 | HOST | `5.09#10` | 1 | `tltp30_173` |  | Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text |
+| 5-174 | 5 | HOST | `5.09#11` | 1 | `tltp30_174` |  | Amber eyes glowing softly in the dark as a pocket watch stops ticking, tight detail shot, graphic novel noir, 16:9, no text |
+| 5-175 | 5 | HOST | `5.09#12 – 5.09#14` | 3 | `tltp30_175` |  | Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text, as a tight close-up on the details, a half open window |

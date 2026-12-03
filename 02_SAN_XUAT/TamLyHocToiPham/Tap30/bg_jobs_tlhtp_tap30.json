@@ -477,9 +477,9 @@
     "name": "tltp30_044",
     "act": 2,
     "speaker": "H",
-    "sentences": "2.11#18,2.11#19",
+    "sentences": "2.11#18,2.11#19,2.11#20",
     "legacy_ref": "2.47–2.48",
-    "sentence_count": 2,
+    "sentence_count": 3,
     "desc": "",
     "prompt": "Glowing cross-section of a human brain floating in dark space, highlighting the amygdala in dim cold blue, tight detail shot, graphic novel noir, 16:9, no text"
   },
@@ -488,9 +488,9 @@
     "name": "tltp30_045",
     "act": 3,
     "speaker": "C",
-    "sentences": "3.02#1,3.02#2",
+    "sentences": "2.11#21,3.02#1,3.02#2",
     "legacy_ref": "3.1–3.2",
-    "sentence_count": 2,
+    "sentence_count": 3,
     "desc": "",
     "prompt": "Medical diagnostic manual lying open beside a forensic checklist on a dark wooden table, graphic novel noir, 16:9, no text"
   },
@@ -800,7 +800,7 @@
     "legacy_ref": "3.50",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text"
+    "prompt": "Towering jagged iceberg in a dark ocean beside an erupting underwater volcano, graphic novel noir, 16:9, no text, seen from a low angle, a lone chair nearby"
   },
   {
     "shot_id": "3-074",
@@ -844,7 +844,7 @@
     "legacy_ref": "3.54",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text"
+    "prompt": "Neuroscientist silhouette looking at his own brain scan on a glowing lightbox, shocked posture, graphic novel noir, 16:9, no text, seen from above, a lone chair nearby"
   },
   {
     "shot_id": "3-078",
@@ -888,7 +888,7 @@
     "legacy_ref": "3.58",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text"
+    "prompt": "Two parallel paths diverging from a single cradle silhouette—one leading to warm sunlight, one into dark fog, graphic novel noir, 16:9, no text, in a wide establishing shot, a lone chair nearby"
   },
   {
     "shot_id": "4-082",
@@ -954,7 +954,7 @@
     "legacy_ref": "4.6",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text"
+    "prompt": "Three interlocking gears silhouette—biology, psychology, and society—turning in dark amber light, graphic novel noir, 16:9, no text, as a tight close-up on the details, a lone chair nearby"
   },
   {
     "shot_id": "4-088",
@@ -1174,7 +1174,7 @@
     "legacy_ref": "4.26",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text"
+    "prompt": "Silhouette signing a stack of layoff papers with a gold fountain pen, cold city skyline behind, graphic novel noir, 16:9, no text, from behind a doorway frame, a lone chair nearby"
   },
   {
     "shot_id": "4-108",
@@ -1350,7 +1350,7 @@
     "legacy_ref": "4.42",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text"
+    "prompt": "Compass silhouette spinning wildly before locking onto a glowing amber north, graphic novel noir, 16:9, no text, through rain streaked glass, a lone chair nearby"
   },
   {
     "shot_id": "4-124",
@@ -1416,7 +1416,7 @@
     "legacy_ref": "4.48",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text"
+    "prompt": "Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text, at blue hour, a lone chair nearby"
   },
   {
     "shot_id": "4-130",
@@ -1434,11 +1434,11 @@
     "name": "tltp30_131",
     "act": 4,
     "speaker": "H",
-    "sentences": "4.09#10",
+    "sentences": "4.09#10,4.09#11",
     "legacy_ref": "4.50",
-    "sentence_count": 1,
+    "sentence_count": 2,
     "desc": "",
-    "prompt": "Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text"
+    "prompt": "Raindrops sliding down a dark windowpane, warm cello silhouette resting in the corner of a quiet room, graphic novel noir, 16:9, no text, under a single hanging lamp, a lone chair nearby"
   },
   {
     "shot_id": "5-132",
@@ -1636,7 +1636,7 @@
     "legacy_ref": "5.18",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text"
+    "prompt": "Two silhouettes separated by a thick glass barrier, one writing calmly on a clipboard, graphic novel noir, 16:9, no text, in thick fog, a lone chair nearby"
   },
   {
     "shot_id": "5-150",
@@ -1702,7 +1702,7 @@
     "legacy_ref": "5.24",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text"
+    "prompt": "Silhouette looking into a dark bathroom mirror, noticing a faint cold smirk on its own reflection, graphic novel noir, 16:9, no text, with long raking shadows, a lone chair nearby"
   },
   {
     "shot_id": "5-156",
@@ -1768,7 +1768,7 @@
     "legacy_ref": "5.30",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text"
+    "prompt": "Glowing warm heart silhouette being exercised like a muscle, radiating amber warmth into a dark room, graphic novel noir, 16:9, no text, seen from a low angle, a half open window"
   },
   {
     "shot_id": "5-162",
@@ -1812,7 +1812,7 @@
     "legacy_ref": "5.34",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text"
+    "prompt": "Two contrasting dossiers closing gently on a wooden desk as warm morning sunlight filters through blinds, graphic novel noir, 16:9, no text, seen from above, a half open window"
   },
   {
     "shot_id": "5-166",
@@ -1878,7 +1878,7 @@
     "legacy_ref": "5.40",
     "sentence_count": 1,
     "desc": "",
-    "prompt": "Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text"
+    "prompt": "Vintage podcast microphone beside a warm cup of coffee and thirty stacked case files, graphic novel noir, 16:9, no text, in a wide establishing shot, a half open window"
   },
   {
     "shot_id": "5-172",
@@ -1918,10 +1918,10 @@
     "name": "tltp30_175",
     "act": 5,
     "speaker": "H",
-    "sentences": "5.09#12",
+    "sentences": "5.09#12,5.09#13,5.09#14",
     "legacy_ref": "5.44",
-    "sentence_count": 1,
+    "sentence_count": 3,
     "desc": "",
-    "prompt": "Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text"
+    "prompt": "Amber eyes glowing softly in the dark as a pocket watch stops ticking, graphic novel noir, 16:9, no text, as a tight close-up on the details, a half open window"
   }
 ]

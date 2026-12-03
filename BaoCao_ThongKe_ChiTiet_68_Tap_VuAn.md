@@ -1,5 +1,5 @@
 # BÁO CÁO TOÀN DIỆN KHO NỘI DUNG VÀ DỰ ÁN AMBER EYES
-> **Thời điểm cập nhật:** 02/12/2026 17:15 (đợt 6 — **sinh ảnh nền Tập 50–58 trên Kaggle FLUX.2-klein-4B: ĐỦ 1.388/1.388 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 9 tập** — xem mục XVII · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
+> **Thời điểm cập nhật:** 03/12/2026 14:15 (đợt 7 — **Kaggle FLUX Tập 59–60 sinh xong (307 ảnh), chờ QC, chưa nhập `assets/bg/`; Tập 61 bị chặn do hết hạn mức GPU tuần của Kaggle** — xem mục XVIII · trước đó đợt 6 — **sinh ảnh nền Tập 50–58 trên Kaggle FLUX.2-klein-4B: ĐỦ 1.388/1.388 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 9 tập** — xem mục XVII · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
 > **Kênh:** Amber eyes — Phân tích tâm lý học tội phạm qua những hồ sơ có thật & Chuyên đề giải mã hành vi.  
 > **Tình trạng nghiệm thu hệ thống:**
 > - **Cấu trúc thư mục chuẩn hóa:** Đã chuyển 100% các tập hồ sơ vào `01_KICH_BAN/Ho_So_Toi_Pham/` (**246 thư mục** — thêm Tập 69 ngày 27/11) và `02_SAN_XUAT/Ho_So_Toi_Pham/` (**245 thư mục**: Tap01–Tap68 × VI/EN/JA/KO theo bộ đã dựng). Gốc `01_KICH_BAN` và `02_SAN_XUAT` hoàn toàn sạch sẽ, 0 thư mục rác/lạc vị trí.
@@ -88,9 +88,9 @@
 | **Tap 56** | Hồ Sơ Bộ Ba Garanhuns — Ảo Tưởng Tẩy Rửa Dân Số & Thảm Kịch Cuồng Giáo Gia Đình | Brazil | **221** | **116** | **116** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 57** | Hồ Sơ Patrice Alègre — Bóng Đen Toulouse & Cuộc Cách Mạng Hồ Sơ Hành Vi Tại Pháp | Pháp | **227** | **150** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 58** | Hồ Sơ Thảm Án Snowtown — Những Chiếc Thùng Axit & Kẻ Thao Túng Lòng Thù Hận | Úc | **240** | **150** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
-| **Tap 59** | Hồ Sơ Pedro López — Quái Vật Dãy Andes & Sự Thao Túng Biên Giới Nam Mỹ | Colombia | **216** | **0** | **138** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 138 ảnh |
-| **Tap 60** | Hồ Sơ Sát Nhân Bạch Ngân — Bóng Ma 28 Năm & Bước Ngoặt Phả Hệ ADN | Trung Quốc | **240** | **0** | **169** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 169 ảnh |
-| **Tap 61** | Hồ Sơ Bóng Ma Heilbronn — Hồ Sơ Sát Nhân Vô Hình & Bài Học Về Ô Nhiễm Mẫu ADN | Đức | **240** | **0** | **149** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 149 ảnh |
+| **Tap 59** | Hồ Sơ Pedro López — Quái Vật Dãy Andes & Sự Thao Túng Biên Giới Nam Mỹ | Colombia | **216** | **0** | **138** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **03/12: Kaggle FLUX đã sinh 138/138 (staging `.work/_kaggle_out/t59/png/`), chờ QC của người dùng, CHƯA nhập `assets/bg/`** |
+| **Tap 60** | Hồ Sơ Sát Nhân Bạch Ngân — Bóng Ma 28 Năm & Bước Ngoặt Phả Hệ ADN | Trung Quốc | **240** | **0** | **169** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **03/12: Kaggle FLUX đã sinh 169/169 (staging `.work/_kaggle_out/t60/png/`), chờ QC của người dùng, CHƯA nhập `assets/bg/`** |
+| **Tap 61** | Hồ Sơ Bóng Ma Heilbronn — Hồ Sơ Sát Nhân Vô Hình & Bài Học Về Ô Nhiễm Mẫu ADN | Đức | **240** | **0** | **149** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **03/12: Kaggle push bị từ chối (hết hạn mức GPU tuần 30 giờ); chờ reset hoặc chuyển Cloudflare — chờ quyết định** |
 | **Tap 62** | Hồ Sơ Adrian Lim — Gã Thầy Pháp Toa Payoh & Vi Mô Cuồng Giáo Giữa Chung Cư HDB | Singapore | **238** | **0** | **152** | 03/12: Đã viết lại kịch bản 238 câu thoại (A2, K10, V9, đối chiếu internet) + đồng bộ `Bang_Shot_Anh_Tap62.md` & `.work/bg_jobs_tap62.json` (152 jobs), còn thiếu 152 ảnh |
 | **Tap 63** | Hồ Sơ Moses Sithole — Kẻ Sát Nhân ABC & Cái Bẫy Tuyển Dụng Hậu Apartheid | Nam Phi | **231** | **0** | **144** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 144 ảnh |
 | **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **235** | **0** | **160** | 03/12: Đã viết lại kịch bản 235 câu thoại (A2, K10, V9, đối chiếu internet) + tạo `Prompt_Sinh_Anh_Tap64.md` & `.work/bg_jobs_tap64.json` (160 jobs), chờ sinh ảnh |
@@ -955,3 +955,19 @@ Phương pháp: đếm file `assets/bg/tNN_*.png` ↔ job `bg_jobs_tapNN.json` �
 
 ### XVII.4. Việc còn lại
 Thumbnail 3 ngôn ngữ Tập 50–58 (chưa làm); dựng audio/video theo quy trình.
+
+## XVIII. CẬP NHẬT 03/12/2026 (đợt 7) — SINH ẢNH NỀN TẬP 59–61 (KAGGLE FLUX)
+
+> Cùng quy trình mục XVII. **QC ảnh do người dùng tự làm**; ảnh chỉ nhập `assets/bg/` sau khi người dùng xác nhận đạt.
+
+| Tập | Job (= ảnh) | `qc_bg_mapping` trước sinh | Ảnh sinh xong | Vị trí | Trạng thái |
+|---|---:|---|---:|---|---|
+| 59 | 138 | ĐẠT | **138/138** (2112×1188) | `.work/_kaggle_out/t59/png/` | Chờ QC · chưa nhập |
+| 60 | 169 | ĐẠT | **169/169** (2112×1188) | `.work/_kaggle_out/t60/png/` | Chờ QC · chưa nhập |
+| 61 | 149 | ĐẠT | **0/149** | — | **Bị chặn: hết hạn mức GPU tuần Kaggle** |
+
+- Kernel `chiduong2026/amber-eyes-flux2-t{59,60}-r1`, push 10:25 03/12; Tập 59 xong 13:32, Tập 60 xong 13:42 (~3 giờ/kernel). Seed `tập×10000+idx` (590001…, 600001…).
+- **Tập 61:** push lúc 13:32 và thử lại 13:59 đều báo `Maximum weekly GPU quota of 30.00 hours reached` (Tập 50–60 ≈ 30 giờ GPU/tuần). Chưa biết ngày reset (xem trang cài đặt Kaggle). Phương án: chờ reset rồi push `.work/_kaggle_push/t61` hoặc sinh bằng Cloudflare FLUX (khác model) — **chờ người dùng chọn**.
+- Quét nội dung prompt Tập 59–61: cờ còn lại là ẩn dụ/tĩnh vật (wounded statue, body language, service pistols trên vải) — không sửa. Chưa rà tay toàn bộ job.
+- **Watcher mới** (`.work/watch_kaggle_flux_t50_55.py`): mọi lệnh `kaggle` có timeout, tải output chạy nền, tự `testzip()` rồi giải nén — tránh lỗi treo 3,5 giờ ngày 02/12. Giám sát định kỳ ≤ 40 phút; không có lần treo nào lần này. Tải zip nhanh hơn trước (699–854 MB trong ~15 phút).
+- **Việc còn lại:** người dùng QC Tập 59–60 ⇒ nhập `assets/bg/` + provenance + `--check`; chọn cách sinh Tập 61; Tập 62, 63, 65 (chưa làm); Tập 64/66/68 chưa có `bg_jobs`.
