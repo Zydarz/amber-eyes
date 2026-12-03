@@ -109,6 +109,26 @@ Thuốc men không thể thay thế cho sự chăm sóc toàn diện, sự đồ
 Cần phải có quy trình kiểm soát chặt chẽ việc phối hợp các loại thuốc an thần liều cao!
 Không thể xem nhẹ những biến đổi tâm lý của người mẹ như những cơn mệt mỏi thông thường!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích hệ thống 5 động cơ Filicide kinh điển của Bác sĩ Phillip Resnick)*:
+Để phân định rạch ròi giữa một người mẹ bị loạn thần sau sinh hủy hoại nhận thức và một kẻ bạo hành gia đình có chủ đích, giới tâm thần học pháp y toàn cầu đều dựa vào bảng phân loại năm động cơ của Bác sĩ Phillip Resnick công bố năm một nghìn chín trăm sáu mươi chín!
+Động cơ thứ nhất là "Sát hại vị tha" — người mẹ rơi vào trầm cảm hoặc loạn thần nặng đến mức tin rằng thế giới này quá tàn khốc, nên muốn đưa con đi cùng mình để "giải thoát" cho con khỏi đau khổ!
+Động cơ thứ hai là "Loạn thần cấp tính" — người mẹ hành động trực tiếp dưới sự sai khiến của ảo thanh hoặc hoang tưởng kỳ quái, hoàn toàn mất liên hệ với thực tại!
+Động cơ thứ ba là "Đứa trẻ không được mong muốn" — đứa trẻ bị xem là gánh nặng cản trở cuộc sống cá nhân!
+Động cơ thứ tư là "Ngược đãi dẫn đến tử vong ngoài ý muốn" — hậu quả của những cơn thịnh nộ bộc phát hoặc bạo hành kéo dài!
+Và động cơ thứ năm là "Trả thù bạn đời" — sử dụng sinh mạng của đứa trẻ làm vũ khí trừng phạt người chồng hoặc người vợ vì ghen tuông hay ly hôn!
+Trong vụ án của Lindsay Clancy vào tháng một năm hai nghìn không trăm hai mươi ba tại Duxbury, bang Massachusetts, cuộc tranh luận pháp lý xoay quanh việc liệu bi kịch này thuộc nhóm loạn thần cấp tính và vị tha do thay đổi thuốc điều trị dồn dập, hay là một hành vi có nhận thức!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bàng hoàng về sự khác biệt giữa trầm cảm sau sinh và loạn thần sau sinh)*:
+Nhiều người vẫn nghĩ "trầm cảm sau sinh" chỉ là việc người mẹ hay buồn bã, khóc lóc và mệt mỏi vì thiếu ngủ!
+Nhưng nghe chuyên gia phân tích về "loạn thần sau sinh", tôi mới thấy mức độ nguy hiểm của nó hoàn toàn ở một đẳng cấp khác!
+Làm thế nào gia đình có thể nhận biết sớm ranh giới giữa hai trạng thái này trước khi quá muộn?
+
+**HOST** *(Lời giải thích rõ ràng về cấp cứu y khoa)*:
+Trầm cảm sau sinh khá phổ biến và người mẹ vẫn giữ được khả năng nhận thức thực tại!
+Ngược lại, loạn thần sau sinh là một tình trạng cấp cứu y khoa cực kỳ hiếm gặp nhưng vô cùng nguy hiểm, thường khởi phát đột ngột chỉ trong vài tuần đầu sau sinh!
+Người mẹ lúc này xuất hiện ảo giác, nghe thấy tiếng nói ra lệnh, hoang tưởng rằng con mình bị quỷ ám hoặc đang gặp nguy hiểm siêu nhiên, kèm theo trạng thái kích động và mất ngủ hoàn toàn!
+Khi những dấu hiệu này xuất hiện, người mẹ tuyệt đối không được phép ở một mình với con nhỏ mà phải được đưa đi cấp cứu tâm thần ngay lập tức!
+
 ---
 
 ## HỒI 3: CUỘC TRANH TỤNG PHÁP ĐÌNH VÀ BỨC THƯ CỦA NGƯỜI CHỒNG
@@ -186,6 +206,32 @@ Năm chỉ dấu tố tụng này là căn cứ vững chắc giúp các công t
 Mười chỉ dấu tâm lý này là bộ lọc khoa học giúp các cơ quan tố tụng đưa ra những phán quyết công bằng và thấu tình đạt lý nhất!
 Chúng bảo đảm rằng pháp luật không trừng phạt oan những người mẹ bị bệnh tật tước đoạt lý trí, đồng thời trừng trị nghiêm khắc những kẻ thủ ác bạo hành trẻ em thực sự!
 Công lý chân chính luôn đòi hỏi sự thấu hiểu sâu sắc bản chất của nỗi đau con người!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - góc nhìn điều tra về trách nhiệm của hệ thống y tế)*:
+Trong các vụ án liên quan đến loạn thần sau sinh, cơ quan điều tra không chỉ xem xét hành vi tại hiện trường, mà còn phải rà soát toàn bộ lịch sử kê đơn thuốc và các cuộc gọi cầu cứu y tế trước đó!
+Bởi vì một người mẹ từng là y tá sản khoa như Lindsay Clancy đã chủ động tìm kiếm sự giúp đỡ từ nhiều bác sĩ trước khi thảm kịch xảy ra!
+Việc đánh giá đúng ranh giới giữa bệnh lý cấp tính và tội ác có chủ đích giúp tòa án đưa ra phán quyết vừa nghiêm minh, vừa thúc đẩy hệ thống y tế cải thiện quy trình theo dõi sức khỏe tâm thần sản phụ!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời nhắc nhở dành cho các gia đình trẻ)*:
+Câu chuyện này là hồi chuông thức tỉnh cho tất cả những người chồng và gia đình có phụ nữ vừa sinh con!
+Đừng bao giờ phán xét người mẹ là "yếu đuối" hay "làm quá" khi họ nói rằng đầu óc họ đang hỗn loạn!
+Sự lắng nghe, chia sẻ gánh nặng chăm con và can thiệp y khoa kịp thời có thể cứu sống cả một gia đình!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - nhấn mạnh tầm quan trọng của sàng lọc sức khỏe tâm thần sau sinh)*:
+Trong sản khoa hiện đại, việc sàng lọc sức khỏe tâm thần cho người mẹ sau sinh cần được xem trọng ngang bằng với việc theo dõi sức khỏe thể chất!
+Các chuyên gia khuyến cáo người thân nên đặc biệt chú ý trong khoảng hai đến sáu tuần đầu tiên sau khi em bé chào đời — giai đoạn nồng độ nội tiết tố thay đổi đột ngột nhất!
+Nếu người mẹ có biểu hiện mất ngủ kéo dài nhiều đêm liền dù em bé đang ngủ ngoan, nói năng lộn xộn, hoặc đột nhiên có những nỗi sợ hãi vô căn cứ về sự an toàn của con, đừng chần chừ mà hãy liên hệ ngay với bác sĩ chuyên khoa tâm thần!
+Can thiệp sớm bằng thuốc và hỗ trợ tâm lý có thể dập tắt cơn loạn thần sau sinh chỉ trong vài ngày, trả lại bình yên cho cả mẹ và bé!
+
+**HOST** *(Lời chuyển hồi)*:
+Không có người mẹ nào muốn trở thành kẻ gây hại cho chính đứa con mình mang nặng đẻ đau!
+Đằng sau những thảm kịch đau lòng đó thường là một bộ não đang bị cơn bão nội tiết tố và bệnh lý tâm thần tàn phá nặng nề!
+Sự thấu cảm của gia đình và sự vào cuộc kịp thời của y khoa chính là chiếc phao cứu sinh duy nhất!
+Hãy cùng điểm qua những dấu hiệu cảnh báo đỏ và nguyên tắc vàng bảo vệ gia đình trong phần kết của Tập một trăm lẻ bảy!
+Mỗi chúng ta đều có thể góp phần ngăn chặn bi kịch bằng sự quan tâm chân thành dành cho những người phụ nữ vừa sinh con!
+Đừng để bất kỳ người mẹ nào phải cô độc chiến đấu với những cơn bão tâm lý sau sinh!
+Sự lắng nghe và đồng hành của gia đình chính là liều thuốc quý giá nhất!
+Hãy cùng bước vào phần tổng kết ngay sau đây!
 
 ---
 

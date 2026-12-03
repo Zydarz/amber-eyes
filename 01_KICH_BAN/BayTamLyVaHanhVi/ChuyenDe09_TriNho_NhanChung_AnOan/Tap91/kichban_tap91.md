@@ -59,6 +59,54 @@ Ký ức nguyên bản trong não bộ của cô ấy về kẻ thủ ác thực
 Trong tâm trí cô ấy lúc đó, Steve Titus thực sự là kẻ đã tấn công cô, dù thực tế Titus hoàn toàn vô tội!
 Đó chính là sức mạnh đáng sợ của "Ký Ức Giả" (False Memory)!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung bi kịch hậu trường của vụ án Steve Titus và vai trò của báo chí điều tra)*:
+Điều đau lòng nhất trong hồ sơ vụ án Steve Titus năm 1980 không chỉ dừng lại ở phiên tòa kết án oan sai năm 1981:
+Sau khi bị kết tội cưỡng hiếp một nữ sinh mười bảy tuổi gần sân bay Seattle-Tacoma, cuộc đời của người quản lý nhà hàng ba mươi mốt tuổi này lập tức sụp đổ hoàn toàn.
+Titus bị mất việc làm, vị hôn thê rời bỏ anh, và toàn bộ tiền tiết kiệm cả đời đều tiêu tan vào các phiên kháng cáo vô vọng.
+May mắn thay, một nhà báo điều tra của tờ The Seattle Times tên là Paul Henderson đã nghi ngờ bản án này và tự mình lần theo dấu vết.
+Henderson đã tìm ra hung thủ thực sự — một kẻ tấn công tình dục hàng loạt tên là Edward MacIntosh — và đến năm 1982, mọi cáo buộc đối với Steve Titus mới chính thức được hủy bỏ.
+Nhưng công lý đến quá muộn màng:
+Bi kịch tâm lý kéo dài và sự phẫn uất tột độ với hệ thống tư pháp đã tàn phá sức khỏe của Titus.
+Năm 1985, ở tuổi ba mươi lăm, Steve Titus đột ngột qua đời vì một cơn nhồi máu cơ tim do căng thẳng tột độ.
+Cái chết của anh là lời cảnh tỉnh đẫm nước mắt rằng một ký ức giả không chỉ cướp đi tự do, mà còn có thể cướp đi cả mạng sống của một con người vô tội!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bàng hoàng trước cái giá phải trả của Steve Titus)*:
+Ba mươi lăm tuổi, mất vì nhồi máu cơ tim sau khi đã được minh oan sao?
+Thật sự quá tàn nhẫn! Dù tòa án đã xóa án, nhưng vết thương tinh thần và sự sụp đổ cuộc đời của anh ấy thì không gì bù đắp nổi.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về thí nghiệm của Elizabeth Loftus)*:
+Thưa chuyên gia, ngoài vụ án Steve Titus, Giáo sư Elizabeth Loftus đã làm thí nghiệm thực tế nào để chứng minh chỉ một từ ngữ cũng đủ bóp méo ký ức của hàng trăm người vậy ạ?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích thí nghiệm kinh điển năm 1974 của Loftus và Palmer về tai nạn xe hơi)*:
+Năm 1974, Giáo sư Elizabeth Loftus và John Palmer đã thực hiện một thí nghiệm kinh điển tại Đại học Washington:
+Họ cho các tình nguyện viên xem cùng một đoạn phim ngắn về một vụ va chạm giao thông.
+Sau đó, họ chia người xem thành nhiều nhóm và chỉ thay đổi duy nhất một động từ trong câu hỏi:
+Nhóm thứ nhất được hỏi: "Hai chiếc xe chạy nhanh cỡ nào khi chúng ĐÂM NÁT vào nhau (smashed)?".
+Nhóm thứ hai được hỏi với từ nhẹ hơn: "Hai chiếc xe chạy nhanh cỡ nào khi chúng VA VÀO nhau (hit)?".
+Kết quả thật kinh ngạc:
+Những người nghe từ "đâm nát" ước tính tốc độ xe cao hơn hẳn nhóm nghe từ "va vào".
+Không dừng lại ở đó, một tuần sau, khi được hỏi lại xem có nhìn thấy mảnh kính vỡ trên đường hay không — dù thực tế đoạn phim hoàn toàn không có kính vỡ:
+Tỷ lệ người ở nhóm "đâm nát" khẳng định chắc chắn đã nhìn thấy kính vỡ cao hơn gấp đôi so với nhóm "va vào"!
+Chỉ một từ ngữ gợi ý tinh vi đã cấy ghép thành công một chi tiết hoàn toàn không có thật vào trí nhớ của con người!
+
+**ĐIỀU TRA VIÊN** *(Liên hệ thực tế với kỹ thuật thẩm vấn nhận thức Cognitive Interview)*:
+Chính từ những phát hiện của Elizabeth Loftus, các cơ quan điều tra hiện đại đã phải thay đổi hoàn toàn cách hỏi cung và lấy lời khai nhân chứng!
+Thay vì đặt những câu hỏi đóng mang tính dẫn dắt như "Anh có thấy hắn cầm dao không?", điều tra viên chuẩn mực phải sử dụng phương pháp Phỏng vấn Nhận thức (Cognitive Interview):
+Để nhân chứng tự do kể lại toàn bộ sự việc theo trình tự tự nhiên mà không bị ngắt lời.
+Yêu cầu họ hình dung lại bối cảnh xung quanh: thời tiết, ánh sáng, âm thanh, cảm xúc lúc đó để kích hoạt các đường dẫn ký ức nguyên bản.
+Thậm chí yêu cầu họ kể lại sự việc theo thứ tự ngược từ cuối về đầu để loại bỏ những chi tiết tự suy diễn theo thói quen!
+
+**HOST** *(Nhấn mạnh thông điệp cốt lõi)*:
+Đó là ranh giới giữa một cuộc điều tra tìm kiếm sự thật và một cuộc điều tra vô tình tạo ra ký ức giả!
+Mỗi câu hỏi của người cầm quyền đều có sức nặng định hình số phận của người khác.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ghi nhận bài học)*:
+Thật sự quá tinh tế! Chỉ cần đổi cách đặt câu hỏi là đã có thể bảo vệ được sự trong sạch của lời khai.
+Tôi mong phương pháp Phỏng vấn Nhận thức này sẽ được áp dụng rộng rãi ở mọi nơi!
+
+**CHUYÊN GIA TÂM LÝ** *(Kết luận phần phân tích)*:
+Khi chúng ta tôn trọng cơ chế vận hành tự nhiên của trí nhớ, chúng ta mới có thể chạm tới sự thật khách quan nhất!
+
 **ĐIỀU TRA VIÊN** *(Hồ sơ vụ án Steve Titus và cuộc đấu tranh giải oan)*:
 Vụ án Steve Titus năm 1980 là một vết đen đau đớn trong lịch sử tư pháp hạt King, bang Washington:
 Sau khi Titus bị bồi thẩm đoàn kết tội, cuộc đời ông hoàn toàn sụp đổ: Hôn thê hủy hôn, mất việc làm và bị xã hội xua đuổi.

@@ -310,6 +310,17 @@ NO_REFERENCE = {
     "tk09_yearbook_photos_shadow",
 }
 
+# --------------------------------------------------------------------------
+# NEN PHAI SINH LAI — DANH SACH RONG, USER QUYET DINH.
+# --------------------------------------------------------------------------
+# 02/12/2026: tk09_amber_eyes_closing_dossier ban v1 co dong hong treo tuong
+# co so (12,1,2...11). USER la nguoi QC -> KHONG duoc tu ket luan "vi pham H26"
+# va tu xoa + sinh lai. Ban v1 duoc tra ve nguyen trang cho user danh gia.
+# Ban v2 (bo dong ho) luu tai:
+#   .work/_cu/tk09_regen_02/tk09_amber_eyes_closing_dossier_v2_noclock.jpg
+# -> user quyet dinh co sinh lai hay khong.
+REGEN = set()
+
 
 def prompt_for(name):
     scene = SCENE.get(name, "")

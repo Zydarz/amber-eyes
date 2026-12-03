@@ -115,6 +115,25 @@ Tòa án phải làm gì khi thủ phạm thực sự gây ra tội ác lại l�
 Làm thế nào để bảo đảm công lý cho các nạn nhân bị xâm hại mà không trừng phạt oan những nhân cách vô tội?
 Quyết định của tòa án trong vụ án này chắc chắn sẽ là một bài kiểm tra sinh tử đối với tính nhân đạo và khoa học của nền tư pháp!
 
+**HOST** *(Kể chi tiết hơn về quá trình phát hiện hai mươi bốn nhân cách và vai trò của bác sĩ David Caul)*:
+Cuối năm một nghìn chín trăm bảy mươi bảy, khi William Stanley Milligan — thường gọi là Billy Milligan — bị bắt giữ tại bang Ohio vì hàng loạt tội danh nghiêm trọng xảy ra trong khuôn viên Đại học Bang Ohio, không ai ngờ rằng vụ án này sẽ viết lại lịch sử tư pháp Hoa Kỳ!
+Trong quá trình giám định tâm thần trước phiên tòa, các chuyên gia đã bàng hoàng phát hiện tâm trí của Billy bị phân mảnh thành hai mươi bốn nhân cách hoàn toàn độc lập!
+Trong số đó, có những nhân cách mang quốc tịch, giọng nói, trình độ học vấn và thậm chí cả kỹ năng hoàn toàn khác nhau:
+Nhân cách Ragen — một người đàn ông Nam Tư mạnh mẽ, nói giọng Đông Âu — thừa nhận đã thực hiện các vụ cướp có vũ trang để kiếm tiền nuôi sống "hệ thống"!
+Trong khi đó, nhân cách Adalana — một phụ nữ nhút nhát, khao khát được yêu thương — lại là người đứng ra nhận trách nhiệm về những hành vi xâm hại, còn bản thể gốc của Billy thì hoàn toàn "chìm vào giấc ngủ" và không hề hay biết!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích vai trò quyết định của Tiến sĩ David Caul và liệu pháp hợp nhất)*:
+Người đóng vai trò then chốt nhất trong việc giải mã và bảo vệ hồ sơ y khoa cho Billy Milligan chính là Tiến sĩ tâm thần học David Caul!
+Bác sĩ Caul không chỉ trực tiếp thăm khám, ghi chép tỉ mỉ từng sự chuyển đổi nhân cách của Billy, mà ông còn dũng cảm đứng ra làm chứng trước tòa án bang Ohio!
+Quan trọng hơn, Tiến sĩ David Caul đã nhận trách nhiệm trực tiếp điều trị cho Billy tại Trung tâm Sức khỏe Tâm thần Athens nếu tòa án tuyên phán quyết NGRI!
+Năm một nghìn chín trăm bảy mươi tám, thẩm phán đã chấp nhận lời bào chữa mất năng lực hành vi vì Rối loạn đa nhân cách — nay gọi là Rối loạn phân ly bản sắc (DID)!
+Billy Milligan chính thức trở thành người đầu tiên trong lịch sử nước Mỹ được miễn trách nhiệm hình sự đối với các tội danh bạo lực nghiêm trọng nhờ chẩn đoán đa nhân cách!
+Tại bệnh viện tâm thần bang Ohio, Tiến sĩ Caul đã áp dụng liệu pháp "hợp nhất nhân cách" đầy cam go nhằm giúp các mảnh vỡ ký ức của Billy tìm lại sự liên kết sau những sang chấn tuổi thơ kinh hoàng!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thắc mắc về sự hoài nghi của công chúng)*:
+Nhưng thưa chuyên gia, liệu có phải ai cũng tin vào câu chuyện hai mươi bốn nhân cách đó không?
+Sau khi cuốn sách "Những Tâm Trí Của Billy Milligan" của nhà văn Daniel Keyes xuất bản năm một nghìn chín trăm tám mươi mốt, dư luận nước Mỹ hẳn đã chia rẽ rất sâu sắc về việc ông ấy thực sự bị bệnh hay chỉ là một thiên tài diễn xuất!
+
 ---
 
 ## HỒI 3: PHÁN QUYẾT LỊCH SỬ VÀ CUỘC CHIẾN TÍCH HỢP NHÂN CÁCH
@@ -195,6 +214,54 @@ Năm chỉ dấu hành vi này là cơ sở vững chắc giúp tòa án đưa r
 Mười chỉ dấu tâm lý này là bức tường thành khoa học bảo đảm sự tôn nghiêm của pháp luật!
 Chúng chứng minh rằng công lý thực sự không phải là sự trừng phạt mù quáng, mà là sự thấu hiểu sâu sắc bản chất phức tạp của tâm trí con người!
 Khoa học pháp y giúp chúng ta nhìn thấu qua những hiện tượng kỳ lạ để tìm kiếm sự thật chân chính!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - phân tích sự khác biệt giữa ca Billy Milligan và kẻ giả bệnh Kenneth Bianchi)*:
+Nếu đặt Billy Milligan cạnh Kenneth Bianchi ở Tập một trăm lẻ một, chúng ta sẽ thấy một sự tương phản cực kỳ rõ nét!
+Ở Kenneth Bianchi, mọi triệu chứng chỉ xuất hiện sau khi bị bắt, dễ dàng bị bẻ gãy bởi phép thử ảo giác kép của Tiến sĩ Martin Orne và không hề có tiền sử sang chấn tâm lý nhất quán!
+Ngược lại, hồ sơ của Billy Milligan ghi nhận sự phân mảnh nhân cách từ rất lâu trước khi vụ án xảy ra, với những thay đổi sinh lý rõ rệt như điện não đồ, thị lực và chữ viết khác nhau giữa các nhân cách!
+Dù vẫn còn nhiều tranh cãi học thuật, giới tâm thần học pháp y hiện đại đã rút ra được những tiêu chuẩn vàng cực kỳ khắt khe để không bao giờ để lọt một kẻ giả bệnh nào dưới danh nghĩa Rối loạn phân ly bản sắc!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về sang chấn tuổi thơ)*:
+Điều khiến tôi day dứt nhất trong câu chuyện của Billy Milligan chính là nguồn gốc của căn bệnh: những sang chấn tàn khốc thời thơ ấu!
+Tâm trí non nớt của một đứa trẻ vì quá đau đớn nên buộc phải tự chia tách thành nhiều mảnh để sống sót!
+Bảo vệ trẻ em khỏi bạo hành gia đình chính là cách tốt nhất để ngăn chặn những bi kịch tâm lý như thế này ngay từ trong trứng nước!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải thích thêm về tiêu chuẩn chẩn đoán DID hiện đại)*:
+Trong y khoa hiện đại, việc chẩn đoán Rối loạn phân ly bản sắc đòi hỏi những tiêu chuẩn cực kỳ khắt khe của Sổ tay Chẩn đoán và Thống kê Rối loạn Tâm thần DSM-5!
+Người bệnh phải thực sự có sự gián đoạn rõ rệt về bản sắc, đi kèm với những khoảng trống trí nhớ lặp đi lặp lại về các sự kiện thường ngày, chứ không phải chỉ là sự thay đổi tâm trạng nhất thời!
+Đặc biệt, các giám định viên pháp y ngày nay luôn sử dụng thang đo phân ly kết hợp với kiểm tra tính xác thực triệu chứng để loại trừ hoàn toàn khả năng giả bệnh!
+Dù vụ án Billy Milligan đã mở ra một án lệ lịch sử vào năm một nghìn chín trăm bảy mươi tám, nhưng cho đến tận ngày nay, việc sử dụng chẩn đoán đa nhân cách để bào chữa miễn trách nhiệm hình sự vẫn là một trong những con đường pháp lý khó khăn và hiếm gặp nhất tại tòa án!
+
+**HOST** *(Lời chuyển hồi)*:
+Ranh giới giữa một tâm trí bị sang chấn chia cắt và một màn kịch trốn tội luôn đòi hỏi sự soi chiếu tỉ mỉ của khoa học!
+Không một bản án nào được phép dựa trên cảm tính hay sự suy đoán thiếu căn cứ!
+Và cũng không một nỗi đau sang chấn nào của trẻ thơ đáng bị lãng quên trong im lặng!
+Hãy cùng điểm qua những dấu hiệu cảnh báo đỏ và bài học nhân văn sâu sắc nhất của tập phim hôm nay!
+Những kiến thức này sẽ giúp chúng ta hiểu rõ hơn về sức mạnh tự vệ kỳ lạ nhưng cũng đầy bi kịch của tâm trí con người!
+Hãy luôn giữ sự tỉnh táo trước những thông tin giật gân và nhìn nhận mọi vấn đề tâm lý dưới lăng kính khoa học!
+Sự thấu hiểu đúng đắn sẽ giúp chúng ta bảo vệ tốt hơn những đứa trẻ đang lớn lên xung quanh mình!
+Và đó cũng là cách thiết thực nhất để ngăn chặn những sang chấn tâm lý ngay từ khi chúng chưa kịp hình thành!
+Hãy luôn giữ sự lắng nghe và đồng cảm với những tổn thương thầm lặng của trẻ thơ!
+Bởi vì một tuổi thơ an toàn là nền móng vững chắc nhất cho một tâm trí khỏe mạnh!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về quá trình điều trị hợp nhất nhân cách)*:
+Thưa chuyên gia, liệu pháp "hợp nhất nhân cách" mà Tiến sĩ David Caul áp dụng cho Billy Milligan thực chất diễn ra như thế nào?
+Làm thế nào hai mươi bốn mảnh ghép tâm trí khác nhau có thể hòa làm một trở lại?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải thích nguyên lý trị liệu hợp nhất trong DID)*:
+Liệu pháp hợp nhất không phải là việc "tiêu diệt" các nhân cách phụ, mà là giúp bệnh nhân đối diện và chấp nhận những ký ức đau thương bị dồn nén!
+Bác sĩ sẽ tạo ra một môi trường an toàn tuyệt đối để từng nhân cách được lắng nghe, hiểu rõ vai trò bảo vệ của chúng trong quá khứ!
+Dần dần, khi bản thể gốc đủ mạnh mẽ để gánh vác những sang chấn tuổi thơ, ranh giới phân tách giữa các nhân cách sẽ mờ đi và hòa nhập thành một dòng ý thức thống nhất!
+Quá trình này đòi hỏi sự kiên nhẫn phi thường từ cả bác sĩ lẫn người bệnh suốt nhiều năm trời!
+Tuy nhiên, không phải ca bệnh nào cũng đạt được sự hợp nhất hoàn toàn, và mục tiêu quan trọng nhất vẫn là giúp người bệnh sống an toàn và ổn định!
+
+**HOST** *(Lời nhấn mạnh)*:
+Mỗi mảnh vỡ tâm trí đều là dấu tích của một nỗi đau chưa từng được chữa lành!
+Hãy cùng lắng nghe những dấu hiệu cảnh báo đỏ và bài học bảo vệ trẻ thơ ngay sau đây!
+Những bài học này sẽ giúp chúng ta nâng cao nhận thức về sức khỏe tâm thần và trách nhiệm bảo vệ trẻ em!
+Đừng bao giờ thờ ơ trước những vết thương tâm lý thầm lặng của con trẻ!
+Sự quan tâm đúng lúc của người lớn chính là liều thuốc chữa lành mạnh mẽ nhất!
+Hãy cùng theo dõi phần kết của Tập một trăm lẻ năm!
 
 ---
 

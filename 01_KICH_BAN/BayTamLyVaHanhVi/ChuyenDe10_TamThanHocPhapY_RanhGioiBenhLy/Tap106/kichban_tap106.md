@@ -102,6 +102,27 @@ Nhưng công chúng làm sao có thể chấp nhận việc một kẻ đã bắ
 Nếu người bắn Tổng thống mà còn không bị kết án tù, thì sự nghiêm minh của luật pháp nước Mỹ sẽ nằm ở đâu?
 Dư luận chắc chắn sẽ cảm thấy công lý bị tổn thương nghiêm trọng trước một phán quyết như vậy!
 
+**HOST** *(Kể chi tiết bối cảnh vụ nổ súng ngày 30 tháng 3 năm 1981 tại Washington)*:
+Ngày ba mươi tháng ba năm một nghìn chín trăm tám mươi mốt, ngay bên ngoài khách sạn Washington Hilton, John Hinckley Jr. đã nổ súng nhằm vào Tổng thống Hoa Kỳ Ronald Reagan!
+Vụ nổ súng kinh hoàng đó đã khiến Tổng thống Reagan, mật vụ Tim McCarthy, sĩ quan cảnh sát Thomas Delahanty và Thư ký Báo chí Nhà Trắng James Brady bị thương nặng!
+Khi khám xét phòng của Hinckley, các điều tra viên đã tìm thấy một bức thư chưa gửi dành cho nữ diễn viên nổi tiếng Jodie Foster!
+Trong bức thư, Hinckley viết rằng hành động lịch sử này là "món quà" để chứng minh tình yêu vĩ đại của hắn dành cho cô, sau khi hắn bị ám ảnh nặng nề bởi bộ phim "Taxi Driver" năm một nghìn chín trăm bảy mươi sáu!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích cơ chế Hội chứng Erotomania / de Clérambault)*:
+Trong tâm thần học, trạng thái hoang tưởng của John Hinckley Jr. gắn liền với khái niệm Erotomania — hay còn gọi là Hội chứng de Clérambault!
+Đây là một dạng rối loạn hoang tưởng cực kỳ đặc biệt, trong đó người bệnh tin chắc tuyệt đối rằng một người khác — thường là người nổi tiếng hoặc có địa vị cao hơn hẳn — đang bí mật yêu say đắm mình!
+Mọi hành động bình thường của ngôi sao trên màn ảnh, một câu nói trong buổi phỏng vấn hay thậm chí sự im lặng từ chối đều bị người bệnh diễn giải thành "tín hiệu tình yêu bí mật"!
+Họ sống trong một kịch bản lãng mạn tự biên tự diễn và sẵn sàng thực hiện những hành vi cực đoan nhất để "xứng đáng" với tình yêu ảo tưởng đó!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - phân tích bước ngoặt của Đạo luật Cải cách Bào chữa Tâm thần năm 1984)*:
+Phán quyết "Không có tội vì lý do tâm thần" dành cho John Hinckley Jr. vào năm một nghìn chín trăm tám mươi hai đã châm ngòi cho một cơn bão phẫn nộ chưa từng có trên toàn nước Mỹ!
+Dư luận không thể chấp nhận việc một kẻ bắn Tổng thống ngay giữa ban ngày lại có thể thoát án tù!
+Đáp lại làn sóng phản đối đó, Quốc hội Hoa Kỳ đã nhanh chóng thông qua Đạo luật Cải cách Bào chữa Tâm thần năm một nghìn chín trăm tám mươi bốn (IDRA)!
+Đạo luật này đã thay đổi hoàn toàn luật chơi tại tòa án liên bang:
+Thứ nhất, nó đảo ngược gánh nặng chứng minh — thay vì công tố viên phải chứng minh bị cáo tỉnh táo, chính bên bào chữa phải chứng minh bằng "bằng chứng rõ ràng và thuyết phục" rằng bị cáo bị bệnh tâm thần nặng!
+Thứ hai, nó loại bỏ hoàn toàn điều khoản "mất kiểm soát ý chí", chỉ giữ lại tiêu chuẩn nhận thức đúng sai khắt khe!
+Và thứ ba, các chuyên gia tâm thần bị cấm đưa ra kết luận pháp lý cuối cùng trước bồi thẩm đoàn!
+
 ---
 
 ## HỒI 3: PHÁN QUYẾT CHẤN ĐỘNG VÀ CUỘC CẢI CÁCH TƯ PHÁP LỊCH SỬ NĂM 1984
@@ -179,6 +200,59 @@ Năm chỉ dấu hành vi này là những manh mối tối quan trọng giúp c
 Mười chỉ dấu tâm lý này là chiếc la bàn giúp các cơ quan an ninh và bảo vệ người nổi tiếng phát hiện sớm những mối đe dọa tiềm ẩn!
 Nhận diện đúng bản chất của Erotomania là chìa khóa vàng để ngăn chặn những thảm kịch an ninh quốc gia và bảo vệ sinh mạng con người!
 Khoa học pháp y luôn đi trước một bước để che chở cho sự bình yên của xã hội!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thắc mắc về cách nhận diện sớm kẻ bám đuôi hoang tưởng)*:
+Từ vụ án của Jodie Foster và John Hinckley Jr., tôi nhận ra những người nổi tiếng hay thậm chí người bình thường đều có thể trở thành mục tiêu của những kẻ mang hoang tưởng tình yêu!
+Nếu một người ngoài đời thực gặp phải tình huống có người lạ cứ khăng khăng rằng mình đang yêu họ bí mật, họ cần phải làm gì để tự bảo vệ bản thân?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - lời khuyên ứng phó với người mắc Erotomania)*:
+Nguyên tắc vàng khi đối mặt với người có dấu hiệu hoang tưởng Erotomania là: tuyệt đối không tranh cãi, không giải thích dài dòng và không gửi bất kỳ phản hồi mềm mỏng nào!
+Bởi vì với bộ não đang hoang tưởng, ngay cả một tin nhắn từ chối lịch sự cũng bị họ diễn giải thành "cô ấy đang thử thách tình yêu của mình"!
+Hãy cắt đứt mọi kênh liên lạc một cách dứt khoát, lưu giữ toàn bộ bằng chứng tin nhắn hoặc thư từ đe dọa, và thông báo ngay cho cơ quan chức năng hoặc đội ngũ an ninh!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi về số phận của John Hinckley Jr. sau năm 1982)*:
+Thưa chuyên gia, sau khi nhận phán quyết NGRI vào năm một nghìn chín trăm tám mươi hai, John Hinckley Jr. đã trải qua cuộc sống như thế nào?
+Ông ta có được trả tự do sớm hay phải điều trị bắt buộc trong một thời gian rất dài?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - thông tin chính xác về quá trình quản thúc y khoa của Hinckley)*:
+John Hinckley Jr. đã phải sống và điều trị bắt buộc tại Bệnh viện Tâm thần St. Elizabeths ở Washington suốt hơn ba thập kỷ liên tục!
+Trong suốt thời gian đó, mọi bước tiến triển tâm lý của hắn đều được hội đồng y khoa và tòa án liên bang giám sát cực kỳ chặt chẽ!
+Phải đến năm hai nghìn mười sáu, hắn mới được phép sống cùng mẹ dưới sự giám sát nghiêm ngặt với hàng loạt điều kiện hạn chế đi lại và sử dụng internet!
+Và mãi đến tháng sáu năm hai nghìn hai mươi hai — tức là hơn bốn mươi năm sau vụ nổ súng — tòa án liên bang mới chính thức dỡ bỏ toàn bộ lệnh giám sát khi xác nhận hắn không còn là mối đe dọa cho cộng đồng!
+Điều đó cho thấy phán quyết NGRI chưa bao giờ là một tấm vé miễn tội dễ dàng như nhiều người vẫn lầm tưởng!
+
+**HOST** *(Lời chuyển hồi)*:
+Vụ án John Hinckley Jr. mãi mãi là cột mốc định hình lại toàn bộ luật bào chữa tâm thần của nước Mỹ!
+Nó nhắc nhở chúng ta rằng ranh giới giữa sự ngưỡng mộ bình thường và nỗi ám ảnh bệnh lý có thể bị xóa nhòa chỉ trong tích tắc!
+Khi một người sống hoàn toàn trong thế giới ảo tưởng của riêng mình, hậu quả có thể lan rộng ra toàn xã hội!
+Sự tỉnh táo của pháp luật và sự cảnh giác của mỗi cá nhân chính là lá chắn tốt nhất trước những hành vi cuồng tín!
+Hãy cùng nhìn lại những dấu hiệu cảnh báo đỏ và nguyên tắc bảo vệ an toàn trước các hành vi cuồng tín hoang tưởng!
+Những bài học này không chỉ dành cho người nổi tiếng mà còn vô cùng thiết thực cho tất cả chúng ta trong thời đại mạng xã hội!
+Đừng bao giờ chủ quan trước những lời tỏ tình hoặc bám đuôi bất thường từ người lạ!
+An toàn cá nhân luôn phải được đặt lên hàng đầu trong mọi tình huống!
+Và sự can thiệp sớm của cơ quan chức năng là cách duy nhất để ngăn chặn những bi kịch không đáng có!
+Hãy cùng lắng nghe phần tổng kết ngay sau đây!
+Những nguyên tắc này sẽ giúp bạn nhận diện sớm ranh giới giữa sự ngưỡng mộ bình thường và nỗi ám ảnh nguy hiểm!
+Đừng bao giờ xem nhẹ những hành vi bám đuôi hoặc quấy rối liên tục trên mạng xã hội!
+Sự chủ động bảo vệ bản thân luôn là lựa chọn khôn ngoan nhất!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích tác động của mạng xã hội đến hội chứng Erotomania ngày nay)*:
+Trong kỷ nguyên mạng xã hội hiện đại, hội chứng Erotomania đang có xu hướng gia tăng với những hình thức tinh vi hơn rất nhiều!
+Việc người nổi tiếng thường xuyên chia sẻ hình ảnh đời tư, livestream trò chuyện trực tiếp khiến những người có tâm lý bất ổn dễ dàng nảy sinh ảo giác về sự "kết nối riêng tư"!
+Chỉ một lượt thích bình luận hay một câu trả lời chung chung cũng có thể bị bộ não hoang tưởng diễn giải thành thông điệp tình yêu bí mật!
+Do đó, việc giữ ranh giới an toàn thông tin cá nhân trên không gian mạng là điều tối quan trọng đối với tất cả mọi người!
+Đừng bao giờ chia sẻ lịch trình di chuyển hoặc địa chỉ riêng tư công khai nếu không thực sự cần thiết!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - lời nhắc nhở cho người dùng mạng xã hội)*:
+Nghe chuyên gia phân tích, tôi mới thấy việc bảo mật thông tin cá nhân trên mạng xã hội quan trọng đến nhường nào!
+Không chỉ người nổi tiếng, mà bất kỳ ai cũng có thể vô tình trở thành mục tiêu của những kẻ mang hoang tưởng tình yêu!
+Chúng ta cần tỉnh táo thiết lập ranh giới rõ ràng giữa thế giới ảo và đời thực!
+Khi thấy có người lạ liên tục gửi tin nhắn theo đuổi bất chấp sự im lặng, hãy chặn liên lạc ngay lập tức!
+Và đừng ngần ngại nhờ sự can thiệp của pháp luật nếu sự quấy rối bắt đầu đe dọa đến cuộc sống hàng ngày!
+
+**HOST** *(Lời chuyển tiếp)*:
+Hãy cùng điểm qua những dấu hiệu cảnh báo đỏ và nguyên tắc vàng bảo vệ an toàn ngay sau đây!
+Những kiến thức này sẽ giúp bạn luôn vững vàng trước mọi tình huống bất trắc!
 
 ---
 

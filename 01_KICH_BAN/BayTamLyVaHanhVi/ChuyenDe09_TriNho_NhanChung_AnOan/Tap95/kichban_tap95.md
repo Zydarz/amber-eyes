@@ -237,6 +237,76 @@ Và một người có vẻ ngoài thô ráp, ăn nói vụng về tuyệt đố
 Nền văn minh của nhân loại tiến bộ không phải bằng cách phủ nhận những điểm mù tâm lý đó, mà bằng cách dũng cảm đối diện, đo lường và thiết lập những quy chuẩn khoa học nghiêm ngặt để kiểm soát chúng!
 Pháp luật sinh ra là để bảo vệ con người, và chỉ khi hiểu rõ con người, pháp luật mới thực sự hoàn thành sứ mệnh cao cả của mình!
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung nghiên cứu kinh điển năm 2011 về "Hiệu ứng Thẩm phán đói bụng" - Hungry Judge Effect)*:
+Để minh chứng rõ nét nhất cho việc sinh lý và cảm xúc con người tác động đến phán quyết pháp đình như thế nào, mời quý vị nhìn vào một nghiên cứu chấn động công bố năm 2011 trên Kỷ yếu Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ:
+Nhóm nghiên cứu của Shai Danziger, Jonathan Levav và Liora Avnaim-Pesso đã phân tích một nghìn một trăm mười hai phiên xét ân xá của tám thẩm phán dày dạn kinh nghiệm trong suốt mười tháng.
+Kết quả khiến cả giới luật học phải giật mình:
+Ngay sau khi các thẩm phán vừa nghỉ giải lao hoặc dùng bữa xong, tỷ lệ chấp thuận đơn xin ân xá đạt khoảng sáu mươi lăm phần trăm!
+Thế nhưng, khi thời gian làm việc kéo dài đến sát giờ nghỉ tiếp theo — lúc bộ não rơi vào trạng thái mệt mỏi ra quyết định — tỷ lệ chấp thuận tụt dốc không phanh xuống gần như bằng không phần trăm!
+Và ngay sau giờ nghỉ ăn trưa, tỷ lệ ấy lại lập tức bật tăng trở lại mức sáu mươi lăm phần trăm!
+Dù sau này có những nghiên cứu bổ sung chỉ ra rằng cách sắp xếp thứ tự hồ sơ phức tạp vào cuối buổi cũng góp phần vào con số đó, nhưng quy luật tâm lý học thì hoàn toàn không thể chối cãi:
+Khi bộ não cạn kiệt năng lượng nhận thức, con người có xu hướng chọn "trạng thái an toàn mặc định" (Status Quo Bias) — tức là từ chối thay đổi, giữ nguyên án giam thay vì mất công cân nhắc rủi ro để trả tự do cho một con người!
+
+**ĐIỀU TRA VIÊN** *(Liên hệ thực tế với trách nhiệm kiểm soát thiên kiến trong tố tụng)*:
+Điều đó cho thấy ngay cả những người ngồi trên ghế cao nhất của phòng xử án cũng không miễn nhiễm với quy luật sinh học!
+Chính vì vậy, hệ thống tư pháp hiện đại ngày càng chú trọng đến việc giãn cách lịch xét xử hợp lý, sử dụng bảng tiêu chí chấm điểm khách quan và đào tạo nhận diện thiên kiến vô thức cho cả thẩm phán lẫn bồi thẩm đoàn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngạc nhiên trước con số 65% và 0%)*:
+Trời ơi, tỷ lệ ân xá có thể chênh lệch từ sáu mươi lăm phần trăm xuống gần như không phần trăm chỉ vì thời điểm trước và sau giờ nghỉ trưa sao?
+Nghe thật sự đáng sợ! Nếu không có những nghiên cứu khoa học như thế này, người dân chúng tôi mãi mãi nghĩ rằng mọi phán quyết của tòa án đều hoàn toàn thuần túy lý trí!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi thêm về hiệu ứng neo mức án)*:
+Thưa chuyên gia, ngoài sự mệt mỏi trước giờ ăn trưa, trong phòng xử án còn có thiên kiến vô thức nào khác dễ làm lệch mức án của bị cáo không ạ?
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích Hiệu ứng Neo mức án - Anchoring Effect in Sentencing)*:
+Còn một hiệu ứng cực kỳ mạnh mẽ nữa mang tên "Hiệu ứng Neo mức án" (Anchoring Effect)!
+Trong các thí nghiệm tâm lý học pháp lý tại Đức và Mỹ, các nhà nghiên cứu đã thử cho các thẩm phán đọc cùng một hồ sơ vụ án giống hệt nhau, nhưng thay đổi con số đề nghị mức án của công tố viên — hoặc thậm chí chỉ cho họ tung một viên xúc xắc có gắn số ngẫu nhiên trước khi tuyên án!
+Kết quả thật khó tin: Những thẩm phán tiếp xúc với con số neo cao hơn lại có xu hướng tuyên mức án tù dài hơn đáng kể so với nhóm tiếp xúc với con số neo thấp!
+Bộ não con người, ngay cả khi được đào tạo chuyên sâu về luật pháp, vẫn vô thức bám vào con số đầu tiên xuất hiện trong tâm trí để làm điểm tựa cho phán quyết cuối cùng!
+
+**ĐIỀU TRA VIÊN** *(Chia sẻ giải pháp thực tiễn)*:
+Chính vì nhận ra sức mạnh của Hiệu ứng Neo và thiên kiến ngoại hình, nhiều tòa án hiện đại đã áp dụng khung hướng dẫn định lượng mức án (Sentencing Guidelines) rất chi tiết:
+Mọi tình tiết tăng nặng và giảm nhẹ đều phải được quy đổi thành điểm số cụ thể dựa trên tiền lệ pháp lý, giúp thu hẹp tối đa khoảng trống cho cảm tính chủ quan!
+
+**HOST** *(Tổng kết đoạn mở rộng)*:
+Hiểu về những điểm mù đó không phải để mất niềm tin vào công lý, mà để chúng ta tiếp tục hoàn thiện hệ thống pháp luật ngày càng minh bạch và khoa học hơn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về vai trò của bồi thẩm đoàn)*:
+Thế còn bồi thẩm đoàn thì sao ạ? Họ là những người dân bình thường, không được đào tạo chuyên sâu về luật, liệu họ có dễ bị cảm xúc dẫn dắt hơn nữa không?
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích ngắn gọn về tâm lý bồi thẩm đoàn)*:
+Chính xác! Bồi thẩm đoàn rất dễ bị ảnh hưởng bởi "Hiệu ứng câu chuyện" (Story Model):
+Họ có xu hướng tin vào bên nào kể được một câu chuyện mạch lạc, giàu cảm xúc và dễ hình dung nhất, đôi khi bỏ qua những chi tiết pháp lý khô khan nhưng lại là sự thật!
+Vì vậy, việc hướng dẫn bồi thẩm đoàn tập trung vào bằng chứng vật chất và logic khách quan là nhiệm vụ tối quan trọng của thẩm phán!
+
+**ĐIỀU TRA VIÊN** *(Khẳng định)*:
+Một bản án công minh phải được xây dựng trên nền tảng chứng cứ vững chắc, chứ không phải trên nghệ thuật diễn thuyết!
+Và đó cũng là lý do chúng ta cần không ngừng rà soát, chuẩn hóa quy trình xét xử để bảo vệ sự công bằng tuyệt đối trước pháp luật!
+Mỗi bước tiến nhỏ trong việc kiểm soát thiên kiến pháp đình đều góp phần giữ gìn niềm tin của nhân dân vào công lý!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về "Thiên kiến nhận thức muộn" - Hindsight Bias trong phòng xử án)*:
+Còn một cái bẫy tâm lý nữa thường xuyên xuất hiện khi bồi thẩm đoàn đánh giá hành vi của bị cáo, đó là "Thiên kiến nhận thức muộn" (Hindsight Bias), hay còn gọi là hiệu ứng "Tôi đã biết trước mà":
+Sau khi bi kịch đã xảy ra, người nghe dễ dàng tin rằng bị cáo "lẽ ra phải lường trước được hậu quả", dù tại thời điểm sự việc diễn ra không ai có thể biết trước điều gì!
+Thiên kiến này khiến bồi thẩm đoàn đánh giá mức độ lỗi của bị cáo nặng hơn rất nhiều so với thực tế khách quan!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - liên hệ thực tế)*:
+Đúng là khi mọi chuyện đã rồi thì ai cũng dễ dàng phán xét "giá như lúc đó làm thế này, thế kia"!
+Nhưng đặt mình vào hoàn cảnh thực tế lúc sự việc đang diễn ra mới thấy mọi thứ không hề đơn giản như vậy!
+
+**ĐIỀU TRA VIÊN** *(Khẳng định nguyên tắc xét xử công tâm)*:
+Chính vì thế, thẩm phán luôn phải nhắc nhở bồi thẩm đoàn đặt mình vào đúng bối cảnh thời gian và thông tin tại thời điểm xảy ra vụ án, tuyệt đối không dùng kết quả của tương lai để phán xét quá khứ!
+
+**HOST** *(Chuyển ý)*:
+Sự công tâm đòi hỏi chúng ta phải vượt qua được những ảo giác nhận thức tự nhiên của chính bộ não mình!
+Chỉ khi đó, mỗi bản án mới thực sự xứng đáng với hai chữ công lý!
+Cảm ơn quý vị đã lắng nghe những phân tích chuyên sâu trong phần này!
+Hy vọng rằng những kiến thức về tâm lý học pháp đình hôm nay sẽ giúp quý vị có cái nhìn sâu sắc và khách quan hơn về hoạt động xét xử!
+Đừng quên rằng đằng sau mỗi chiếc áo choàng thẩm phán hay ghế ngồi bồi thẩm đoàn vẫn là những con người với đầy đủ giới hạn sinh học!
+Chính vì vậy, sự giám sát của khoa học, quy trình minh bạch và tư duy phản biện là những yếu tố không thể thiếu!
+Hãy luôn giữ sự tỉnh táo trước mọi lời phán xét, dù là trong phòng xử án hay ngoài đời thực!
+Sự công bằng thực sự bắt đầu từ sự khiêm nhường trong nhận thức của mỗi chúng ta!
+Amber Eyes xin gửi lời tri ân sâu sắc tới quý vị đã luôn đồng hành!
+
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học tỉnh ngộ cho cuộc sống đời thường)*:
 Bài học hôm nay không chỉ đúng trong phòng xử án, mà còn đúng trong mọi mối quan hệ xã hội hàng ngày!
 Bao nhiêu lần tôi đã vội vã tin tưởng một người chỉ vì họ ăn mặc bảnh bao, nói năng hoạt bát?

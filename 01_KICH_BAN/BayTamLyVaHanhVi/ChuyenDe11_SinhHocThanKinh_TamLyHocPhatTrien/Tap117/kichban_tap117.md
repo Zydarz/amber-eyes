@@ -45,6 +45,17 @@ Tỷ lệ đánh nhau, phá hoại và chống đối quản giáo giảm gần 
 Những con số biết nói này đã mở ra một hướng tiếp cận hoàn toàn mới trong tội phạm học: Tội phạm học Dinh dưỡng (Nutritional Criminology)!
 Vậy chính xác thì con đường sinh học nào đã nối liền chiếc dạ dày với vỏ não trước trán của chúng ta?
 
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thử nghiệm Nhà tù Aylesbury 2002 của Tiến sĩ Bernard Gesch)*:
+Trước khi giải phẫu trục não - ruột, hãy nhìn kỹ vào con số thực nghiệm từ thử nghiệm nổi tiếng tại Nhà tù An ninh Tối đa HMP Aylesbury ở Vương quốc Anh năm 2002!
+Tiến sĩ Bernard Gesch và các cộng sự đã thực hiện một nghiên cứu ngẫu nhiên, mù đôi và có đối chứng giả dược trên 231 nam phạm nhân trẻ tuổi từ 18 đến 21 tuổi — một thiết kế nghiên cứu đạt chuẩn vàng khắt khe nhất của y học!
+Một nửa số phạm nhân được uống viên bổ sung vitamin, khoáng chất và axit béo thiết yếu Omega-3, Omega-6 hàng ngày; nửa còn lại uống viên giả dược giống hệt về hình thức!
+Kết quả công bố trên tạp chí *British Journal of Psychiatry* đã khiến cả ngành cải huấn thế giới phải kinh ngạc:
+Nhóm phạm nhân được bổ sung vi chất dinh dưỡng đã giảm trung bình 26,3 phần trăm tổng số lỗi vi phạm kỷ luật so với nhóm dùng giả dược!
+Đặc biệt, tỷ lệ các hành vi bạo lực nghiêm trọng như đánh nhau hoặc tấn công quản giáo ở nhóm này giảm mạnh tới 37 phần trăm!
+Trong khi đó, nhóm dùng giả dược không hề có sự thay đổi đáng kể nào về hành vi!
+Thành công của thử nghiệm Aylesbury sau đó đã được các nhà khoa học lặp lại tại các nhà tù ở Hà Lan với kết quả tương tự, chứng minh rằng đây không phải là một sự trùng hợp ngẫu nhiên!
+Chính những dữ liệu thực nghiệm vững chắc này đã thúc đẩy nhiều tổ chức y tế vận động cải thiện chất lượng bữa ăn trong trường học và trại giam như một giải pháp nhân văn và ít tốn kém để giảm bạo lực!
+
 ---
 
 ## HỒI 2: GIẢI PHẪU TRỤC NÃO - RUỘT VÀ VAI TRÒ CỦA OMEGA-3, SEROTONIN
@@ -85,6 +96,41 @@ Dinh dưỡng và năng lượng não bộ tác động đến quyết định c
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - giật mình nhìn lại chế độ ăn uống hàng ngày)*:
 Chế độ ăn nhiều đồ ăn nhanh, nước ngọt có ga và thiếu rau xanh, cá béo không chỉ gây béo phì hay tiểu đường, mà còn đang âm thầm làm suy yếu chiếc phanh cảm xúc của chúng ta!
 Thật đáng suy ngẫm khi thấy bữa cơm gia đình lành mạnh lại có vai trò lớn đến vậy đối với sự bình yên trong tâm trí mỗi người!
+Từ hôm nay, có lẽ tôi sẽ nhìn đĩa rau xanh và bữa cá trong mâm cơm gia đình với một con mắt hoàn toàn khác: đó không chỉ là thức ăn nuôi cơ thể, mà là nhiên liệu giữ cho bộ não điềm tĩnh!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung góc nhìn thực tiễn)*:
+Đúng vậy! Chăm sóc đường ruột bằng thực phẩm tự nhiên giàu chất xơ và axit béo lành mạnh chính là cách đơn giản nhất để nuôi dưỡng sự ổn định của hệ thần kinh mỗi ngày!
+Ngoài Omega-3, các nhà khoa học còn nhấn mạnh vai trò của các vi chất đồng yếu tố như Vitamin nhóm B, Kẽm, Magie và Sắt!
+Đây là những "chìa khóa enzyme" bắt buộc phải có để cơ thể tổng hợp nên Serotonin và Dopamine từ axit amin trong thức ăn!
+Nếu thiếu hụt các vi chất này, nhà máy sản xuất chất dẫn truyền thần kinh tại não bộ sẽ đình trệ, khiến tâm trạng dễ rơi vào trạng thái bất ổn và bốc đồng!
+Chính vì vậy, một bữa ăn đủ chất không chỉ giúp trẻ em phát triển chiều cao, mà còn là nền tảng sinh hóa vững chắc cho khả năng tự chủ và sự điềm tĩnh suốt cuộc đời!
+Đừng bao giờ xem nhẹ giá trị của những thực phẩm tươi sống và tự nhiên trong mâm cơm hàng ngày!
+Mỗi bữa ăn đủ chất chính là một khoản đầu tư thầm lặng nhưng bền vững cho sức khỏe tâm thần và sự bình yên của gia đình!
+Khi đường ruột khỏe mạnh, dây thần kinh phế vị sẽ truyền đi những tín hiệu an toàn giúp vỏ não trước trán giữ vững sự điềm tĩnh trước mọi áp lực cuộc sống!
+Đó là sự kết nối kỳ diệu giữa dinh dưỡng, vi sinh vật và nhân cách con người mà khoa học hiện đại vừa mới hé lộ!
+Hãy bắt đầu chăm sóc tâm trí của bạn ngay từ những lựa chọn thực phẩm nhỏ nhất trong ngày hôm nay!
+Một chế độ ăn giàu rau xanh, cá béo và thực phẩm lên men tự nhiên sẽ giúp hệ vi sinh đường ruột cân bằng và bền vững!
+Khi cơ thể được nuôi dưỡng đúng cách, bộ não sẽ có đủ năng lượng để duy trì sự điềm tĩnh và sáng suốt trước mọi thử thách!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung góc nhìn về cải thiện dinh dưỡng trong trường học và trại giam)*:
+Từ thành công của thử nghiệm Aylesbury năm 2002 và các nghiên cứu lặp lại tại Hà Lan, nhiều chuyên gia cải huấn đã đặt ra một câu hỏi thực tế:
+Chi phí cho một viên vitamin tổng hợp và dầu cá Omega-3 mỗi ngày chỉ tốn vài xu, nhưng chi phí để xử lý một vụ ẩu đả trong trại giam hay một phiên tòa tái phạm lại lên tới hàng chục nghìn đô la!
+Vậy tại sao chúng ta không áp dụng rộng rãi các tiêu chuẩn dinh dưỡng khoa học vào bữa ăn tại trường học, trại giáo dưỡng và nhà tù?
+Thực tế tại một số bang ở Hoa Kỳ, khi các trường học loại bỏ nước ngọt có ga, đồ ăn nhanh siêu chế biến khỏi căng-tin và thay bằng thực phẩm tươi giàu vi chất, tỷ lệ kỷ luật và ẩu đả học đường đã giảm rõ rệt!
+Tất nhiên, dinh dưỡng không thể thay thế cho giáo dục đạo đức hay luật pháp nghiêm minh!
+Nhưng nó đóng vai trò như việc bảo dưỡng phần cứng của bộ máy thần kinh để con người có đủ năng lực sinh học tiếp thu giáo dục và kiểm soát hành vi!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - nhận thức mới về mối liên hệ giữa bữa ăn và hành vi)*:
+Nghe đến đây, tôi thấy khái niệm "Tội phạm học Dinh dưỡng" thực sự rất nhân văn và thực tế!
+Chúng ta thường nói "có thực mới vực được đạo", nhưng khoa học hôm nay còn chứng minh rằng "ăn đúng chất mới giữ được sự điềm tĩnh"!
+Khi một đứa trẻ đến trường với chiếc bụng đói hoặc chỉ ăn toàn đồ ngọt công nghiệp, não bộ của em ấy rất dễ rơi vào trạng thái cáu kỉnh và mất tập trung!
+Thay đổi thực đơn bữa ăn gia đình và học đường theo hướng tự nhiên, giàu Omega-3 và chất xơ là việc hoàn toàn nằm trong tầm tay của mỗi chúng ta!
+Đó là cách chăm sóc sức khỏe tâm thần đơn giản, tiết kiệm và hiệu quả nhất mỗi ngày!
+Hãy trân trọng từng bữa cơm nhà lành mạnh vì đó chính là nền tảng của sự bình an trong tâm trí!
+Một đường ruột khỏe mạnh sẽ đồng hành cùng một bộ não sáng suốt suốt cả cuộc đời!
+Đừng quên bổ sung thêm cá béo, các loại hạt và rau xanh vào thực đơn của gia đình bạn ngay từ tuần này!
+Mỗi thay đổi nhỏ trên bàn ăn sẽ mang lại những chuyển biến tích cực lớn lao cho cảm xúc và hành vi!
+Hãy cùng nhau nuôi dưỡng một cơ thể khỏe mạnh và một tâm trí an yên!
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về giới hạn của dinh dưỡng trong tội phạm học)*:
 Nhưng chắc chắn dinh dưỡng không thể là "thuốc tiên" chữa khỏi mọi loại tội phạm chứ?

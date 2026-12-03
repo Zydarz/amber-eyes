@@ -1,5 +1,5 @@
 # BÁO CÁO TOÀN DIỆN KHO NỘI DUNG VÀ DỰ ÁN AMBER EYES
-> **Thời điểm cập nhật:** 02/12/2026 09:45 (đợt 6 — **sinh ảnh nền Tập 50–55 trên Kaggle FLUX.2-klein-4B: ĐỦ 972/972 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 6 tập; Tập 56–58 đang sinh trên Kaggle** · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
+> **Thời điểm cập nhật:** 02/12/2026 17:15 (đợt 6 — **sinh ảnh nền Tập 50–58 trên Kaggle FLUX.2-klein-4B: ĐỦ 1.388/1.388 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 9 tập** — xem mục XVII · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
 > **Kênh:** Amber eyes — Phân tích tâm lý học tội phạm qua những hồ sơ có thật & Chuyên đề giải mã hành vi.  
 > **Tình trạng nghiệm thu hệ thống:**
 > - **Cấu trúc thư mục chuẩn hóa:** Đã chuyển 100% các tập hồ sơ vào `01_KICH_BAN/Ho_So_Toi_Pham/` (**246 thư mục** — thêm Tập 69 ngày 27/11) và `02_SAN_XUAT/Ho_So_Toi_Pham/` (**245 thư mục**: Tap01–Tap68 × VI/EN/JA/KO theo bộ đã dựng). Gốc `01_KICH_BAN` và `02_SAN_XUAT` hoàn toàn sạch sẽ, 0 thư mục rác/lạc vị trí.
@@ -17,7 +17,7 @@
 | **Số lượng tập** | **69 tập** (Tập 01 – 69) | **45 tập** (Tập 01 – 45) | **140 tập** (Tap01 – Tap140) | **254 tập hoàn chỉnh** |
 | **Định dạng sản xuất** | Video Graphic Novel Noir (5 Hồi) | Podcast / Video Tài liệu Phân tích Tâm lý | Phim tài liệu tâm lý tội phạm (5 Hồi) | Graphic Novel Noir & Forensic Podcast |
 | **Số câu thoại / lượt thoại** | **14,971 câu thoại** (14.737 + 234 câu của Tập 69 mới) | **10.545 câu** (229.559 từ) | **26.912 câu** (765.276 từ · 3.897 phần tử thoại) | **52.428 câu thoại** (3 series) |
-| **Kho ảnh minh họa (`assets/bg/`)** | **4.389 ảnh** theo tiền tố tập · graphic novel noir | **4.295 job ảnh nền** (14/45 tập đạt H25/H27) | *Chưa lập `bg_jobs`* | **4.622 file** ở gốc (5.365 file tính cả thư mục con) |
+| **Kho ảnh minh họa (`assets/bg/`)** | **7.120 ảnh** (đo 02/12) theo tiền tố tập · graphic novel noir | **4.295 job ảnh nền** (14/45 tập đạt H25/H27) | *Chưa lập `bg_jobs`* | **4.622 file** ở gốc (5.365 file tính cả thư mục con) |
 | **Số shot kỹ thuật** | **14,357 shots** (Tập 25–40 đã có `Bang_Shot_Anh` + `shot_map`) | *45 kịch bản đã phân bổ 5 Hồi chuẩn* | *140 kịch bản đã phân bổ 5 Hồi chuẩn* | **14.357+ shots** |
 | **Trạng thái cấu trúc thư mục** | `01_KICH_BAN/Ho_So_Toi_Pham/` (246)<br>`02_SAN_XUAT/Ho_So_Toi_Pham/` (245) | `01_KICH_BAN/TamLyHocToiPham/`<br>`02_SAN_XUAT/TamLyHocToiPham/` (135) | `01_KICH_BAN/BayTamLyVaHanhVi/` (14 chuyên đề × 10 tập) | **Đã phân loại riêng biệt, không xung đột** |
 | **Video đã xuất bản (`*_master.mp4`)** | Tập 24 (VI/EN/JA) · Tập 25 (VI/JA), EN đang dựng | *chưa dựng* | *chưa dựng* | **5 file master.mp4** |
@@ -78,24 +78,24 @@
 | **Tap 46** | Hồ Sơ Marc Dutroux — Ngôi Nhà Nỗi Sợ Marcinelle & Sự Phản Kháng Của Lương Tri Xã Hội | Bỉ | **241** | **151** | **151** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 151 ảnh · **02/12: sinh đủ 151/151, cổng ĐẠT** |
 | **Tap 47** | Hồ Sơ Thùng Xi Măng Tân Trang — Nấm Mồ Bê Tông Trong Phòng Ngủ & 15 Năm Thù Hận | Đài Loan | **240** | **152** | **152** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 152 ảnh · **02/12: sinh đủ 152/152, cổng ĐẠT** |
 | **Tap 48** | Hồ Sơ David Bain — Giai Điệu Buổi Bình Minh Đẫm Máu & Cuộc Chiến Pháp Đình Lịch Sử | New Zealand | **240** | **135** | **135** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 135 ảnh · **02/12: sinh đủ 135/135, cổng ĐẠT** |
-| **Tap 49** | Hồ Sơ Charles Sobhraj — Bóng Ma Tuyến Đường Hippie Trail & Bậc Thầy Thao Túng | Pháp / Thái Lan | **243** | **92** | **190** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 190 ảnh · **02/12: 92/190, dừng do hết quota** |
+| **Tap 49** | Hồ Sơ Charles Sobhraj — Bóng Ma Tuyến Đường Hippie Trail & Bậc Thầy Thao Túng | Pháp / Thái Lan | **243** | **190** | **190** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 190 ảnh · **02/12: 92/190 (hết quota) → 03/12: sinh đủ 190/190, cổng ĐẠT** |
 | **Tap 50** | Hồ Sơ Joanna Dennehy — Nữ Sát Nhân Peterborough & Cơn Nghiện Bạo Lực Thuần Túy | Anh | **240** | **190** | **190** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **01/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 51** | Hồ Sơ Ngô Tạ Vũ — Thảm Án Đại Học Bắc Kinh & Sự Sụp Đổ Của Chiếc Mặt Nạ Hoàn Hảo | Trung Quốc | **240** | **133** | **133** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **01/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 52** | Hồ Sơ Gia Đình Setagaya — Bí Ẩn Đêm Giao Thừa & Hành Vi Kỳ Dị Của Kẻ Xâm Nhập | Nhật Bản | **221** | **153** | **153** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **01/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 53** | Hồ Sơ Rosemary Ndlovu — Nữ Cảnh Sát Lòng Tham & Bản Hợp Đồng Bảo Hiểm Đẫm Máu | Nam Phi | **242** | **145** | **145** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **01/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 54** | Kỳ Án Điêu Ái Thanh — Bí Ẩn Đại Học Nam Kinh & Tâm Lý Hủy Hoại Chứng Cứ Cực Đoan | Trung Quốc | **240** | **158** | **158** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 55** | Hồ Sơ Peter Kürten — Ma Cà Rồng Düsseldorf & Nguồn Cội Phân Tâm Học Tội Phạm | Đức | **242** | **193** | **193** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
-| **Tap 56** | Hồ Sơ Bộ Ba Garanhuns — Ảo Tưởng Tẩy Rửa Dân Số & Thảm Kịch Cuồng Giáo Gia Đình | Brazil | **221** | **0** | **116** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 116 ảnh |
-| **Tap 57** | Hồ Sơ Patrice Alègre — Bóng Đen Toulouse & Cuộc Cách Mạng Hồ Sơ Hành Vi Tại Pháp | Pháp | **227** | **0** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 150 ảnh |
-| **Tap 58** | Hồ Sơ Thảm Án Snowtown — Những Chiếc Thùng Axit & Kẻ Thao Túng Lòng Thù Hận | Úc | **240** | **0** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 150 ảnh |
+| **Tap 56** | Hồ Sơ Bộ Ba Garanhuns — Ảo Tưởng Tẩy Rửa Dân Số & Thảm Kịch Cuồng Giáo Gia Đình | Brazil | **221** | **116** | **116** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
+| **Tap 57** | Hồ Sơ Patrice Alègre — Bóng Đen Toulouse & Cuộc Cách Mạng Hồ Sơ Hành Vi Tại Pháp | Pháp | **227** | **150** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
+| **Tap 58** | Hồ Sơ Thảm Án Snowtown — Những Chiếc Thùng Axit & Kẻ Thao Túng Lòng Thù Hận | Úc | **240** | **150** | **150** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · **02/12: ĐỦ ảnh (Kaggle FLUX, QC đạt, đã nhập; `--check` ĐẠT)** |
 | **Tap 59** | Hồ Sơ Pedro López — Quái Vật Dãy Andes & Sự Thao Túng Biên Giới Nam Mỹ | Colombia | **216** | **0** | **138** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 138 ảnh |
 | **Tap 60** | Hồ Sơ Sát Nhân Bạch Ngân — Bóng Ma 28 Năm & Bước Ngoặt Phả Hệ ADN | Trung Quốc | **240** | **0** | **169** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 169 ảnh |
 | **Tap 61** | Hồ Sơ Bóng Ma Heilbronn — Hồ Sơ Sát Nhân Vô Hình & Bài Học Về Ô Nhiễm Mẫu ADN | Đức | **240** | **0** | **149** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 149 ảnh |
-| **Tap 62** | Hồ Sơ Adrian Lim — Gã Thầy Pháp Toa Payoh & Vi Mô Cuồng Giáo Giữa Chung Cư HDB | Singapore | **207** | **0** | **130** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 130 ảnh |
+| **Tap 62** | Hồ Sơ Adrian Lim — Gã Thầy Pháp Toa Payoh & Vi Mô Cuồng Giáo Giữa Chung Cư HDB | Singapore | **238** | **0** | **152** | 03/12: Đã viết lại kịch bản 238 câu thoại (A2, K10, V9, đối chiếu internet) + đồng bộ `Bang_Shot_Anh_Tap62.md` & `.work/bg_jobs_tap62.json` (152 jobs), còn thiếu 152 ảnh |
 | **Tap 63** | Hồ Sơ Moses Sithole — Kẻ Sát Nhân ABC & Cái Bẫy Tuyển Dụng Hậu Apartheid | Nam Phi | **231** | **0** | **144** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 144 ảnh |
-| **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **52** | **0** | **57** | Quy tắc chuẩn (48 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
+| **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **235** | **0** | **160** | 03/12: Đã viết lại kịch bản 235 câu thoại (A2, K10, V9, đối chiếu internet) + tạo `Prompt_Sinh_Anh_Tap64.md` & `.work/bg_jobs_tap64.json` (160 jobs), chờ sinh ảnh |
 | **Tap 65** | Hồ Sơ Juana Barraza — Kẻ Giết Các Cụ Bà & Nữ Đấu Sĩ Lucha Libre Phục Thù Người Mẹ | Mexico | **211** | **0** | **134** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 134 ảnh |
-| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **61** | **0** | **66** | Quy tắc chuẩn (61 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
+| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **241** | **0** | **169** | Đã viết lại kịch bản 241 câu (03/12/2026) & lập `bg_jobs` + `Bang_Shot_Anh_Tap66.md` (169 shot) · còn thiếu 169 ảnh |
 | **Tap 67** | Hồ Sơ Cedric Maake — Kẻ Giết Người Wemmer Pan & Hội Chứng Tắc Kè Hoa | Nam Phi | **220** | **0** | **127** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 127 ảnh |
 | **Tap 68** | Hồ Sơ Chu Khải Lượng — Màn Kịch Tìm Cha Mẹ Trước Ống Kính & Tổn Thương Ái Kỷ Hồng Kông | Hồng Kông | **49** | **0** | **54** | Quy tắc chuẩn (46 câu + 5 thẻ chuyển/kết) · 26/11: chưa có ảnh, chưa có `bg_jobs` (chờ mở rộng kịch bản H23) |
 | **Tap 69** | Hồ Sơ Chris Watts — Chiếc Mặt Nạ Người Chồng Mẫu Mực & Hội Chứng Hủy Diệt Gia Đình | Mỹ | **240** | **0** | **163** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 163 ảnh |
@@ -183,15 +183,14 @@
 ## V. ĐÁNH GIÁ TIẾN ĐỘ PHỦ ẢNH NỀN GRAPHIC NOVEL NOIR & KẾ HOẠCH BỔ SUNG
 > **Kiểm tra thực tế kho đĩa (`assets/bg/`, `assets/bg/_raw/`):**
 
-1. **Hiện trạng phủ ảnh thực tế (đo lại 27/11/2026 — quét từng file `assets/bg/`):**
-   - **Đã có ảnh nền đủ file VÀ mapping ĐẠT (27/69 tập - 39.1%):**
-     - Gồm: **Tap 10 → Tap 30**, **Tap 36, Tap 37, Tap 38, Tap 39, Tap 40, Tap 41** (liên tục 10–30, rồi 36–41).
-     - Tổng cộng **4.389 ảnh graphic novel noir** theo tiền tố tập trên ổ cứng, đã kiểm định bản quyền `provenance.json` (**7.078 bản ghi**).
-     - **Tap 30 (Nguyễn Đức Nghĩa)** đã đủ **204 ảnh** = số job; **Tap 37/38/39 đã đủ 122/188/135 ảnh** (đợt Cloudflare 25–26/11 — xem mục VIII); **Tap 41 mới đủ 157/157 ảnh** và **cổng `--check 41` ĐẠT** (đợt Cloudflare 26/11 — xem mục IX.1).
-   - **Có đủ file ảnh nhưng mapping TRƯỢT (1 tập):** **Tap 42** — 210 file ảnh tồn tại nhưng `bg_jobs_tap42.json` là **bộ mẫu chung chưa viết lại** ⇒ phải sinh lại (mục IX.1).
-   - **Chưa đủ ảnh nền (41/69 tập - 59.4%):**
-     - Gồm: **Tap 01–09** (ảnh gốc còn nằm trong `assets/bg/_raw/`, không theo tiền tố `tNN_`), **Tap 31–35**, **Tap 43–63** (Tap 43 mới có 2/159 ảnh), **Tap 65, Tap 67**, **Tap 64, 66, 68** (chưa có `bg_jobs`) và **Tap 69** (mới 27/11).
-     - **Số lượng ảnh cần sản xuất bổ sung:** **4.463 ảnh** cho **29 tập** (31, 32, 33, 34, 35, 42, 43–63, 65, 67) — trong đó **210 ảnh của Tập 42 là ảnh phải sinh lại** (file hiện có là bộ mẫu chung, không dùng được).
+1. **Hiện trạng phủ ảnh thực tế (đo lại 02/12/2026 17:30 — đối chiếu `bg_jobs_tapXX.json` với từng file `assets/bg/tNN_*.png`):**
+   - **Đã đủ ảnh nền (48 tập):** **Tập 10 → 48** (39 tập liên tục) và **Tập 50 → 58** (9 tập). Cổng `map_shot_anh --check` ĐẠT cho các tập đã kiểm; Tập 50–58 sinh bằng **Kaggle FLUX.2-klein-4B** (mục XVII), Tập 42–48 bằng Cloudflare (mục XV–XVI).
+   - **Tổng ảnh có file theo `bg_jobs` (tập 02–69):** **7.120 ảnh**; `provenance.json` **8.170 bản ghi**.
+   - **Dở dang (1 tập):** **Tập 49** — **92/190** ảnh (hết quota Cloudflare), thiếu **98**.
+   - **Chưa có ảnh nền (8 tập, 1.154 ảnh):** Tập 59 (138) · 60 (169) · 61 (149) · 62 (130) · 63 (144) · 65 (134) · 67 (127) · 69 (163).
+   - **Chưa có `bg_jobs` (2 tập):** Tập 64, 68 (kịch bản chưa mở rộng — H23). *(Tập 66 đã viết lại kịch bản 241 câu & lập 169 shot ngày 03/12/2026.)* **Tập 01–09:** quy trình cũ, ảnh gốc ở `assets/bg/_raw/`, không theo tiền tố `tNN_` (Tập 02–06, 08, 09 có `bg_jobs` nhưng chưa sinh).
+   - **Ảnh còn phải sản xuất (tập 49, 59–63, 65, 67, 69):** **1.252 ảnh** (98 + 1.154).
+   - *Số cũ (27/11: 27/69 tập đủ, 4.463 ảnh còn thiếu) đã lỗi thời; Tập 42 đã sinh lại đủ.*
 
 2. **Kế hoạch triển khai sinh ảnh đợt tiếp theo:**
    - **Đợt 1 (Ưu tiên các tập kịch bản 240 câu tiêu biểu, theo số lượng ảnh tăng dần):**
@@ -603,7 +602,7 @@ Hai ảnh MỚI đã ghi cảnh báo ⚠ vào `Bang_Shot_Anh_Tap26.md` và `Bang
 4. **Tập 43 — sinh nốt 157 ảnh** bằng Cloudflare (prompt đã ĐẠT cổng H27).
 5. **Vá `map_shot_anh.py`** để thẻ kết luôn có `template`/`segments` — hiện Tập 26+ sẽ bị trống thẻ kết (vá riêng cho Tập 25 đã ở `.work/_patch_endcard_t25.py`).
 6. **Tập 25 EN** — theo dõi dựng xong, mux, đo LUFS/true peak, soi thẻ kết.
-7. **Tập 64, 66, 68** — mở rộng kịch bản (K1–K10, H23) rồi mới lập `bg_jobs`.
+7. **Tập 64, 68** — mở rộng kịch bản (K1–K10, H23) rồi mới lập `bg_jobs`. *(Tập 66 đã hoàn tất 241 câu & 169 shot ngày 03/12/2026.)*
 8. **Tập 69** — lập `bg_jobs` + `Bang_Shot_Anh` để vào dây chuyền.
 9. **8 shot dài 30–34 s** ở Tập 27/29/36/37/47 — chờ có `timeline_s` đo thật rồi mới tách (mục VI.4).
 
@@ -831,8 +830,8 @@ Phương pháp: đếm file `assets/bg/tNN_*.png` ↔ job `bg_jobs_tapNN.json` �
 
 - **Ảnh cũ / không dùng nữa trên đĩa: 0.** Mọi ảnh `t31–t69` ở `assets/bg/` đều khớp 1 job hiện tại (0 ảnh thừa, 0 ảnh ở thư mục con). Ảnh T37 bị loại (15) nằm ở `.work/_cu/bg_old_20261130/`, không tính vào tập.
 - **Cổng:** H27 ĐẠT 36/36 tập có job; H28 `--check` ĐẠT 31–41, các tập 42–69 chỉ trượt vì "thiếu file ảnh" (0 lỗi mapping).
-- **Tổng (đo lại 02/12/2026 11:10):** 5.609 job · **3.941 ảnh có** · **1.668 ảnh cần sinh / 12 tập** (49, 56, 57, 58, 59, 60, 61, 62, 63, 65, 67, 69; Tập 49 dở 92/190) · **24/36 tập có job đã đủ ảnh** · Tập 64, 66, 68 chưa có `bg_jobs`.
-- **Kho (đo 02/12 11:10):** `assets/bg/` gốc **7.538 file PNG** · `provenance.json` **7.733 dòng** (shard T47–49 chưa gộp).
+- **Tổng (đo lại 03/12/2026):** 5.641 job · **4.455 ảnh có** · **1.186 ảnh cần sinh / 9 tập** (59, 60, 61, 62, 63, 64, 65, 67, 69) · **28/37 tập có job đã đủ ảnh** · Tập 64, 66, 68 chưa có `bg_jobs`.
+- **Kho (đo 03/12):** `assets/bg/` gốc **4.761 file PNG** · `provenance.json` **8.170 dòng** (shard T47–49 chưa gộp).
 - **`provenance.json`: 7.998 → 6.722 dòng.** Đã tách **1.276 dòng "chết"** (file không còn trên đĩa, của ảnh cũ trước xáo/đã thay) của Tập 31, 32, 34, 35, 37, 38, 39, 40, 42 sang `.work/_cu/provenance_dong_chet_t31-42_20261201.json`; bản gốc nguyên vẹn: `.work/_cu/provenance_truoc_don_20261201.json`. Kiểm sau dọn: 0 dòng chết ở T31–42; 0 dòng bị nhân đôi CR (T19).
 - **Bảng mapping:** sinh lại `Bang_Shot_Anh` + `shot_map` cho **Tập 33** (152/152), **37** (165/165), **39** (152/152) — tiêu đề cũ ghi 136/152, 107/165, 135/152. Bản cũ: `.work/_cu/bang_shot_truoc_20261201/`. `--check` cả ba ĐẠT.
 - **Bảng cũ ở VI.6, IX.8, XII.3, XIII đã được đánh dấu "số cũ"**; bản sao báo cáo trước khi sửa: `.work/_cu/BaoCao_ThongKe_68_truoc_do_lai_20261201.md`.
@@ -858,16 +857,16 @@ Phương pháp: đếm file `assets/bg/tNN_*.png` ↔ job `bg_jobs_tapNN.json` �
 | 46 | 241 | 151 | 151 | 0 | ✔ đủ ảnh |
 | 47 | 240 | 152 | 152 | 0 | ✔ đủ ảnh |
 | 48 | 240 | 135 | 135 | 0 | ✔ đủ ảnh |
-| 49 | 243 | 190 | 92 | 98 | ⚠ mới 92 ảnh |
+| 49 | 243 | 190 | 190 | 0 | ✔ đủ ảnh |
 | 50 | 240 | 190 | 190 | 0 | ✔ đủ ảnh |
 | 51 | 240 | 133 | 133 | 0 | ✔ đủ ảnh |
 | 52 | 221 | 153 | 153 | 0 | ✔ đủ ảnh |
 | 53 | 242 | 145 | 145 | 0 | ✔ đủ ảnh |
 | 54 | 240 | 158 | 158 | 0 | ✔ đủ ảnh |
 | 55 | 242 | 193 | 193 | 0 | ✔ đủ ảnh |
-| 56 | 221 | 116 | 0 | 116 | chưa sinh |
-| 57 | 227 | 150 | 0 | 150 | chưa sinh |
-| 58 | 240 | 150 | 0 | 150 | chưa sinh |
+| 56 | 221 | 116 | 116 | 0 | ✔ đủ ảnh |
+| 57 | 227 | 150 | 150 | 0 | ✔ đủ ảnh |
+| 58 | 240 | 150 | 150 | 0 | ✔ đủ ảnh |
 | 59 | 216 | 138 | 0 | 138 | chưa sinh |
 | 60 | 240 | 169 | 0 | 169 | chưa sinh |
 | 61 | 240 | 149 | 0 | 149 | chưa sinh |
@@ -875,7 +874,7 @@ Phương pháp: đếm file `assets/bg/tNN_*.png` ↔ job `bg_jobs_tapNN.json` �
 | 63 | 231 | 144 | 0 | 144 | chưa sinh |
 | 64 | 52 | — | 0 | — | chưa có `bg_jobs` (chờ kịch bản mở rộng) |
 | 65 | 211 | 134 | 0 | 134 | chưa sinh |
-| 66 | 61 | — | 0 | — | chưa có `bg_jobs` (chờ kịch bản mở rộng) |
+| 66 | 241 | 169 | 0 | 169 | chưa sinh (đã có `bg_jobs`, 03/12/2026) |
 | 67 | 220 | 127 | 0 | 127 | chưa sinh |
 | 68 | 49 | — | 0 | — | chưa có `bg_jobs` (chờ kịch bản mở rộng) |
 | 69 | 240 | 163 | 0 | 163 | chưa sinh |
@@ -908,16 +907,51 @@ Phương pháp: đếm file `assets/bg/tNN_*.png` ↔ job `bg_jobs_tapNN.json` �
 
 ---
 
-## XVI. CẬP NHẬT 02/12/2026 — SINH ẢNH NỀN TẬP 47, 48, 49 (CLOUDFLARE FLUX)
+## XVI. CẬP NHẬT 02–03/12/2026 — SINH ẢNH NỀN TẬP 47, 48, 49 (CLOUDFLARE FLUX)
 
 | Tập | Hồ sơ | Câu | Job = shot | Ảnh có file | Cổng `qc_bg_mapping` (trước sinh) | `map_shot_anh --check` |
 |---|---|---:|---:|---:|---|---|
 | 47 | Thùng Xi Măng Tân Trang | 240 | 152 | **152/152** (0 lỗi, 9,6 phút) | ĐẠT | **ĐẠT** — lỗi mapping 0 · ảnh thiếu 0 |
 | 48 | David Bain | 240 | 135 | **135/135** (0 lỗi, 10,0 phút) | ĐẠT | **ĐẠT** — lỗi mapping 0 · ảnh thiếu 0 |
-| 49 | Charles Sobhraj | 243 | 190 | **92/190** — thiếu 98 | ĐẠT | chưa ĐẠT (thiếu file) |
+| 49 | Charles Sobhraj | 243 | 190 | **190/190** (92 ảnh 02/12 + 98 ảnh 03/12, 0 lỗi) | ĐẠT | **ĐẠT** — lỗi mapping 0 · ảnh thiếu 0 |
 
 - Lệnh: `py -3 .work/gen_images_cf_tap3739.py 47 48 49` · `flux-1-schnell`, steps=4, 2112×1188, Deep Noir (H21). Log: `.work/_gen_cf_t47_49.log`. Tổng 26,9 phút, 1 lỗi = **dừng do hết quota** (cả pool HTTP 429); không chuyển sang Kaggle (quy tắc 25/11).
 - Trước đó (10:35) chỉ tài khoản 1, 2, 3 còn quota. Pool dùng chung với tiến trình TikTok Tập 09 của phiên khác. Quota reset 07:00 giờ Việt Nam ngày 03/12.
-- Chạy tiếp (bỏ qua ảnh có sẵn): `py -3 .work/gen_images_cf_tap3739.py 49` — cần lệnh người dùng (L4).
+- **03/12 10:25:** quota reset (tài khoản 4–7 dùng được) ⇒ chạy `py -3 .work/gen_images_cf_tap3739.py 49` theo lệnh người dùng: sinh 98 ảnh còn thiếu trong 6,5 phút, **0 lỗi** ⇒ **Tập 49 đủ 190/190, cổng ĐẠT**. Log: `.work/_gen_cf_t49b.log`.
 - Provenance: shard `.work/_prov_shard_t47..49.json` ghi, **chưa gộp**. **Chưa làm:** QC mắt (H2/H19/H26) cho 379 ảnh; chưa commit (L10).
-- **Việc còn lại:** sinh nốt 98 ảnh Tập 49; soi ảnh T47–49; gộp provenance.
+- **Việc còn lại:** soi ảnh T47–49 (H2/H19/H26); gộp shard provenance; chưa commit (L10).
+
+## XVII. CẬP NHẬT 02/12/2026 (đợt 6) — SINH ẢNH NỀN TẬP 50–58 (KAGGLE FLUX)
+
+> Người dùng yêu cầu dùng **Kaggle FLUX** (khác đợt Cloudflare). **QC ảnh do người dùng tự làm**; ảnh chỉ nhập `assets/bg/` sau khi người dùng xác nhận đạt.
+
+### XVII.1. Kết quả
+| Tập | Số job (= ảnh) | `qc_bg_mapping` trước sinh | Ảnh đã nhập | `map_shot_anh --check` | Prompt sửa tay |
+|---|---:|---|---:|---|---|
+| 50 | 190 | ĐẠT | **190** | ĐẠT | `a4_40` (bỏ "victims") |
+| 51 | 133 | ĐẠT | **133** | ĐẠT | `a1_24` (bỏ "banner") |
+| 52 | 153 | ĐẠT | **153** | ĐẠT | — |
+| 53 | 145 | ĐẠT | **145** | ĐẠT | — |
+| 54 | 158 | ĐẠT | **158** | ĐẠT | — |
+| 55 | 193 | ĐẠT | **193** | ĐẠT | `a5_17` (bỏ "grave") |
+| 56 | 116 | ĐẠT | **116** | ĐẠT | — |
+| 57 | 150 | ĐẠT | **150** | ĐẠT | — |
+| 58 | 150 | ĐẠT | **150** | ĐẠT | — |
+| **Tổng** | **1.388** | | **1.388** | | 3 job |
+
+- Ảnh đúng 2112×1188, 0 lỗi, 0 thiếu; `provenance.json` +1.388 dòng (tổng **8.170**). Backup job trước khi sửa: `.work/_cu/bg_jobs_tap{50,51,55}_*_pre_kaggle.json`.
+- Rà nội dung: `scan_bg_content.py` — cờ còn lại là dương tính giả ("gravel/grave quiet/no victims"). Rà mẫu Hồi 3 mỗi tập bằng `review_bg_ep.py`; **chưa rà tay toàn bộ job**.
+
+### XVII.2. Cách sinh
+- `black-forest-labs/FLUX.2-klein-4B`, 5 steps, guidance 2.2, bfloat16, `enable_model_cpu_offload()`; 1056×592 → LANCZOS 2112×1188, dìm màu 35 %, tương phản +15 %, vignette, hạt phim (`QUY_TAC_TAO_ANH_KAGGLE_FLUX.md`). Prompt 4 tầng, mỗi ảnh bọc `try/except`.
+- **9 kernel, mỗi tập 1 kernel** `chiduong2026/amber-eyes-flux2-t{50..58}-r1`, tối đa 2 kernel cùng lúc (tránh OOM -9, mục 5.1). Seed riêng `tập×10000+idx`.
+- Công cụ: `.work/make_kaggle_flux_t50_55.py` (dựng notebook, nhận số tập) · `.work/watch_kaggle_flux_t50_55.py` · `.work/import_kaggle_flux.py` (nhập + provenance, không ghi đè).
+- ⚠️ Notebook chứa HF token ⇒ `.work/_kaggle_push/` trong `.gitignore`, **CẤM commit**.
+
+### XVII.3. Bài học vận hành
+- **Watcher treo ~3,5 giờ (02/12 09:45→13:16)** vì lệnh `kaggle kernels output` không có timeout ⇒ Tập 58 push muộn, không ai phát hiện do không giám sát 30 phút/lần (**vi phạm L11**). Cách sửa: kiểm tay mỗi 30 phút, so kích thước `.zip.kaggle-partial`; watcher vẫn chưa có timeout cho từng lệnh.
+- **Tải output Kaggle rất chậm:** ~150–170 kB/s, zip 557–759 MB/tập ⇒ ~1 giờ/tập. Tải bị cắt khi lệnh có timeout cứng ⇒ zip hỏng (`File is not a zip file`) ⇒ phải tải lại từ đầu; chạy nền không timeout, `zipfile.testzip()` trước khi giải nén.
+- Tổng GPU ~20 giờ cho 1.388 ảnh (~75 s/ảnh, hạn mức tuần Kaggle ~30 giờ).
+
+### XVII.4. Việc còn lại
+Thumbnail 3 ngôn ngữ Tập 50–58 (chưa làm); dựng audio/video theo quy trình.

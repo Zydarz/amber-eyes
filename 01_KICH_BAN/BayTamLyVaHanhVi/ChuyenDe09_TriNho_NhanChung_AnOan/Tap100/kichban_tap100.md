@@ -231,6 +231,84 @@ Tôi cam kết sẽ luôn giữ gìn sự tỉnh táo và lan tỏa tư duy đ�
 Chúng ta không thể đòi hỏi một nền tư pháp công bằng nếu chính bản thân chúng ta vẫn hành xử như những bồi thẩm viên tàn nhẫn trên không gian mạng!
 Sự thấu cảm và trách nhiệm thông tin chính là đóng góp thiết thực nhất của mỗi công dân cho hòa bình xã hội!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung số liệu thống kê chấn động từ Tổ chức Innocence Project)*:
+Trước khi khép lại toàn bộ Chuyên đề 09, tôi xin chia sẻ một con số thống kê biết nói từ Tổ chức Innocence Project tại Hoa Kỳ:
+Trong cột mốc ba trăm bảy mươi lăm trường hợp án oan đầu tiên được minh oan hoàn toàn nhờ công nghệ xét nghiệm ADN:
+Có tới sáu mươi chín phần trăm số vụ án oan đó có liên quan trực tiếp đến việc nhân chứng nhận diện sai!
+Nhận diện sai của nhân chứng không phải là lỗi nhỏ lẻ, mà là nguyên nhân số một đẩy những người vô tội vào ngục tối, thậm chí lên ghế tử hình!
+Từ Steve Titus, Ronald Cotton, Guy Paul Morin, Gary Graham cho đến Anthony Ray Hinton:
+Tất cả họ đều là nạn nhân của một hệ thống từng đặt niềm tin tuyệt đối vào sự hoàn hảo của trí nhớ con người mà quên mất rằng bộ não luôn có thể tự viết lại quá khứ!
+
+**CHUYÊN GIA TÂM LÝ** *(Tổng kết hệ sinh thái phòng vệ tâm lý pháp lý của Chuyên đề 09)*:
+Qua mười tập của Chuyên đề 09, chúng ta đã cùng nhau giải mã toàn bộ chuỗi mắt xích dễ tổn thương nhất của công lý:
+Từ Ký ức giả của Elizabeth Loftus, Hiệu ứng tập trung vào vũ khí, Tầm nhìn đường hầm của điều tra viên, Cạm bẫy hàng nhận mặt, Thiên kiến thẩm phán, Hiệu ứng Công nghệ, Ký ức đèn flash, Định kiến khác chủng tộc cho đến Sự lây nhiễm lời khai!
+Mỗi hiện tượng tâm lý đó đều là một lời nhắc nhở khiêm nhường:
+Sự tự tin của một con người không bao giờ đồng nghĩa với độ chính xác của sự thật!
+Chỉ khi kết hợp giữa tri thức khoa học nhận thức, quy trình tố tụng minh bạch và bằng chứng vật lý độc lập, chúng ta mới có thể xây dựng được một nền tư pháp thực sự nhân văn và công bằng!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - lời tri ân sau 10 tập Chuyên đề 09)*:
+Mười tập của Chuyên đề 09 thực sự đã thay đổi hoàn toàn cách tôi nhìn nhận về trí nhớ, về các vụ án và về trách nhiệm của mỗi công dân trước sự thật!
+Tôi sẽ luôn giữ cho mình sự tỉnh táo, không vội vàng phán xét bất kỳ ai khi chưa có đầy đủ bằng chứng khách quan!
+
+**HOST** *(Nhấn mạnh thông điệp chuyển tiếp)*:
+Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes suốt chặng đường mười tập đầy cảm xúc và tri thức của Chuyên đề 09!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về tương lai của công lý và khoa học)*:
+Thưa anh Sói và chị Cáo, với sự phát triển của công nghệ ADN, camera giám sát và trí tuệ nhân tạo ngày nay, liệu trong tương lai chúng ta có thể xóa bỏ hoàn toàn những vụ án oan do trí nhớ nhân chứng không ạ?
+
+**ĐIỀU TRA VIÊN** *(Trả lời thực tế và sâu sắc)*:
+Công nghệ càng hiện đại thì công tác điều tra càng có nhiều công cụ hỗ trợ đắc lực, nhưng công nghệ không bao giờ thay thế được lương tâm và sự cẩn trọng của con người!
+Nếu người sử dụng công nghệ vẫn mang trong mình tầm nhìn đường hầm hay thiên kiến xác nhận, thì ngay cả dữ liệu hiện đại nhất cũng có thể bị diễn giải sai lệch!
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết thông điệp nhân văn cuối chuyên đề)*:
+Chìa khóa vĩnh cửu để ngăn chặn án oan nằm ở hai chữ: "KHIÊM NHƯỜNG" và "KIỂM CHỨNG".
+Khiêm nhường trước những giới hạn sinh học của bộ não con người, và kiên trì kiểm chứng mọi giả thuyết bằng bằng chứng khách quan độc lập!
+Đó mới là nền tảng vững bền nhất của một nền tư pháp văn minh!
+
+**HOST** *(Lời chào tạm biệt khép lại Chuyên đề 09)*:
+Một lần nữa, xin chân thành cảm ơn sự đồng hành quý báu của toàn thể quý khán giả!
+Hãy tiếp tục lan tỏa những giá trị tri thức và sự tỉnh táo này đến cộng đồng, và hẹn gặp lại quý vị trong những chuyên đề tiếp theo của Amber Eyes!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời chào khép lại)*:
+Xin cảm ơn ê-kíp Amber Eyes đã mang đến một chuyên đề quá giá trị và nhân văn!
+Chúc quý khán giả luôn giữ được sự sáng suốt, lòng trắc ẩn và niềm tin vững chắc vào công lý!
+
+**CHUYÊN GIA TÂM LÝ** *(Lời chúc)*:
+Chúc quý vị luôn bình an và tỉnh thức trước mọi thông tin trong cuộc sống!
+
+**ĐIỀU TRA VIÊN** *(Lời chúc)*:
+Xin chào tạm biệt và hẹn gặp lại quý vị ở những hồ sơ chuyên đề tiếp theo!
+Chúc quý vị luôn giữ được ngọn lửa tri thức, sự cẩn trọng và lòng nhân ái trên mọi nẻo đường cuộc sống!
+Amber Eyes sẽ luôn đồng hành cùng quý vị trên hành trình đi tìm sự thật!
+
+**HOST** *(Bổ sung lời tri ân sâu sắc và điểm lại giá trị cốt lõi của 10 tập Chuyên đề 09)*:
+Trước khi khép lại hoàn toàn tập thứ 100 — cột mốc đặc biệt của kênh Amber Eyes — chúng ta hãy cùng nhìn lại chặng đường đã qua:
+Từ những trang hồ sơ đẫm nước mắt của Steve Titus, Ronald Cotton, Guy Paul Morin, Richard Jewell, Gary Graham cho đến Anthony Ray Hinton:
+Mỗi vụ án oan không chỉ là một bi kịch cá nhân, mà còn là một lời cảnh tỉnh cho toàn bộ hệ thống tư pháp và mỗi công dân chúng ta!
+Khoa học tâm lý nhận thức đã chứng minh rằng: Trí nhớ con người không phải là chiếc máy quay phim bất biến, mà là một bức tranh liên tục được vẽ lại bởi cảm xúc, định kiến và tác động từ môi trường xung quanh!
+Khi chúng ta biết khiêm nhường trước giới hạn của bộ não, biết tôn trọng quy trình khoa học độc lập và từ chối sự phán xét vội vàng:
+Đó chính là lúc chúng ta góp phần xây dựng một xã hội công bằng, nhân văn và văn minh hơn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - lời cảm ơn chân thành)*:
+Cảm ơn Amber Eyes đã mang đến một chuyên đề quá xuất sắc và đầy tính nhân văn!
+Mỗi tập phim là một bài học quý giá giúp chúng ta sống tỉnh táo và có trách nhiệm hơn với cộng đồng!
+
+**CHUYÊN GIA TÂM LÝ** *(Lời nhắn nhủ cuối)*:
+Hãy luôn giữ cho mình một tâm trí cởi mở, một tư duy phản biện sắc bén và một trái tim giàu lòng trắc ẩn!
+
+**ĐIỀU TRA VIÊN** *(Lời chào kết)*:
+Công lý luôn cần sự chung tay bảo vệ của tất cả chúng ta!
+Xin chào và hẹn gặp lại quý vị trong những chuyên đề tiếp theo trên kênh Amber Eyes!
+Mỗi tập phim khép lại không phải là điểm dừng, mà là sự khởi đầu cho những suy ngẫm sâu sắc hơn về con người và công lý!
+Chúng tôi tin rằng tri thức khoa học khi được lan tỏa rộng rãi sẽ trở thành ngọn đuốc soi đường, đẩy lùi những bóng tối của định kiến và oan sai!
+Hãy tiếp tục ủng hộ Amber Eyes bằng cách nhấn thích, đăng ký kênh và chia sẻ những giá trị nhân văn này đến cộng đồng!
+Sự đồng hành của quý vị chính là nguồn động lực to lớn nhất để ê-kíp tiếp tục thực hiện những chuyên đề chất lượng hơn nữa!
+Một lần nữa, xin kính chúc quý vị và gia đình luôn bình an, mạnh khỏe và sáng suốt!
+Hãy luôn giữ vững niềm tin vào lẽ phải, sự thật và lòng nhân ái trong cuộc sống!
+Tạm biệt và hẹn gặp lại quý vị trong hành trình khám phá tâm lý học tội phạm sắp tới!
+Amber Eyes — Nơi sự thật được soi sáng bằng tri thức và lương tri!
+Xin chân thành cảm ơn và trân trọng kính chào!
+
 **CHUYÊN GIA TÂM LÝ** *(Đưa ra 3 dấu hiệu cảnh báo đỏ nhận diện "Một Bản Án Hoặc Lời Kết Tội Có Nguy Cơ Là Án Oan")*:
 Để khép lại chuyên đề, chúng tôi gửi tới quý vị 3 Dấu hiệu Cảnh báo Đỏ (Red Flags) tối quan trọng sau:
 Cảnh báo đỏ thứ nhất: Bản Án Dựa Hoàn Toàn Vào Lời Khai Nhân Chứng Duy Nhất Mà Không Có Bằng Chứng Vật Chất Khách Quan Đi Kèm (Single-Eyewitness Reliance).

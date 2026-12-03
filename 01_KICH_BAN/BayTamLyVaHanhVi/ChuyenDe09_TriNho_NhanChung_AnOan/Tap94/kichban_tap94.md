@@ -230,6 +230,69 @@ Thật sự rất khoa học và công bằng!
 Mọi lời khai đều phải được bảo quản nguyên trạng như vật chứng tại hiện trường!
 Không thể để sự can thiệp của thời gian và định kiến làm biến dạng sự thật.
 
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết hồ sơ vụ án Gary Graham và cuộc chiến pháp lý kéo dài 19 năm)*:
+Hãy nhìn lại những con số lạnh lùng trong hồ sơ vụ án Gary Graham — người sau này lấy tên Shaka Sankofa — tại Houston, bang Texas:
+Tháng năm năm 1981, khi vụ nổ súng cướp mạng ông Bobby Grant Lambert xảy ra tại bãi đỗ xe siêu thị Safeway, Gary Graham mới chỉ mười bảy tuổi.
+Toàn bộ bản án tử hình đối với Graham được đặt lên vai một nhân chứng duy nhất là bà Bernadine Skillern.
+Bà Skillern lúc đó ngồi trong xe ô tô cách hiện trường khoảng ba mươi đến bốn mươi feet — tương đương gần mười đến mười hai mét — và chỉ kịp nhìn thoáng qua khuôn mặt kẻ nổ súng trong vài giây ngắn ngủi!
+Trong khi đó, nhiều nhân chứng khác có mặt tại bãi đỗ xe lại đưa ra mô tả không trùng khớp với Graham, thậm chí có người khẳng định Graham không phải là kẻ nổ súng, nhưng luật sư chỉ định ban đầu đã không triệu tập họ ra tòa!
+Gary Graham đã trải qua gần mười chín năm trong khu biệt giam tử tù tại Texas, thu hút sự lên tiếng của hàng loạt tổ chức nhân quyền quốc tế.
+Thế nhưng, mọi đơn xin ân xá đều bị bác bỏ, và ngày 22 tháng 6 năm 2000, Gary Graham đã bị thi hành án tử hình bằng tiêm thuốc độc trong làn sóng biểu tình dữ dội!
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích cơ chế "Thiên kiến lựa chọn tương đối" trong hàng nhận mặt đồng thời)*:
+Tại sao một nhân chứng chỉ nhìn thoáng qua vài giây từ khoảng cách xa lại có thể chỉ tay vào một người trong hàng nhận mặt?
+Đó là vì phương pháp xếp hàng nhận mặt đồng thời (Simultaneous Lineup) kích hoạt "Phán đoán tương đối" (Relative Judgment):
+Thay vì so sánh từng khuôn mặt với ký ức gốc trong não, nhân chứng vô thức so sánh các khuôn mặt đang đứng cạnh nhau và chọn ra "người giống nhất trong nhóm này"!
+Nếu hung thủ thực sự không có mặt trong hàng nhận mặt, người vô tội nào có nét tương đồng nhất với mô tả chung sẽ trở thành nạn nhân của cái chỉ tay định mệnh đó!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về giải pháp kỹ thuật)*:
+Vậy nếu đổi sang cho xem từng người một hoặc từng bức ảnh một thì tỷ lệ nhận diện nhầm có giảm xuống rõ rệt không thưa chuyên gia?
+
+**CHUYÊN GIA TÂM LÝ** *(Khẳng định hiệu quả của nhận diện tuần tự)*:
+Các nghiên cứu thực nghiệm cho thấy nhận diện tuần tự (Sequential Lineup) kết hợp với người điều hành mù đôi giúp giảm đáng kể tỷ lệ nhận diện sai, bởi nó buộc nhân chứng phải đối chiếu từng gương mặt trực tiếp với ký ức của chính mình!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung thêm 3 quy tắc vàng trong thiết kế hàng nhận mặt chuẩn quốc tế)*:
+Ngoài phương pháp tuần tự mù đôi, một hàng nhận mặt đạt chuẩn khoa học pháp y còn phải tuân thủ nghiêm ngặt ba quy tắc sau:
+Thứ nhất là "Hướng dẫn trung lập": Điều tra viên bắt buộc phải nói rõ với nhân chứng rằng hung thủ thực sự CÓ THỂ KHÔNG CÓ MẶT trong hàng nhận diện này, nên không bắt buộc phải chọn ai cả!
+Thứ hai là "Người đóng thế tương đồng": Những người đứng cùng hoặc ảnh ghép cùng nghi phạm phải có ngoại hình, độ tuổi, kiểu tóc và trang phục tương đồng với mô tả ban đầu của nhân chứng, tuyệt đối không để nghi phạm nổi bật một cách bất thường!
+Thứ ba là "Ghi nhận độ tự tin tức thì": Ngay khoảnh khắc nhân chứng vừa chỉ tay hoặc nói tên, điều tra viên phải ghi lại nguyên văn mức độ chắc chắn của họ bằng chính lời nói của họ trước khi có bất kỳ sự tác động nào từ bên ngoài!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi thực tế)*:
+Thưa anh, nếu nhân chứng nói "Tôi chỉ chắc khoảng năm mươi phần trăm thôi" thì lời khai đó có được dùng để kết tội không ạ?
+
+**ĐIỀU TRA VIÊN** *(Giải đáp dứt khoát)*:
+Trong một hệ thống tư pháp chuẩn mực, một lời nhận diện chỉ chắc chắn năm mươi phần trăm tuyệt đối không thể là căn cứ duy nhất để kết tội!
+Nó chỉ có giá trị tham khảo ban đầu và bắt buộc phải có các chứng cứ vật lý độc lập khác đi kèm!
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh ý nghĩa)*:
+Việc ghi nhận trung thực sự do dự ban đầu của nhân chứng chính là chiếc phanh an toàn ngăn chặn hiệu ứng "tự tin giả tạo" bùng phát trước tòa!
+
+**HOST** *(Nhấn mạnh thêm về trách nhiệm của luật sư bào chữa và tòa án)*:
+Ngoài ra, tòa án tối cao tại nhiều bang như New Jersey hay Oregon cũng đã ban hành những hướng dẫn lịch sử:
+Yêu cầu thẩm phán phải giải thích rõ cho bồi thẩm đoàn hiểu rằng trí nhớ con người không hoạt động như băng ghi hình, và quy trình hàng nhận mặt có thể làm sai lệch nhận thức nếu không tuân thủ chuẩn mù đôi!
+Chỉ khi cả cảnh sát, công tố viên, luật sư và bồi thẩm đoàn cùng hiểu rõ giới hạn của trí nhớ, những bản án oan như trường hợp của Gary Graham mới không còn tái diễn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đồng tình)*:
+Tôi hoàn toàn đồng ý! Kiến thức tâm lý học pháp đình cần phải được phổ cập rộng rãi hơn nữa!
+Mỗi cải cách nhỏ trong quy trình nhận diện đều có thể cứu sống cả một cuộc đời!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung về ảnh hưởng của ánh sáng và khoảng cách trong vụ án Gary Graham)*:
+Một chi tiết kỹ thuật rất quan trọng khác trong hồ sơ Gary Graham năm 1981 mà các chuyên gia thị giác từng chỉ ra:
+Vụ nổ súng xảy ra vào ban đêm tại bãi đỗ xe siêu thị, dưới ánh đèn đường mờ ảo và từ khoảng cách hơn mười mét xuyên qua kính chắn gió ô tô!
+Ở khoảng cách và điều kiện ánh sáng đó, độ phân giải thị giác của mắt người đối với các đường nét khuôn mặt giảm đi rất mạnh!
+Thế nhưng, khi ra tòa, không một chuyên gia thị giác nào được mời để giải thích cho bồi thẩm đoàn về giới hạn sinh học này của đôi mắt con người!
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích thêm về "Hiệu ứng chuyển giao vô thức" - Unconscious Transference)*:
+Ngoài ánh sáng kém, khi nhân chứng nhìn thấy ảnh của nghi phạm nhiều lần trước khi ra tòa, não bộ dễ mắc lỗi "Chuyển giao vô thức":
+Tức là nhầm lẫn giữa khuôn mặt quen thuộc từng thấy trong tập ảnh cảnh sát với khuôn mặt thật tại hiện trường!
+
+**HOST** *(Chốt ý)*:
+Đó là lý do mọi quy trình nhận diện đều phải được kiểm soát chặt chẽ ngay từ giây phút đầu tiên!
+Không một chi tiết cảm tính nào được phép thay thế cho chuẩn mực khoa học!
+Mỗi hàng nhận mặt được tổ chức đúng quy chuẩn mù đôi là một tấm khiên vững chắc bảo vệ người vô tội khỏi oan sai!
+Và mỗi nhân chứng tỉnh táo dám nói "Tôi không chắc" chính là người góp phần giữ gìn sự công minh của pháp luật!
+Sự thật chỉ thực sự được tôn vinh khi chúng ta không thỏa hiệp với những sai sót quy trình!
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG "NHẬN DIỆN CHUẨN XÁC"

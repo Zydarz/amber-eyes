@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TK4.01#1",
+    "vai": "H",
+    "start": 0.12,
+    "end": 6.82,
+    "pause": 0.5,
+    "text": "『彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』深夜に届いた戦慄の告白。",
+    "bg": "tk07_confession_text_timestamp",
+    "motion": "pull",
+    "match_ratio": 0.95,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#2",
+    "vai": "N2",
+    "start": 6.82,
+    "end": 14.74,
+    "pause": 0.6,
+    "text": "2014年9月15日の夜、私はミシェル・カーターから突然送られてきた長いメッセージを受け取りました。",
+    "bg": "tk07_confession_text_timestamp",
+    "motion": "still",
+    "match_ratio": 1.0,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#3",
+    "vai": "N2",
+    "start": 14.74,
+    "end": 22.96,
+    "pause": 0.6,
+    "text": "画面を開いてそれを読んだ瞬間、目の前に並ぶ言葉が信じられず、私の全身は激しく震え始めました。",
+    "bg": "tk07_witness_trembling_phone",
+    "motion": "pan",
+    "match_ratio": 1.0,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#4",
+    "vai": "N2",
+    "start": 23.78,
+    "end": 29.7,
+    "pause": 0.6,
+    "text": "ミシェルはこう書いていました：『彼の死は私のせいなの、本当に私が止めることができたの。』",
+    "bg": "tk07_incoming_call_timer_40min",
+    "motion": "push",
+    "match_ratio": 0.949,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#5",
+    "vai": "N2",
+    "start": 30.14,
+    "end": 38.52,
+    "pause": 0.6,
+    "text": "彼女は続けました：『彼と電話で話していたとき、彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』",
+    "bg": "tk07_two_phone_screens_contrast",
+    "motion": "still",
+    "match_ratio": 0.98,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#6",
+    "vai": "N2",
+    "start": 39.68,
+    "end": 46.28,
+    "pause": 0.6,
+    "text": "学校中が同情していた彼女の真の正体に気づいたとき、私は底知れぬ恐怖で呆然と立ち尽くしました。",
+    "bg": "tk07_confession_text_timestamp",
+    "motion": "pull",
+    "match_ratio": 0.841,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#7",
+    "vai": "D",
+    "start": 46.88,
+    "end": 56.36,
+    "pause": 0.6,
+    "text": "それどころか、ミシェルは受話器越しに冷徹で毅然とした言葉による命令を下したのです：『今すぐ車の中に戻りなさい。』",
+    "bg": "tk07_incoming_call_timer_40min",
+    "motion": "push",
+    "match_ratio": 0.882,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#8",
+    "vai": "D",
+    "start": 56.88,
+    "end": 66.34,
+    "pause": 0.6,
+    "text": "その直接的な指示が被害者の最後の生存への希望を打ち砕き、危険な煙が充満するキャビンへと彼を逆戻りさせました。",
+    "bg": "tk07_two_phone_screens_contrast",
+    "motion": "pan",
+    "match_ratio": 0.981,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#9",
+    "vai": "D",
+    "start": 66.9,
+    "end": 75.02,
+    "pause": 0.6,
+    "text": "サマンサ・ボードマンに宛てられた自白メッセージは、ブリストル郡検察局の起訴記録における最も揺るぎない証拠となりました。",
+    "bg": "tk07_bristol_county_indictment_stamp",
+    "motion": "still",
+    "match_ratio": 0.911,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#10",
+    "vai": "H",
+    "start": 76.76,
+    "end": 81.56,
+    "pause": 0.0,
+    "text": "Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。",
+    "bg": "tk07_closing_dossier_white_rose",
+    "motion": "still",
+    "match_ratio": 0.769,
+    "interp": false
+  }
+]

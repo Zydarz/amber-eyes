@@ -53,6 +53,24 @@ Mỗi sinh viên y khoa và tâm lý học trên thế giới đều phải họ
 Nó đã phá vỡ hoàn toàn bức tường ngăn cách giữa sinh học thuần túy và triết học đạo đức!
 Nhân cách không phải là một đám mây lơ lửng ngoài cơ thể, mà được dệt nên từ hàng tỷ kết nối thần kinh tinh vi ngay sau vầng trán của chúng ta!
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung kết quả tái dựng hộp sọ hiện đại của Hanna Damasio và đối chiếu ca Charles Whitman)*:
+Hơn một thế kỷ sau vụ tai nạn, vào năm 1994, nhà thần kinh học Hanna Damasio cùng các cộng sự đã sử dụng công nghệ chụp cắt lớp và tái dựng đồ họa ba chiều từ chính hộp sọ thật của Phineas Gage!
+Kết quả mô phỏng đường đi của thanh sắt đã giải mã bí ẩn kéo dài suốt 146 năm!
+Thanh sắt không chỉ xuyên qua thùy trán bên trái như người ta từng phỏng đoán, mà còn phá hủy nặng nề vùng vỏ não trước trán bụng giữa ở cả hai bán cầu não!
+Chính sự đứt gãy các bó sợi thần kinh kết nối giữa vùng vỏ não trước trán bụng giữa và hệ viền đã khiến Gage mất đi khả năng sử dụng cảm xúc để định hướng cho các quyết định lý trí!
+Ông vẫn nhớ bảng chữ cái, vẫn tính toán được tiền bạc, nhưng hoàn toàn mù lòa trước những tín hiệu cảnh báo xã hội!
+Và nếu Phineas Gage là minh chứng cho tổn thương từ bên ngoài hộp sọ, thì hồ sơ của Charles Whitman vào ngày 1 tháng 8 năm 1966 tại Đại học Texas ở Austin lại cho thấy một bi kịch đến từ bên trong!
+Whitman vốn là một cựu binh Thủy quân Lục chiến xuất sắc và là sinh viên ngành kỹ thuật kiến trúc có thành tích tốt.
+Nhưng nhiều tháng trước thảm kịch, anh bắt đầu phải chịu đựng những cơn đau đầu dữ dội chưa từng có và những cơn thịnh nộ bộc phát không rõ nguyên nhân!
+Đêm trước khi leo lên tháp quan sát của trường đại học, Whitman đã ngồi trước máy đánh chữ và để lại một bức thư tuyệt mệnh gây rúng động giới y khoa!
+Trong thư, anh viết rằng mình không thể hiểu nổi tâm trí của chính mình nữa và khẩn thiết yêu cầu các bác sĩ hãy khám nghiệm tử thi, đặc biệt là kiểm tra não bộ sau khi anh chết!
+Khi bác sĩ giải phẫu bệnh Coleman de Chenar tiến hành khám nghiệm não của Charles Whitman, ông đã phát hiện một khối u ác tính glioblastoma multiforme có kích thước bằng quả hồ đào nằm sâu ở thùy thái dương phải!
+Các phân tích thần kinh học hiện đại chỉ ra rằng khối u và tình trạng phù nề xung quanh đã chèn ép trực tiếp và làm biến dạng hạch hạnh nhân cùng vùng đồi thị!
+Khác với Gage bị phá hủy chiếc phanh lý trí ở thùy trán, khối u của Whitman đã kích thích và bóp méo trung tâm phát sinh cảm xúc giận dữ và sợ hãi ở sâu dưới vỏ não!
+Một hội đồng gồm các bác sĩ phẫu thuật thần kinh, bác sĩ tâm thần và chuyên gia giải phẫu bệnh do bang Texas chỉ định sau đó đã kết luận rằng khối u não này có thể đã góp phần khiến Whitman mất khả năng kiểm soát cảm xúc và hành vi!
+Hai hồ sơ cách nhau hơn một trăm năm, một người bị thanh sắt xuyên qua, một người bị khối u chèn ép, nhưng đều hội tụ về một sự thật khoa học không thể chối cãi!
+Khi cấu trúc vật lý của mạch kết nối giữa vỏ não trước trán và hệ viền bị phá vỡ, quyền tự chủ của con người có thể bị tước đoạt ngay từ bên trong hộp sọ!
+
 ---
 
 ## HỒI 2: GIẢI PHẪU VỎ NÃO TRƯỚC TRÁN — CHIẾC PHANH CỦA NHÂN TÍNH
@@ -72,6 +90,33 @@ Không chỉ mất phanh kiểm soát, tổn thương vỏ não trước trán b
 Ở bệnh nhân tổn thương vùng trán, hệ thống báo động cảm xúc ấy hoàn toàn im bặt!
 Họ biết về mặt lý thuyết rằng hành vi đó là sai, nhưng họ không hề cảm thấy sợ hãi hay hối hận khi thực hiện nó!
 Đó là sự đứt gãy khủng khiếp giữa tri thức đạo đức và cảm xúc đạo đức!
+
+**HOST** *(Đặt câu hỏi chuyển tiếp sâu sắc về ranh giới giữa bệnh lý thần kinh và trách nhiệm hình sự)*:
+Thưa quý vị, chính sự đứt gãy giữa tri thức đạo đức và cảm xúc đạo đức này đã đẩy hệ thống tư pháp hiện đại vào một cuộc tranh luận chưa từng có hồi kết!
+Nếu một người biết rõ giết người là phạm pháp, nhưng vùng não chịu trách nhiệm kìm hãm xung động lại bị khối u hoặc tai nạn vô hiệu hóa, vậy tòa án nên xét xử họ như thế nào?
+Trong ngành Luật học Thần kinh ngày nay, các thẩm phán thường phải đối mặt với một nghịch lý mang tên "Con dao hai lưỡi"!
+Một mặt, bằng chứng chụp chiếu não bộ giúp luật sư bào chữa chứng minh thân chủ bị suy giảm năng lực kiểm soát hành vi để xin giảm nhẹ hình phạt!
+Nhưng mặt khác, chính bằng chứng tổn thương não không thể phục hồi lại khiến công tố viên lập luận rằng bị cáo là mối nguy hiểm thường trực cho xã hội và cần bị cách ly vĩnh viễn!
+Nói cách khác, khoa học thần kinh không tự động xóa bỏ trách nhiệm pháp lý, mà buộc chúng ta phải nhìn nhận công lý bằng con mắt thấu suốt và nhân văn hơn!
+Bởi vì đằng sau mỗi hành vi bạo lực bất thường, đôi khi là một tiếng kêu cứu thầm lặng từ một bộ não đang bị tổn thương mà không ai kịp nhận ra!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về giá trị của việc phát hiện sớm)*:
+Nghe đến đây, tôi bỗng thấy rùng mình khi nhớ lại bức thư tuyệt mệnh của Charles Whitman!
+Anh ấy đã từng đi khám bác sĩ, từng kể về những cơn đau đầu dữ dội và những xung động bạo lực không thể kiểm soát, nhưng thời điểm năm 1966 chưa có máy chụp cộng hưởng từ MRI để phát hiện khối u kịp thời!
+Nếu ngày hôm nay một người có những triệu chứng tương tự được tầm soát sớm bằng công nghệ hình ảnh hiện đại, biết đâu một thảm kịch kinh hoàng đã có thể được ngăn chặn ngay từ phòng khám!
+Khoa học thần kinh không chỉ giúp chúng ta giải mã quá khứ, mà quan trọng hơn là trao cho chúng ta công cụ để cứu lấy tương lai!
+Đó là lý do vì sao việc lắng nghe những thay đổi bất thường của cơ thể và tâm trí lại quan trọng đến vậy!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - đúc kết góc nhìn pháp y)*:
+Hoàn toàn chính xác! Trong công tác điều tra hiện đại, hồ sơ bệnh án thần kinh và lịch sử chấn thương sọ não luôn là một trong những tài liệu đầu tiên được các chuyên gia pháp y rà soát!
+Bởi vì hiểu đúng nguyên nhân sinh học của hành vi không phải để bao che cho cái ác, mà để xã hội biết cách nhận diện sớm những quả bom nổ chậm trước khi chúng phát nổ!
+Một vết sẹo trên thùy trán có thể vô hình dưới lớp da đầu, nhưng hậu quả của nó lại hiện hữu rõ ràng trong từng quyết định của con người!
+Và nhiệm vụ của chúng ta là không bao giờ phớt lờ những tín hiệu cảnh báo ấy!
+Mỗi cơn đau đầu bất thường, mỗi sự thay đổi tính cách đột ngột sau va chạm đều cần được lắng nghe nghiêm túc như một lời cầu cứu từ bên trong hộp sọ!
+Khi y học hiện đại và sự quan tâm của gia đình song hành, chúng ta hoàn toàn có thể phát hiện sớm những tổn thương thầm lặng ấy!
+Đừng đợi đến khi chiếc phanh lý trí đứt hẳn mới đi tìm nguyên nhân!
+Bởi vì bảo vệ sự toàn vẹn của thùy trán chính là bảo vệ nhân cách và tương lai của chính chúng ta!
+Hãy luôn đặt sự an toàn của não bộ lên hàng đầu trong mọi hoàn cảnh!
 
 **CHUYÊN GIA TÂM LÝ** *(Trình bày nghiên cứu chụp cắt lớp PET của Giáo sư Adrian Raine)*:
 Hơn một thế kỷ sau ca Phineas Gage, ngành Tội phạm học Thần kinh (Neurocriminology) do Giáo sư Adrian Raine dẫn đầu đã tiến hành những cuộc khảo sát chấn động.

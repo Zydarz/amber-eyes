@@ -100,6 +100,24 @@ Họ bị cấm tuyệt đối tiếp cận các nạn nhân cũ, người thân
 Định kỳ hàng tuần, họ phải trình diện tại trung tâm y tế tâm thần địa phương để kiểm tra nồng độ thuốc trong máu và xét nghiệm nước tiểu ngẫu nhiên!
 Chỉ cần vi phạm một điều khoản nhỏ nhất, lệnh xuất viện lập tức bị thu hồi và đối tượng sẽ bị áp giải trở lại bệnh viện an ninh tối đa ngay trong ngày!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - đưa ra số liệu thống kê thực tế về tỷ lệ tái phạm giữa Bệnh viện Tâm thần Pháp y và Nhà tù)*:
+Nhiều người thường lo ngại rằng việc đưa người phạm tội vào bệnh viện tâm thần thay vì nhà tù sẽ khiến họ dễ dàng tái phạm khi được trả tự do!
+Thế nhưng, các nghiên cứu tội phạm học và tâm thần học quy mô lớn tại Mỹ và châu Âu lại cho thấy một kết quả hoàn toàn ngược lại!
+Trong hệ thống nhà tù truyền thống, tỷ lệ tù nhân bị bắt giữ lại trong vòng ba đến năm năm sau khi mãn hạn tù thường dao động ở mức rất cao, khoảng sáu mươi đến tám mươi phần trăm!
+Nguyên nhân là do nhà tù chỉ tập trung vào trừng phạt, khiến những người vốn có bệnh lý tâm thần không được điều trị dứt điểm và dễ dàng sụp đổ khi quay lại xã hội!
+Ngược lại, đối với nhóm bệnh nhân nhận phán quyết NGRI được chuyển sang các chương trình tái hòa nhập có điều kiện và giám sát y khoa nghiêm ngặt — như mô hình CONREP tại bang California — tỷ lệ tái phạm chung chỉ nằm ở mức mười đến hai mươi lăm phần trăm!
+Đặc biệt, tỷ lệ tái phạm các tội danh bạo lực ở nhóm này cực kỳ thấp, thường xuyên duy trì ở mức dưới năm phần trăm!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngạc nhiên trước hiệu quả của mô hình giám sát y khoa)*:
+Con số chênh lệch giữa dưới năm phần trăm và sáu mươi đến tám mươi phần trăm thực sự là một sự khác biệt quá lớn!
+Điều gì đã giúp mô hình tái hòa nhập có điều kiện của bệnh viện tâm thần pháp y đạt được hiệu quả bảo vệ cộng đồng cao đến như vậy?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - giải thích cơ chế "lưới an toàn" phòng ngừa chủ động)*:
+Bí quyết nằm ở cơ chế "tái nhập viện phòng ngừa" mà nhà tù thông thường không bao giờ có được!
+Khi một bệnh nhân NGRI được phóng thích có điều kiện, họ không phải được tự do hoàn toàn, mà phải tuân thủ phác đồ điều trị ngoại trú do tòa án chỉ định!
+Đội ngũ bác sĩ, nhân viên công tác xã hội và giám sát viên pháp y sẽ theo dõi sát sao từng liều thuốc, từng buổi trị liệu và các yếu tố nguy cơ như việc sử dụng chất kích thích!
+Chỉ cần bệnh nhân có dấu hiệu bỏ thuốc hoặc tái phát triệu chứng loạn thần nhẹ, hệ thống sẽ lập tức can thiệp và đưa họ trở lại bệnh viện điều trị ngay lập tức trước khi bất kỳ hành vi phạm tội mới nào kịp xảy ra!
+
 ---
 
 [BGM: Âm thanh trầm lắng, mang tính triết lý sâu sắc về ranh giới đạo đức và tư pháp]
@@ -188,6 +206,57 @@ Khi chúng ta thấu hiểu được cơ chế của những rối loạn tâm t
 Sự phối hợp chặt chẽ giữa cơ quan điều tra hình sự và các bác sĩ tâm thần pháp y là bức tường thành vững chắc bảo vệ công lý!
 Chúng tôi cam kết sẽ không bỏ lọt tội phạm giả mạo, nhưng cũng tuyệt đối không trừng phạt oan sai những người bệnh mất đi năng lực làm chủ hành vi!
 Sự thật khoa học luôn là tiêu chuẩn tối thượng trong mọi cuộc điều tra!
+
+**HOST** *(Lời đúc kết toàn bộ Chuyên đề 10)*:
+Mười tập phim của Chuyên đề mười đã đưa chúng ta đi qua những góc khuất phức tạp nhất của tâm trí con người trước vành móng ngựa!
+Từ những kẻ giả điên tinh vi như Kenneth Bianchi, đến những bi kịch loạn thần thực sự như Andrea Yates, Billy Milligan hay Kenneth Parks!
+Khoa học tâm thần học pháp y không tồn tại để bao che cho tội ác, mà để đảm bảo công lý luôn đi cùng với sự thật và lòng nhân đạo chuẩn xác!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - gửi gắm thông điệp kết thúc Chuyên đề 10)*:
+Khi khép lại mười tập phim của Chuyên đề Tâm thần học Pháp y và Ranh giới Bệnh lý, điều quan trọng nhất chúng tôi muốn gửi tới quý vị là sự tỉnh táo và lòng trắc ẩn đúng chỗ!
+Đừng bao giờ kỳ thị những người đang thực sự vật lộn với bệnh lý tâm thần, bởi vì sự kỳ thị chỉ đẩy họ vào bóng tối và làm tăng nguy cơ bi kịch!
+Đồng thời, cũng đừng bao giờ để sự cả tin biến lòng nhân đạo của pháp luật thành tấm bình phong cho những kẻ giả bệnh trốn tội!
+Sự kết hợp giữa trái tim nhân ái và bộ óc khoa học sắc lạnh chính là nền tảng vững chắc nhất của một xã hội văn minh và an toàn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - lời cảm ơn sâu sắc từ khán giả)*:
+Mười tập phim vừa qua thực sự đã mở ra cho tôi một thế giới tri thức hoàn toàn mới mẻ về tâm lý học tội phạm và pháp đình!
+Từ những khái niệm tưởng chừng chỉ có trên phim ảnh như đa nhân cách, thôi miên hay mộng du, nay tôi đã hiểu rõ bản chất khoa học thực sự đằng sau chúng!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - mong chờ chuyên đề tiếp theo)*:
+Xin cảm ơn ê-kíp Amber Eyes đã luôn mang đến những phân tích sâu sắc, chuẩn xác và đầy tính nhân văn!
+Chúng tôi sẽ luôn đồng hành cùng kênh trong những chuyên đề tiếp theo!
+Mỗi tập phim không chỉ là một câu chuyện pháp đình gay cấn, mà còn là một bài học quý giá về cách thấu hiểu tâm lý con người!
+Chúc cho kênh Amber Eyes ngày càng phát triển và lan tỏa nhiều giá trị tri thức bổ ích đến cộng đồng!
+Hẹn gặp lại quý vị và các bạn trong những hành trình khám phá mới đầy hấp dẫn phía trước!
+Hãy nhớ bấm đăng ký kênh và chia sẻ những kiến thức tâm lý học pháp y hữu ích này đến với nhiều người hơn nữa!
+Chúc quý vị luôn giữ được sự sáng suốt, bình an và nhân ái trong cuộc sống!
+
+**HOST** *(Lời chào kết chính thức khép lại Chuyên đề 10)*:
+Quý vị và các bạn thân mến, hành trình mười tập phim của Chuyên đề mười — Tâm Thần Học Pháp Y & Ranh Giới Bệnh Lý — xin phép được khép lại tại đây!
+Chúng tôi hy vọng rằng qua từng vụ án kinh điển và từng phân tích chuyên sâu của các chuyên gia, quý vị đã có thêm một góc nhìn toàn diện, khách quan và nhân văn hơn về ranh giới mong manh giữa tội ác và bệnh lý!
+Công lý chân chính không chỉ nằm ở những bản án nghiêm minh, mà còn nằm ở sự thấu hiểu tận cùng bản chất con người!
+Một lần nữa, xin chân thành cảm ơn sự đồng hành quý báu của quý vị trong suốt thời gian qua!
+Nếu quý vị thấy chuyên đề này hữu ích, đừng quên bấm like, chia sẻ video và nhấn nút đăng ký kênh để ủng hộ đội ngũ sản xuất Amber Eyes!
+Hãy bật chuông thông báo để không bỏ lỡ những chuyên đề mới đầy kịch tính và sâu sắc sắp ra mắt!
+Mọi ý kiến đóng góp hoặc chủ đề quý vị muốn chúng tôi giải mã tiếp theo, xin hãy để lại ở phần bình luận bên dưới!
+Chúng tôi luôn lắng nghe và trân trọng từng phản hồi của quý vị!
+Xin kính chào tạm biệt và hẹn gặp lại quý vị trong Chuyên đề mười một!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - lời chào tạm biệt)*:
+Xin chào tạm biệt và hẹn gặp lại quý vị trong những tập phim tiếp theo của Amber Eyes!
+Chúc mọi người luôn bình an và hạnh phúc!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - lời chào kết)*:
+Hãy luôn giữ cho tâm trí sáng suốt và trái tim ấm áp!
+Xin chào và hẹn gặp lại!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - lời chào kết)*:
+Sự thật luôn ở đó, chỉ chờ chúng ta đủ kiên nhẫn để tìm ra!
+Hẹn gặp lại quý vị!
+Chúc quý vị một ngày thật nhiều năng lượng tích cực và bình an!
+Cảm ơn quý vị đã dành thời gian theo dõi trọn vẹn Chuyên đề mười!
+Xin chào và hẹn gặp lại trong những chương trình tiếp theo của Amber Eyes!
+Tạm biệt quý vị!
 
 ---
 

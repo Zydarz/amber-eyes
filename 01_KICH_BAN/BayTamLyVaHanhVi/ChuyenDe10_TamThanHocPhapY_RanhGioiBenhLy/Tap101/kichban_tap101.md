@@ -99,6 +99,36 @@ Ngay trong buổi thôi miên tiếp theo, Bianchi lập tức "sinh ra" nhân c
 Hắn diễn xuất một nhân cách thứ ba với tính cách hoàn toàn mới, đúng như lời gợi ý của Tiến sĩ Orne!
 Tiến sĩ Orne chỉ mỉm cười ghi chép, bởi vì chiếc bẫy đã sập hoàn toàn!
 
+**HOST** *(Kể tiếp đòn thử nghiệm "ảo giác kép" chấn động của Tiến sĩ Martin Orne)*:
+Không dừng lại ở nhân cách thứ ba mang tên Billy, Tiến sĩ Martin Orne còn tung ra một phép thử tâm lý kinh điển khác ngay trong phiên thôi miên đó!
+Ông muốn kiểm chứng xem Kenneth Bianchi có thực sự rơi vào trạng thái phân ly vô thức hay chỉ đang tỉnh táo quan sát và làm theo kịch bản!
+Tiến sĩ Orne chỉ tay vào một chiếc ghế trống hoàn toàn ở góc phòng và nói với Bianchi rằng luật sư bào chữa của hắn đang ngồi ngay tại đó!
+Trong tâm thần học, đây là phép thử "ảo giác kép" — một bài kiểm tra cực kỳ tinh vi!
+Một người đang bị thôi miên sâu hoặc đang trong cơn phân ly thực sự sẽ không thể dễ dàng tương tác tự nhiên với một người vô hình theo mệnh lệnh tùy hứng như vậy, hoặc sẽ bộc lộ sự mâu thuẫn nhận thức rõ rệt!
+Thế nhưng Kenneth Bianchi lại lập tức quay sang chiếc ghế trống, gật đầu chào hỏi và bắt đầu trò chuyện rôm rả với "vị luật sư vô hình" đó!
+Hắn thậm chí còn đứng dậy tiến lại gần và chìa tay ra bắt tay với khoảng không trước sự chứng kiến của toàn bộ ê-kíp ghi hình!
+Khoảnh khắc bàn tay của Bianchi nắm lấy không khí, toàn bộ màn kịch đa nhân cách được dàn dựng công phu suốt nhiều tháng trời đã sụp đổ hoàn toàn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ngỡ ngàng trước sự sắc bén của phép thử)*:
+Thật không thể tin nổi chỉ một chiếc ghế trống và một câu gợi ý vu vơ lại có thể bóc trần cả một âm mưu tinh vi đến vậy!
+Nếu không có những chuyên gia như Tiến sĩ Orne, chẳng phải kẻ sát nhân đã thực sự thoát án tử hình nhờ tài diễn xuất của mình rồi sao?
+Tôi tự hỏi sau khi bị vạch mặt ngay trên sóng ghi hình như thế, thái độ của Kenneth Bianchi đã thay đổi như thế nào?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - lạnh lùng, kết cục pháp lý của Bianchi)*:
+Khi đoạn băng ghi hình của Tiến sĩ Orne cùng các hồ sơ chứng minh Bianchi từng đánh cắp danh tính sinh viên mang tên "Steve Walker" được trình ra trước tòa, mọi đường lui của hắn đã bị chặn đứng!
+Thấy không còn cơ hội lừa dối bồi thẩm đoàn bằng chiêu bài tâm thần, Kenneth Bianchi buộc phải rút lại lời bào chữa mất năng lực hành vi!
+Hắn chấp nhận nhận tội để đổi lấy việc không bị tuyên án tử hình và phải nhận bản án chung thân không ân xá tại nhà tù bang Washington!
+Một cái kết thích đáng cho kẻ đã biến nỗi đau của mười gia đình nạn nhân thành sân khấu kịch nghệ!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - mở rộng về các công cụ trắc nghiệm hiện đại SIRS-2 và TOMM)*:
+Từ bài học lịch sử của vụ án Kenneth Bianchi, ngành tâm thần học pháp y hiện đại không còn chỉ dựa vào phỏng vấn lâm sàng hay thôi miên đơn thuần nữa!
+Ngày nay, các giám định viên sử dụng những bộ công cụ trắc nghiệm tâm lý chuẩn hóa có độ tin cậy toán học cực cao, tiêu biểu là SIRS-2 và TOMM!
+SIRS-2, viết tắt của Structured Interview of Malingered Symptomatology phiên bản hai, là bộ phỏng vấn có cấu trúc chuyên dùng để phát hiện hành vi giả bệnh tâm thần!
+Bộ công cụ này không hỏi những câu thông thường, mà cài cắm những tổ hợp triệu chứng "hiếm gặp" hoặc "phi lý về mặt sinh học" mà người bệnh thật không bao giờ có cùng lúc!
+Trong khi đó, TOMM — Test of Memory Malingering — là bài kiểm tra nhận diện hình ảnh trực quan được thiết kế để vạch trần những kẻ giả vờ mất trí nhớ hoặc tổn thương não!
+Điều thú vị của bài test TOMM là nó dễ đến mức ngay cả những bệnh nhân bị chấn thương sọ não nặng hoặc sa sút trí tuệ thực sự vẫn có thể vượt qua dễ dàng!
+Do đó, nếu một bị cáo đạt điểm thấp hơn ngưỡng chuẩn hoặc thấp hơn cả xác suất đoán mò ngẫu nhiên năm mươi phần trăm, đó là bằng chứng khoa học không thể chối cãi rằng họ đang cố tình trả lời sai để giả bệnh!
+
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thán phục sự tài tình của khoa học)*:
 Thật là một cái bẫy tâm lý bậc thầy! Kẻ giả bệnh vì quá khao khát chứng minh mình bị điên nên đã tự nguyện nhảy vào cái bẫy mà chuyên gia đã giăng sẵn!
 Hắn nghĩ rằng mình đang diễn rất xuất sắc, nhưng chính sự "xuất sắc" đó lại là bằng chứng tố cáo hắn hoàn toàn tỉnh táo!
@@ -195,6 +225,41 @@ Năm chỉ dấu tố tụng này là bằng chứng không thể chối cãi gi
 Mười chỉ dấu tâm lý này chính là bộ lọc khoa học giúp các giám định viên pháp y bảo vệ sự công minh của tòa án!
 Không có một màn kịch nào có thể hoàn hảo đến mức qua mặt được quy luật sinh học của não bộ và toán học xác suất!
 Sự thật luôn để lại dấu vết trong từng phản xạ và từng nhịp đập của nhận thức con người!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - thắc mắc về tâm lý của bác sĩ bị lừa)*:
+Nhưng tôi vẫn thắc mắc tại sao một bác sĩ tâm thần học nổi tiếng như John Watkins lại có thể bị Kenneth Bianchi qua mặt dễ dàng đến như vậy?
+Phải chăng ngay cả những chuyên gia giàu kinh nghiệm nhất cũng có thể rơi vào điểm mù nhận thức khi đối diện với một kẻ thao túng bậc thầy?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải thích sự khác biệt giữa bác sĩ điều trị và giám định viên pháp y)*:
+Đó chính là một trong những cạm bẫy lớn nhất của tâm thần học: sự nhầm lẫn vai trò giữa "nhà trị liệu" và "giám định viên pháp y"!
+Một bác sĩ điều trị thông thường được đào tạo để tin tưởng, thấu cảm và đứng về phía bệnh nhân nhằm xây dựng liên minh trị liệu!
+Khi mang tâm thế đó vào phòng giam, họ vô thức bỏ qua những mâu thuẫn logic và dễ dàng bị cuốn vào câu chuyện của bị cáo!
+Ngược lại, một giám định viên pháp y bắt buộc phải giữ thái độ trung lập, hoài nghi khoa học và đối chiếu chéo mọi lời khai với hồ sơ thực tế!
+Họ không chỉ lắng nghe điều bị cáo nói, mà phải kiểm chứng xem điều đó có khớp với nhân chứng, vật chứng và quy luật sinh học của não bộ hay không!
+Ngoài ra, hiệu ứng hào quang từ vẻ ngoài điềm đạm, ăn nói lưu loát của Bianchi cũng khiến nhiều người lầm tưởng hắn là một người đàn ông hiền lành bị nhân cách thứ hai khống chế!
+Chính sự kết hợp giữa lòng trắc ẩn nghề nghiệp và tài năng kịch nghệ của kẻ sát nhân đã tạo nên điểm mù nguy hiểm đó!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - nhấn mạnh vai trò của hồ sơ thực địa)*:
+Trong bất kỳ cuộc giám định nào, hồ sơ điều tra thực địa luôn là chiếc neo giữ cho khoa học không bị trôi dạt vào những giả thuyết mơ hồ!
+Khi chúng tôi đối chiếu từng mốc thời gian gây án, từng cuộc gọi điện thoại và từng hóa đơn mua sắm của Bianchi, mọi mảnh ghép đều cho thấy một trí tuệ tỉnh táo đến rợn người!
+Không có bất kỳ khoảng trống ý thức nào tồn tại trong suốt chuỗi tội ác của hắn!
+Và đó là lý do tại sao sự phối hợp chặt chẽ giữa cảnh sát điều tra và bác sĩ tâm thần học pháp y luôn là bức tường thành vững chắc nhất bảo vệ công lý!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi thêm về thời gian giám định thực tế)*:
+Thưa chuyên gia, trong thực tế một cuộc giám định tâm thần pháp y để phát hiện giả bệnh thường kéo dài bao lâu và có cần phải theo dõi nội trú không?
+Nếu chỉ gặp mặt vài tiếng đồng hồ thì liệu bác sĩ có đủ dữ liệu để kết luận chắc chắn không?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải thích quy trình giám định nội trú)*:
+Một cuộc giám định tâm thần pháp y chuẩn mực không bao giờ chỉ dựa vào một buổi phỏng vấn ngắn ngủi!
+Đối với các vụ án nghiêm trọng, bị cáo thường được đưa vào khoa giám định nội trú từ ba mươi đến sáu mươi ngày để theo dõi liên tục hai mươi bốn giờ mỗi ngày!
+Trong suốt thời gian đó, mọi sinh hoạt ăn uống, giấc ngủ, giao tiếp với nhân viên y tế và các bệnh nhân khác đều được ghi chép tỉ mỉ!
+Bởi vì một người bình thường có thể diễn vai điên loạn trong một giờ phỏng vấn, nhưng không ai có đủ sức lực tâm lý để diễn liên tục suốt một nghìn bốn trăm giờ đồng hồ mà không để lộ sơ hở!
+Chính sự kiên trì quan sát dài hạn kết hợp với các bài trắc nghiệm chuẩn hóa như SIRS-2 và TOMM đã tạo nên lưới lọc gần như tuyệt đối!
+Nó giúp bảo vệ quyền lợi chính đáng cho những người bệnh tâm thần thực sự, đồng thời chặn đứng mọi mưu đồ lợi dụng lòng nhân đạo của pháp luật!
+
+**HOST** *(Lời chuyển sang phần tổng kết)*:
+Đó chính là sự vĩ đại của khoa học pháp y: kiên nhẫn, khách quan và không bao giờ bị đánh lừa bởi vẻ bề ngoài!
+Hãy cùng nhìn lại những bài học thức tỉnh và các dấu hiệu cảnh báo đỏ quan trọng nhất từ vụ án kinh điển này!
 
 ---
 

@@ -117,6 +117,30 @@ Khi đối phương bắt đầu kiểm tra thân thể, gắn máy theo dõi v�
 Không có sự cam chịu nào có thể chữa lành một bộ não đã bị hoang tưởng xâm chiếm!
 Sự tỉnh táo và quyết đoán rời đi là chiếc phao cứu sinh duy nhất của người phụ nữ!
 
+**HOST** *(Kể sâu hơn về công trình nghiên cứu kinh điển của Enoch và Trethowan năm 1979)*:
+Trong lịch sử tâm thần học, hai nhà nghiên cứu M.D. Enoch và W.H. Trethowan đã tạo nên một bước ngoặt lớn khi xuất bản cuốn sách "Những Hội Chứng Tâm Thần Hiếm Gặp" vào năm một nghìn chín trăm bảy mươi chín!
+Họ đã dành hẳn một chương chuyên sâu để giải mã "Hội chứng Othello" — đặt theo tên nhân vật bi kịch trong vở kịch của Shakespeare vì ghen tuông mù quáng mà tự tay sát hại người vợ chung thủy!
+Enoch và Trethowan chỉ ra rằng sự ghen tuông bệnh lý không đơn thuần là một cảm xúc bộc phát nhất thời, mà là một trạng thái hoang tưởng cố định không thể lay chuyển bằng bất kỳ bằng chứng logic nào!
+Người mắc hội chứng này thường biến mọi chi tiết vô hại nhất trong đời sống thường nhật thành "bằng chứng phản bội"!
+Chỉ một nếp nhăn trên ga giường, một ánh nhìn thoáng qua cửa sổ, hay việc bạn đời về trễ vài phút cũng đủ để kích hoạt cả một kịch bản ngoại tình chi tiết trong đầu họ!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích các niềm tin phụ trợ kỳ quặc và căn nguyên sinh học)*:
+Điều đáng sợ hơn nữa được Enoch và Trethowan ghi nhận là hoang tưởng ghen tuông thường đi kèm với những niềm tin phụ trợ hết sức kỳ quái!
+Bệnh nhân không chỉ cáo buộc bạn đời phản bội, mà còn có thể hoang tưởng rằng bạn đời đang âm mưu đầu độc mình hoặc bí mật bỏ thuốc làm suy giảm sinh lực của mình!
+Về mặt căn nguyên, các bác sĩ pháp y thường tìm thấy mối liên hệ chặt chẽ giữa hội chứng Othello với chứng nghiện rượu mãn tính — từng được gọi là "cơn ghen do rượu" — hoặc các tổn thương thực thể ở thùy trán não bộ, bệnh tâm thần phân liệt và rối loạn thoái hóa thần kinh!
+Chính vì xuất phát từ sự sai lệch cấu trúc nhận thức hoặc tổn thương thần kinh, mọi nỗ lực giải thích, thề thốt hay đưa ra bằng chứng ngoại phạm của người bạn đời đều trở nên vô nghĩa!
+Thậm chí, việc cố gắng thanh minh càng khiến người bệnh tin rằng đối phương đang cố tình che giấu tội lỗi một cách tinh vi hơn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bàng hoàng trước sự bế tắc của nạn nhân)*:
+Nghe thật sự ngột ngạt và tuyệt vọng! Khi một người đã bị hoang tưởng chi phối đến mức mọi lời nói thật đều bị biến thành lời nói dối, thì người bạn đời ở bên cạnh phải đối mặt với nguy hiểm lớn đến nhường nào!
+Liệu trong tâm thần học pháp y, hội chứng này có được xếp vào nhóm nguy cơ bạo lực cao nhất trong gia đình hay không?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - khẳng định mức độ nguy hiểm của hội chứng Othello)*:
+Hoàn toàn chính xác! Trong hồ sơ tội phạm học gia đình, ghen tuông hoang tưởng là một trong những nguyên nhân hàng đầu dẫn đến án mạng bạn đời!
+Khác với những kẻ ghen tuông thông thường chỉ dừng lại ở cãi vã, người mắc hội chứng Othello mang trong mình một sự chắc chắn tuyệt đối về sự phản bội!
+Họ theo dõi, rình rập, thẩm vấn liên tục hàng giờ liền để ép bạn đời phải "nhận tội" cho một điều chưa từng xảy ra!
+Và khi sự tra tấn tinh thần đó không mang lại lời thú tội như họ mong muốn, cơn cuồng nộ sẽ bùng phát thành hành vi bạo lực cực đoan!
+
 ---
 
 ## HỒI 3: TRANH TỤNG PHÁP ĐÌNH VÀ BẢN ÁN TRÁCH NHIỆM HÌNH SỰ GIẢM NHẸ
@@ -197,6 +221,46 @@ Năm chỉ dấu hành vi này là những bằng chứng xác thực giúp cơ 
 Mười chỉ dấu tâm lý này là hệ thống cảnh báo sớm giúp nhận diện những quả bom nổ chậm trong các mối quan hệ tình cảm độc hại!
 Khi một mối quan hệ xuất hiện những dấu hiệu này, việc tìm kiếm sự trợ giúp y tế và pháp lý khẩn cấp là lựa chọn sinh tử duy nhất!
 Đừng bao giờ coi thường những cơn ghen tuông vô lý như một trò đùa hay sự hờn dỗi thông thường!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - nhấn mạnh nguyên tắc can thiệp y khoa và tách ly an toàn)*:
+Trong thực hành lâm sàng và pháp y hiện đại, khi phát hiện một người có dấu hiệu của hội chứng Othello, nguyên tắc tối thượng đầu tiên không phải là khuyên hai vợ chồng "ngồi lại nói chuyện cho hiểu nhau"!
+Ngược lại, các chuyên gia luôn khuyến cáo phải ưu tiên tách ly an toàn về mặt thể chất cho người bạn đời ngay lập tức!
+Song song đó, người bệnh cần được can thiệp y khoa mạnh mẽ bằng thuốc chống loạn thần, điều trị dứt điểm tình trạng lạm dụng rượu hoặc các bệnh lý thần kinh nền!
+Chỉ khi hệ thống dẫn truyền thần kinh ổn định trở lại và màn sương hoang tưởng tan biến, người bệnh mới có thể nhận thức được sự vô lý trong những cáo buộc của chính mình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bài học về ranh giới giữa tình yêu và sự kiểm soát)*:
+Từ câu chuyện này, tôi hiểu rằng tình yêu chân chính luôn đi kèm với sự tôn trọng tự do và niềm tin dành cho đối phương!
+Bất kỳ sự kiểm soát cực đoan nào nhân danh tình yêu, từ việc kiểm tra điện thoại liên tục đến việc cô lập bạn đời khỏi bạn bè và gia đình, đều là những hồi chuông báo động đỏ!
+Đừng bao giờ im lặng chịu đựng vì sợ mang tiếng hay vì hy vọng thời gian sẽ làm họ thay đổi!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - chia sẻ về góc độ pháp lý và lệnh bảo vệ khẩn cấp)*:
+Từ góc độ thực thi pháp luật, khi một nạn nhân của hội chứng ghen tuông bệnh lý trình báo với cơ quan chức năng, chúng tôi luôn đánh giá mức độ rủi ro ở cấp độ cao nhất!
+Bởi vì khác với các mâu thuẫn dân sự thông thường, kẻ bị hoang tưởng ghen tuông chi phối không thể bị thuyết phục bằng hòa giải hay cam kết viết tay!
+Họ cần được áp dụng lệnh cấm tiếp xúc khẩn cấp kết hợp với yêu cầu đánh giá tâm thần bắt buộc từ tòa án!
+Nếu người bạn đời nhận thấy đối phương bắt đầu lắp thiết bị theo dõi, kiểm tra quần áo hoặc đưa ra những cáo buộc ngoại tình phi lý lặp đi lặp lại, hãy lập tức lưu lại bằng chứng và tìm kiếm sự hỗ trợ từ gia đình cũng như cơ quan chức năng!
+Sự chần chừ trong những tình huống này có thể phải trả giá bằng chính sinh mạng của mình!
+
+**HOST** *(Lời tổng kết chuyển hồi)*:
+Nhận diện đúng bản chất bệnh lý của sự ghen tuông cực đoan chính là chìa khóa để bảo vệ bản thân và những người xung quanh!
+Tình yêu không bao giờ là cái cớ cho sự kiểm soát, giam cầm hay đe dọa tính mạng của bất kỳ ai!
+Khi lý trí bị che mờ bởi hoang tưởng, chỉ có sự can thiệp kịp thời của y khoa và pháp luật mới có thể ngăn chặn bi kịch!
+Hãy cùng bước vào phần tổng kết các dấu hiệu cảnh báo đỏ và nguyên tắc vàng sinh tồn!
+Những nguyên tắc này sẽ là tấm khiên bảo vệ bạn và người thân khỏi những mối quan hệ độc hại nguy hiểm!
+Đừng bao giờ đánh đổi sự an toàn của bản thân lấy sự im lặng cam chịu!
+Hãy chia sẻ thông tin này để nhiều người hơn nữa nhận diện sớm các dấu hiệu ghen tuông bệnh lý!
+Và hãy luôn nhớ rằng bạn xứng đáng được yêu thương trong sự tôn trọng và bình yên tuyệt đối!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - làm rõ sự khác biệt giữa ghen tuông thông thường và ghen tuông hoang tưởng)*:
+Để không nhầm lẫn, chúng ta cần phân biệt rõ: ghen tuông thông thường là một phản ứng cảm xúc có cơ sở thực tế và có thể giải tỏa bằng đối thoại!
+Ngược lại, ghen tuông hoang tưởng trong hội chứng Othello hoàn toàn miễn nhiễm với mọi bằng chứng chứng minh sự trong sạch!
+Người mắc hội chứng này không tìm kiếm sự thật để an tâm; họ chỉ tìm kiếm bất kỳ mảnh vụn nào để củng cố cho kết luận đã định sẵn trong đầu!
+Khi bạn nhận thấy đối phương liên tục suy diễn vô căn cứ, kiểm soát mọi mối quan hệ và đe dọa bạo lực khi bị phủ nhận, đó không còn là tình yêu nữa!
+Đó là một tình trạng bệnh lý nguy hiểm đòi hỏi sự tách ly an toàn và can thiệp y khoa ngay lập tức!
+Đừng bao giờ tự trách bản thân hay cố gắng thay đổi hành vi của mình để làm hài lòng một cơn hoang tưởng không có điểm dừng!
+Sự tỉnh táo của bạn chính là ranh giới giữa sự sống và bi kịch!
+Hãy hành động quyết đoán ngay khi những tín hiệu cảnh báo đầu tiên xuất hiện!
+Và hãy luôn tìm kiếm sự hỗ trợ từ những người có chuyên môn thay vì tự mình đối mặt trong im lặng!
+Cuộc sống của bạn là vô giá và không ai có quyền tước đoạt sự bình yên đó!
 
 ---
 

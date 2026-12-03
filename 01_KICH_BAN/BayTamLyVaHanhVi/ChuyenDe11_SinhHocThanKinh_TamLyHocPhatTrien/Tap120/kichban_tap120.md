@@ -63,6 +63,62 @@ Nhưng miễn là một người vẫn còn giữ được năng lực lý trí 
 Hơn nữa, một thí nghiệm tâm lý học xã hội cực kỳ thú vị của Kathleen Vohs và Jonathan Schooler năm 2008 đã chỉ ra một sự thật đáng suy ngẫm:
 Khi các nhà khoa học cho một nhóm sinh viên đọc bài báo khẳng định "con người không có tự do ý chí", nhóm sinh viên đó lập tức có xu hướng gian lận thi cử và cư xử ích kỷ cao hơn hẳn nhóm tin rằng mình có tự do ý chí!
 Điều này chứng minh rằng niềm tin vào năng lực làm chủ bản thân chính là một động lực tâm lý thiết yếu giúp vỏ não trước trán hoạt động tích cực hơn để kìm nén cám dỗ!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung chi tiết thí nghiệm Benjamin Libet 1983 và tầm nhìn của GS. Adrian Raine)*:
+Để thấy rõ hơn cuộc đối thoại giữa khoa học thần kinh và công lý, hãy nhìn lại thiết kế thí nghiệm kinh điển năm 1983 của nhà thần kinh học Benjamin Libet!
+Trong phòng thí nghiệm, Libet yêu cầu người tham gia tự do chọn thời điểm gập cổ tay hoặc ngón tay bất kỳ lúc nào họ muốn, đồng thời nhìn vào một chiếc đồng hồ quay cực nhanh để ghi lại khoảnh khắc họ nhận thức được ý định cử động!
+Cùng lúc đó, máy đo điện não đồ EEG ghi nhận một làn sóng điện thế mang tên **Điện thế Sẵn sàng** (*Bereitschaftspotential*) xuất hiện trong vùng vận động của não bộ **trước từ 300 đến 500 mili-giây** so với thời điểm người đó cảm thấy mình vừa ra quyết định!
+Chính khoảng trễ nửa giây ấy đã châm ngòi cho cuộc tranh luận kéo dài hàng thập kỷ về tự do ý chí!
+Và từ nền tảng đó, Giáo sư Adrian Raine — tác giả cuốn sách nổi tiếng *Giải phẫu Bạo lực* (*The Anatomy of Violence*) — đã đặt ra một tầm nhìn táo bạo cho ngành Tội phạm học Thần kinh:
+Nếu các yếu tố sinh học như tổn thương thùy trán, thiếu hụt dinh dưỡng hay sang chấn tuổi thơ góp phần tạo nên nguy cơ bạo lực, thì xã hội nên từng bước chuyển dịch từ mô hình chỉ biết trừng phạt trả thù sang mô hình **y tế công cộng và phòng ngừa sớm**!
+Giống như cách y học điều trị một căn bệnh trước khi nó biến chứng nặng, việc tầm soát sớm, bổ sung vi chất dinh dưỡng và bảo vệ trẻ em khỏi bạo lực sẽ giúp giảm thiểu tội phạm một cách nhân văn và bền vững nhất!
+Khoa học thần kinh không xóa bỏ trách nhiệm cá nhân, mà trao cho chúng ta chiếc chìa khóa để xây dựng một nền công lý vừa nghiêm minh, vừa thấu suốt tận gốc rễ con người!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy ngẫm về hành trình 10 tập của Chuyên đề 11)*:
+Đi qua suốt 10 tập phim từ Tập 111 đến Tập 120 hôm nay, tôi cảm thấy góc nhìn của mình về tội phạm và con người đã thay đổi hoàn toàn!
+Từ vết sẹo thùy trán của Phineas Gage, sang chấn tuổi thơ ACEs, thuyết gắn bó, gen chiến binh MAOA, cho đến não bộ tuổi teen, nhiễm độc chì, trục não - ruột, ADHD và sang chấn liên thế hệ...
+Tất cả đều cho thấy bộ não con người mong manh nhưng cũng kỳ diệu đến nhường nào!
+Không ai sinh ra đã là ác quỷ, nhưng một bộ não bị tổn thương mà không được bảo vệ và chữa lành có thể đẩy con người đến những bờ vực tăm tối nhất!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khẳng định giá trị của quyền phủ quyết tự do)*:
+Và điều khiến tôi tâm đắc nhất chính là khái niệm "Quyền Phủ quyết Tự do" — Free Won't!
+Dù quá khứ hay sinh học có đặt lên vai chúng ta những gánh nặng nào đi nữa, trong khoảnh khắc quyết định, ý thức con người vẫn luôn có tiếng nói cuối cùng để chọn điều thiện và nói KHÔNG với cái ác!
+Chính sự lựa chọn đó mới làm nên phẩm giá và trách nhiệm của mỗi con người trưởng thành!
+Khi chúng ta hiểu rõ cả giới hạn sinh học lẫn quyền năng tự do phủ quyết của ý thức, chúng ta sẽ biết cách sống tỉnh thức hơn trong từng quyết định mỗi ngày!
+Và đó cũng là thông điệp cốt lõi mà Chuyên đề 11 muốn gửi gắm đến tất cả quý vị khán giả:
+Hãy thấu hiểu bộ não để bảo vệ bản thân, bảo vệ trẻ thơ và xây dựng một xã hội nhân văn hơn!
+Mỗi kiến thức khoa học mà chúng ta tiếp thu hôm nay đều là một ngọn đèn soi sáng những góc khuất sâu thẳm nhất của tâm lý con người!
+Xin chân thành cảm ơn quý vị đã đồng hành cùng Amber Eyes trong suốt hành trình khám phá đầy ý nghĩa này!
+Hành trình tìm hiểu sự thật về tâm lý tội phạm vẫn sẽ còn tiếp tục với nhiều chuyên đề sâu sắc hơn nữa ở phía trước!
+Hãy luôn giữ cho mình một trái tim ấm áp và một lý trí sáng suốt!
+
+**HOST** *(Tổng kết 10 tập Chuyên đề 11 và lời nhắn gửi cuối cùng)*:
+Trước khi khép lại Tập 120 — tập cuối cùng của Chuyên đề 11 — hãy cùng nhau nhìn lại bức tranh toàn cảnh mà chúng ta đã cùng nhau ghép nối suốt 10 tập phim vừa qua!
+Chúng ta đã đi từ những vết sẹo vật lý trên thùy trán của Phineas Gage, qua cơn bão Cortisol của sang chấn tuổi thơ ACEs, đến sợi dây gắn bó đầu đời của John Bowlby và Mary Ainsworth!
+Chúng ta đã giải mã gen chiến binh MAOA, chứng kiến sự lệch pha của não bộ tuổi vị thành niên, rùng mình trước độc tính của chì và khám phá trục kết nối kỳ diệu giữa đường ruột với não bộ!
+Chúng ta cũng đã thấu hiểu nỗi khổ của bộ não thiếu Dopamine trong ADHD và sức mạnh của di truyền biểu sinh qua nhiều thế hệ!
+Và cuối cùng, đứng trước câu hỏi lớn nhất về Tự do Ý chí trong phòng xử án, khoa học đã trả lời chúng ta bằng một sự cân bằng đầy nhân văn:
+Sinh học có thể tạo ra khuynh hướng, nhưng không bao giờ tước đoạt hoàn toàn quyền lựa chọn điều thiện của một con người tỉnh thức!
+Mỗi chúng ta đều sở hữu "Quyền Phủ quyết Tự do" — Free Won't — để dừng lại trước những xung động tiêu cực và chọn con đường đúng đắn!
+
+**CHUYÊN GIA TÂM LÝ** *(Lời nhắn gửi đọng lại)*:
+Hiểu về sinh học thần kinh và tâm lý học phát triển là để chúng ta bớt phán xét hời hợt, biết phòng ngừa từ gốc rễ và biết cách bảo vệ bộ não của chính mình cũng như con em mình!
+Một xã hội an toàn không được xây dựng chỉ bằng những bản án nghiêm khắc sau khi tội ác đã xảy ra, mà bằng sự chăm sóc, giáo dục và yêu thương ngay từ những năm đầu đời!
+
+**ĐIỀU TRA VIÊN** *(Lời kết góc nhìn pháp y)*:
+Hồ sơ Chuyên đề 11 xin được khép lại tại đây, nhưng những bài học khoa học và nhân văn từ 10 tập phim này sẽ còn đồng hành cùng chúng ta trong mọi chuyên đề tiếp theo!
+Xin chân thành cảm ơn sự theo dõi, ủng hộ và những bình luận sâu sắc của quý vị khán giả suốt thời gian qua!
+Chúc quý vị luôn bình an, mạnh khỏe và hẹn gặp lại trong Chuyên đề 12 sắp tới của Amber Eyes!
+Đừng quên nhấn nút đăng ký kênh và bật chuông thông báo để đồng hành cùng chúng tôi trong những hành trình giải mã tâm lý tiếp theo!
+Mỗi lượt chia sẻ của quý vị là nguồn động lực to lớn giúp đội ngũ Amber Eyes tiếp tục mang đến những nội dung khoa học và nhân văn chất lượng nhất!
+Hãy để lại suy nghĩ của quý vị dưới phần bình luận về tập phim nào trong Chuyên đề 11 đã để lại ấn tượng sâu sắc nhất!
+Chúng tôi luôn trân trọng và lắng nghe mọi ý kiến đóng góp từ quý khán giả!
+Một lần nữa, xin gửi lời cảm ơn chân thành nhất đến tất cả quý vị đã kiên nhẫn theo dõi trọn vẹn 10 tập phim của Chuyên đề 11!
+Chúc quý vị có những phút giây suy ngẫm thật sâu sắc và một cuộc sống tràn đầy bình an!
+Hãy luôn nhớ rằng: Hiểu biết là sức mạnh, và thấu cảm là ánh sáng!
+Tạm biệt và hẹn gặp lại quý vị trong những hồ sơ tiếp theo!
+Kính chúc quý vị vạn sự an lành và hạnh phúc!
+Xin chào tạm biệt!
 Tự do ý chí không phải là một phép màu siêu nhiên tách rời khỏi bộ não; nó chính là khả năng tự điều chỉnh, học hỏi từ sai lầm và định hướng tương lai của vỏ não trước trán!
 Và khả năng đó hoàn toàn có thể được rèn luyện để ngày càng mạnh mẽ hơn qua từng ngày!
 Mỗi lần bạn kiềm chế được một cơn nóng giận, mỗi lần bạn từ chối một cám dỗ sai trái, chính là một lần bạn đang thực thi quyền tự do ý chí đích thực của mình!

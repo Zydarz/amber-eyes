@@ -224,6 +224,77 @@ Tôi cảm thấy an tâm hơn khi biết pháp luật luôn có những quy chu
 Bản án công bằng phải được xây dựng từ sự kết hợp hài hòa giữa khoa học vật chất và lương tri của con người!
 Không thể phó mặc số phận đồng loại cho những cỗ máy vô tri.
 
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung nghiên cứu thực nghiệm quy mô lớn của Thẩm phán Donald Shelton tại Michigan)*:
+Để kiểm chứng xem phim ảnh có thực sự làm biến dạng tư duy của bồi thẩm đoàn hay không, Thẩm phán Donald Shelton cùng các cộng sự tại Đại học Đông Michigan đã thực hiện một khảo sát quy mô lớn trên một nghìn không trăm hai mươi bảy bồi thẩm viên tại hạt Washtenaw, bang Michigan:
+Kết quả công bố cho thấy một bức tranh vừa đáng lo ngại vừa rất thú vị:
+Có tới bốn mươi sáu phần trăm bồi thẩm viên kỳ vọng phải nhìn thấy bằng chứng khoa học trong mọi vụ án hình sự!
+Cụ thể hơn, hai mươi hai phần trăm đòi hỏi phải có xét nghiệm ADN, ba mươi sáu phần trăm kỳ vọng có dấu vân tay, và ba mươi hai phần trăm mong chờ phân tích đạn đạo!
+Tuy nhiên, Thẩm phán Shelton phát hiện ra một sự thật bất ngờ:
+Không có mối liên hệ thống kê rõ rệt nào giữa việc xem phim CSI và việc bồi thẩm đoàn tuyên trắng án một cách vô lý!
+Thay vào đó, ông gọi hiện tượng này là "Hiệu ứng Công nghệ" (The Tech Effect):
+Bởi vì trong đời sống hàng ngày, chúng ta sử dụng điện thoại thông minh, định vị GPS và công nghệ số mọi lúc mọi nơi, nên khi bước vào phòng xử án, công chúng mặc định tin rằng cảnh sát cũng phải có những thiết bị tối tân tương tự để tìm ra chứng cứ hoàn hảo trong mọi vụ án!
+
+**ĐIỀU TRA VIÊN** *(Giải thích thực tế khắc nghiệt tại hiện trường vụ án)*:
+Sự kỳ vọng đó tạo ra áp lực khổng lồ cho các điều tra viên ngoài đời thực:
+Trong nhiều vụ án, hung thủ đeo găng tay, lau sạch dấu vết, hoặc vụ án xảy ra ngoài trời mưa gió khiến mọi dấu vết sinh học đều bị phá hủy.
+Nếu bồi thẩm đoàn cứ khăng khăng đòi hỏi phải có ADN hay vân tay mới chịu kết tội, thì hàng loạt kẻ thủ ác thực sự sẽ nhởn nhơ ngoài vòng pháp luật!
+Ngược lại, nếu quá tin vào một mẩu chứng cứ pháp y chưa được kiểm chứng kỹ lưỡng, tòa án lại có nguy cơ kết án oan người vô tội!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về vai trò của công tố viên và luật sư)*:
+Vậy trong những vụ án không có ADN hay vân tay, cơ quan điều tra và công tố viên phải làm gì để giải thích cho bồi thẩm đoàn hiểu và không bị rơi vào cái bẫy của "Hiệu ứng Công nghệ" thưa anh?
+
+**ĐIỀU TRA VIÊN** *(Trả lời về tầm quan trọng của việc giáo dục bồi thẩm đoàn)*:
+Các công tố viên hiện đại phải dành thời gian ngay từ phần mở đầu phiên tòa để giải thích rõ ràng lý do khoa học tại sao một hiện trường cụ thể không thể để lại dấu vân tay hay ADN, đồng thời chứng minh giá trị của các chứng cứ gián tiếp và lời khai đã được kiểm chứng chéo!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về mặt trái của niềm tin mù quáng vào pháp y)*:
+Thế còn chiều ngược lại thì sao thưa chuyên gia? Nếu trên phim họ làm mọi xét nghiệm ADN đều chính xác tuyệt đối 100%, thì ngoài đời thực có khi nào kết quả pháp y cũng bị sai hoặc bị nhiễm chéo không ạ?
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích về sai số phòng thí nghiệm và sự phụ thuộc vào yếu tố con người)*:
+Chắc chắn là có! Khoa học pháp y hiện đại vô cùng mạnh mẽ, nhưng nó vẫn được vận hành bởi con người!
+Từ khâu thu thập mẫu tại hiện trường, bảo quản niêm phong cho đến quá trình phân tích trong phòng thí nghiệm, chỉ một sơ suất nhỏ như dùng chung găng tay hoặc làm nhiễm chéo mẫu ADN cũng có thể dẫn đến kết quả sai lệch!
+Hơn nữa, những kỹ thuật như phân tích vết cắn, so sánh sợi vải hay vân tay mờ đều có yếu tố đánh giá chủ quan của giám định viên!
+
+**ĐIỀU TRA VIÊN** *(Nhấn mạnh nguyên tắc kiểm chứng độc lập)*:
+Vì vậy, trong điều tra chuyên nghiệp, không có một loại bằng chứng nào là "bùa hộ mệnh" tuyệt đối cả!
+Ngay cả kết quả ADN cũng phải khớp với dòng thời gian, động cơ, lời khai và các chứng cứ vật lý khác thì mới tạo thành một chuỗi chứng minh không thể chối cãi!
+
+**HOST** *(Chuyển ý)*:
+Sự tỉnh táo trước hào quang của công nghệ chính là chìa khóa để công lý không bị đánh lừa bởi những ảo ảnh kỹ thuật số!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - tổng kết góc nhìn khán giả)*:
+Từ giờ khi theo dõi bất kỳ vụ án nào trên báo chí, tôi sẽ luôn tự nhắc mình:
+Đừng bao giờ đòi hỏi những bằng chứng phi thực tế như trong phim ảnh, nhưng cũng đừng bao giờ tin mù quáng vào một kết luận khoa học khi chưa hiểu rõ quy trình thu thập và kiểm chứng đằng sau nó!
+Sự cân bằng giữa niềm tin vào khoa học và tư duy phản biện chính là thái độ đúng đắn nhất!
+
+**CHUYÊN GIA TÂM LÝ** *(Đồng tình)*:
+Đó chính là phẩm chất của một công dân có hiểu biết pháp lý hiện đại!
+Khoa học pháp y là công cụ tuyệt vời, miễn là chúng ta hiểu rõ cả sức mạnh lẫn giới hạn của nó!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung)*:
+Và chúng tôi — những người làm công tác điều tra — luôn trân trọng sự thấu hiểu và đồng hành khách quan từ phía cộng đồng!
+Khi công chúng hiểu đúng về giá trị và giới hạn của khoa học pháp y, áp lực vô hình lên phòng xử án sẽ được gỡ bỏ!
+Nhờ đó, sự thật khách quan mới có không gian để tỏa sáng một cách trọn vẹn nhất!
+Hãy luôn giữ một cái đầu lạnh và trái tim nhân ái khi nhìn nhận mọi hồ sơ vụ án!
+Đó là cách tốt nhất để chúng ta tôn vinh sự thật và bảo vệ công lý đích thực!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung về "Ảo giác độ chính xác tuyệt đối" của công nghệ)*:
+Một khía cạnh khác của Hiệu ứng CSI là công chúng thường tin rằng mọi máy móc xét nghiệm đều cho ra kết quả "Có hoặc Không" tuyệt đối ngay lập tức như trên màn ảnh!
+Thực tế, nhiều kết quả giám định chỉ mang tính xác suất thống kê hoặc cần thời gian phân tích hàng tuần, thậm chí hàng tháng trời!
+Khi bồi thẩm đoàn thiếu kiên nhẫn với quy trình khoa học thực thụ, họ rất dễ bị lung lay bởi những lập luận cảm tính!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ghi nhận)*:
+Thật sự rất bổ ích! Xem phim giải trí là một chuyện, nhưng hiểu đúng bản chất khoa học pháp y ngoài đời thực lại là chuyện hoàn toàn khác!
+
+**ĐIỀU TRA VIÊN** *(Chốt ý)*:
+Sự kiên nhẫn và hiểu biết đúng đắn của công chúng chính là nguồn động lực lớn nhất cho các cán bộ kỹ thuật hình sự!
+Mỗi mẫu vật chứng được thu thập đúng quy trình đều là một mảnh ghép quý giá dẫn lối tới sự thật!
+
+**HOST** *(Chuyển ý)*:
+Hãy luôn trân trọng sự thật khách quan hơn những màn trình diễn hào nhoáng trên màn ảnh!
+Khoa học pháp y là công cụ quý giá để tìm ra chân lý, nhưng nó chỉ phát huy tác dụng khi được đặt trong một quy trình điều tra chặt chẽ!
+Đừng để những kỳ vọng phi thực tế từ phim ảnh làm lu mờ giá trị của những chứng cứ đời thực!
+Sự tỉnh táo của mỗi công dân chính là nền tảng vững chắc nhất cho một nền tư pháp công minh!
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG "ĐÁNH GIÁ CHỨNG CỨ PHÁP LÝ"

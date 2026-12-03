@@ -133,6 +133,34 @@ Soi 100 % cả 26 nền (14 nền cũ 24/11 + 12 nền mới) ⇒ **2 nền cũ 
 
 ---
 
+## 7c. BỔ SUNG 02/12/2026 — 4 nền "cảnh báo đỏ" (redflag) cho TK5
+
+`SPEC_AUDIO_CLIP_TAP07.json` (cả 3 ngôn ngữ) vẫn trỏ 4 mã `tk07_redflag1..4` (kịch bản v1) trong khi `KE_HOACH_CLIP_TAP07.md` (VI, 30/11) đã lược bỏ ⇒ build video TK5 báo **thiếu ảnh nền**. Đã tạo đủ 4 file:
+
+| Mã nền | Nguồn 16:9 | Cách tạo | Shot dùng (SPEC) |
+|---|---|---|---|
+| `tk07_redflag1_isolated_virtual_bubble` | t7_redflag1_isolated_virtual_bubble.png | **dự phòng crop 9:16** | TK5.01#3, #4, #9 |
+| `tk07_redflag2_manipulative_text_provocation` | t7_redflag2_manipulative_text_provocation.png | **dự phòng crop 9:16** | TK5.01#5 |
+| `tk07_redflag3_performative_grief_stage` | t7_redflag3_performative_grief_stage.png | **dự phòng crop 9:16** | TK5.01#6 |
+| `tk07_redflag4_disconnect_phone_dawn` | t7_redflag4_disconnect_phone_dawn.png | **dự phòng crop 9:16** | TK5.01#7 |
+
+**Vì sao không sinh AI:** cả 2 engine đều bị chặn lúc 13:08–13:12 ngày 02/12 —
+- MiniMax: `image generation needs at least 100 credits…` — số dư tài khoản là **credit check-in miễn phí**, loại này **không dùng để sinh ảnh/video được** (lượt này mới bật *credit auto-consumption* nhưng vẫn phải là **purchased credits**).
+- Cloudflare FLUX: cả **7/7 account hết quota neurons** (reset 00:00 UTC = 07:00 VN).
+
+⇒ dùng phương án **dự phòng crop 9:16 từ ảnh 16:9 gốc của tập** (0 credit, đúng tiền lệ Tập 06), có hậu kỳ noir + tối dải chữ giống bộ nền hiện có.
+
+**Sinh lại bản AI (nét mực đồng bộ hơn) khi có purchased credits:**
+```bash
+py -3 .work/_tk_gen_bg_t07_rf.py        # MiniMax (có ảnh tham chiếu 16:9)
+py -3 .work/_tk_postprocess_t07_rf.py   # hậu kỳ → assets/bg/tk07_redflag*.png
+```
+(prompt chống chữ cho 4 nền này đã viết sẵn trong `.work/_tk_src_t07_rf.py`: màn hình điện thoại quay lưng, màn hình tắt, bỏ đèn flash, sang bình minh lạnh — không cần viết lại prompt.)
+
+**Trạng thái sau 02/12:** 30/30 nền `tk07_*.png` trên đĩa; SPEC + kế hoạch cả 3 ngôn ngữ: **0 token thiếu file**.
+
+---
+
 ## 8. File liên quan
 
 | File | Vai trò |

@@ -46,6 +46,17 @@ Phân biệt rạch ròi hai nhóm này giúp hệ thống tư pháp không vô 
 Đó là một trong những đóng góp vĩ đại nhất của tâm lý học phát triển cho ngành luật hình sự hiện đại!
 Và để hiểu sâu hơn tại sao nhóm 90% kia lại dễ bốc đồng đến vậy, hãy cùng nhìn vào mô hình sinh học thần kinh cốt lõi của tuổi teen!
 
+**ĐIỀU TRA VIÊN** *(Điểm lại hai phán quyết lịch sử của Tòa án Tối cao Hoa Kỳ: Roper v. Simmons 2005 và Miller v. Alabama 2012)*:
+Trước khi bước vào phòng thí nghiệm não bộ, hãy nhìn vào hai phán quyết lịch sử đã làm thay đổi mãi mãi nền tư pháp vị thành niên tại Hoa Kỳ!
+Năm 2005, trong vụ án Roper kiện Simmons, Tòa án Tối cao Hoa Kỳ đã ra phán quyết với tỷ lệ 5 phiếu thuận và 4 phiếu chống, tuyên bố việc áp dụng án tử hình đối với người phạm tội khi dưới 18 tuổi là vi hiến!
+Viết thay mặt đa số thẩm phán, Thẩm phán Anthony Kennedy đã trích dẫn trực tiếp các bằng chứng từ tâm lý học phát triển và khoa học thần kinh để chỉ ra ba khác biệt cốt lõi của tuổi vị thành niên:
+Thứ nhất, sự thiếu trưởng thành và chưa phát triển đầy đủ ý thức trách nhiệm thường dẫn đến những hành động bốc đồng, liều lĩnh.
+Thứ hai, thanh thiếu niên dễ bị tổn thương và chi phối mạnh mẽ bởi áp lực bạn bè cũng như môi trường xung quanh.
+Thứ ba, nhân cách và bản sắc của một người dưới 18 tuổi vẫn chưa định hình hoàn chỉnh, nên hành vi sai trái thường mang tính nhất thời hơn là bản chất cố hữu!
+Bảy năm sau, vào năm 2012, trong vụ án Miller kiện Alabama, Tòa án Tối cao tiếp tục mở rộng nguyên tắc này khi tuyên bố án tù chung thân bắt buộc không ân xá đối với tội phạm dưới 18 tuổi cũng vi phạm Hiến pháp!
+Thẩm phán Elena Kagan nhấn mạnh rằng việc áp dụng một bản án cứng nhắc đã phớt lờ "những phẩm chất giảm nhẹ của tuổi trẻ" và khả năng cải tạo cao hơn của một bộ não đang phát triển!
+Hai phán quyết này đánh dấu khoảnh khắc khoa học về vỏ não trước trán chính thức bước vào phòng xử án tối cao để bảo vệ tương lai của hàng nghìn thanh thiếu niên!
+
 ---
 
 ## HỒI 2: MÔ HÌNH HỆ THỐNG KÉP — ĐỘNG CƠ FERRARI VÀ BỘ PHANH XE ĐẠP
@@ -88,6 +99,41 @@ Trong khi tội phạm trưởng thành phần lớn hành động đơn lẻ, t
 Một cậu bé bình thường ở nhà rất ngoan ngoãn, lễ phép, chưa từng đánh ai, nhưng khi đi cùng nhóm bạn 5–6 người trong một buổi tối bị khích bác, cậu ta có thể trở thành kẻ ra đòn quyết liệt nhất chỉ để chứng tỏ mình "không hèn"!
 Đó là lý do các băng đảng tội phạm chuyên nghiệp luôn nhắm vào lứa tuổi 14 đến 17 để tuyển mộ làm "lính xung kích"!
 Chúng hiểu rõ rằng ở độ tuổi này, chỉ cần đánh vào lòng tự ái, nhu cầu được thuộc về và sự tung hô của bầy đàn là có thể dễ dàng điều khiển các em làm những việc liều lĩnh nhất!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - suy ngẫm về trách nhiệm của gia đình và nhà trường)*:
+Nghe xong phân tích về động cơ Ferrari và bộ phanh xe đạp, tôi mới hiểu vì sao nhiều em học sinh bình thường rất hiền lành nhưng lại có thể gây ra những chuyện dại dột chỉ trong vài giây bốc đồng!
+Điều đó không có nghĩa là chúng ta dung túng cho hành vi sai trái của các em!
+Nhưng nó nhắc nhở người lớn rằng: thay vì chỉ trừng phạt nặng tay sau khi bi kịch đã xảy ra, gia đình và nhà trường cần đóng vai trò là "bộ phanh tạm thời" bên ngoài để dẫn dắt các em đi qua giai đoạn bão tố này!
+Một lời khuyên đúng lúc, một môi trường bạn bè lành mạnh và một giấc ngủ đủ giấc đôi khi có giá trị cứu rỗi cả một cuộc đời!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung lời khuyên thực tiễn)*:
+Hoàn toàn chính xác! Khi vỏ não trước trán của các em đang trong quá trình hoàn thiện đến năm 25 tuổi, sự kiên nhẫn và đồng hành của người lớn chính là tấm lưới an toàn quan trọng nhất!
+Giáo dục kỹ năng từ chối áp lực bạn bè và tạo ra những sân chơi lành mạnh để giải tỏa năng lượng Dopamine là cách phòng ngừa tội phạm vị thành niên hiệu quả nhất từ gốc rễ!
+Hãy nhớ rằng phía sau những hành động bốc đồng nhất thời của tuổi mới lớn thường là một bộ não đang khát khao được công nhận và thấu hiểu!
+Khi người lớn biết lắng nghe thay vì chỉ trích, biết định hướng thay vì gạt bỏ, chúng ta đang giúp chiếc phanh vỏ não trước trán của các em có đủ thời gian để trưởng thành an toàn!
+Đó là trách nhiệm chung của cả gia đình, nhà trường và toàn xã hội trong việc bảo vệ tương lai của thế hệ trẻ!
+Mỗi sự kiên nhẫn hôm nay sẽ ngăn chặn được một bản án đau lòng vào ngày mai!
+Đừng bao giờ bỏ rơi một thiếu niên chỉ vì em ấy đang loay hoay trong cơn bão sinh học của chính mình!
+Một người lớn thấu hiểu đôi khi chính là ngọn hải đăng duy nhất giúp các em không lạc lối giữa đại dương cảm xúc của tuổi dậy thì!
+Hãy trao cho các em cơ hội được sửa sai, được học hỏi và được trưởng thành một cách an toàn!
+Đó là cách nhân văn nhất để bảo vệ cả thế hệ trẻ lẫn sự bình yên của cộng đồng!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung phân tích về tác động của mạng xã hội lên não bộ vị thành niên)*:
+Trong kỷ nguyên số ngày nay, cuộc chiến giữa động cơ Dopamine và bộ phanh vỏ não trước trán ở tuổi teen còn trở nên khốc liệt hơn bao giờ hết bởi sự xuất hiện của mạng xã hội!
+Mỗi lượt thích, mỗi bình luận hay mỗi thử thách nguy hiểm lan truyền trên mạng đều kích hoạt trực tiếp hệ thống khen thưởng ở thể vân bụng của thanh thiếu niên!
+Áp lực bạn bè giờ đây không còn giới hạn trong sân trường 5–6 người, mà nhân lên thành hàng nghìn ánh mắt vô hình trên không gian mạng!
+Nhiều vụ việc đáng tiếc như bạo lực học đường quay clip tung lên mạng hay đua xe trái phép đều bắt nguồn từ việc các em muốn tìm kiếm sự tung hô ảo chỉ trong vài giây bốc đồng!
+Chính vì vậy, việc cha mẹ hướng dẫn con sử dụng mạng xã hội lành mạnh và giữ kết nối trò chuyện cởi mở mỗi ngày là vô cùng cấp thiết!
+Đừng để thuật toán của mạng xã hội thay thế vai trò dẫn dắt của gia đình trong giai đoạn vỏ não trước trán của con đang hoàn thiện!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nhận thức rõ hơn về thách thức của thời đại số)*:
+Đúng là ngày xưa áp lực bạn bè chỉ dừng lại khi về đến nhà, còn bây giờ nó theo các em vào tận phòng ngủ qua màn hình điện thoại!
+Hiểu được cơ chế sinh học này giúp các bậc phụ huynh bớt nóng giận, thay vào đó là sự đồng hành tỉnh táo và kiên nhẫn hơn với con cái!
+Mỗi cuộc trò chuyện chân thành của cha mẹ chính là chiếc phanh an toàn giúp con đứng vững trước những cám dỗ nhất thời!
+Và xã hội cũng cần những chính sách giáo dục, giải trí lành mạnh để định hướng nguồn năng lượng dồi dào của tuổi trẻ vào những điều có ích!
+Khi chúng ta hiểu đúng về bộ não tuổi teen, chúng ta sẽ biết cách yêu thương và bảo vệ các em đúng cách!
+Tuổi trẻ không phải là một căn bệnh cần trừng phạt, mà là một giai đoạn phát triển cần được nâng đỡ!
+Hãy cùng nhau trở thành điểm tựa vững chắc cho thế hệ tương lai!
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - giật mình nhìn lại hiện tượng bạo lực học đường và đua xe)*:
 Hóa ra đó là lý do tại sao chỉ cần có hai người bạn đứng cổ vũ hay cầm điện thoại quay phim, những đứa trẻ vốn hiền lành lại dám làm những chuyện điên rồ đến vậy!

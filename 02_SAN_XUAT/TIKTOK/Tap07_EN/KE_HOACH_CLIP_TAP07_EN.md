@@ -1,164 +1,154 @@
-# TIKTOK CLIP PLAN — EPISODE 07 · "MURDER BY TEXT MESSAGE"
+# TIKTOK CLIP PRODUCTION PLAN — EPISODE 07 · "THE TEXTING SUICIDE CASE"
 
-*Updated: 30/11/2026 · Status: **rewritten script (v2 — concise, suspenseful, curiosity-gap driven), ready for TTS***
-*Backup: `.work/_cu/KE_HOACH_CLIP_TAP07_EN_cu_20261130.md`*
-*Parent plan: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md` · Machine-readable audio spec: `02_SAN_XUAT/TIKTOK/Tap07_EN/SPEC_AUDIO_CLIP_TAP07.json`*
-
+*Status: **Script completed, ready for verification prior to TTS generation** (L4)*
+*Single source of truth: `02_SAN_XUAT/Tap07/KeHoach_Video_Tap07.md` · `.work/script_tap07_EN.json` (219 lines)*
+*Auto-generated via `.work/_build_tk_tap07.py`*
 ---
 
-## 0. Summary
+## 0. Executive Summary
 
 | Item | Value |
 |---|---|
-| Clips | **5 clips** (Part 1–5: standalone stories linked into a 5-part series) |
-| Total lines | **50 lines** (10 lines/clip — fast-paced, concise) |
-| Target duration | ~45–65 s/clip |
-| K10 coverage | All 10 core psychological & behavioral indicators of Episode 07 |
-| Language | English · Cast: Host (H), Detective (D), Psychologist (C), Witness Samantha Boardman (N2) |
-| TTS Engine | **Higgs Audio v3 + VoxCPM2 voice refs** |
-| Visuals | Reusing vertical 9:16 backgrounds `assets/bg/tk07_*.png` (Q5: no burn-in text) |
-
+| Total Clips | **5 clips** (TK1–TK4 narrative hooks + TK5 digital survival red flags) |
+| Spoken Lines | **50 lines** (10 lines per clip) |
+| Framework | Psychological behavioral analysis based on 10 Core Markers (K10) |
+| Cast | Host (H), Detective (D), Psychologist (C), Witness (N2) |
+| Voice Engine | **Higgs Audio v3 + VoxCPM2 Reference Voices** |
+| Visuals | 9:16 Vertical background art adapted from 61 original 16:9 backgrounds |
+| Estimated Duration | Strictly within 45–95s TikTok gate (average 69–78s) |
 ---
 
-## 1. 5-Clip Structure — Curiosity Gap Series
+## 1. 5 Clips & Corresponding Psychological Markers (K10)
 
-| Clip | Indicators | Creative Angle | Hook (0–3 s) | Lines |
+| Clip | Markers | Theme | Visual Hook Card (0–3 s) | Duration |
 |---|---|---|---|---|
-| **TK1** | #1 · #4 | **Touchless Crime**: Convicted of manslaughter from 35 miles away with no physical weapon | *"No weapon, no struggle, thirty-five miles apart. Yet a historic manslaughter verdict was delivered."* | 10 |
-| **TK2** | #6 · #8 | **The Pre-Written Tragedy**: Texting friends about his death two days before he died | *"Two days before her boyfriend died, she was already texting friends about his funeral."* | 10 |
-| **TK3** | #3 · #7 | **Glee Obsession & Grieving Girlfriend**: Turning a human life into a stage prop | *"Model student by day. By night, she turned her boyfriend's life into a stage prop."* | 10 |
-| **TK4** | #2 · #5 | **The Fatal Confession Text**: Witness account of the September 15, 2014 text message | *"“He got out of the truck because he was scared, and I told him to get back in.”"* | 10 |
-| **TK5** | #4 · #10 | **Tears at the Defense Table**: Narcissistic collapse and the precedent of Conrad's Law | *"The girl who gave cold orders over the phone broke down sobbing the moment her verdict was read."* | 10 |
+| **TK1** | #1 · #4 | Societal Impact & Historical Involuntary Manslaughter Precedent | *"No weapon, no physical struggle, thirty-five ..."* | 77.7 s · 10 lines |
+| **TK2** | #6 · #8 | Precipitating Trigger & Escalation of Narcissistic Fantasy | *"Two days before he passed away, she texted fr..."* | 76.5 s · 10 lines |
+| **TK3** | #3 · #7 | Cognitive Compartmentalization & Pathological Signature | *"By day, a sweet high school girl doing charit..."* | 80.7 s · 10 lines |
+| **TK4** | #2 · #5 | Victim Objectification & The Indicting Confession Text | *"“I was on the phone with him. He got out of t..."* | 74.6 s · 10 lines |
+| **TK5** | #10 · #10 | Victimology & 4 Survival Red Flags Against Coercive Manipulation | *"Your phone screen can become a lethal predato..."* | 56.8 s · 10 lines |
 
 ---
 
-## 2. Clip Scripts & Direction
+## 2. Detailed Clip Production Specs (Dialogue + Visuals + Audio)
 
-### TK1 — "Touchless Crime and a Historic Verdict" (Part 1)
+### 2.1 CLIP TK1 — "The Touchless Crime & Historic Involuntary Manslaughter Ruling"
 
-*BGM: `bgm_sub_drone.mp3`*
+*Estimated Duration: **77.7 s** (10 lines) · BGM `bgm_sub_drone.mp3` (Act 1 — episode bed: bgm_sub_drone.mp3) · SFX: amb_dark_drone.wav (bed), fx_phone_dial.wav, fx_gavel_strike.wav, fx_tension_tick.wav, fx_stinger.wav*
 
-| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
-|---|---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.4 | `tk07_digital_coercion_screen` | push | No weapon, no struggle, thirty-five miles apart. Yet a historic manslaughter verdict was delivered. | `hook` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon` | pan | A seventeen-year-old girl stood trial in a case that shook the American legal system. | `1.02#4` |
-| `TK1.01#3` | D | neutral | -0.02 | 0.5 | `tk07_copied_script_lines_notebook` | still | Digital forensics extracted her phone and uncovered over twenty thousand text messages. | `1.10#2` |
-| `TK1.01#4` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | push | When Conrad stepped out of his truck, he broke the chain of self-harm and had a chance to live. | `4.08#2` |
-| `TK1.01#5` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_projection_screen` | pull | But Michelle ordered him over the phone: “Get back in,” and stayed silent without calling for help. | `4.08#3` |
-| `TK1.01#6` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | still | Judge Moniz ruled: Michelle Carter is guilty of involuntary manslaughter. | `4.08#6` |
-| `TK1.01#7` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_projection_screen` | pan | The ruling shattered the myth that words sent from afar cannot constitute a fatal crime. | `4.08#7` |
-| `TK1.01#8` | H | neutral | -0.02 | 0.6 | `tk07_court_verdict_document_guilty` | push | A phone screen is never a shield against criminal responsibility. | `4.08#7` |
-| `TK1.01#9` | H | neutral | -0.02 | 0.6 | `tk07_social_media_notifications_flood` | pull | But what drove a seventeen-year-old honor student to act so coldly? | `CTA` |
-| `TK1.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Watch the full Episode 7 dossier on Amber Eyes via the link in bio. | `CTA` |
+| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
+|---|---|---|---|---|---|---|---|
+| `TK1.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_digital_coercion_screen`, `pull` | No weapon, no physical struggle, thirty-five miles apart. Yet a historic manslaughter verdict was handed down. | `Hook mở đầu — tạo tò mò` |
+| `TK1.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon`, `push` | Imagine a tragedy with no physical weapon, no physical trace of a fight at the scene, and two central figures separated by more than 56 kilometers. | `1.02#3` |
+| `TK1.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_social_media_notifications_flood`, `still` | Yet, a young woman who was merely 17 years old at the time was subsequently convicted of historic manslaughter in an American court. | `1.02#4` |
+| `TK1.01#4` | D | neutral | -0.02 | 0.6 s | `tk07_copied_script_lines_notebook`, `pan` | When forensic technicians completed an extraction of the phone's internal storage, they unearthed a staggering archive of over 20,000 text messages. | `1.10#2` |
+| `TK1.01#5` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_breathless_silence`, `still` | The judge meticulously noted that when Conrad stepped out of the truck, he had broken the chain of self-harm and reclaimed his life. | `4.08#2` |
+| `TK1.01#6` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_projection_screen`, `push` | However, Michelle's subsequent verbal order to “get back in” accompanied by total failure to summon aid constituted wanton and reckless conduct. | `4.08#3` |
+| `TK1.01#7` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_breathless_silence`, `pull` | Judge Moniz solemnly declared: Michelle Carter is guilty of Involuntary Manslaughter. | `4.08#6` |
+| `TK1.01#8` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_projection_screen`, `pan` | A historic ruling dismantling the myth that words uttered from afar cannot constitute homicide under the law. | `4.08#7` |
+| `TK1.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_court_verdict_document_guilty`, `still` | In August 2017, Michelle Carter was sentenced to two and a half years of confinement, with 15 months to be served behind bars. | `4.09#1` |
+| `TK1.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Episode seven of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
+**On-Screen Overlay Cards:**
+- `TK1.01#1` → *"THE TOUCHLESS CRIME PRECEDENT"* (3.0 s)
+- `TK1.01#3` → *"OVER 20,000 ARCHIVED DIGITAL TEXT MESSAGES"* (2.5 s)
+- `TK1.01#5` → *"VERBAL ORDER BREAKING THE CAUSAL CHAIN"* (2.5 s)
+- `TK1.01#6` → *"HISTORIC INVOLUNTARY MANSLAUGHTER CONVICTION"* (2.5 s)
+- `TK1.01#8` → *"TOTAL COLLAPSE OF NARCISSISTIC DEFENSES"* (3.0 s)
 
----
 
-### TK2 — "The Pre-Written Tragedy and Psychological Trigger" (Part 2)
+### 2.2 CLIP TK2 — "Pre-scripted Tragedy & The Narcissistic Panic Trigger"
 
-*BGM: `bgm_jazz_noir.mp3`*
+*Estimated Duration: **76.5 s** (10 lines) · BGM `bgm_jazz_noir.mp3` (Act 3 — episode bed: bgm_jazz_noir.mp3) · SFX: amb_phone_room.wav (bed), fx_keyboard_typing.wav, fx_message_chime.wav, fx_tension_tick.wav, fx_stinger.wav*
 
-| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
-|---|---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.4 | `tk07_social_media_notifications_flood` | push | Two days before her boyfriend died, she was already texting friends about his funeral. | `hook` |
-| `TK2.01#2` | D | neutral | -0.02 | 0.5 | `tk07_social_media_notifications_flood` | still | On July 10 and 11, 2014, Michelle sent a flood of messages to her classmates. | `3.06#2` |
-| `TK2.01#3` | D | neutral | -0.02 | 0.5 | `tk07_confession_message_turn` | pan | She lied that Conrad had vanished and might have taken his own life. | `3.06#3` |
-| `TK2.01#4` | D | neutral | -0.02 | 0.5 | `tk07_ticking_clock_deadlines` | still | In reality, Conrad Roy was still alive and living normally with his family at that exact moment. | `3.06#4` |
-| `TK2.01#5` | D | neutral | -0.02 | 0.5 | `tk07_copied_script_lines_notebook` | push | Michelle had already written the tragedy; the only missing piece was his actual death. | `3.06#5` |
-| `TK2.01#6` | H | neutral | -0.02 | 0.5 | `tk07_cracked_porcelain_mask` | pull | This was the decisive psychological trigger of the entire case. | `3.07#1` |
-| `TK2.01#7` | H | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | still | Having already told everyone he was gone, she panicked at the thought of being exposed as a liar. | `3.07#2` |
-| `TK2.01#8` | H | neutral | -0.02 | 0.6 | `tk07_puppet_strings_metaphor` | pan | If Conrad changed his mind and lived, her tragic performance would become a laughingstock. | `3.07#3` |
-| `TK2.01#9` | H | neutral | -0.02 | 0.6 | `tk07_night_sky_breath_of_life` | push | Her narcissistic ego would not allow that at any cost. | `3.07#4` |
-| `TK2.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Unpack the full psychology of Michelle Carter in Episode 7, link in bio. | `CTA` |
+| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
+|---|---|---|---|---|---|---|---|
+| `TK2.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_social_media_notifications_flood`, `pull` | Two days before he passed away, she texted friends grieving his death. Once scripted, the play could not fail. | `Hook mở đầu — tạo tò mò` |
+| `TK2.01#2` | D | neutral | -0.02 | 0.6 s | `tk07_social_media_notifications_flood`, `still` | On July 10 and 11, 2014, two full days before Conrad actually passed away, Michelle began sending frantic texts to classmates. | `3.06#2` |
+| `TK2.01#3` | D | neutral | -0.02 | 0.6 s | `tk07_confession_message_turn`, `pan` | She tearfully fabricated claims that Conrad had gone missing, that he had likely taken his life, and that she was completely shattered. | `3.06#3` |
+| `TK2.01#4` | D | neutral | -0.02 | 0.6 s | `tk07_ticking_clock_deadlines`, `still` | Yet in reality, Conrad Roy was alive, spending regular time with his family, having initiated zero fatal acts. | `3.06#4` |
+| `TK2.01#5` | D | neutral | -0.02 | 0.6 s | `tk07_copied_script_lines_notebook`, `push` | Michelle had pre-written the tragic script, assigned dramatic roles to everyone, and the sole missing element was the actual demise of the young man. | `3.06#5` |
+| `TK2.01#6` | H | neutral | -0.02 | 0.6 s | `tk07_cracked_porcelain_mask`, `pull` | This represents the decisive Precipitating Stressor and Psychological Tipping Point of the entire case. | `3.07#1` |
+| `TK2.01#7` | H | neutral | -0.02 | 0.6 s | `tk07_staged_tragedy_mirror`, `still` | Having prematurely announced to classmates that Conrad had perished, Michelle was gripped by pathological terror: the horror of exposure as a fraud. | `3.07#2` |
+| `TK2.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_puppet_strings_metaphor`, `pan` | If Conrad had changed his mind and chosen to live, the delicate narrative facade she labored to construct would have instantly disintegrated into humiliation. | `3.07#3` |
+| `TK2.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_night_sky_breath_of_life`, `push` | Her fragile narcissistic ego could not tolerate public exposure and mockery under any circumstance. | `3.07#4` |
+| `TK2.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Episode seven of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
+**On-Screen Overlay Cards:**
+- `TK2.01#1` → *"TRAGEDY SCRIPTED TWO DAYS IN ADVANCE"* (3.0 s)
+- `TK2.01#3` → *"THE VICTIM WAS STILL ALIVE AND WELL"* (2.5 s)
+- `TK2.01#4` → *"ONLY HIS DEATH WAS MISSING TO CONCLUDE THE ACT"* (2.5 s)
+- `TK2.01#5` → *"PRECIPITATING TRIGGER: NARCISSISTIC EXPOSURE"* (2.5 s)
+- `TK2.01#7` → *"COERCIVE FRENZY TO SHIELD THE FALSE SELF"* (3.0 s)
 
----
 
-### TK3 — "Glee Obsession and the Grieving Girlfriend Role" (Part 3)
+### 2.3 CLIP TK3 — "Digital Münchausen by Proxy & The Dark Signature"
 
-*BGM: `bgm_cello_sad.mp3`*
+*Estimated Duration: **80.7 s** (10 lines) · BGM `bgm_cello_sad.mp3` (Act 3 — episode bed: bgm_cello_sad.mp3) · SFX: amb_dark_drone.wav (bed), fx_cheering_applause.wav, fx_camera_shutter.wav, fx_tension_tick.wav, fx_stinger.wav*
 
-| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
-|---|---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.4 | `tk07_drama_masks_digital_glitch` | push | Model student by day. By night, she turned her boyfriend's life into a stage prop. | `hook` |
-| `TK3.01#2` | H | neutral | -0.02 | 0.5 | `tk07_vintage_tv_glee_glow` | still | At trial, prosecutors proved Michelle had a strange obsession with the TV show Glee. | `3.04#1` |
-| `TK3.01#3` | H | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | pan | Watching the lead actress receive millions of fans' sympathy deeply shaped Michelle's mind. | `3.04#4` |
-| `TK3.01#4` | H | neutral | -0.02 | 0.5 | `tk07_vintage_tv_glee_glow` | push | She craved the spotlight of the “tragic grieving girlfriend” comforted by an entire community. | `3.04#5` |
-| `TK3.01#5` | C | neutral | -0.02 | 0.5 | `tk07_clinical_depression_shadow` | still | Around parents and teachers, she maintained the mask of a sweet, charitable daughter. | `3.08#2` |
-| `TK3.01#6` | C | neutral | -0.02 | 0.5 | `tk07_drama_masks_digital_glitch` | pull | Yet in her private digital drawer, she reduced a human life to a pawn on her emotional chessboard. | `3.08#3` |
-| `TK3.01#7` | C | neutral | -0.02 | 0.5 | `tk07_psychological_coercion_chess` | pan | She numbed her conscience by pretending she was helping Conrad escape his pain. | `3.08#4` |
-| `TK3.01#8` | H | neutral | -0.02 | 0.6 | `tk07_baseball_field_charity_empty` | push | The moment Conrad died, Michelle stepped onto the center stage she had dreamed of for years. | `3.09#1` |
-| `TK3.01#9` | H | neutral | -0.02 | 0.6 | `tk07_baseball_field_charity_empty` | still | She soaked up every second of attention, building her fame on her boyfriend's tragedy. | `3.09#5` |
-| `TK3.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Watch the full psychological breakdown of this case via the link in bio. | `CTA` |
+| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
+|---|---|---|---|---|---|---|---|
+| `TK3.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_drama_masks_digital_glitch`, `pull` | By day, a sweet high school girl doing charity. By night, she turned her boyfriend’s life into a theatrical stage prop. | `Hook mở đầu — tạo tò mò` |
+| `TK3.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_vintage_tv_glee_glow`, `still` | During trial proceedings, prosecutors demonstrated that Michelle Carter possessed a bizarre, consuming fixation with the musical television series Glee. | `3.04#1` |
+| `TK3.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_staged_tragedy_mirror`, `pan` | The striking imagery of Lea Michele appearing before the world in elegant black mourning attire, embraced by outpouring adoration from millions, became seared into Michelle's mind. | `3.04#4` |
+| `TK3.01#4` | H | neutral | -0.02 | 0.6 s | `tk07_vintage_tv_glee_glow`, `push` | She desperately coveted the revered status of the “grieving widow girlfriend” enveloped in communal sympathy and reverence. | `3.04#5` |
+| `TK3.01#5` | C | neutral | -0.02 | 0.6 s | `tk07_clinical_depression_shadow`, `still` | In front of parents and educators in Plainville, Michelle maintained the pristine persona of a polite daughter, diligent student, and volunteer. | `3.08#2` |
+| `TK3.01#6` | C | neutral | -0.02 | 0.6 s | `tk07_drama_masks_digital_glitch`, `pull` | Yet within her secret digital silo, she ruthlessly demoted a human soul into an expendable pawn upon her emotional chessboard. | `3.08#3` |
+| `TK3.01#7` | C | neutral | -0.02 | 0.6 s | `tk07_psychological_coercion_chess`, `pan` | Michelle anesthetized her conscience through cognitive neutralizations, convincing herself she was “saving” Conrad from worldly agony into a serene afterlife. | `3.08#4` |
+| `TK3.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_baseball_field_charity_empty`, `push` | Immediately following Conrad's passing, Michelle Carter stepped center stage into the dramatic spotlight she had coveted for years. | `3.09#1` |
+| `TK3.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_baseball_field_charity_empty`, `still` | The psychological signature of the perpetrator stood laid bare: She relished every second of public adulation, constructing social status upon the grave of her boyfriend. | `3.09#5` |
+| `TK3.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Episode seven of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
+**On-Screen Overlay Cards:**
+- `TK3.01#1` → *"OBSESSION WITH THE GRIEVING WIDOW TROPE"* (3.0 s)
+- `TK3.01#3` → *"DESPERATE HUNGER FOR PUBLIC ADULATION"* (2.5 s)
+- `TK3.01#4` → *"PATHOLOGICAL COGNITIVE COMPARTMENTALIZATION"* (2.5 s)
+- `TK3.01#6` → *"MORAL NEUTRALIZATION & TOTAL EMPATHY DEFICIT"* (2.5 s)
+- `TK3.01#8` → *"SIGNATURE: BASKING IN SYMPATHETIC ATTENTION"* (3.0 s)
 
----
 
-### TK4 — "The Fatal Confession Text" (Part 4)
+### 2.4 CLIP TK4 — "The Confession Text & The Lethal Verbal Order"
 
-*BGM: `bgm_tension_strings.mp3`*
+*Estimated Duration: **74.6 s** (10 lines) · BGM `bgm_tension_strings.mp3` (Act 4 — episode bed: bgm_tension_strings.mp3) · SFX: amb_rain_night.wav (bed), fx_phone_buzz.wav, fx_door_close.wav, fx_tension_tick.wav, fx_stinger.wav*
 
-| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
-|---|---|---|---|---|---|---|---|---|
-| `TK4.01#1` | H | neutral | -0.02 | 0.4 | `tk07_confession_text_timestamp` | push | “He got out of the truck because he was scared, and I told him to get back in.” | `hook` |
-| `TK4.01#2` | N2 | neutral | -0.02 | 0.5 | `tk07_confession_text_timestamp` | still | On the night of September 15, 2014, I suddenly received a long text message from Michelle Carter. | `4.03#1` |
-| `TK4.01#3` | N2 | neutral | -0.02 | 0.5 | `tk07_witness_trembling_phone` | pan | As I read my screen, my whole body trembled in disbelief at the words in front of me. | `4.03#2` |
-| `TK4.01#4` | N2 | neutral | -0.02 | 0.5 | `tk07_incoming_call_timer_40min` | push | Michelle wrote: “His death is my fault, like honestly I could have stopped him.” | `4.03#3` |
-| `TK4.01#5` | N2 | neutral | -0.02 | 0.5 | `tk07_two_phone_screens_contrast` | still | “I was talking to him on the phone, he got out because he was scared, and I told him to get back in.” | `4.03#4` |
-| `TK4.01#6` | N2 | neutral | -0.02 | 0.5 | `tk07_confession_text_timestamp` | pull | I froze in horror, realizing who the grieving girlfriend everyone pitied truly was. | `4.03#5` |
-| `TK4.01#7` | D | neutral | -0.02 | 0.5 | `tk07_incoming_call_timer_40min` | push | That cold command over the phone extinguished the victim's final chance of survival. | `2.09#5` |
-| `TK4.01#8` | D | neutral | -0.02 | 0.6 | `tk07_bristol_county_indictment_stamp` | pan | The confession text sent to Samantha immediately became the prosecution's strongest piece of evidence. | `4.05#1` |
-| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk07_two_phone_screens_contrast` | still | One boastful text message brought her entire carefully staged performance crashing down. | `4.05#1` |
-| `TK4.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | The full story is in Episode 7 on Amber Eyes YouTube, link in bio. | `CTA` |
+| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
+|---|---|---|---|---|---|---|---|
+| `TK4.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_confession_text_timestamp`, `pull` | “I was on the phone with him. He got out of the car because he was scared, and I told him to get back in.” | `Hook mở đầu — tạo tò mò` |
+| `TK4.01#2` | N2 | neutral | -0.02 | 0.6 s | `tk07_confession_text_timestamp`, `still` | On the evening of September 15, 2014, I unexpectedly received a lengthy text message from Michelle Carter on my phone. | `4.03#1` |
+| `TK4.01#3` | N2 | neutral | -0.02 | 0.6 s | `tk07_witness_trembling_phone`, `pan` | When I opened the screen to read it, my entire body began trembling uncontrollably in disbelief at the words before my eyes. | `4.03#2` |
+| `TK4.01#4` | N2 | neutral | -0.02 | 0.6 s | `tk07_incoming_call_timer_40min`, `push` | Michelle wrote: “His death is my fault like honestly I could have stopped him.” | `4.03#3` |
+| `TK4.01#5` | N2 | neutral | -0.02 | 0.6 s | `tk07_two_phone_screens_contrast`, `still` | She continued: “I was on the phone with him and he got out of the car because he was scared and I told him to get back in.” | `4.03#4` |
+| `TK4.01#6` | N2 | neutral | -0.02 | 0.6 s | `tk07_confession_text_timestamp`, `pull` | I stood completely paralyzed with sheer horror, realizing who this girl the entire school had been comforting truly was. | `4.03#5` |
+| `TK4.01#7` | D | neutral | -0.02 | 0.6 s | `tk07_incoming_call_timer_40min`, `push` | Instead, Michelle issued a cold, unequivocal verbal order through the receiver: “Get back in the truck right now.” | `2.09#4` |
+| `TK4.01#8` | D | neutral | -0.02 | 0.6 s | `tk07_two_phone_screens_contrast`, `pan` | That direct verbal command extinguished the victim's last glimmer of survival, coercing him to climb back into the hazardous cabin. | `2.09#5` |
+| `TK4.01#9` | D | neutral | -0.02 | 0.6 s | `tk07_bristol_county_indictment_stamp`, `still` | The confession text sent to Samantha Boardman instantly became the cornerstone of the Bristol County District Attorney's indictment. | `4.05#1` |
+| `TK4.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Episode seven of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
+**On-Screen Overlay Cards:**
+- `TK4.01#1` → *"THE PROSECUTION'S SMOKING GUN EVIDENCE"* (3.0 s)
+- `TK4.01#3` → *"“I TOLD HIM TO GET BACK IN THE TRUCK”"* (2.5 s)
+- `TK4.01#5` → *"THE HORRIFYING TRUTH BEHIND THE GRIEVING FACADE"* (2.5 s)
+- `TK4.01#6` → *"DIRECT VERBAL ORDER DESTROYING SURVIVAL"* (2.5 s)
+- `TK4.01#8` → *"GRAND JURY ISSUES CRIMINAL INDICTMENT"* (3.0 s)
 
----
 
-### TK5 — "Tears at the Defense Table and a Historic Precedent" (Part 5)
+### 2.5 CLIP TK5 — "The Gift of Fear: 4 Digital Survival Red Flags"
 
-*BGM: `bgm_warm_piano.mp3`*
+*Estimated Duration: **56.8 s** (10 lines) · BGM `bgm_warm_piano.mp3` (Act 5 — episode bed: bgm_warm_piano.mp3) · SFX: amb_calm_piano.wav (bed), fx_phone_chime.wav, fx_soft_wind.wav, fx_bell_chime.wav, fx_stinger.wav*
 
-| ID | Role | Emotion | Speed | Pause | BG (9:16) | Motion | Dialogue | Source |
-|---|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk07_courtroom_breathless_silence` | push | The girl who gave cold orders over the phone broke down sobbing the moment her verdict was read. | `hook` |
-| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk07_court_verdict_document_guilty` | pan | In August 2017, Michelle Carter was sentenced to two and a half years, with fifteen months served. | `4.09#1` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | still | Hearing the verdict, the once-poised teenager collapsed and wept uncontrollably at the defense table. | `4.09#2` |
-| `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk07_cracked_porcelain_mask` | push | Yet those tears were not for Conrad Roy; they were the collapse of a narcissistic ego. | `4.09#3` |
-| `TK5.01#5` | C | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | pull | She cried because her own future was stripped away and her perfect image shattered in public. | `4.09#4` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon` | still | The sentence set a historic legal precedent: words from afar can constitute a crime. | `4.09#5` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon_wide` | push | The case sparked the push for Conrad's Law, criminalizing coerced suicide. | `5.02#4` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.6 | `tk07_night_sky_breath_of_life` | still | A heartbreaking tragedy that sounded the alarm on psychological violence in the digital age. | `5.02#5` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.7 | `tk07_closing_dossier_white_rose` | pull | Where invisible text messages can become a weapon sharper than any blade. | `5.02#5` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_rose_closed_dossier` | still | Watch the complete Michelle Carter & Conrad Roy dossier on Amber Eyes YouTube, link in bio. | `CTA` |
+| Line ID | Role | Emotion | Speed | Pause | Background & Motion | Spoken Dialogue | Source |
+|---|---|---|---|---|---|---|---|
+| `TK5.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_digital_lighthouse_beacon_wide`, `pull` | Your phone screen can become a lethal predatory trap. Four digital survival red flags you must never ignore. | `Hook mở đầu — tạo tò mò` |
+| `TK5.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon`, `still` | Drawing from criminal psychology and the foundational principles of The Gift of Fear, we distill vital survival insights to detect toxic manipulators. | `5.04#1` |
+| `TK5.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `pan` | Across virtual spaces teeming with disembodied relationships, four critical red flags must be permanently remembered. | `5.04#2` |
+| `TK5.01#4` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `still` | Red Flag 1: Systematic Isolation. | `5.04#4` |
+| `TK5.01#5` | H | neutral | -0.02 | 0.6 s | `tk07_redflag2_manipulative_text_provocation`, `push` | Red Flag 2: Coercive Control Disguised as Devotion. | `5.04#6` |
+| `TK5.01#6` | H | neutral | -0.02 | 0.6 s | `tk07_redflag3_performative_grief_stage`, `pull` | Red Flag 3: Weaponized Guilt and Moral Inversion. | `5.04#8` |
+| `TK5.01#7` | H | neutral | -0.02 | 0.6 s | `tk07_redflag4_disconnect_phone_dawn`, `pan` | Red Flag 4: Nurturing Darkness Over Medical Intervention. | `5.04#10` |
+| `TK5.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon_wide`, `still` | When you are overwhelmed, rather than guiding you toward professional therapy, they validate self-destructive impulses, romanticizing tragedy into something alluring. | `5.04#11` |
+| `TK5.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `push` | If you or anyone you know is struggling through severe emotional distress or overwhelming thoughts, remember: You are never alone in the dark. | `5.04#12` |
+| `TK5.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Episode seven of Amber Eyes. Watch the full documentary at the link in bio. | `CTA — kêu gọi xem tập đầy đủ` |
+**On-Screen Overlay Cards:**
+- `TK5.01#1` → *"4 SURVIVAL RED FLAGS IN THE DIGITAL REALM"* (3.0 s)
+- `TK5.01#3` → *"RED FLAG 1: SYSTEMATIC SOCIAL ISOLATION"* (2.5 s)
+- `TK5.01#4` → *"RED FLAG 2: COERCIVE CONTROL AS AFFECTION"* (2.5 s)
+- `TK5.01#5` → *"RED FLAG 3: WEAPONIZED GUILT & DEGRADATION"* (2.5 s)
+- `TK5.01#6` → *"RED FLAG 4: NURTURING HOPELESSNESS OVER HELP"* (2.5 s)
+- `TK5.01#8` → *"YOU ARE NEVER ALONE IN THE DARKNESS"* (3.0 s)
 
----
-
-## 3. TikTok Captions & Hashtags
-
-> Note: Enable the **"AI-generated content"** toggle when posting per `KE_HOACH_TIKTOK.md` §2.2.
-
-### TK1 — Touchless Crime and a Historic Verdict
-> No weapon, no physical struggle, 35 miles apart — yet a historic manslaughter verdict was delivered from over 20,000 text messages.
-> Watch the full Episode 7 breakdown (Michelle Carter & Conrad Roy) on **Amber Eyes** YouTube — link in bio.
-> *(This video uses AI-generated voiceover and illustrations)*
-> `#AmberEyes #CriminalPsychology #TrueCrime #MichelleCarter #TrueCrimeCommunity`
-
-### TK2 — The Pre-Written Tragedy and Psychological Trigger
-> Two days before her boyfriend died, she was already texting friends about his funeral. Once the script was written, her ego wouldn't let him live.
-> Watch the full Episode 7 on **Amber Eyes** YouTube — link in bio.
-> *(This video uses AI-generated voiceover and illustrations)*
-> `#AmberEyes #ForensicPsychology #MichelleCarter #TrueCrime #CrimeAnalysis`
-
-### TK3 — Glee Obsession and the Grieving Girlfriend Role
-> Model student by day, turning her boyfriend's life into a stage prop by night to step into the spotlight of a "tragic grieving girlfriend."
-> Unpacking the psychology in Episode 7 on **Amber Eyes** YouTube — link in bio.
-> *(This video uses AI-generated voiceover and illustrations)*
-> `#AmberEyes #CriminalPsychology #MichelleCarter #TrueCrime #Narcissism`
-
-### TK4 — The Fatal Confession Text
-> "I was talking to him on the phone, he got out because he was scared, and I told him to get back in." One text message shattered her entire performance.
-> Watch the full Episode 7 on **Amber Eyes** YouTube — link in bio.
-> *(This video uses AI-generated voiceover and illustrations)*
-> `#AmberEyes #TrueCrime #MichelleCarter #ConradRoy #TrueCrimeCommunity`
-
-### TK5 — Tears at the Defense Table and a Historic Precedent
-> The girl who gave cold orders over the phone broke down sobbing the moment her verdict was read. Who were those tears really for?
-> Watch the full Episode 7 on **Amber Eyes** YouTube — link in bio.
-> *(This video uses AI-generated voiceover and illustrations)*
-> `#AmberEyes #ConradsLaw #MichelleCarter #CriminalPsychology #TrueCrime`

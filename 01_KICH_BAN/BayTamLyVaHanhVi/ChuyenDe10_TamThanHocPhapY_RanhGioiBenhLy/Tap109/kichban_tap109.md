@@ -105,6 +105,27 @@ Kenneth đã di chuyển trên một cung đường quen thuộc mà anh đã đ
 Không hề có dấu hiệu của việc rượt đuổi tốc độ cao hay lạng lách bất thường!
 Điều này hoàn toàn trùng khớp với trạng thái vận động tự động của một người mộng du theo thói quen phản xạ!
 
+**HOST** *(Kể chi tiết diễn biến đêm 24 tháng 5 năm 1987 và phán quyết của Tòa án Tối cao Canada)*:
+Rạng sáng ngày hai mươi bốn tháng năm năm một nghìn chín trăm tám mươi bảy, tại Pickering, Ontario, Canada, Kenneth James Parks — một thanh niên hai mươi ba tuổi — đã ngủ thiếp đi trên ghế sofa khi đang xem tivi!
+Trong trạng thái mộng du sâu, Parks đã tự động đứng dậy, lấy chìa khóa xe và lái xe vượt qua quãng đường khoảng hai mươi ba kilômét để đến nhà bố mẹ vợ — những người vốn có mối quan hệ rất tốt đẹp và yêu thương anh!
+Sau khi dùng chìa khóa dự phòng mở cửa vào nhà và gây ra thảm kịch kinh hoàng, Parks chỉ bừng tỉnh ý thức hoàn toàn khi thấy mình đang đứng giữa hiện trường đầy máu!
+Ngay lập tức, anh lái xe thẳng đến đồn cảnh sát gần nhất và tự thú với viên trực ban trong sự bàng hoàng tột độ: "Tôi nghĩ mình vừa giết hai người!"
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích sự khác biệt giữa "Tự động vô thức không do bệnh tâm thần" và "Bệnh lý tâm trí")*:
+Tại phiên tòa lịch sử kéo dài đến tận Tòa án Tối cao Canada năm một nghìn chín trăm chín mươi hai, câu hỏi pháp lý hóc búa nhất được đặt ra là: mộng du có phải là một "bệnh lý của tâm trí" hay không?
+Nếu xếp mộng du vào nhóm bệnh tâm thần, Parks sẽ nhận phán quyết NGRI và bị đưa vào bệnh viện tâm thần vô thời hạn!
+Thế nhưng, dựa trên bằng chứng điện não đồ giấc ngủ và tiền sử rối loạn giấc ngủ từ nhỏ của Parks, các chuyên gia thần kinh học đã chứng minh rằng anh đang trải qua một cơn rối loạn giấc ngủ Non-REM cực đoan!
+Tòa án Tối cao Canada đã nhất trí tuyên bố Parks trắng án tuyệt đối theo học thuyết "tự động vô thức không do bệnh tâm thần"!
+Thẩm phán Gérard La Forest nhấn mạnh rằng mộng du là một rối loạn giấc ngủ thoáng qua do căng thẳng cực độ kích hoạt trên một bộ não bình thường, chứ không phải một căn bệnh tâm thần nội tại đe dọa liên tục đến xã hội!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - thắc mắc về ranh giới an toàn cộng đồng)*:
+Nghe thật khó tin khi một người có thể lái xe suốt hai mươi ba kilômét mà vẫn đang ngủ say!
+Nhưng nếu ai phạm tội cũng nhận mình đang mộng du thì làm sao pháp luật có thể kiểm soát được?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - nêu rõ các điều kiện ngặt nghèo để chứng minh mộng du thật)*:
+Trong thực tế, tỷ lệ bào chữa thành công bằng mộng du là cực kỳ thấp vì cơ quan điều tra kiểm tra rất gắt gao!
+Một ca mộng du thật phải có tiền sử rối loạn giấc ngủ từ thời thơ ấu, có yếu tố kích hoạt căng thẳng tột độ ngay trước đó, hoàn toàn không có động cơ thù hận với nạn nhân, và đặc biệt là không bao giờ có hành vi che giấu hay xóa dấu vết sau khi tỉnh dậy!
+
 ---
 
 [BGM: Âm thanh u tối, nặng nề, tiếng thở dồn dập mô tả phản xạ tự vệ vô thức]
@@ -195,6 +216,55 @@ Sau phán quyết trắng án, Kenneth Parks đã được theo dõi y tế liê
 Anh ta đã tham gia các khóa điều trị tâm lý để giải quyết chứng nghiện cờ bạc, học cách quản lý căng thẳng và tuân thủ nghiêm ngặt phác đồ điều trị giấc ngủ!
 Trong suốt hơn 30 năm sau thảm kịch, Kenneth Parks không bao giờ tái diễn bất kỳ hành vi bạo lực hay mộng du nguy hiểm nào!
 Điều này một lần nữa chứng minh tính chuẩn xác của các chẩn đoán pháp y ban đầu!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - lời khuyên phòng ngừa rối loạn giấc ngủ nguy hiểm)*:
+Đối với những người có tiền sử mộng du nặng trong gia đình, việc quản lý căng thẳng, ngủ đủ giấc và tránh lạm dụng chất kích thích trước khi ngủ là nguyên tắc sống còn!
+Gia đình cũng cần thiết lập các biện pháp an toàn vật lý trong nhà như khóa cửa cao, lắp chuông báo động cửa ra vào và cất giữ các vật dụng sắc nhọn ở nơi an toàn!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về cách chẩn đoán rối loạn giấc ngủ Non-REM trong bệnh viện)*:
+Thưa chuyên gia, làm thế nào các bác sĩ có thể phân biệt được một người thực sự bị rối loạn giấc ngủ Non-REM nguy hiểm với một người chỉ đang giả vờ mộng du sau khi gây án?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải thích phương pháp đo đa ký giấc ngủ Polysomnography)*:
+Trong y khoa hiện đại, công cụ tối thượng để kiểm chứng là phép đo đa ký giấc ngủ — gọi tắt là Polysomnography — tại phòng thí nghiệm giấc ngủ chuyên biệt!
+Người bệnh sẽ được gắn hàng loạt cảm biến để theo dõi sóng não điện não đồ, chuyển động mắt, nhịp tim, nhịp thở và trương lực cơ suốt cả đêm!
+Nếu một người thực sự mắc chứng mộng du Non-REM, biểu đồ sóng não sẽ cho thấy sự thức tỉnh đột ngột và bất thường từ giai đoạn ngủ sâu sóng chậm, trong khi phần vỏ não điều khiển ý thức vẫn đang ngủ say!
+Đây là những chỉ số sinh học khách quan mà không một ai có thể tự ý điều khiển bằng ý thức!
+
+**HOST** *(Lời chuyển hồi)*:
+Vụ án Kenneth Parks là minh chứng rõ nét nhất cho thấy khoa học thần kinh giấc ngủ có thể thay đổi hoàn toàn số phận pháp lý của một con người!
+Khi ý thức hoàn toàn vắng mặt trong giấc ngủ sâu, ranh giới của trách nhiệm hình sự cũng trở nên vô cùng đặc biệt!
+Tuy nhiên, sự công minh của pháp luật luôn đi kèm với những tiêu chuẩn kiểm chứng sinh học khắt khe nhất!
+Không một kẻ giả mạo nào có thể qua mặt được những biểu đồ sóng não trung thực của y khoa hiện đại!
+Hãy cùng nhìn lại những bài học thức tỉnh và các dấu hiệu cảnh báo đỏ trong phần cuối của Tập một trăm lẻ chín!
+Những kiến thức này sẽ giúp bạn và gia đình bảo vệ giấc ngủ và sự an toàn của chính mình!
+Đừng bao giờ chủ quan nếu người thân trong nhà có tiền sử mộng du kèm theo những hành vi vận động phức tạp vào ban đêm!
+Việc thăm khám chuyên khoa giấc ngủ sớm có thể ngăn ngừa những tai nạn đáng tiếc xảy ra!
+Đừng bao giờ tự ý điều trị rối loạn giấc ngủ nặng bằng các mẹo truyền miệng thiếu cơ sở khoa học!
+Sự tư vấn từ bác sĩ thần kinh học sẽ giúp bạn kiểm soát hoàn toàn những cơn mộng du nguy hiểm!
+Một giấc ngủ chất lượng là nền tảng của một tâm trí minh mẫn và an toàn!
+Mỗi thành viên trong gia đình cần biết cách nhận diện và hỗ trợ người thân khi có dấu hiệu mộng du!
+Và đừng quên duy trì thói quen sinh hoạt điều độ để bảo vệ sức khỏe não bộ mỗi ngày!
+Hãy cùng lắng nghe những lời khuyên thiết thực ngay sau đây!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi về tỷ lệ mắc mộng du bạo lực trên thế giới)*:
+Thưa chuyên gia, trường hợp mộng du dẫn đến hành vi bạo lực như của Kenneth Parks có phổ biến không, hay đây chỉ là một hiện tượng cực kỳ hiếm gặp trong lịch sử y khoa?
+Tôi hỏi vậy vì nhiều người xem xong chắc chắn sẽ cảm thấy lo lắng cho giấc ngủ của chính mình hoặc người thân!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - trấn an bằng số liệu khoa học thực tế)*:
+Quý vị hoàn toàn có thể yên tâm rằng hiện tượng mộng du dẫn đến hành vi bạo lực nghiêm trọng là cực kỳ hiếm gặp trong y văn thế giới!
+Phần lớn các cơn mộng du thông thường ở trẻ em và người lớn chỉ dừng lại ở việc ngồi dậy, đi lại quanh phòng hoặc thực hiện những hành động vô hại rồi tự quay về giường ngủ!
+Tuy nhiên, khi một người có yếu tố di truyền rối loạn giấc ngủ kết hợp với tình trạng thiếu ngủ kéo dài, căng thẳng tâm lý tột độ hoặc sử dụng rượu bia, nguy cơ xảy ra trạng thái thức tỉnh bất thường sẽ tăng lên đáng kể!
+Do đó, việc duy trì vệ sinh giấc ngủ lành mạnh và thăm khám chuyên khoa khi có dấu hiệu bất thường là biện pháp phòng ngừa hiệu quả nhất!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - nhấn mạnh sự nghiêm minh của pháp luật)*:
+Về mặt pháp lý, án lệ Kenneth Parks không bao giờ là tấm vé miễn tội dễ dãi cho bất kỳ ai!
+Tòa án luôn đòi hỏi hệ thống bằng chứng y khoa và điều tra thực địa chặt chẽ đến mức gần như tuyệt đối trước khi chấp nhận lập luận tự động vô thức!
+Mọi chi tiết mâu thuẫn dù nhỏ nhất trong lời khai đều sẽ bị các chuyên gia pháp y bóc trần!
+
+**HOST** *(Lời kết chuyển hồi)*:
+Hãy cùng điểm qua những dấu hiệu cảnh báo đỏ và bài học bảo vệ giấc ngủ an toàn ngay sau đây!
+Những kiến thức này sẽ giúp bạn chủ động chăm sóc sức khỏe thần kinh cho bản thân và gia đình!
+Đừng bao giờ xem nhẹ tầm quan trọng của một giấc ngủ sâu và bình yên!
 
 ---
 

@@ -112,6 +112,25 @@ Trước khi thảm kịch xảy ra, Yates đã từng hai lần cố gắng t�
 Nhưng những lời cảnh báo y khoa đó đã bị phớt lờ bởi sự thờ ơ và áp lực tôn giáo gia đình!
 Án mạng này không chỉ là bi kịch của một cá nhân, mà là sự thất bại của toàn bộ mạng lưới bảo vệ sức khỏe tâm thần gia đình!
 
+**HOST** *(Kể sâu hơn về bối cảnh lịch sử của vụ án Daniel M'Naghten năm 1843)*:
+Để hiểu tại sao vụ án của Andrea Yates năm hai nghìn không trăm lẻ một lại gây tranh cãi pháp lý dữ dội đến vậy, chúng ta cần nhìn lại nguồn gốc của nguyên tắc M'Naghten từ thế kỷ mười chín!
+Năm một nghìn tám trăm bốn mươi ba, tại London, một thợ tiện gỗ người Scotland tên là Daniel M'Naghten đã bị chi phối bởi một hệ thống hoang tưởng bị hại cực kỳ chặt chẽ!
+Ông ta tin rằng đảng Bảo thủ Anh đang âm mưu giăng bẫy, theo dõi và truy sát mình khắp mọi nơi!
+Trong cơn tuyệt vọng để tự vệ trước kẻ thù tưởng tượng, M'Naghten đã mang súng đi ám sát Thủ tướng Anh lúc bấy giờ là Ngài Robert Peel!
+Thế nhưng do nhầm lẫn, ông ta lại bắn chết thư ký riêng của Thủ tướng là Edward Drummond ngay trên phố!
+Khi ra tòa, các bác sĩ tâm thần thời đó đã chứng minh rằng M'Naghten hoàn toàn mất liên hệ với thực tại vì bệnh lý tâm thần nghiêm trọng!
+Bồi thẩm đoàn đã tuyên ông ta "Không có tội vì lý do tâm thần", nhưng phán quyết này lập tức vấp phải làn sóng phẫn nộ dữ dội từ hoàng gia và công chúng Anh!
+Chính áp lực đó đã buộc Thượng viện Anh phải triệu tập một hội đồng thẩm phán để ban hành bộ tiêu chuẩn pháp lý mang tên "Quy tắc M'Naghten" — nền tảng cho mọi phiên tòa tâm thần học pháp y suốt hơn một trăm tám mươi năm qua!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích ba trụ cột khắt khe của Quy tắc M'Naghten)*:
+Theo Quy tắc M'Naghten, một bị cáo chỉ được miễn trách nhiệm hình sự nếu chứng minh được hai điều kiện cốt lõi tại thời điểm gây án:
+Thứ nhất, họ phải đang mắc một "khiếm khuyết về lý trí" xuất phát từ một "bệnh lý của tâm trí"!
+Thứ hai, chính bệnh lý đó khiến họ hoàn toàn không nhận thức được bản chất hành vi mình đang làm, hoặc nếu có biết thì cũng không nhận thức được rằng hành vi đó là sai trái về mặt đạo đức hay pháp luật!
+Điểm nghẽn lớn nhất của quy tắc này nằm ở chữ "biết đúng hay sai"!
+Trong trường hợp của Andrea Yates, bà biết rõ việc nhấn chìm con dưới nước sẽ khiến các cháu qua đời, và bà cũng biết cảnh sát sẽ bắt giữ mình sau đó!
+Thế nhưng trong thế giới hoang tưởng loạn thần của bà, bà tin rằng mình đang thực hiện một sứ mệnh thiêng liêng để cứu linh hồn các con khỏi địa ngục!
+Sự xung đột giữa "nhận thức pháp lý" và "hoang tưởng cứu rỗi" chính là bài toán hóc búa nhất mà bồi thẩm đoàn bang Texas phải đối mặt!
+
 ---
 
 ## HỒI 3: PHÁN QUYẾT TÁI THẨM VÀ BẢN CHẤT CỦA SỰ GIẢI THOÁT PHÁP LÝ
@@ -193,6 +212,55 @@ Năm chỉ dấu tố tụng này là căn cứ vững chắc giúp các cơ qua
 Mười chỉ dấu tâm lý này là chiếc la bàn định hướng cho các thẩm phán và bồi thẩm đoàn đưa ra những phán quyết công bằng nhất!
 Chúng bảo đảm rằng pháp luật không trừng phạt oan những tâm hồn bị bệnh tật hủy hoại, đồng thời ngăn chặn những kẻ thủ ác lợi dụng bệnh tâm thần để trốn tội!
 Công lý chân chính luôn đòi hỏi sự kết hợp hài hòa giữa sự nghiêm minh của luật pháp và sự thấu suốt của khoa học y khoa!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thắc mắc về sự thay đổi giữa hai phiên tòa năm 2002 và 2006 của Andrea Yates)*:
+Tôi vẫn băn khoăn tại sao cùng một vụ án và cùng một bộ luật tại bang Texas, nhưng ở phiên tòa năm hai nghìn không trăm lẻ hai bà Andrea Yates lại bị kết án chung thân, còn đến phiên tái thẩm năm hai nghìn không trăm lẻ sáu bà lại được tuyên vô tội vì lý do tâm thần?
+Điều gì đã làm thay đổi hoàn toàn góc nhìn của bồi thẩm đoàn chỉ sau bốn năm ngắn ngủi như vậy?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - giải thích bước ngoặt từ phiên tòa phúc thẩm)*:
+Bước ngoặt của vụ án nằm ở một sai sót nghiêm trọng trong lời khai của nhân chứng chuyên gia bên công tố tại phiên tòa đầu tiên!
+Bác sĩ tâm thần phía công tố đã đưa ra một chi tiết không có thật về một tập phim truyền hình hình sự, cho rằng Yates đã bắt chước kịch bản phim để giết con rồi giả điên!
+Khi tòa phúc thẩm phát hiện ra chi tiết này hoàn toàn sai sự thật và đã gây ảnh hưởng nặng nề đến tâm lý bồi thẩm đoàn, bản án chung thân lập tức bị hủy bỏ!
+Trong phiên tái thẩm năm hai nghìn không trăm lẻ sáu, toàn bộ hồ sơ bệnh án dày đặc từ trước khi vụ án xảy ra cùng các lần nhập viện tâm thần của Yates được trình bày đầy đủ và khách quan hơn!
+Bồi thẩm đoàn cuối cùng đã nhận ra rằng việc bà gọi điện báo cảnh sát ngay sau khi gây án không phải là bằng chứng của sự tỉnh táo, mà là phản ứng của một người vừa thoát khỏi cơn bão loạn thần cực độ!
+Phán quyết cuối cùng đã đưa bà vào bệnh viện tâm thần an ninh cao của bang thay vì nhà tù, khép lại một trong những cuộc tranh luận pháp lý lớn nhất nước Mỹ!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - làm rõ sự khác biệt giữa bệnh viện tâm thần pháp y và tự do)*:
+Nhiều người thường lầm tưởng rằng phán quyết NGRI đồng nghĩa với việc bị cáo được tự do trở về nhà ngay lập tức!
+Thực tế hoàn toàn ngược lại: những người nhận phán quyết này thường phải ở trong bệnh viện tâm thần pháp y an ninh nghiêm ngặt suốt nhiều thập kỷ, thậm chí lâu hơn cả thời hạn án tù thông thường!
+Họ chỉ được xem xét tái hòa nhập khi hội đồng y khoa và tòa án xác nhận bệnh lý đã được kiểm soát hoàn toàn và không còn bất kỳ nguy cơ nào cho cộng đồng!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi về tâm lý của người thân khi biết hung thủ thực sự bị bệnh tâm thần)*:
+Thật sự rất khó để chấp nhận một bi kịch gia đình như vậy, nhưng khi biết người gây ra thảm kịch thực sự bị hoang tưởng loạn thần chi phối, cảm xúc của những người ở lại hẳn là vô cùng giằng xé!
+Và bản thân người bệnh sau khi được điều trị tỉnh táo trở lại, họ phải đối mặt với sự thật kinh hoàng về việc mình đã làm như thế nào?
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - chia sẻ về nỗi đau thức tỉnh của bệnh nhân NGRI)*:
+Đó chính là một trong những bi kịch tâm lý đau đớn nhất mà chúng tôi chứng kiến trong bệnh viện tâm thần pháp y!
+Khi thuốc chống loạn thần phát huy tác dụng và màn sương hoang tưởng tan biến, người bệnh dần nhận ra rằng thế lực tà ác mà họ từng sợ hãi không hề tồn tại!
+Họ phải đối diện với sự thật trần trụi rằng chính đôi tay của mình đã cướp đi sinh mạng của những người mà họ yêu thương nhất trên đời!
+Cảm giác tội lỗi, ân hận và sang chấn tâm lý lúc đó nặng nề đến mức nhiều bệnh nhân rơi vào trầm cảm cực độ và cần được giám sát chống tự sát suốt nhiều năm liền!
+Đối với họ, sự tỉnh táo trở lại không phải là sự giải thoát, mà là khởi đầu của một bản án lương tâm kéo dài đến hết cuộc đời!
+Chính vì vậy, việc phát hiện sớm và điều trị kịp thời các rối loạn loạn thần trước khi bi kịch xảy ra luôn là mục tiêu nhân đạo tối thượng của ngành tâm thần học!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về sự thay đổi của hệ thống pháp luật sau vụ Andrea Yates)*:
+Sau phiên tòa tái thẩm năm hai nghìn không trăm lẻ sáu, liệu nước Mỹ có thay đổi quy định về việc đánh giá chứng loạn thần sau sinh tại tòa án không?
+Nhiều người lo ngại rằng tiêu chuẩn M'Naghten quá khắt khe sẽ tiếp tục đẩy những người mẹ đang bệnh nặng vào con đường tù tội oan ức!
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - chia sẻ về xu hướng cải cách nhận thức pháp đình)*:
+Vụ án Andrea Yates đã tạo ra một làn sóng thay đổi mạnh mẽ trong cách tiếp cận của giới luật sư, thẩm phán và bác sĩ tâm thần học pháp y!
+Nhiều bang tại Hoa Kỳ đã bắt đầu bổ sung các chương trình đào tạo chuyên sâu về rối loạn tâm thần chu sinh cho bồi thẩm đoàn và cơ quan công tố!
+Họ nhận ra rằng việc một người mẹ gọi điện báo cảnh sát ngay sau khi gây án không đồng nghĩa với việc bà ta có đủ năng lực nhận thức đúng sai tại thời điểm xảy ra bi kịch!
+Đặc biệt, các bệnh viện sản khoa hiện nay đã tăng cường sàng lọc trầm cảm và loạn thần sau sinh ngay từ những tuần đầu tiên!
+Sự phối hợp giữa y tế cộng đồng và tư pháp hình sự đang dần thu hẹp khoảng trống chết người từng tồn tại suốt nhiều thập kỷ!
+
+**HOST** *(Lời chuyển hồi)*:
+Khoa học pháp y không chỉ đi tìm sự thật trong quá khứ, mà còn mở đường cho những cải cách nhân văn để bảo vệ tương lai!
+Hãy cùng nhìn lại những bài học thức tỉnh và các dấu hiệu cảnh báo đỏ quan trọng nhất trong phần kết của Tập một trăm lẻ hai!
+Những kiến thức này có thể giúp bạn nhận diện sớm cơn bão tâm lý đang âm thầm hình thành ở những người thân xung quanh mình!
+Đừng bao giờ bỏ qua bất kỳ tín hiệu cầu cứu nào dù là nhỏ nhất!
+Và hãy luôn nhớ rằng sự thấu cảm đúng lúc có thể cứu sống cả một gia đình!
+Mỗi sự quan tâm chân thành hôm nay sẽ ngăn chặn một bi kịch đau lòng vào ngày mai!
+Hãy cùng lắng nghe phần tổng kết ngay sau đây!
 
 ---
 

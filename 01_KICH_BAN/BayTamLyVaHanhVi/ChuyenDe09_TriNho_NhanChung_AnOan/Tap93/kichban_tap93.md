@@ -232,6 +232,65 @@ Sự cẩn trọng đó chính là biểu hiện cao nhất của sự chuyên n
 Nó tạo dựng niềm tin vững chắc giữa nhân dân và lực lượng thực thi pháp luật.
 Công lý không còn là khẩu hiệu xa vời mà hiện hữu trong từng hành động cụ thể!
 
+**ĐIỀU TRA VIÊN** *(Bổ sung kết cục lịch sử của hai vụ án Guy Paul Morin và Richard Jewell)*:
+Để quý vị thấy rõ cái giá khủng khiếp của Tầm nhìn đường hầm trong cả hai hồ sơ này:
+Trong vụ án Guy Paul Morin tại Canada, sau khi kết quả ADN năm 1995 chứng minh anh hoàn toàn vô tội:
+Ủy ban Điều tra Công khai Kaufman công bố báo cáo năm 1997 đã dùng cụm từ "Tầm nhìn đường hầm ở mức độ kinh hoàng nhất" để chỉ trích cơ quan điều tra và công tố viên.
+Phải đến tháng mười năm 2020 — tức hai mươi lăm năm sau khi Morin được minh oan và ba mươi sáu năm sau ngày cô bé Christine Jessop mất tích — cảnh sát Toronto mới dùng công nghệ phả hệ di truyền để xác định hung thủ thực sự là Calvin Hoover, một người quen của gia đình nạn nhân đã tự sát năm 2015!
+Còn với Richard Jewell tại Thế vận hội Atlanta 1996:
+Chỉ ba ngày sau vụ nổ bom làm hai người thiệt mạng và hơn một trăm mười người bị thương, tên của người bảo vệ dũng cảm đã bị rò rỉ cho báo chí và bị truyền thông biến thành "kẻ đánh bom muốn làm anh hùng".
+Suốt ba tháng trời bị bủa vây bởi ống kính truyền thông, mãi đến ngày 26 tháng 10 năm 1996, Bộ Tư pháp Mỹ mới chính thức gửi thư xác nhận Jewell không còn là nghi phạm.
+Kẻ đánh bom thực sự là Eric Rudolph mãi đến năm 2003 mới bị bắt giữ.
+Dù thắng nhiều vụ kiện phỉ báng, nhưng áp lực tâm lý kéo dài đã tàn phá sức khỏe của Richard Jewell, khiến anh qua đời năm 2007 khi mới bốn mươi bốn tuổi!
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế "Neo nhận thức" và "Áp lực giải quyết án điểm")*:
+Tại sao những điều tra viên giàu kinh nghiệm lại dễ rơi vào Tầm nhìn đường hầm đến vậy?
+Câu trả lời nằm ở hai lực đẩy tâm lý song hành:
+Thứ nhất là áp lực giải quyết các vụ án gây chấn động dư luận, khiến não bộ tìm kiếm một "câu chuyện khép kín" nhanh nhất thay vì kiên nhẫn kiểm chứng từng giả thuyết.
+Thứ hai là "Hiệu ứng Neo nhận thức" (Anchoring Bias): Khi một đặc điểm kỳ lạ của nghi phạm — như vẻ ngoài trầm lặng của Guy Paul Morin hay sự nhiệt tình quá mức của Richard Jewell — trở thành điểm neo ban đầu:
+Mọi bằng chứng ngoại phạm sau đó đều bị bộ não tự động gạt bỏ hoặc diễn giải ngược lại để bảo vệ giả thuyết đầu tiên!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - suy ngẫm về trách nhiệm của truyền thông)*:
+Điều khiến tôi rùng mình nhất là cách truyền thông có thể kết án một người vô tội chỉ trong vài ngày trước khi có bất kỳ bản án nào của tòa án!
+Nếu không có sự tỉnh táo, chính công chúng chúng ta cũng trở thành bồi thẩm đoàn mù quáng tiếp tay cho sự bất công đó.
+
+**ĐIỀU TRA VIÊN** *(Giới thiệu cơ chế "Phản biện Đỏ" - Red Team Review trong điều tra)*:
+Để chống lại Tầm nhìn đường hầm trong các vụ án lớn, nhiều cơ quan điều tra tiên tiến hiện nay áp dụng cơ chế "Phản biện Đỏ" (Red Team Review):
+Một nhóm điều tra viên độc lập, chưa từng tiếp xúc với hồ sơ ban đầu, sẽ được mời vào đọc lại toàn bộ chứng cứ với nhiệm vụ duy nhất là tìm cách BÁC BỎ giả thuyết hiện tại của nhóm điều tra chính!
+Họ phải đặt câu hỏi: "Nếu nghi phạm này vô tội thì mọi chứng cứ hiện có sẽ được giải thích như thế nào?".
+Chỉ khi giả thuyết buộc tội đứng vững trước mọi mũi tấn công phản biện sắc bén nhất, hồ sơ mới được phép chuyển sang viện kiểm sát!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung góc nhìn về sự khiêm nhường trí tuệ)*:
+Trong tâm lý học nhận thức, điều này được gọi là "Sự khiêm nhường trí tuệ" (Intellectual Humility):
+Người điều tra giỏi nhất không phải là người không bao giờ mắc sai lầm, mà là người luôn chủ động tìm kiếm những bằng chứng có thể chứng minh mình đang sai!
+Khi cái tôi cá nhân được đặt xuống dưới sự thật khách quan, công lý mới thực sự được bảo vệ!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - ấn tượng với cơ chế Red Team)*:
+Cơ chế Phản biện Đỏ nghe thật sự thông minh và nhân văn!
+Giá như trong vụ án của Guy Paul Morin hay Richard Jewell năm xưa cũng có một nhóm phản biện độc lập như vậy thì bi kịch đã không xảy ra!
+
+**HOST** *(Chuyển ý)*:
+Đúng vậy, sự phản biện độc lập chính là liều thuốc giải độc hữu hiệu nhất cho căn bệnh Tầm nhìn đường hầm!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về vai trò của báo cáo Kaufman)*:
+Thưa anh Sói, sau báo cáo chấn động của Ủy ban Kaufman năm 1997, hệ thống tư pháp Canada đã thay đổi cụ thể những gì để ngăn chặn các vụ án oan tương tự vụ Guy Paul Morin ạ?
+
+**ĐIỀU TRA VIÊN** *(Giải đáp về cải cách hậu Kaufman)*:
+Báo cáo Kaufman đã đưa ra hơn một trăm kiến nghị cải cách mang tính lịch sử!
+Đáng chú ý nhất là việc siết chặt tối đa việc sử dụng lời khai của "tù nhân chỉ điểm" (jailhouse informants) — vốn là một trong những nguyên nhân chính đẩy Guy Paul Morin vào tù oan!
+Đồng thời, các giám định viên pháp y bị cấm tuyệt đối việc đưa ra những kết luận phóng đại vượt quá giới hạn khoa học của mẫu tóc hay sợi vải!
+Các công tố viên cũng được đào tạo bắt buộc về nghĩa vụ công khai toàn bộ chứng cứ có lợi cho bị cáo, thay vì giấu nhẹm chúng để chạy theo thành tích kết án!
+
+**CHUYÊN GIA TÂM LÝ** *(Nhấn mạnh bài học)*:
+Một hệ thống tư pháp trưởng thành là hệ thống biết tự soi gương và sửa sai từ chính những vết thương đau đớn nhất của quá khứ!
+Khi quy trình được chuẩn hóa, thiên kiến cá nhân sẽ không còn đất sống!
+
+**HOST** *(Chuyển ý)*:
+Sự minh bạch và trách nhiệm giải trình chính là hai trụ cột giữ cho cán cân công lý không bao giờ bị nghiêng lệch!
+Mỗi điều tra viên khi cầm hồ sơ vụ án đều phải tự nhắc mình về trách nhiệm thiêng liêng đối với tự do và danh dự của một con người!
+Không một áp lực dư luận hay thành tích phá án nào được phép che mờ sự thật khách quan!
+Hãy luôn giữ cho ngọn đèn của sự khiêm nhường trí tuệ soi sáng mọi bước đi của công lý!
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG "CHỐNG THIÊN KIẾN ĐIỀU TRA"

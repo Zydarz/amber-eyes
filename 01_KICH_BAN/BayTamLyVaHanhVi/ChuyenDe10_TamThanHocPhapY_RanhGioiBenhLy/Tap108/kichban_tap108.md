@@ -102,6 +102,26 @@ Họ nhớ từng kỷ niệm tuổi thơ với cha mẹ, nhưng họ khẳng đ
 Điều này khiến các điều tra viên thiếu kinh nghiệm rất dễ lầm tưởng rằng đối tượng hoàn toàn tỉnh táo và đang giở trò xảo quyệt!
 Cần phải có sự tham gia ngay từ đầu của các chuyên gia tâm thần học pháp y để tránh oan sai và xử lý đúng bản chất vụ việc!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải mã cơ chế ngắt kết nối thần kinh giữa FFA và Hạch hạnh nhân)*:
+Để hiểu tại sao một người lại có thể nhìn thẳng vào mặt người thân ruột thịt và khẳng định đó là kẻ mạo danh, chúng ta phải đi sâu vào giải phẫu học não bộ!
+Hội chứng Capgras được bác sĩ tâm thần người Pháp Joseph Capgras mô tả lần đầu tiên vào năm một nghìn chín trăm hai mươi ba!
+Trong não bộ bình thường, quá trình nhận diện một người thân yêu diễn ra qua hai con đường song song:
+Con đường thứ nhất đi qua vùng nhận diện khuôn mặt hình thoi ở thùy thái dương — gọi tắt là FFA — giúp mắt và não nhận ra: "Gương mặt này có đầy đủ đường nét giống hệt mẹ tôi hoặc vợ tôi!"
+Con đường thứ hai đi thẳng tới hệ viền và hạch hạnh nhân — nơi tạo ra phản ứng cảm xúc ấm áp, quen thuộc và nhịp tim đặc trưng mỗi khi ta nhìn thấy người thương!
+Ở bệnh nhân mắc hội chứng Capgras, vùng FFA vẫn hoạt động hoàn toàn bình thường, nhưng đường dẫn truyền thần kinh nối từ vùng nhận diện khuôn mặt sang hạch hạnh nhân lại bị đứt gãy do chấn thương sọ não, đột quỵ, sa sút trí tuệ hoặc rối loạn tâm thần!
+Kết quả là người bệnh nhìn thấy một khuôn mặt giống hệt người thân, nhưng bên trong lồng ngực lại hoàn toàn trống rỗng, không có bất kỳ cảm giác thân thuộc nào!
+Để lý giải cho sự mâu thuẫn kinh hoàng này, bộ não logic đã tự tạo ra một lời giải thích hoang tưởng: "Người này trông giống hệt người thân của tôi, nhưng tôi không cảm thấy tình cảm gì cả — vậy chắc chắn đây là một kẻ mạo danh hoàn hảo!"
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - rùng mình trước cơ chế lý giải của não bộ)*:
+Thật đáng sợ khi chính sự cố gắng tìm kiếm logic của bộ não lại đẩy con người vào một cơn ác mộng hoang tưởng như vậy!
+Nhưng thưa chuyên gia, liệu có cách nào để kiểm chứng một người đang thực sự bị đứt gãy kết nối thần kinh hay chỉ đang giả vờ mắc hội chứng Capgras để trốn tội không?
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - giải thích phép đo điện dẫn da trong giám định pháp y)*:
+Trong giám định tâm thần học pháp y, các nhà khoa học sử dụng một phép đo sinh lý cực kỳ khách quan gọi là "phản ứng điện dẫn da"!
+Khi một người bình thường nhìn thấy ảnh của người thân, hệ thần kinh tự chủ sẽ lập tức phản ứng bằng một sự thay đổi điện dẫn nhỏ trên bề mặt da do cảm xúc dâng lên!
+Ngược lại, ở bệnh nhân Capgras thực thụ, đường biểu đồ điện dẫn da khi nhìn ảnh người thân lại phẳng lặng hệt như khi nhìn ảnh một người xa lạ hoàn toàn!
+Phản ứng sinh lý vô thức này là thứ không một kẻ diễn kịch tài ba nào có thể tự ý kiểm soát hay làm giả được!
+
 ---
 
 [BGM: Âm thanh u tối, nặng nề, tiếng đồng hồ tích tắc báo hiệu sự leo thang hoang tưởng]
@@ -205,6 +225,46 @@ Khi bệnh nhân Capgras được điều trị bằng thuốc chống loạn th
 Tuy nhiên, giai đoạn phục hồi nhận thức lại là thời điểm nguy hiểm nhất đối với tâm lý của họ!
 Khi nhận ra người mình đã tấn công chính là cha mẹ hoặc người bạn đời thân yêu, cơn sang chấn tâm lý tội lỗi có thể dẫn đến nguy cơ tự sát cực kỳ cao!
 Họ cần được giám sát chặt chẽ và nâng đỡ tinh thần liên tục từ đội ngũ y tế chuyên nghiệp!
+
+**HOST** *(Lời tổng kết về ranh giới an toàn và trách nhiệm pháp lý)*:
+Từ góc độ pháp đình, hội chứng Capgras luôn đặt ra những thách thức lớn về trách nhiệm hình sự theo quy tắc M'Naghten!
+Bởi vì người bệnh tấn công nạn nhân trong niềm tin tuyệt đối rằng họ đang tự vệ trước một kẻ xâm nhập giả dạng!
+Do đó, việc phát hiện sớm dấu hiệu người thân bỗng nhiên xa lánh, nghi ngờ danh tính của chính bạn đời hay cha mẹ mình là vô cùng cấp thiết để can thiệp y khoa trước khi bạo lực xảy ra!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - chia sẻ cách giao tiếp an toàn với người mắc hội chứng Capgras)*:
+Khi một thành viên trong gia đình bộc lộ hoang tưởng Capgras, sai lầm lớn nhất của người thân là cố gắng tranh cãi gay gắt để chứng minh "Tôi là người thật đây mà"!
+Việc tranh cãi trực diện chỉ khiến người bệnh cảm thấy bị đe dọa và càng tin rằng "kẻ mạo danh" đang cố tình thao túng mình!
+Thay vào đó, hãy giữ khoảng cách an toàn, sử dụng giọng nói nhẹ nhàng, đồng cảm với nỗi sợ hãi của họ và nhanh chóng đưa họ đến cơ sở y tế chuyên khoa thần kinh hoặc tâm thần!
+Việc điều trị bằng thuốc chống loạn thần kết hợp với xử lý các tổn thương não nền sẽ giúp tái thiết lập sự ổn định nhận thức cho người bệnh!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - cảm nhận về sự kỳ diệu và mong manh của não bộ)*:
+Qua tập phim này, tôi mới thấy bộ não con người giống như một cỗ máy tinh vi đến mức chỉ một sợi dây kết nối nhỏ giữa vùng nhận diện khuôn mặt và hạch hạnh nhân bị đứt gãy cũng có thể biến người thân yêu nhất thành kẻ lạ mặt!
+Sự thấu hiểu khoa học thần kinh giúp chúng ta nhìn nhận các bệnh nhân tâm thần với ánh mắt nhân văn hơn, nhưng cũng không bao giờ được lơ là trước những nguy cơ an toàn!
+Bởi vì khi ranh giới giữa người thân và kẻ lạ bị xóa nhòa trong tâm trí, ngôi nhà bình yên nhất cũng có thể trở thành nơi nguy hiểm nhất!
+Sự cảnh giác và can thiệp y khoa sớm luôn là giải pháp nhân đạo và an toàn nhất cho cả người bệnh lẫn gia đình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về các hội chứng nhận diện sai khác liên quan đến Capgras)*:
+Thưa chuyên gia, ngoài hội chứng Capgras tin rằng người thân bị thay thế bởi kẻ mạo danh, trong tâm thần học còn có hội chứng nào tương tự như vậy không?
+Tôi rất tò mò muốn biết thêm về cách bộ não con người có thể tạo ra những sai lệch nhận thức kỳ lạ đến thế!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giới thiệu ngắn gọn về Hội chứng Fregoli)*:
+Có một hội chứng đối lập rất thú vị với Capgras được gọi là Hội chứng Fregoli!
+Nếu người mắc Capgras nhìn người thân quen và nghĩ đó là kẻ lạ mặt mạo danh, thì người mắc Hội chứng Fregoli lại nhìn những người hoàn toàn xa lạ trên phố và tin rằng tất cả họ đều là cùng một người quen đang cải trang để theo dõi mình!
+Cả hai hội chứng này đều nằm trong nhóm Rối loạn nhận diện sai hoang tưởng, xuất phát từ sự tổn thương các đường dẫn truyền kết nối giữa vùng nhận diện thị giác và trung tâm xử lý cảm xúc!
+Điều này một lần nữa chứng minh rằng nhận thức của chúng ta về thế giới không chỉ phụ thuộc vào đôi mắt, mà phụ thuộc vào sự hòa hợp tuyệt đối của hàng tỷ kết nối thần kinh bên trong não bộ!
+Chỉ cần một mắt xích nhỏ bị đứt gãy, thực tại quen thuộc bỗng chốc biến thành một thế giới đầy rẫy sự đe dọa!
+
+**HOST** *(Lời chuyển hồi)*:
+Khoa học thần kinh đã giúp chúng ta giải mã những bí ẩn tưởng chừng như siêu nhiên của tâm trí con người!
+Nhưng hiểu để thương cảm chưa đủ, chúng ta còn phải hiểu để biết cách tự bảo vệ mình và người thân!
+Hãy cùng bước vào phần tổng kết những bài học sinh tồn quan trọng nhất của Tập một trăm lẻ tám!
+Những nguyên tắc này sẽ giúp bạn nhận diện sớm các dấu hiệu bất thường về thần kinh ở những người xung quanh!
+Đừng bao giờ bỏ qua khi thấy người thân có những thay đổi đột ngột về cách nhìn nhận gia đình!
+Sự quan tâm kịp thời của bạn có thể ngăn chặn một thảm kịch trước khi nó kịp xảy ra!
+Hãy luôn giữ liên kết chặt chẽ với các bác sĩ chuyên khoa khi phát hiện dấu hiệu hoang tưởng!
+Sự thấu hiểu và hành động sớm chính là chìa khóa bảo vệ bình yên cho ngôi nhà của bạn!
+Mỗi gia đình đều cần trang bị kiến thức cơ bản về sức khỏe tâm thần để ứng phó kịp thời!
+Hãy cùng lắng nghe phần kết ngay sau đây!
 
 ---
 

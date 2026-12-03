@@ -247,6 +247,43 @@ Bây giờ tôi hiểu rằng nếu bản thân chẳng may rơi vào tình hu�
 Điều quan trọng nhất là bảo toàn mạng sống, cúi đầu hợp tác, chứ không được liều lĩnh cố nhìn trừng trừng vào kẻ cướp để rồi nhớ sai hoặc kích động hắn!
 Sự an toàn của bản thân luôn phải đặt lên hàng đầu!
 
+**ĐIỀU TRA VIÊN** *(Mở rộng chi tiết giải oan của Ronald Cotton và cuộc cải cách từ cuốn sách Picking Cotton)*:
+Để quý vị thấy rõ hơn sức mạnh của khoa học pháp y và lòng vị tha trong vụ án Ronald Cotton:
+Năm 1985, Ronald Cotton bị kết án tù chung thân chỉ vì lời khai đầy tự tin của Jennifer Thompson, dù lúc đó chưa có công nghệ xét nghiệm ADN.
+Anh đã phải ngồi tù oan suốt mười năm rưỡi trời trong tuyệt vọng.
+Mãi đến năm 1995, khi kỹ thuật phân tích ADN được áp dụng để kiểm tra lại mẫu vật chứng năm xưa:
+Kết quả khẳng định 100% Ronald Cotton vô tội, và kẻ thủ ác thực sự chính là Bobby Poole — một phạm nhân khác sau đó đã thú nhận toàn bộ hành vi phạm tội!
+Điều kỳ diệu nhất xảy ra sau khi Cotton được trả tự do:
+Thay vì oán hận, Ronald Cotton và Jennifer Thompson đã gặp lại nhau, tha thứ cho nhau và trở thành những người bạn thân thiết.
+Năm 2010, họ cùng nhau xuất bản cuốn hồi ký bán chạy nhất của tờ New York Times mang tên "Picking Cotton".
+Không chỉ dừng lại ở trang sách, cả hai đã đi khắp nước Mỹ để diễn thuyết trước các thẩm phán, cảnh sát và bồi thẩm đoàn về sự nguy hiểm của việc tin tưởng mù quáng vào trí nhớ nhân chứng!
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích cơ chế sinh học của Hiệu ứng Vũ khí và giải pháp nhận diện mù đôi)*:
+Dưới góc độ khoa học thần kinh, khi một con dao hay họng súng xuất hiện:
+Hệ thống hạch hạnh nhân (Amygdala) trong não bộ lập tức kích hoạt phản ứng chiến-hay-chạy (Fight-or-Flight).
+Toàn bộ nguồn lực thị giác và sự chú ý bị thu hẹp lại như một ống kính zoom, khóa chặt vào nguồn đe dọa trực tiếp là món vũ khí, khiến vùng vỏ não xử lý khuôn mặt không thể mã hóa đủ dữ liệu.
+Chính vì vậy, từ vụ án Ronald Cotton, hệ thống tư pháp hiện đại đã thúc đẩy mạnh mẽ quy chuẩn "Nhận diện tuần tự mù đôi" (Double-Blind Sequential Lineup):
+Người điều hành buổi nhận diện hoàn toàn không biết ai là nghi phạm chính để tránh vô tình phát ra tín hiệu gật đầu hay khích lệ như "Đúng người chúng tôi đang nghi ngờ rồi".
+Đồng thời, nhân chứng được xem từng bức ảnh một cách độc lập, thay vì xếp hàng loạt ảnh cạnh nhau để rồi chọn ra "người trông giống nhất"!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - cảm phục tinh thần sửa sai)*:
+Mười năm rưỡi thanh xuân trong tù mà vẫn có thể tha thứ cho người đã vô tình đẩy mình vào ngục tối, Ronald Cotton thực sự có một trái tim quá vĩ đại!
+Và chính sự dũng cảm đối diện với sai lầm của Jennifer Thompson đã giúp thay đổi cả một quy trình tư pháp để cứu những người vô tội khác.
+
+**HOST** *(Mở rộng góc nhìn về trách nhiệm của hệ thống)*:
+Quý vị thấy đấy, trong vụ án Ronald Cotton, không hề có một nhân chứng nào gian dối hay ác ý!
+Jennifer Thompson là một nạn nhân dũng cảm, khao khát tìm ra kẻ thủ ác để bảo vệ cộng đồng.
+Nhưng chính sự thiếu hiểu biết của hệ thống tư pháp năm 1984 về Hiệu ứng Vũ khí và quy trình nhận diện đã biến lòng dũng cảm của cô thành bản án oan mười năm rưỡi cho một người vô tội!
+
+**CHUYÊN GIA TÂM LÝ** *(Bổ sung lời khuyên cho nhân chứng)*:
+Các nghiên cứu tâm lý học nhận thức ngày nay cũng khuyến cáo rằng:
+Khi một nhân chứng đã từng đối mặt với vũ khí, cơ quan điều tra phải đánh giá mức độ tự tin của họ ngay tại thời điểm nhận diện lần đầu tiên — trước khi bất kỳ phản hồi nào được đưa ra!
+Bởi vì chỉ một cái gật đầu hay một lời khen ngợi của cảnh sát sau buổi nhận diện cũng đủ làm phồng sự tự tin giả tạo lên gấp nhiều lần!
+
+**ĐIỀU TRA VIÊN** *(Khẳng định quy chuẩn mới)*:
+Hiện nay, nhiều bang tại Hoa Kỳ và các nước phát triển đã bắt buộc ghi hình toàn bộ quá trình nhận diện nhân chứng để làm bằng chứng minh bạch trước tòa!
+Không một chi tiết nhỏ nào được phép diễn ra trong bóng tối của sự mập mờ!
+
 ---
 
 ## HỒI 5: TỔNG KẾT, BÀI HỌC CẢNH GIÁC VÀ BỘ CẨM NANG "ỨNG PHÓ HIỆU ỨNG VŨ KHÍ"

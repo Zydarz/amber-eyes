@@ -63,6 +63,58 @@ Giai đoạn 1 (Tiểu học): Đứa trẻ không thể ngồi yên, hay quên 
 Giai đoạn 2 (Trung học): Sự chỉ trích triền miên phá hủy hoàn toàn lòng tự trọng của đứa trẻ. Em chán ghét trường học, bỏ học và tìm đến những nhóm bạn cá biệt ngoài xã hội — nơi sự liều lĩnh và bốc đồng của em lại được tung hô là "dũng cảm"!
 Giai đoạn 3 (Tự chữa lành bằng chất kích thích): Vì bộ não luôn "đói Dopamine" và bức bối, rất nhiều thanh thiếu niên ADHD không được điều trị đã vô tình rơi vào bẫy "Tự điều trị" (Self-Medication) bằng rượu bia, thuốc lá và ma túy!
 Và chính sự kết hợp giữa bốc đồng bẩm sinh, bỏ học và lạm dụng chất kích thích mới là cây cầu trực tiếp dẫn đến những vụ ẩu đả, trộm cắp và xung đột pháp luật!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung số liệu từ Nghiên cứu Toàn dân Thụy Điển của Paul Lichtenstein — NEJM 2012)*:
+Để kiểm chứng mối liên hệ giữa điều trị y khoa và hành vi phạm pháp, hãy nhìn vào công trình chấn động của Giáo sư Paul Lichtenstein và các cộng sự tại Viện Karolinska, công bố trên Tạp chí Y học New England năm 2012!
+Nhóm nghiên cứu đã sử dụng hệ thống sổ bộ quốc gia Thụy Điển để theo dõi liên tục **25.656 bệnh nhân** được chẩn đoán mắc ADHD trong suốt 4 năm, từ 2006 đến 2009!
+Điểm xuất sắc nhất của nghiên cứu này là thiết kế so sánh nội cá thể: các nhà khoa học so sánh tỷ lệ phạm tội của **chính cùng một người** trong giai đoạn họ dùng thuốc điều trị ADHD với giai đoạn họ ngưng dùng thuốc!
+Cách làm này loại bỏ hoàn toàn các yếu tố gây nhiễu như hoàn cảnh gia đình, di truyền hay thu nhập!
+Kết quả thống kê đã mang lại một thông điệp vô cùng rõ ràng:
+Trong giai đoạn nghiên cứu, hơn một phần ba nam giới — tức 37 phần trăm — và 15 phần trăm nữ giới mắc ADHD từng bị kết án ít nhất một tội danh khi không được kiểm soát tốt!
+Thế nhưng, trong những khoảng thời gian bệnh nhân tuân thủ dùng thuốc điều trị ADHD, tỷ lệ phạm tội đã giảm mạnh tới **32 phần trăm ở nam giới** và giảm tới **41 phần trăm ở nữ giới**!
+Mức giảm ấn tượng này duy trì ổn định bất kể loại thuốc sử dụng hay mức độ nghiêm trọng của hành vi!
+Con số biết nói ấy chứng minh rằng: khi bộ não "đói Dopamine" được hỗ trợ đúng cách về mặt y khoa, chiếc phanh lý trí sẽ hoạt động trở lại và ngăn chặn hàng nghìn bi kịch pháp lý trước khi chúng kịp xảy ra!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - xúc động trước giá trị của việc chẩn đoán và điều trị sớm)*:
+Giảm tới 32 phần trăm ở nam và 41 phần trăm ở nữ chỉ nhờ việc điều trị đúng cách — đó thực sự là một phép màu của y học hiện đại!
+Điều đó cho thấy biết bao nhiêu thanh thiếu niên bị gắn mác "hư hỏng" ngoài kia thực chất chỉ đang cần một sự chẩn đoán đúng và một bàn tay nâng đỡ kịp thời!
+Nếu gia đình và nhà trường nhận ra sớm những dấu hiệu thiếu hụt Dopamine thay vì dùng đòn roi và sự sỉ nhục, chúng ta đã có thể cắt đứt "Hiệu ứng Thác đổ Thất bại" ngay từ bậc tiểu học!
+Điều trị ADHD không phải là biến một đứa trẻ thành người máy, mà là giúp em ấy có lại chiếc kính điều chỉnh tiêu cự để nhìn rõ thế giới và làm chủ cuộc đời mình!
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết thông điệp y khoa)*:
+Hoàn toàn chính xác! Một xã hội văn minh không trừng phạt trẻ em vì những khiếm khuyết sinh học mà các em không tự chọn!
+Thay vào đó, chúng ta dùng tri thức y khoa và lòng thấu cảm để mở đường cho các em hòa nhập và phát triển đúng với tiềm năng của mình!
+Mỗi ca ADHD được phát hiện và hỗ trợ đúng lúc là một cuộc đời được cứu khỏi vòng xoáy của sự tự ti, chất kích thích và xung đột pháp luật!
+Hãy nhìn nhận ADHD như một sự khác biệt về sinh học thần kinh cần được thấu hiểu và điều trị bài bản, chứ không phải một khiếm khuyết đạo đức!
+Khi người lớn thay đổi góc nhìn, chúng ta sẽ mở ra cánh cửa tương lai tươi sáng hơn cho hàng triệu trẻ em trên toàn thế giới!
+Đó là trách nhiệm của y học, giáo dục và của chính mỗi gia đình chúng ta!
+Đừng để sự thiếu hiểu biết vô tình đẩy một đứa trẻ thông minh nhưng bốc đồng vào ngõ cụt!
+Hãy lắng nghe, đồng hành và tìm kiếm sự hỗ trợ chuyên môn ngay khi nhận thấy những dấu hiệu đầu tiên!
+Sự can thiệp sớm luôn là chìa khóa vàng để biến năng lượng bốc đồng thành sức sáng tạo tích cực!
+
+**HOST** *(Bổ sung góc nhìn về những điểm mạnh tiềm ẩn của người mắc ADHD khi được định hướng đúng)*:
+Thưa quý vị, có một sự thật ít người biết về ADHD:
+Nhiều doanh nhân thành đạt, nghệ sĩ tài hoa, vận động viên đỉnh cao và nhà phát minh nổi tiếng trên thế giới cũng từng được chẩn đoán mắc ADHD!
+Khi năng lượng dồi dào và khả năng tư duy đột phá của bộ não ADHD được đặt vào đúng môi trường phù hợp — nơi có sự thấu hiểu, cấu trúc rõ ràng và điều trị y khoa hợp lý — nó trở thành một siêu năng lực sáng tạo!
+Ngược lại, chỉ khi bị bỏ mặc, bị trừng phạt sai cách và rơi vào vòng xoáy tự ti, nguồn năng lượng ấy mới bị đẩy sang hướng bốc đồng nguy hiểm!
+Ranh giới giữa một người kiến tạo tài năng và một cá nhân xung đột với pháp luật đôi khi chỉ nằm ở việc có được phát hiện và hỗ trợ đúng lúc hay không!
+Vì vậy, thông điệp quan trọng nhất mà Tập 118 muốn gửi đến quý vị là:
+Đừng bao giờ vội vàng gắn nhãn "hư hỏng" hay "vô kỷ luật" lên một đứa trẻ hiếu động quá mức!
+Hãy đưa em đến gặp bác sĩ chuyên khoa tâm thần nhi hoặc chuyên gia tâm lý học đường để được đánh giá khoa học!
+Phát hiện sớm ADHD không phải là để dán nhãn bệnh tật, mà là để trao cho đứa trẻ chiếc chìa khóa hiểu về chính bộ não của mình!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - chia sẻ sự đồng cảm sâu sắc)*:
+Nghe Host chia sẻ về mặt tích cực của bộ não ADHD khi được định hướng đúng, tôi thực sự thấy rất cảm động!
+Xã hội chúng ta đôi khi quá khắt khe với những đứa trẻ không chịu ngồi yên theo khuôn mẫu!
+Nếu mỗi thầy cô giáo và mỗi bậc phụ huynh đều có kiến thức cơ bản về ADHD, chắc chắn sẽ có rất nhiều cuộc đời được cứu vớt khỏi sự tự ti và lầm lỡ!
+Khoa học thần kinh một lần nữa nhắc nhở chúng ta rằng: Thấu hiểu luôn là bước đầu tiên của sự giáo dục đúng đắn!
+Hãy kiên nhẫn hơn với những sự khác biệt về thần kinh của trẻ em xung quanh mình!
+Bởi vì đằng sau sự bốc đồng đó có thể là một tài năng đang chờ được khai phá đúng cách!
+Mỗi đứa trẻ đều xứng đáng được lắng nghe và hỗ trợ thay vì bị đẩy ra ngoài lề xã hội!
+Hãy cùng nhau xây dựng một môi trường học đường thân thiện và thấu cảm hơn cho mọi trẻ em!
+Kiến thức đúng đắn hôm nay sẽ thay đổi số phận của cả một thế hệ ngày mai!
+Xin hãy chia sẻ những thông tin khoa học này đến với nhiều phụ huynh và giáo viên hơn nữa!
+Bởi vì một sự thấu hiểu đúng lúc có thể thay đổi hoàn toàn quỹ đạo cuộc đời của một con người!
 Các nhà tâm lý học phát triển còn chỉ ra một hiện tượng cực kỳ đau lòng ở trẻ em mắc ADHD gọi là "Chứng Nhạy cảm Cực đoan với Sự Từ chối" (Rejection Sensitive Dysphoria - RSD)!
 Trước năm 12 tuổi, một đứa trẻ mắc ADHD không được chẩn đoán sẽ phải nghe trung bình nhiều hơn tới 20.000 lời chỉ trích, la mắng và chê bai so với một đứa trẻ bình thường!
 Hai mươi nghìn lời chê bai đó giống như hai mươi nghìn nhát dao khắc sâu vào tâm trí non nớt rằng: "Mình là kẻ thất bại, không ai yêu quý mình cả!".

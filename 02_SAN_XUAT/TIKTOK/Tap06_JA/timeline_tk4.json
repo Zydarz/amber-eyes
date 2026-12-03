@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TK4.01#1",
+    "vai": "H",
+    "start": 0.6,
+    "end": 6.68,
+    "pause": 0.4,
+    "text": "二十六人の遺体の真上で夕食をとり、熟睡する。捕食者の恐るべき区画化。",
+    "bg": "tk06_crawlspace_subterranean_tunnel",
+    "motion": "push",
+    "match_ratio": 0.355,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#2",
+    "vai": "H",
+    "start": 7.84,
+    "end": 13.1,
+    "pause": 0.5,
+    "text": "スコップを数回入れただけで、刑事の手は湿った土の中の布切れと人骨に触れた。",
+    "bg": "tk06_forensic_trowel_damp_soil",
+    "motion": "pan",
+    "match_ratio": 0.857,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#3",
+    "vai": "H",
+    "start": 13.98,
+    "end": 19.08,
+    "pause": 0.5,
+    "text": "客を招く居間と寝室のすぐ下に、集団墓地が広がっていたのだ。",
+    "bg": "tk06_crawlspace_trapdoor_opened",
+    "motion": "push",
+    "match_ratio": 0.741,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#4",
+    "vai": "D",
+    "start": 19.86,
+    "end": 25.54,
+    "pause": 0.5,
+    "text": "自宅の床下空間から、合計二十六体の遺体が密集した状態で発見された。",
+    "bg": "tk06_flashlight_beam_lime_dust",
+    "motion": "still",
+    "match_ratio": 0.742,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#5",
+    "vai": "C",
+    "start": 25.54,
+    "end": 32.46,
+    "pause": 0.5,
+    "text": "なぜ人間は、自ら作った墓場の上で何年も平穏に暮らせるのか？",
+    "bg": "tk06_gacy_house_daylight_winter",
+    "motion": "pull",
+    "match_ratio": 0.852,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#6",
+    "vai": "C",
+    "start": 32.46,
+    "end": 38.06,
+    "pause": 0.5,
+    "text": "その答えは、サイコパスの極端な「認知の区画化」にある。",
+    "bg": "tk06_compartmentalization_floor_section",
+    "motion": "push",
+    "match_ratio": 0.957,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#7",
+    "vai": "C",
+    "start": 38.86,
+    "end": 44.64,
+    "pause": 0.5,
+    "text": "ゲイシーは心の中に、決して交わることのない二つの独立した引き出しを作った。",
+    "bg": "tk06_two_faces_silhouette",
+    "motion": "still",
+    "match_ratio": 0.914,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#8",
+    "vai": "C",
+    "start": 44.8,
+    "end": 53.14,
+    "pause": 0.6,
+    "text": "地下で命を奪った後、シャワーを浴びて夕食をとり、何事もなかったかのように眠った。",
+    "bg": "tk06_crawlspace_subterranean_tunnel",
+    "motion": "pull",
+    "match_ratio": 0.622,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#9",
+    "vai": "H",
+    "start": 54.2,
+    "end": 58.76,
+    "pause": 0.6,
+    "text": "冷徹な心の壁が、親切な隣人と地下の怪物を完全に切り離していた。",
+    "bg": "tk06_gacy_house_daylight_winter",
+    "motion": "still",
+    "match_ratio": 0.69,
+    "interp": false
+  },
+  {
+    "id": "TK4.01#10",
+    "vai": "H",
+    "start": 60.68,
+    "end": 63.9,
+    "pause": 0.0,
+    "text": "認知の区画化の詳細な分析は第06話で。プロフィールのリンクから。",
+    "bg": "tk06_closing_rose_closed_dossier",
+    "motion": "still",
+    "match_ratio": 0.7,
+    "interp": false
+  }
+]
