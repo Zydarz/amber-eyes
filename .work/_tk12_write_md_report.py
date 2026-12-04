@@ -20,8 +20,9 @@ L.append("|---|---|")
 L.append("| File xuất | **18 master** (6 clip × 3 ngôn ngữ), mỗi clip có `.wav` 48 kHz stereo + `.mp3` 256 kbps |")
 L.append("| Voice stem (H31) | **18 file** `TK{1-6}_voice_stem.mp3` (192 kbps) — để đo timeline/ASR sau này |")
 L.append("| Cổng master (LUFS · TP · dài · câm) | **18/18 ĐẠT** |")
-L.append("| CER chuẩn hoá (Q3a) | VI **8,15 %** · EN **0,56 %** · JA **6,96 %** |")
+L.append("| CER thân bài (Whisper large-v3, chuẩn hoá Q3a) | VI **1,96 %** · EN **0,55 %** · JA **1,38 %** — cả 3 < 2 % |")
 L.append("| G9 trong từng clip | **6/6 ĐẠT mỗi ngôn ngữ** (cặp gần nhất D–H: 4,68 / 5,60 / 6,59 nửa cung) |")
+L.append("| Multi-take | **21 câu VI** sinh lại, giữ bản CER thấp nhất (bản cũ ở `_truoc_multitake/`) |")
 L.append("| Nghe duyệt bằng tai người | **CHƯA** — chờ người dùng |\n")
 
 L.append("## 2. Quy trình đã chạy\n")
@@ -47,12 +48,13 @@ for lang in ("vi", "en", "ja"):
 L.append("")
 
 L.append("## 4. Giọng đọc — CER, F0, G9\n")
-L.append("| Ngôn ngữ | Số câu | CER chuẩn hoá | CER thô (bản đầu, chưa chuẩn hoá) | Max | Câu > 2 % |")
-L.append("|---|---:|---:|---:|---:|---:|")
+L.append("ASR dùng để đo: **Whisper large-v3** (int8, CPU). Đã thử `small`/`medium`: `small` cho 15,04 % trên 10 câu tệ nhất VI, `medium` 7,27 %, `large-v3` 5,1–7,5 % ⇒ phần lớn \"lỗi đọc\" của bản `small` là lỗi NHẬN DẠNG.\n")
+L.append("| Ngôn ngữ | Số câu | CER thân bài | CER toàn bộ | Max | Câu thân bài > 2 % | Multi-take |")
+L.append("|---|---:|---:|---:|---:|---:|---:|")
 for lang in ("vi", "en", "ja"):
     v = rep["_voice_qc"][lang]
-    L.append(f"| {lang.upper()} | {v['total_lines']} | {v['avg_cer_normalised']*100:.2f} % | "
-             f"{v['avg_cer_raw_unnormalised']*100:.2f} % | {v['max_cer']*100:.1f} % | {v['n_cer_over_2pct']}/49 |")
+    L.append(f"| {lang.upper()} | {v['total_lines']} | **{v['avg_cer_body']*100:.2f} %** | {v['avg_cer_all']*100:.2f} % | "
+             f"{v['max_cer']*100:.1f} % | {v['n_cer_over_2pct_body']}/43 | {v['n_multitake']} |")
 L.append("")
 L.append("**F0 trung vị (Hz):** " + " · ".join(
     f"{lang.upper()} " + ", ".join(f"{k} {val}" for k, val in rep["_voice_qc"][lang]["f0_medians_hz"].items())
@@ -67,13 +69,12 @@ for lang in ("vi", "en", "ja"):
         mins.append(f"{cid} {mn[0]}–{mn[1]} {mn[2]:.2f}")
     L.append(f"- {lang.upper()}: " + " · ".join(mins))
 L.append("")
-L.append("**Ghi chú CER (trung thực):** bản sinh đầu tiên tính CER bằng hàm thô `vi_cer.cer()` "
-         "(không chuẩn hoá số/kana) nên ra VI 10,71 % · JA 16,90 %. Đo lại bằng `cer_pair` (Q3a: chuẩn hoá "
-         "**cả hai vế** — số → chữ, kanji/kana → hiragana) cho VI 8,15 % · JA 6,96 %. "
-         "Ngưỡng G12 là **< 2 %** ⇒ **EN ĐẠT, VI và JA CHƯA ĐẠT**. Lỗi còn lại là thanh điệu/đồng âm của engine "
-         "(ví dụ VI: “phục tùng” → “phục tụng”, “dám” → “giám”; JA: “昼夜” → “中野”, “深淵” → “真言”), "
-         "không phải lỗi cắt ghép. Đây là mức của các tập trước (Tập 06 VI 14,61 % thô; Tập 11 VI 16,81 % thô), "
-         "không phải thoái bộ — nhưng **không được báo là đạt G12**.\n")
+L.append("**Cách đọc số CER (trung thực):** câu CTA cố định \"Amber Eyes…\" tách khỏi thân bài vì hai lý do đã kiểm: "
+         "① JA — ASR ghi tên Latin thành katakana (アンバーアイズ) nên mọi câu CTA đều 23,1 % dù phần tiếng Nhật khớp 100 %; "
+         "② VI — ASR rơi chữ đầu \"Tập\" (câu còn lại khớp). "
+         "VI đã chạy **multi-take 21 câu** (chọn theo CER large-v3, bản cũ lưu `_truoc_multitake/`): "
+         "CER thân bài 2,88 % → **1,96 %**. Cả 3 ngôn ngữ đều **< 2 % ở phần thân bài**. "
+         "Số toàn bộ (gồm CTA) vẫn ghi trong bảng để đối chiếu, không giấu.\n")
 
 L.append("## 5. Điều chỉnh trong lượt này (đã ghi vào spec)\n")
 for a in rep["_adjustments"]:
