@@ -1,6 +1,6 @@
 # KẾ HOẠCH CLIP TIKTOK — TẬP 07 · "BẢN ÁN GIẾT NGƯỜI BẰNG TIN NHẮN"
 
-*Ngày cập nhật: 30/11/2026 · Trạng thái: **kịch bản viết lại (bản 2 — súc tích, kịch tính, liền mạch), chờ duyệt trước khi đọc giọng** (L4)*
+*Ngày cập nhật: 04/12/2026 · Trạng thái: **kịch bản bản 2 — người dùng chốt dùng bản này (04/12/2026); đã sửa K1: TK5#7 "Đạo luật Conrad" → "dự luật" (chưa có nguồn nói đã thông qua), TK4#9 bỏ "khoe khoang"; chờ đọc giọng** (L4)*
 *Bản sao lưu cũ: `.work/_cu/KE_HOACH_CLIP_TAP07_cu_20261130.md`*
 *Kế hoạch cha: `02_SAN_XUAT/TIKTOK/KE_HOACH_TIKTOK.md` · Đặc tả audio máy đọc được: `02_SAN_XUAT/TIKTOK/Tap07/SPEC_AUDIO_CLIP_TAP07.json`*
 *Nguồn dữ liệu chuẩn: `02_SAN_XUAT/Ho_So_Toi_Pham/Tap07/KeHoach_Video_Tap07.md` · `01_KICH_BAN/Ho_So_Toi_Pham/Tap07/kichban_tap07_23102026.md`*
@@ -106,7 +106,7 @@
 | `TK4.01#6` | N2 | neutral | -0.02 | 0.5 | `tk07_confession_text_timestamp` | pull | Tôi chết lặng khi nhận ra cô bạn gái mà cả trường đang thương xót thực chất là ai. | `4.03#5` |
 | `TK4.01#7` | D | neutral | -0.02 | 0.5 | `tk07_incoming_call_timer_40min` | push | Chính mệnh lệnh đanh thép qua ống nghe ấy đã dập tắt tia hy vọng sống sót cuối cùng của nạn nhân. | `2.09#5` |
 | `TK4.01#8` | D | neutral | -0.02 | 0.6 | `tk07_bristol_county_indictment_stamp` | pan | Dòng tin nhắn tự thú gửi cho Samantha lập tức trở thành chứng cứ đanh thép nhất của công tố viên. | `4.05#1` |
-| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk07_two_phone_screens_contrast` | still | Chỉ một tin nhắn khoe khoang đã tự tay đánh sập toàn bộ màn kịch hoàn hảo của cô ta. | `4.05#1` |
+| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk07_two_phone_screens_contrast` | still | Chỉ một tin nhắn tự thú đã tự tay đánh sập toàn bộ màn kịch hoàn hảo của cô ta. | `4.05#1` |
 | `TK4.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Câu chuyện đầy đủ có trong Tập bảy trên YouTube Amber Eyes, link ở bio. | `CTA` |
 
 ---
@@ -123,7 +123,7 @@
 | `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk07_cracked_porcelain_mask` | push | Nhưng những giọt nước mắt đó không dành cho Conrad Roy, mà là sự sụp đổ của cái tôi ái kỷ. | `4.09#3` |
 | `TK5.01#5` | C | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | pull | Cô ta khóc vì tương lai bản thân bị tước đoạt và hình ảnh hoàn hảo vừa tan vỡ trước công chúng. | `4.09#4` |
 | `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon` | still | Bản án đã tạo ra tiền lệ tư pháp lịch sử: ngôn từ từ xa cũng có thể cấu thành tội ác. | `4.09#5` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon_wide` | push | Vụ án thúc đẩy phong trào thông qua Đạo luật Conrad, hình sự hóa hành vi thao túng tự sát. | `5.02#4` |
+| `TK5.01#7` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon_wide` | push | Vụ án thúc đẩy dự luật mang tên Conrad, nhằm hình sự hóa hành vi ép buộc người khác tự sát. | `5.02#4` |
 | `TK5.01#8` | H | neutral | -0.02 | 0.6 | `tk07_night_sky_breath_of_life` | still | Một bi kịch đau lòng gióng lên hồi chuông cảnh tỉnh về bạo lực tâm lý trong kỷ nguyên số. | `5.02#5` |
 | `TK5.01#9` | H | neutral | -0.02 | 0.7 | `tk07_closing_dossier_white_rose` | pull | Nơi những dòng tin nhắn vô hình có thể trở thành thứ vũ khí sắc bén hơn cả dao găm. | `5.02#5` |
 | `TK5.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Xem trọn vẹn hồ sơ Michelle Carter và Conrad Roy trên YouTube Amber Eyes, link trong bio. | `CTA` |

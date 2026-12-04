@@ -36,6 +36,20 @@ Cấp độ 2: **Kẻ Phủ Nhận Thụ Động (The Passive Enabler)** — H�
 Cấp độ 3: **Kẻ Đồng Lõa Chủ Động (The Active Enabler)** — Họ biết rõ tội ác đã xảy ra nhưng vẫn chủ động che giấu chứng cứ, nói dối cơ quan điều tra, cung cấp chứng cứ ngoại phạm giả hoặc giúp hung thủ tẩu thoát!
 Cả Cấp độ 2 và Cấp độ 3 đều là mảnh đất màu mỡ giúp tội ác tồn tại âm thầm suốt nhiều năm mà không bị phát hiện!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - nền tảng tâm lý hiệu ứng người chứng kiến cho toàn tập)*:
+Năm 1968, John Darley và Bibb Latané làm một thí nghiệm nổi tiếng để giải thích: tại sao ta đứng yên khi chứng kiến một vụ án ngay trước mắt?
+Trong thí nghiệm ấy, các sinh viên nghe tiếng một người bị co giật trong phòng bên cạnh, và tin rằng mình ở một mình hoặc ở cùng nhóm với người khác.
+Kết quả thật đáng kinh ngạc: tám mươi lăm phần trăm người tin rằng mình là người duy nhất biết chuyện, và họ đã báo ngay lúc sự việc còn xảy ra.
+Nhưng con số ấy rơi xuống sáu mươi hai phần trăm khi họ tin có thêm một người nữa cùng nghe, và chỉ còn ba mươi mốt phần trăm khi có tới bốn người khác.
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - định danh hiệu ứng phân tán trách nhiệm trong hồ sơ điều tra)*:
+Trong hồ sơ điều tra, chúng tôi gọi đây là hiệu ứng phân tán trách nhiệm: khi biết còn người khác chứng kiến, mỗi người tự nhủ việc lên tiếng không phải của riêng mình.
+Điểm mấu chốt mà các bộ phim thường bỏ qua: hiệu ứng này giải thích vì sao ta im lặng, chứ không biện minh cho im lặng.
+Áp khung này vào gia đình, ta thấy một điều đáng suy nghĩ: không cần tận mắt nhìn tội ác mới im lặng, chỉ cần tin rằng người khác trong nhà sẽ xử lý.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - đặt câu hỏi về ranh giới giữa lời chưa biết và lời không nói)*:
+Vậy câu hỏi của tôi là: nếu mọi người trong nhà đều nghĩ rằng người khác sẽ lên tiếng, thì ai là người duy nhất phải bước ra?
+
 ---
 
 ## HỒI 2: GIẢI PHẪU TÂM LÝ KẺ ĐỒNG LÕA — PHỦ NHẬN, ĐỒNG PHỤ THUỘC VÀ HỘI CHỨNG STOCKHOLM
@@ -73,6 +87,25 @@ Lúc đó sự im lặng không còn là sự yếu đuối nữa, mà thực s�
 Không chỉ vợ chồng, tôi thấy ngoài đời thực còn rất nhiều trường hợp cha mẹ bao che cho con cái phạm tội — từ việc dùng tiền chạy án, giấu con đi trốn cho đến đổ lỗi ngược cho nạn nhân!
 Đó có phải cũng là một dạng cực kỳ phổ biến của Kẻ Đồng Lõa Thầm Lặng không?
 
+**HOST** *(Dẫn nhập sang tầng cơ chế thứ hai - cách bộ não tự tìm lý do cho việc đã im lặng)*:
+Nhưng ngay cả khi người thân không hề sợ hãi, vẫn còn một tầng cơ chế nữa đáng soi xét: cách bộ não tự tìm lý do cho việc mình đã im lặng.
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - khung lý thuyết cơ chế tự tách khỏi đạo đức của Albert Bandura)*:
+Albert Bandura gọi hiện tượng này bằng một thuật ngữ rất sắc: cơ chế tự tách rời khỏi đạo đức, theo đó người ta vẫn biết mình sai nhưng vẫn cảm thấy bình thản.
+Khung lý thuyết này chia tám cơ chế thành bốn vị trí tác động: tái cấu trúc hành vi, làm mờ vai trò chủ thể, bóp méo hậu quả và thay đổi cách nhìn về nạn nhân.
+Những cơ chế dễ nhận ra nhất trong gia đình là biện minh đạo đức, dùng lời lẽ êm ái cho hành vi gây hại, so sánh có lợi, coi nhẹ hậu quả và đổ lỗi cho nạn nhân.
+Điểm đáng suy nghĩ cho toàn bộ tập: cơ chế này không đòi hỏi người ta phải trở thành kẻ xấu, chỉ cần ngừng nhìn vào sự thật và gọi nạn nhân là kẻ đáng đời.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - băn khoăn trước cái im lặng được cả nhà cùng chia sẻ)*:
+Cái lạ nhất là cả nhà đều có cùng một suy nghĩ trong đầu mà không ai nói ra, và ai cũng tưởng mình là người duy nhất nghĩ vậy.
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - hiệu ứng mỗi người tưởng mình là người duy nhất, và giới hạn khoa học của khái niệm đồng phụ thuộc)*:
+Một hiệu ứng xã hội học giải thích rất khéo cái im lặng gia đình: hiệu ứng nhầm tưởng đa dạng, tức mỗi người tin rằng chỉ riêng mình lo ngại còn những người khác đều bình thản.
+Trong một gia đình đang che giấu, cơ chế này có hiệu lực đặc biệt mạnh: người này thấy người kia vẫn bình thường nên tưởng mình là người duy nhất lo ngại.
+Vì vậy, câu nói quen thuộc trong mỗi gia đình là tôi không biết chuyện gì đang xảy ra, thường không phải một sự thật mà là một ước đoán được cả nhà cùng chia sẻ.
+Lưu ý về phương pháp luận: thuật ngữ đồng phụ thuộc được phổ biến hóa từ những năm 1980 trong các chương trình trị liệu nghiện, và không phải là chẩn đoán chính thức.
+Trong tập này, chúng tôi dùng nó như một khung lý thuyết để giải thích động lực trong mối quan hệ, chứ không dùng như một nhãn dán bệnh lý cho bất kỳ ai.
+
 ---
 
 ## HỒI 3: "TÌNH THƯƠNG MÙ QUÁNG" CỦA CHA MẸ VÀ CÁI GIÁ PHẢI TRẢ
@@ -96,6 +129,28 @@ Trong Bộ luật Hình sự của hầu hết các quốc gia trên thế giớ
 Đối với tội **Không tố giác tội phạm**, luật pháp nhiều nước có phần nhân đạo khoan hồng đối với người thân ruột thịt (như cha mẹ, vợ chồng, con cái) đối với các tội ít nghiêm trọng để giữ gìn tình cảm gia đình — TRỪ những tội đặc biệt nghiêm trọng xâm phạm an ninh quốc gia hoặc tính mạng con người!
 Nhưng đối với tội **Che giấu tội phạm** (chủ động xóa dấu vết, tiêu hủy hung khí, tạo chứng cứ ngoại phạm giả, chứa chấp giúp hung thủ bỏ trốn), thì DÙ LÀ NGƯỜI THÂN RUỘT THỊT cũng hoàn toàn bị truy cứu trách nhiệm hình sự nghiêm khắc!
 Bởi vì hành vi đó trực tiếp cản trở công lý và đặt tính mạng của nhiều người dân vô tội khác vào vòng nguy hiểm!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - bằng chứng thực nghiệm về việc trẻ em bắt chước hành vi của người lớn)*:
+Thí nghiệm nổi tiếng năm 1961 của Albert Bandura cho thấy trẻ em không chỉ bắt chước hành vi của người lớn khi có mặt, mà còn lặp lại hành vi đó khi mô hình đã vắng mặt.
+Điều này giúp giải thích vì sao việc bao che trong gia đình có sức lâu dài: con không chỉ nhận hậu quả được gỡ bỏ, mà còn học cả cách gỡ bỏ của cha mẹ.
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - đối chiếu điều luật cụ thể của Bộ luật Hình sự Việt Nam 2015)*:
+Trong Bộ luật Hình sự Việt Nam năm 2015, ranh giới giữa lời không nói và hành vi che giấu được vẽ rất rõ bằng ba điều luật khác nhau.
+Điều 19 khoản 2 quy định người không tố giác là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội thì không phải chịu trách nhiệm hình sự về tội không tố giác.
+Nhưng cùng khoản đó chỉ miễn trừ trong phạm vi tội phạm thông thường, còn tội xâm phạm an ninh quốc gia hoặc tội đặc biệt nghiêm trọng khác quy định tại Điều 389 thì người thân vẫn phải chịu trách nhiệm.
+Điều 390 quy định tội không tố giác tội phạm với mức phạt cảnh cáo, cải tạo không giam giữ đến ba năm, hoặc phạt tù từ sáu tháng đến ba năm.
+Điểm đáng chú ý nhất nằm ở khoản 2 của Điều 390: người không tố giác đã can ngăn người phạm tội hoặc hạn chế tác hại của tội phạm thì có thể được miễn trách nhiệm hình sự hoặc miễn hình phạt.
+Còn Điều 389 về tội che giấu tội phạm thì nặng hơn: cải tạo không giam giữ đến ba năm, tù từ sáu tháng đến năm năm, và từ hai năm đến bảy năm khi lợi dụng chức vụ hoặc bao che khác.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nặng nề trước mức phạt của tội che giấu tội phạm)*:
+Nghe mức phạt tù từ sáu tháng đến năm năm cho tội che giấu tội phạm mà tôi thấy nặng nề: người thân chỉ cần một câu nói dối trước cơ quan điều tra là đã dính vào tội.
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - cách luật Hoa Kỳ định nghĩa che giấu tội phạm và tiếp tay sau vụ việc)*:
+Ở Hoa Kỳ, cùng một tình huống được quy định trong mục 3 và mục 4 của Bộ luật Hình sự Liên bang: che giấu một tội phạm nghiêm trọng thì bị phạt tù tối đa ba năm.
+Còn tiếp tay giúp kẻ phạm tội thoát khỏi bị bắt thì bị coi là đồng phạm sau sự việc, còn điều khoản về che giấu tội phạm thì đòi hỏi người biết phải báo ngay khi có thể.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về giá trị thật của việc cha mẹ giấu con)*:
+Vậy nếu bố mẹ cứu con, thì ai sẽ cứu chính đứa trẻ ấy khi nó lớn lên và bắt đầu làm điều sai trái?
 
 ---
 
@@ -129,6 +184,18 @@ Cảm ơn câu chuyện đầy xúc động về David Kaczynski và những ph�
 Hy vọng thông điệp này sẽ chạm đến trái tim của thật nhiều khán giả!
 Xin cảm ơn sự lắng nghe của quý vị!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phân tích tâm lý người phá vỡ bức tường im lặng trong gia đình)*:
+Về mặt tâm lý, phản ứng của người em trong trường hợp này là xung đột giữa lòng trung thành với gia đình và bổn phận với cộng đồng.
+Báo New York Times từng đưa tin rằng sau khi tố cáo, người anh từ chối gặp lại em mình, và David Kaczynski đã dành hai mươi bảy năm tìm cách xây dựng lại quan hệ ấy.
+
+**ĐIỀU TRA VIÊN** *(Giọng Sói Xám - đối chiếu hồ sơ Cục Điều tra Liên bang Mỹ về vụ án Unabomber, và hồ sơ đối lập của gia đình Bulger)*:
+Hồ sơ của Cục Điều tra Liên bang Mỹ đánh dấu mốc quan trọng nhất vào ngày ba tháng bốn năm 1996, khi lực lượng chức năng ập vào lánh trại biệt lập của Theodore Kaczynski ở bang Montana và bắt giữ ông ta.
+Chính hồ sơ đó xác định tác giả của những lá thư do người anh trai viết và tác giả bản tuyên ngôn gần như chắc chắn là cùng một người.
+Để đền đáp, Bộ Tư pháp Hoa Kỳ đã trao cho người em một khoản thưởng trị giá một triệu đô la, và David Kaczynski đã dành phần tiền còn lại cho quỹ hỗ trợ các nạn nhân.
+Ở chiều ngược lại, gia đình Bulger ở bang Massachusetts cho thấy sức mạnh của việc bao che khi đi kèm quyền lực chính trị.
+Năm 1995, khi James Whitey Bulger bỏ trốn trước lời truy tố của cơ quan liên bang, người anh ruột là Chủ tịch Thượng viện bang đã nói dối Quốc hội rằng mình không hề biết em mình ở đâu.
+Mãi đến năm 2003, khi được miễn trừ truy cứu, ông William Bulger mới thừa nhận đã nhận được cuộc gọi của em trai ngay sau khi người này chạy trốn mà không báo cho cơ quan chức năng.
+
 ---
 
 ## HỒI 5: DẤU HIỆU CẢNH BÁO ĐỎ, NGUYÊN TẮC VÀNG VÀ LỜI KẾT
@@ -150,6 +217,9 @@ Nguyên tắc 1: Nguyên Tắc "Yêu Thương Không Đồng Nghĩa Với Bao Ch
 Tình yêu thương chân chính luôn đi kèm với ranh giới đạo đức rõ ràng! Hãy để người thân tự chịu trách nhiệm trước những sai phạm của họ ngay từ khi còn nhỏ — đó là cách tốt nhất để cứu họ khỏi những thảm họa lớn hơn!
 Nguyên tắc 2: Nguyên Tắc "Tìm Kiếm Kênh Bảo Vệ An Toàn Khi Bị Khống Chế" (Seek Protected Disclosure Channels).
 Nếu bạn đang biết về một hành vi phạm tội nghiêm trọng trong gia đình nhưng sợ hãi bị hung thủ trả thù, đừng im lặng chịu đựng một mình! Hãy liên hệ các đường dây nóng bảo vệ nhân chứng, tổ chức hỗ trợ nạn nhân bạo lực gia đình hoặc cơ quan công an để được bảo vệ an toàn tuyệt đối khi trình báo!
+
+Điều 56 Bộ luật Tố tụng hình sự cho phép người tố giác, báo tin về tội phạm yêu cầu cơ quan có thẩm quyền giữ bí mật việc tố giác và bảo vệ mình cùng người thân thích khi bị đe dọa.
+Các biện pháp bảo vệ theo luật còn bao gồm giữ bí mật thông tin, thay đổi tung tích, hộ tịch và di chuyển chỗ ở, nơi làm việc của người được bảo vệ.
 
 **HOST** *(Lời chào kết và giới thiệu Tập 124)*:
 Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong Tập 123 đầy trăn trở và nhân văn hôm nay.

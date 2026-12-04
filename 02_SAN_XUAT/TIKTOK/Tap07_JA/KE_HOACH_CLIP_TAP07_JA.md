@@ -1,154 +1,132 @@
 # TIKTOKクリップ制作計画 — 第07話 · 『死を招いたテキストメッセージ』
 
-*ステータス: **台本策定完了 · 音声合成前の最終確認待ち** (L4)*
-*情報源: `02_SAN_XUAT/Tap07/KeHoach_Video_Tap07.md` · `.work/script_tap07_JA.json` (全219文)*
-*`.work/_build_tk_tap07.py` により自動生成*
+*更新: 2026/12/04 · ステータス: **台本v2（簡潔・緊迫）。VI版v2（2026/11/30、K1修正 2026/12/04）から翻訳。音声合成待ち** (L4)*
+*v1のバックアップ: `.work/_cu/KE_HOACH_CLIP_TAP07_JA_v1_20261204.md`*
+*信頼できる情報源: `02_SAN_XUAT/TIKTOK/Tap07/KE_HOACH_CLIP_TAP07.md`（VI）。`.work/_make_tk07_v2_plans_en_ja.py` で生成。ミシェル・カーターの引用は第07話JAマスターの原文（4.03#3, 4.03#4）。*
+*K1: 「コンラッド法」は**法案**（2019年提出、2021年・2025年に再提出）として記述。成立を示す情報源は未確認。*
+
 ---
 
-## 0. 基本概要
+## 0. Tóm tắt chốt
 
-| 項目 | 仕様 |
+| Hạng mục | Giá trị |
 |---|---|
-| クリップ数 | **全5本**（TK1–TK4 本編核心分析 + TK5 デジタル生存警告サイン） |
-| 総音声文数 | **50文**（各クリップ10文構成） |
-| 分析枠組み | 犯罪心理学10大指標（K10）に準拠した深層行動プロファイリング |
-| 配役 | ホスト (H), 捜査官 (D), 心理専門家 (C), 証人 (N2) |
-| 音声エンジン | **Higgs Audio v3 + VoxCPM2 参照音声** |
-| 映像素材 | 第07話公式背景（61枚）より適合させた 9:16 縦型美術背景 |
-| 推定再生時間 | TikTok適正範囲（45–95秒）完全準拠（平均78–92秒） |
+| Số clip | **5 clip** (Part 1–5: mỗi clip 1 câu chuyện trọn vẹn, liên kết thành series) |
+| Tổng câu thoại | **50 câu** đọc giọng (10 câu/clip — nhịp nhanh, súc tích) |
+| Thời lượng mục tiêu | ~50–65 s/clip (chuẩn TikTok giữ chân người xem) |
+| Hệ sinh thái K10 | Đủ 10 chỉ dấu tâm lý & hành vi cốt lõi của Tập 07 |
+| Ngôn ngữ | Tiếng Việt · Cast: Host (H), Điều tra viên (D), Chuyên gia (C), Nhân chứng Samantha Boardman (N2) |
+| Engine giọng | **Higgs Audio v3 + giọng mẫu VoxCPM2** |
+| Hình ảnh nền | Tái sử dụng nền dọc 9:16 `assets/bg/tk07_*.png` đã có (Q5: video không chèn chữ burn-in) |
+
 ---
 
-## 1. 全5本クリップと対応心理指標（K10）
+## 1. Cấu trúc 5 clip — Mạch kể chuyện liền mạch (Series 5 phần)
 
-| クリップ | 心理指標 | テーマ | 冒頭フック表示 (0–3秒) | 推定時間 |
+| Clip | Chỉ dấu | Góc tiếp cận sáng tạo | Hook (0–3 s) | Số câu |
 |---|---|---|---|---|
-| **TK1** | #1 · #4 | 社会的波紋と遠隔操作による過失致死罪の司法先例 | *"凶器もなく、争いもなく、56キロも離れていた。それでも歴史的な過失致死..."* | 91.3 秒 · 10文 |
-| **TK2** | #6 · #8 | 心理的限界点（トリガー）と自己愛性妄想の暴走 | *"彼が息を引き取る2日も前に、彼女は友人に追悼メッセージを送っていた。開..."* | 94.5 秒 · 10文 |
-| **TK3** | #3 · #7 | 認知的区分化（区画化）と自己顕示の心理的署名 | *"昼はボランティアに励む真面目な少女。夜は恋人の命を自らのスポットライト..."* | 97.8 秒 · 10文 |
-| **TK4** | #2 · #5 | 被害者の道具化と決定打となった自白メッセージ | *"『彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』深夜..."* | 83.7 秒 · 10文 |
-| **TK5** | #10 · #10 | 被害者学と強圧的支配を見抜く4つの緊急警戒サイン | *"スマートフォンの画面が命を奪う罠に変わる。決して見過ごしてはならない4..."* | 68.8 秒 · 10文 |
+| **TK1** | #1 · #4 | **非接触の犯罪：56キロ離れていても過失致死罪** |  | 10 |
+| **TK2** | #6 · #8 | **事前に書かれた悲劇：死の2日前の追悼メッセージ** |  | 10 |
+| **TK3** | #3 · #7 | **『Glee』への執着と悲劇の未亡人という役** |  | 10 |
+| **TK4** | #2 · #5 | **2014年9月15日の運命を決めた自白メッセージ** |  | 10 |
+| **TK5** | #4 · #10 | **被告席での自己愛の崩壊とコンラッド法案** |  | 10 |
 
 ---
 
-## 2. 各クリップ詳細設計（セリフ + 映像演出 + 音響）
+## 2. Diễn xuất từng clip (lời đọc + hình + âm)
 
-### 2.1 クリップ TK1 — 『非接触の殺人罪と全米を震撼させた歴史的判決』
+### TK1 — 『非接触の殺人罪と歴史的判決』 (Part 1)
 
-*推定再生時間: **91.3 秒** (全10文) · BGM `bgm_sub_drone.mp3` (第1幕 — 本編BGM: bgm_sub_drone.mp3) · SFX: amb_dark_drone.wav（環境音）, fx_phone_dial.wav, fx_gavel_strike.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_sub_drone.mp3` · Mạch: Hook nghịch lý → Kho 20.000 tin nhắn → Bước ra khỏi xe & mệnh lệnh quay lại → Phán quyết ngộ sát lịch sử → Kéo về YouTube.*
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK1.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_digital_coercion_screen`, `pull` | 凶器もなく、争いもなく、56キロも離れていた。それでも歴史的な過失致死罪が宣告された。 | `Hook mở đầu — tạo tò mò` |
-| `TK1.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon`, `push` | 物理的な凶器も存在せず、現場に争った形跡すらなく、2人の主人公が56キロメートル以上も離れた場所にいた悲劇を想像してみてください。 | `1.02#3` |
-| `TK1.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_social_media_notifications_flood`, `still` | それにもかかわらず、当時わずか17歳だった少女は、後にアメリカの法廷で歴史的な過失致死罪の有罪判決を受けることになりました。 | `1.02#4` |
-| `TK1.01#4` | D | neutral | -0.02 | 0.6 s | `tk07_copied_script_lines_notebook`, `pan` | デジタル鑑識技術者がスマートフォンの内部メモリを抽出したところ、2万通を超えるテキストメッセージの膨大なログが発見されました。 | `1.10#2` |
-| `TK1.01#5` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_breathless_silence`, `still` | 判事は、コンラッドが車から降りた時点で自傷への因果関係の連鎖を自ら断ち切り、命を取り戻していたのだと緻密に分析しました。 | `4.08#2` |
-| `TK1.01#6` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_projection_screen`, `push` | しかし、その後のミシェルによる『車に戻れ』という口頭命令と、一切の救助を行わなかった沈黙は、無謀で悪質な作為を構成すると結論づけました。 | `4.08#3` |
-| `TK1.01#7` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_breathless_silence`, `pull` | モニーズ判事は厳粛に宣言しました：ミシェル・カーターを有罪とする、罪名は不随意過失致死罪。 | `4.08#6` |
-| `TK1.01#8` | D | neutral | -0.02 | 0.6 s | `tk07_courtroom_projection_screen`, `pan` | 遠隔地からの言葉が殺人罪を構成し得ることを認めた、歴史的な画期的判決でした。 | `4.08#7` |
-| `TK1.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_court_verdict_document_guilty`, `still` | 2017年8月、ミシェル・カーターに対し、懲役2年半、うち15か月の実刑判決が言い渡されました。 | `4.09#1` |
-| `TK1.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK1.01#1` → *"全米初：物理的接触なき遠隔殺人裁判"* (3.0 s)
-- `TK1.01#3` → *"復元された2万件以上のテキスト通信記録"* (2.5 s)
-- `TK1.01#5` → *"生存の機会を奪い去った受話器越しの命令"* (2.5 s)
-- `TK1.01#6` → *"歴史的判決：不随意過失致死罪で有罪"* (2.5 s)
-- `TK1.01#8` → *"自己愛の崩壊と露呈した真実の姿"* (3.0 s)
+| Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
+|---|---|---|---|---|---|---|---|---|
+| `TK1.01#1` | H | neutral | -0.02 | 0.4 | `tk07_digital_coercion_screen` | push | 凶器もなく、争いもなく、56キロも離れていた。それでも歴史的な過失致死罪が宣告された。 | `hook` |
+| `TK1.01#2` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon` | pan | 一人の17歳の少女が、アメリカを震撼させた事件の法廷に立った。 | `1.02#4` |
+| `TK1.01#3` | D | neutral | -0.02 | 0.5 | `tk07_copied_script_lines_notebook` | still | デジタル鑑識がスマートフォンを解析し、2万通を超えるメッセージを掘り起こした。 | `1.10#2` |
+| `TK1.01#4` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | push | コンラッドが車から降りたとき、彼は自傷の連鎖を断ち切り、生きる機会を取り戻していた。 | `4.08#2` |
+| `TK1.01#5` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_projection_screen` | pull | だがミシェルは電話越しに命じた。『車に戻れ』。そして沈黙し、助けを呼ばなかった。 | `4.08#3` |
+| `TK1.01#6` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | still | モニーズ判事は宣告した。ミシェル・カーターは不随意過失致死罪で有罪。 | `4.08#6` |
+| `TK1.01#7` | D | neutral | -0.02 | 0.5 | `tk07_courtroom_projection_screen` | pan | 判決は、遠くからの言葉は殺人にならないという思い込みを打ち砕いた。 | `4.08#7` |
+| `TK1.01#8` | H | neutral | -0.02 | 0.6 | `tk07_court_verdict_document_guilty` | push | スマートフォンの画面は、決して犯罪の盾にはならない。 | `4.08#7` |
+| `TK1.01#9` | H | neutral | -0.02 | 0.6 | `tk07_social_media_notifications_flood` | pull | では、17歳の少女をここまで冷酷にさせたものは何だったのか。 | `CTA` |
+| `TK1.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | Amber Eyes第7話のファイル全編は、プロフィール欄のリンクから。 | `CTA` |
 
+---
 
-### 2.2 クリップ TK2 — 『事前に書かれた悲劇の脚本と破局の引き金』
+### TK2 — 『事前に書かれた悲劇の脚本と破局の引き金』 (Part 2)
 
-*推定再生時間: **94.5 秒** (全10文) · BGM `bgm_jazz_noir.mp3` (第3幕 — 本編BGM: bgm_jazz_noir.mp3) · SFX: amb_phone_room.wav（環境音）, fx_keyboard_typing.wav, fx_message_chime.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_jazz_noir.mp3` · Mạch: Hook báo tang trước 2 ngày → Tin nhắn bịa đặt ngày 10–11/7 → Conrad vẫn đang sống bình thường → Nỗi sợ bị lật tẩy → Cái tôi ái kỷ → Kéo về YouTube.*
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK2.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_social_media_notifications_flood`, `pull` | 彼が息を引き取る2日も前に、彼女は友人に追悼メッセージを送っていた。開幕した悲劇を中止することは許されなかった。 | `Hook mở đầu — tạo tò mò` |
-| `TK2.01#2` | D | neutral | -0.02 | 0.6 s | `tk07_social_media_notifications_flood`, `still` | コンラッドが亡くなる2日前の2014年7月10日と11日、ミシェルはすでに学校の友人たちにメッセージを送り始めていたのです。 | `3.06#2` |
-| `TK2.01#3` | D | neutral | -0.02 | 0.6 s | `tk07_confession_message_turn`, `pan` | 彼女はコンラッドが行方不明になった、自ら命を絶ってしまったかもしれない、自分は絶望していると嘘の涙を流していました。 | `3.06#3` |
-| `TK2.01#4` | D | neutral | -0.02 | 0.6 s | `tk07_ticking_clock_deadlines`, `still` | しかし実際にはその時点において、コンラッド・ロイは家族とともに極めて平穏に暮らしており、いかなる自傷行為も行っていませんでした。 | `3.06#4` |
-| `TK2.01#5` | D | neutral | -0.02 | 0.6 s | `tk07_copied_script_lines_notebook`, `push` | ミシェルはあらかじめ悲劇の脚本を書き上げ、全員に役を割り振っており、舞台を完結させるために唯一欠けていたのは青年の実際の死だけでした。 | `3.06#5` |
-| `TK2.01#6` | H | neutral | -0.02 | 0.6 s | `tk07_cracked_porcelain_mask`, `pull` | これこそが、事件全体を決定づけた心理的引き金であり、破局の限界点でした。 | `3.07#1` |
-| `TK2.01#7` | H | neutral | -0.02 | 0.6 s | `tk07_staged_tragedy_mirror`, `still` | コンラッドが行方不明になり命を落としたと周囲に嘘をついてしまったことで、ミシェルは病的な恐怖に囚われました：嘘つきとして糾弾される恐怖です。 | `3.07#2` |
-| `TK2.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_puppet_strings_metaphor`, `pan` | もしコンラッドが思い直し生き続ければ、彼女が苦心して築き上げた悲劇の仮面は瞬時に崩壊し、嘲笑の的になってしまいます。 | `3.07#3` |
-| `TK2.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_night_sky_breath_of_life`, `push` | 彼女の脆い自己愛は、いかなる代償を払ってでもその事態を許容することができませんでした。 | `3.07#4` |
-| `TK2.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK2.01#1` → *"犯行2日前に準備された捏造の追悼脚本"* (3.0 s)
-- `TK2.01#3` → *"被害者はまだ平穏に生存していた"* (2.5 s)
-- `TK2.01#4` → *"劇を完結させるために欠けていた唯一の要素"* (2.5 s)
-- `TK2.01#5` → *"心理的限界点：嘘が暴かれることへの病的な恐怖"* (2.5 s)
-- `TK2.01#7` → *"肥大化した自己愛を守るための強迫的狂気"* (3.0 s)
+| Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
+|---|---|---|---|---|---|---|---|---|
+| `TK2.01#1` | H | neutral | -0.02 | 0.4 | `tk07_social_media_notifications_flood` | push | 恋人が亡くなる2日前、彼女はすでに友人へ追悼のメッセージを送っていた。 | `hook` |
+| `TK2.01#2` | D | neutral | -0.02 | 0.5 | `tk07_social_media_notifications_flood` | still | 2014年7月10日と11日、ミシェルは同級生に大量のメッセージを送った。 | `3.06#2` |
+| `TK2.01#3` | D | neutral | -0.02 | 0.5 | `tk07_confession_message_turn` | pan | 彼女は、コンラッドが行方不明になり、自ら命を絶ったかもしれないと偽った。 | `3.06#3` |
+| `TK2.01#4` | D | neutral | -0.02 | 0.5 | `tk07_ticking_clock_deadlines` | still | 実際には、コンラッド・ロイは家族と普通に暮らしていた。 | `3.06#4` |
+| `TK2.01#5` | D | neutral | -0.02 | 0.5 | `tk07_copied_script_lines_notebook` | push | ミシェルは悲劇の脚本を書き上げていた。足りないのは、彼の本当の死だけだった。 | `3.06#5` |
+| `TK2.01#6` | H | neutral | -0.02 | 0.5 | `tk07_cracked_porcelain_mask` | pull | これこそが事件全体を決定づけた、心理的引き金であり、破局の限界点だ。 | `3.07#1` |
+| `TK2.01#7` | H | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | still | 友人たちに知らせてしまったミシェルは、嘘つきと暴かれる恐怖に囚われた。 | `3.07#2` |
+| `TK2.01#8` | H | neutral | -0.02 | 0.6 | `tk07_puppet_strings_metaphor` | pan | コンラッドが思い直して生き続ければ、彼女の悲劇は笑いものになる。 | `3.07#3` |
+| `TK2.01#9` | H | neutral | -0.02 | 0.6 | `tk07_night_sky_breath_of_life` | push | 肥大した自己愛は、それをいかなる代償を払っても許さなかった。 | `3.07#4` |
+| `TK2.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | ミシェル・カーターの心理を、第7話で徹底解読。リンクはプロフィール欄から。 | `CTA` |
 
+---
 
-### 2.3 クリップ TK3 — 『ネット版ミュンヒハウゼン症候群と不変の署名』
+### TK3 — 『『Glee』への執着と悲劇の未亡人という役』 (Part 3)
 
-*推定再生時間: **97.8 秒** (全10文) · BGM `bgm_cello_sad.mp3` (第3幕 — 本編BGM: bgm_cello_sad.mp3) · SFX: amb_dark_drone.wav（環境音）, fx_cheering_applause.wav, fx_camera_shutter.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_cello_sad.mp3` · Mạch: Hook 2 mặt → Ám ảnh phim Glee & Lea Michele → Vỏ bọc nữ sinh ngoan → Ngăn kéo kỹ thuật số → Vũ đài trung tâm → Kéo về YouTube.*
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK3.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_drama_masks_digital_glitch`, `pull` | 昼はボランティアに励む真面目な少女。夜は恋人の命を自らのスポットライトのための小道具に変えた。 | `Hook mở đầu — tạo tò mò` |
-| `TK3.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_vintage_tv_glee_glow`, `still` | 裁判において、検察側はミシェル・カーターが人気ミュージカルドラマ『Glee』に対して異常な執着を抱いていたことを立証しました。 | `3.04#1` |
-| `TK3.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_staged_tragedy_mirror`, `pan` | 気品ある黒の喪服に身を包んで公の場に現れ、数百万人のファンから惜しみない同情と称賛を浴びるリアの姿が、ミシェルの脳裏に焼き付きました。 | `3.04#4` |
-| `TK3.01#4` | H | neutral | -0.02 | 0.6 s | `tk07_vintage_tv_glee_glow`, `push` | 彼女は地域社会全体から慰められ敬愛される『悲劇の未亡人ガールフレンド』というステータスを切望したのです。 | `3.04#5` |
-| `TK3.01#5` | C | neutral | -0.02 | 0.6 s | `tk07_clinical_depression_shadow`, `still` | プレインビルの両親や教師の前で、ミシェルは礼儀正しく、勤勉で、ボランティア活動に励む善良な娘としての表の顔を完璧に保ち続けました。 | `3.08#2` |
-| `TK3.01#6` | C | neutral | -0.02 | 0.6 s | `tk07_drama_masks_digital_glitch`, `pull` | しかし秘密のデジタルの引き出しの中で、彼女は一人の生身の人間を、自らの感情のチェス盤上の使い捨ての駒へと平然と格下げしていました。 | `3.08#3` |
-| `TK3.01#7` | C | neutral | -0.02 | 0.6 s | `tk07_psychological_coercion_chess`, `pan` | ミシェルは、コンラッドを現世の苦痛から解放しより良い世界へと導いてあげているのだという詭弁で良心を麻痺させました。 | `3.08#4` |
-| `TK3.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_baseball_field_charity_empty`, `push` | コンラッドが亡くなった直後、ミシェル・カーターは長年渇望していた舞台の中央へと直ちに歩み出しました。 | `3.09#1` |
-| `TK3.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_baseball_field_charity_empty`, `still` | 加害者の心理的署名は明白でした：彼女は世間の注目に浸る一分一秒を満喫し、亡くなった恋人の墓標の上に社会的地位を築き上げたのです。 | `3.09#5` |
-| `TK3.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK3.01#1` → *"『悲劇のヒロイン』像への異常な執着"* (3.0 s)
-- `TK3.01#3` → *"同情と称賛を浴びる特権的地位への渇望"* (2.5 s)
-- `TK3.01#4` → *"模範少女と冷酷な捕食者の完全な二面性"* (2.5 s)
-- `TK3.01#6` → *"道徳の自己正当化と共感能力の完全な欠如"* (2.5 s)
-- `TK3.01#8` → *"心理的署名：他者の死を自らの名声に利用する"* (3.0 s)
+| Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
+|---|---|---|---|---|---|---|---|---|
+| `TK3.01#1` | H | neutral | -0.02 | 0.4 | `tk07_drama_masks_digital_glitch` | push | 昼は模範的なボランティア少女。夜は、恋人の命を舞台の小道具に変えた。 | `hook` |
+| `TK3.01#2` | H | neutral | -0.02 | 0.5 | `tk07_vintage_tv_glee_glow` | still | 法廷で検察は、ミシェルが『Glee』に異常な執着を抱いていたことを立証した。 | `3.04#1` |
+| `TK3.01#3` | H | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | pan | 黒い喪服で数百万人の同情を浴びるヒロインの姿が、彼女の脳裏に焼き付いた。 | `3.04#4` |
+| `TK3.01#4` | H | neutral | -0.02 | 0.5 | `tk07_vintage_tv_glee_glow` | push | 彼女は、地域中に慰められる『悲劇の未亡人ガールフレンド』の座を渇望した。 | `3.04#5` |
+| `TK3.01#5` | C | neutral | -0.02 | 0.5 | `tk07_clinical_depression_shadow` | still | 両親や教師の前では、ミシェルは善良で勤勉なボランティアの娘を演じ続けた。 | `3.08#2` |
+| `TK3.01#6` | C | neutral | -0.02 | 0.5 | `tk07_drama_masks_digital_glitch` | pull | だが秘密のデジタルの引き出しの中で、彼女は一つの命を使い捨ての駒に格下げしていた。 | `3.08#3` |
+| `TK3.01#7` | C | neutral | -0.02 | 0.5 | `tk07_psychological_coercion_chess` | pan | 彼女は、コンラッドを苦痛から『救っている』のだという詭弁で良心を麻痺させた。 | `3.08#4` |
+| `TK3.01#8` | H | neutral | -0.02 | 0.6 | `tk07_baseball_field_charity_empty` | push | コンラッドが亡くなった直後、ミシェルは長年渇望した舞台の中央に歩み出た。 | `3.09#1` |
+| `TK3.01#9` | H | neutral | -0.02 | 0.6 | `tk07_baseball_field_charity_empty` | still | 彼女は注目を浴びる一秒一秒を味わい、亡き人の悲しみの上に評判を築いた。 | `3.09#5` |
+| `TK3.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | この事件の心理解剖ファイル全編は、プロフィール欄のリンクから。 | `CTA` |
 
+---
 
-### 2.4 クリップ TK4 — 『深夜の自白テキストと暗闇の中の致命的命令』
+### TK4 — 『運命を決めた自白メッセージ』 (Part 4)
 
-*推定再生時間: **83.7 秒** (全10文) · BGM `bgm_tension_strings.mp3` (第4幕 — 本編BGM: bgm_tension_strings.mp3) · SFX: amb_rain_night.wav（環境音）, fx_phone_buzz.wav, fx_door_close.wav, fx_tension_tick.wav, fx_stinger.wav*
+*BGM: `bgm_tension_strings.mp3` · Mạch: Hook câu trích tin nhắn → Lời kể Samantha Boardman (N2) → Lời tự thú gây sốc → Mệnh lệnh quay lại xe → Chứng cứ khởi tố → Kéo về YouTube.*
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK4.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_confession_text_timestamp`, `pull` | 『彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』深夜に届いた戦慄の告白。 | `Hook mở đầu — tạo tò mò` |
-| `TK4.01#2` | N2 | neutral | -0.02 | 0.6 s | `tk07_confession_text_timestamp`, `still` | 2014年9月15日の夜、私はミシェル・カーターから突然送られてきた長いメッセージを受け取りました。 | `4.03#1` |
-| `TK4.01#3` | N2 | neutral | -0.02 | 0.6 s | `tk07_witness_trembling_phone`, `pan` | 画面を開いてそれを読んだ瞬間、目の前に並ぶ言葉が信じられず、私の全身は激しく震え始めました。 | `4.03#2` |
-| `TK4.01#4` | N2 | neutral | -0.02 | 0.6 s | `tk07_incoming_call_timer_40min`, `push` | ミシェルはこう書いていました：『彼の死は私のせいなの、本当に私が止めることができたの。』 | `4.03#3` |
-| `TK4.01#5` | N2 | neutral | -0.02 | 0.6 s | `tk07_two_phone_screens_contrast`, `still` | 彼女は続けました：『彼と電話で話していたとき、彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』 | `4.03#4` |
-| `TK4.01#6` | N2 | neutral | -0.02 | 0.6 s | `tk07_confession_text_timestamp`, `pull` | 学校中が同情していた彼女の真の正体に気づいたとき、私は底知れぬ恐怖で呆然と立ち尽くしました。 | `4.03#5` |
-| `TK4.01#7` | D | neutral | -0.02 | 0.6 s | `tk07_incoming_call_timer_40min`, `push` | それどころか、ミシェルは受話器越しに冷徹で毅然とした言葉による命令を下したのです：『今すぐ車の中に戻りなさい。』 | `2.09#4` |
-| `TK4.01#8` | D | neutral | -0.02 | 0.6 s | `tk07_two_phone_screens_contrast`, `pan` | その直接的な指示が被害者の最後の生存への希望を打ち砕き、危険な煙が充満するキャビンへと彼を逆戻りさせました。 | `2.09#5` |
-| `TK4.01#9` | D | neutral | -0.02 | 0.6 s | `tk07_bristol_county_indictment_stamp`, `still` | サマンサ・ボードマンに宛てられた自白メッセージは、ブリストル郡検察局の起訴記録における最も揺るぎない証拠となりました。 | `4.05#1` |
-| `TK4.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK4.01#1` → *"検察側を勝利へと導いた決定的一通の通信記録"* (3.0 s)
-- `TK4.01#3` → *"『私が車に戻るように言ったの』という戦慄の告白"* (2.5 s)
-- `TK4.01#5` → *"同情されていた悲劇の少女の剥ぎ取られた素顔"* (2.5 s)
-- `TK4.01#6` → *"青年の生存への意志を打ち砕いた直接的命令"* (2.5 s)
-- `TK4.01#8` → *"大陪審による正式起訴と全米の衝撃"* (3.0 s)
+| Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
+|---|---|---|---|---|---|---|---|---|
+| `TK4.01#1` | H | neutral | -0.02 | 0.4 | `tk07_confession_text_timestamp` | push | 『彼と電話で話していたとき、彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』 | `hook` |
+| `TK4.01#2` | N2 | neutral | -0.02 | 0.5 | `tk07_confession_text_timestamp` | still | 2014年9月15日の夜、私はミシェル・カーターから突然、長いメッセージを受け取りました。 | `4.03#1` |
+| `TK4.01#3` | N2 | neutral | -0.02 | 0.5 | `tk07_witness_trembling_phone` | pan | 画面を開いた瞬間、目の前の言葉が信じられず、全身が激しく震えました。 | `4.03#2` |
+| `TK4.01#4` | N2 | neutral | -0.02 | 0.5 | `tk07_incoming_call_timer_40min` | push | ミシェルはこう書いていました：『彼の死は私のせいなの、本当に私が止めることができたの。』 | `4.03#3` |
+| `TK4.01#5` | N2 | neutral | -0.02 | 0.5 | `tk07_two_phone_screens_contrast` | still | 『彼と電話で話していたとき、彼が怖くなって車から出たんだけど、私が車に戻るように言ったの。』 | `4.03#4` |
+| `TK4.01#6` | N2 | neutral | -0.02 | 0.5 | `tk07_confession_text_timestamp` | pull | 学校中が同情していた彼女の正体に気づき、私は恐怖で凍りつきました。 | `4.03#5` |
+| `TK4.01#7` | D | neutral | -0.02 | 0.5 | `tk07_incoming_call_timer_40min` | push | 電話越しの冷たい命令が、被害者に残された最後の生きる希望を断ち切りました。 | `2.09#5` |
+| `TK4.01#8` | D | neutral | -0.02 | 0.6 | `tk07_bristol_county_indictment_stamp` | pan | サマンサに送られた自白メッセージは、検察にとって最も強力な証拠となりました。 | `4.05#1` |
+| `TK4.01#9` | H | neutral | -0.02 | 0.6 | `tk07_two_phone_screens_contrast` | still | たった一通の自白メッセージが、彼女の完璧な芝居をすべて打ち壊した。 | `4.05#1` |
+| `TK4.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | 完全版はYouTubeのAmber Eyes第7話で。リンクはプロフィール欄から。 | `CTA` |
 
+---
 
-### 2.5 クリップ TK5 — 『デジタル空間を生き抜く4つのレッドフラッグ』
+### TK5 — 『被告席の涙と歴史的判例』 (Part 5)
 
-*推定再生時間: **68.8 秒** (全10文) · BGM `bgm_warm_piano.mp3` (第5幕 — 本編BGM: bgm_warm_piano.mp3) · SFX: amb_calm_piano.wav（環境音）, fx_phone_chime.wav, fx_soft_wind.wav, fx_bell_chime.wav, fx_stinger.wav*
+*BGM: `bgm_warm_piano.mp3` · Mạch: Hook nước mắt tại tòa → Bản án tháng 8/2017 → Gục ngã bật khóc → Giải mã sự sụp đổ cái tôi ái kỷ → Đạo luật Conrad → Kéo về YouTube.*
 
-| セリフ番号 | 配役 | 感情 | 速度 | 休止 | 背景美術 & 演出 | 音声セリフ | 典拠 |
-|---|---|---|---|---|---|---|---|
-| `TK5.01#1` | H | neutral | -0.02 | 0.5 s | `tk07_digital_lighthouse_beacon_wide`, `pull` | スマートフォンの画面が命を奪う罠に変わる。決して見過ごしてはならない4つの警戒サイン。 | `Hook mở đầu — tạo tò mò` |
-| `TK5.01#2` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon`, `still` | 犯罪心理学の知見と『恐怖という名の贈り物』の原則に基づき、有害な操作者を見抜くための実践的な知恵を導き出します。 | `5.04#1` |
-| `TK5.01#3` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `pan` | 形骸化した関係が蔓延するサイバー空間において、私たちが肝に銘じるべき4つの危険なレッドフラグが存在します。 | `5.04#2` |
-| `TK5.01#4` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `still` | 警告サイン1：組織的な孤立化。 | `5.04#4` |
-| `TK5.01#5` | H | neutral | -0.02 | 0.6 s | `tk07_redflag2_manipulative_text_provocation`, `push` | 警告サイン2：気配りを装った強圧的支配。 | `5.04#6` |
-| `TK5.01#6` | H | neutral | -0.02 | 0.6 s | `tk07_redflag3_performative_grief_stage`, `pull` | 警告サイン3：自尊心への攻撃と道徳的立場の逆転。 | `5.04#8` |
-| `TK5.01#7` | H | neutral | -0.02 | 0.6 s | `tk07_redflag4_disconnect_phone_dawn`, `pan` | 警告サイン4：医療的解決の拒絶と闇の助長。 | `5.04#10` |
-| `TK5.01#8` | H | neutral | -0.02 | 0.6 s | `tk07_digital_lighthouse_beacon_wide`, `still` | 困難に直面したとき、医師への相談を勧めるのではなく、破壊的な衝動を称賛し、悲劇を美化して危険な結末へと誘導します。 | `5.04#11` |
-| `TK5.01#9` | H | neutral | -0.02 | 0.6 s | `tk07_redflag1_isolated_virtual_bubble`, `push` | もしあなたやあなたの周囲の誰かが、激しい精神的危機や耐え難い絶望に苦しんでいるなら、どうか忘れないでください：あなたは決して暗闇の中で孤独ではありません。 | `5.04#12` |
-| `TK5.01#10` | H | neutral | -0.02 | 0.0 s | `tk07_closing_dossier_white_rose`, `still` | Amber Eyes 第7話。事件の完全版はプロフィールのリンクからご覧いただけます。 | `CTA — kêu gọi xem tập đầy đủ` |
-**画面テロップ演出（オーバーレイ）:**
-- `TK5.01#1` → *"デジタル空間における4つの生存警戒サイン"* (3.0 s)
-- `TK5.01#3` → *"サイン1：周囲からの組織的な人間関係の孤立化"* (2.5 s)
-- `TK5.01#4` → *"サイン2：愛情や気配りを装った強圧的監視支配"* (2.5 s)
-- `TK5.01#5` → *"サイン3：自尊心への継続的攻撃と罪悪感の植え付け"* (2.5 s)
-- `TK5.01#6` → *"サイン4：専門的支援を拒絶し破滅をロマン化する"* (2.5 s)
-- `TK5.01#8` → *"あなたは決して暗闇の中で孤独ではありません"* (3.0 s)
+| Mã | Vai | Emotion | Speed | Nghỉ | Nền (9:16) | Motion | Lời thoại | Nguồn |
+|---|---|---|---|---|---|---|---|---|
+| `TK5.01#1` | H | neutral | -0.02 | 0.4 | `tk07_courtroom_breathless_silence` | push | かつて電話越しに冷たく命じた少女は、判決を聞いて泣き崩れた。 | `hook` |
+| `TK5.01#2` | D | neutral | -0.02 | 0.5 | `tk07_court_verdict_document_guilty` | pan | 2017年8月、ミシェル・カーターに懲役2年半、うち15か月の実刑が言い渡された。 | `4.09#1` |
+| `TK5.01#3` | H | neutral | -0.02 | 0.5 | `tk07_courtroom_breathless_silence` | still | 判決の瞬間、傲慢だった少女は完全に崩れ落ち、震えながら泣きじゃくった。 | `4.09#2` |
+| `TK5.01#4` | C | neutral | -0.02 | 0.5 | `tk07_cracked_porcelain_mask` | push | だがその涙はコンラッド・ロイのためではない。自己愛が崩壊した涙だった。 | `4.09#3` |
+| `TK5.01#5` | C | neutral | -0.02 | 0.5 | `tk07_staged_tragedy_mirror` | pull | 彼女が泣いたのは、奪われた自分の未来と、公衆の前で砕け散った完璧な自己像のためだった。 | `4.09#4` |
+| `TK5.01#6` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon` | still | この判決は歴史的な司法判例を生んだ。遠くからの言葉も犯罪になり得る。 | `4.09#5` |
+| `TK5.01#7` | H | neutral | -0.02 | 0.5 | `tk07_digital_lighthouse_beacon_wide` | push | この事件は、自殺の強要を犯罪化する『コンラッド法案』を後押しした。 | `5.02#4` |
+| `TK5.01#8` | H | neutral | -0.02 | 0.6 | `tk07_night_sky_breath_of_life` | still | 痛ましい悲劇は、デジタル時代の心理的暴力への警鐘を鳴らした。 | `5.02#5` |
+| `TK5.01#9` | H | neutral | -0.02 | 0.7 | `tk07_closing_dossier_white_rose` | pull | そこでは、目に見えないメッセージが、ナイフより鋭い凶器になり得る。 | `5.02#5` |
+| `TK5.01#10` | H | neutral | -0.02 | 0.0 | `tk07_closing_dossier_white_rose` | still | ミシェル・カーターとコンラッド・ロイの全記録は、YouTubeのAmber Eyesで。リンクはプロフィール欄から。 | `CTA` |
+
+---
 

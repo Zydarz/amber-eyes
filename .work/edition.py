@@ -2413,7 +2413,7 @@ EPISODES = {
         "summary": ("1.02#1", "3.02#1"),
         "act1_cue": "1.06#1",
         "need": [],
-        "case": "NataschaKampusch",
+        "case": "Natascha Kampusch",
         "n1": ("NHÂN CHỨNG 12 TUỔI", "Học sinh chứng kiến vụ bắt cóc", "NHÂN CHỨNG"),
         "n2": ("ERNST HOLZAPFEL", "Bạn làm ăn kiêm người nghe thú tội cuối cùng", "HOLZAPFEL"),
         "cast": None,

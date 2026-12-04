@@ -57,7 +57,8 @@
 
 - [x] **Bước 1: Kịch bản được duyệt** (VN 240 câu, EN 240 câu, JA 240 câu tương thích 1:1, Rule V9 PASS, K10 PASS)
 - [x] **Bước 2: Tách kịch bản kỹ thuật** (`parse_kichban.py` -> `.work/script_tap33.json`, `.work/script_tap33_EN.json`, `.work/script_tap33_JA.json`)
-- [x] **Bước 3: Khai báo hệ thống & Diễn xuất** (Cấu hình `EPISODES['38']` trong `.work/edition.py`, bảng âm thanh `.work/sfx_tap33.json`, sinh `.work/acting_tap33.json` đạt nhịp nghỉ trung vị 0.70s)
+- [x] **Bước 3: Khai báo hệ thống & Diễn xuất** (Cấu hình `EPISODES['33']` trong `.work/edition.py`; **03/12/2026: các file `acting_tap33{,_EN,_JA}.json` + `sfx_tap33{,_EN,_JA}.json` thực tế CHƯA TỪNG tồn tại — nay đã sinh bằng `.work/_gen_acting_sfx_t33.py`**: 235/240 mục `_pause_after`, dự đoán trung vị nghỉ 0,65 s, `qc_pause_gate --pre` ĐẠT 3 ngôn ngữ. **Master hiện có (28/11) trộn không có khoảng nghỉ ⇒ trượt A13 (trung vị 0,35 s, 87–88% < 0,4 s) ⇒ PHẢI trộn lại; chưa làm được vì thiếu audio từng câu `audio_s*` (xem Bước 4).**)
+- [x] **Quyết định người dùng 03/12/2026: DÙNG NGUYÊN 3 master mp3 hiện có (28/11), KHÔNG trộn lại** — master trượt A13 (trung vị nghỉ 0,35 s, 87–88% < 0,4 s) nhưng được chấp nhận có chủ đích. Kiểm thay thế (không có audio từng câu): `qc_master_voice_presence` ĐẠT VI/EN/JA (0 câu mất giọng, 0 lặng > 1 s, 0 khoảng > 3,5 s) · stem giả `make_pseudo_stems` (`stems*_t33`, có `_PSEUDO.txt`) + `qc_wave_gate` ĐẠT 5 vai × 3 ngôn ngữ (chạm trần ≤ 3,1%, p95 0,90). A14 chuẩn (stems thật + ASR) chưa chạy được. `acting_tap33*.json` mới KHÔNG khớp timeline master hiện tại — nếu sau này chạy `build_audio3.py` sẽ ra timeline khác ⇒ phải dựng lại hình (H14).
 - [ ] **Bước 4: Sinh giọng đọc TTS** (`tts_sentences.py` cho 240 câu)
 - [ ] **Bước 5: Kiểm tra giọng theo vai** (`voice_role_check.py` đạt G8–G10)
 - [ ] **Bước 6: Dựng audio master & Đo đạc** (`build_audio3.py`, `qc_pause_gate.py`, -16 LUFS, TP <= -1.5 dBFS)

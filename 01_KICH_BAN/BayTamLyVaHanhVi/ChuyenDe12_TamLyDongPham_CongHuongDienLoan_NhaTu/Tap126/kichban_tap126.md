@@ -18,6 +18,13 @@ Hiện tượng tâm lý kỳ quái này được nhà tâm lý học John Money
 Tại sao những người bình thường, chưa từng phạm tội, lại có thể đem lòng yêu say đắm những kẻ đã gây ra những tội ác man rợ nhất?
 Hôm nay, trong Tập 126, Amber Eyes sẽ cùng quý vị giải phẫu tận gốc rễ tâm lý của Hội chứng Hybristophilia!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - truy nguồn gốc tên gọi của hiện tượng)*:
+Nguồn gốc tên gọi nằm ở cuốn chuyên khảo Lovemaps do ông viết và xuất bản năm 1986.
+John Money là nhà tâm lý học và tình dục học người Mỹ, giáo sư tâm lý học y khoa tại Đại học Johns Hopkins từ năm 1952.
+Từ Hy Lạp hubrizein nghĩa là gây điều bất đoan trên người khác, cộng với philo nghĩa là yêu thương và ưu ái.
+Nói cách khác, tên gọi mang nghĩa đen là tình yêu dành cho kẻ đi vượt giới luật.
+Ông cũng là người đặt ra khái niệm bản đồ tình yêu, nền tảng lý thuyết cho toàn bộ cách phân tích hiện tượng này.
+
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bàng hoàng và khó hiểu trước hiện tượng này)*:
 Thật sự không thể tin nổi! Làm sao một người phụ nữ có học thức, công việc ổn định lại có thể đem lòng yêu và kết hôn với một kẻ sát nhân hàng loạt đang ngồi chờ án tử hình?
 Họ không cảm thấy ghê sợ những tội ác kinh hoàng mà kẻ đó đã gây ra cho bao nhiêu nạn nhân vô tội sao?
@@ -34,6 +41,17 @@ Cấp độ 1 là **Hybristophilia Thụ động (Passive Hybristophilia)** — 
 Cấp độ 2 là **Hybristophilia Chủ động (Aggressive Hybristophilia)** — cực kỳ nguy hiểm: Những người này không chỉ yêu kẻ phạm tội mà còn sẵn sàng hỗ trợ chúng vượt ngục, che giấu chứng cứ, hoặc thậm chí trực tiếp tham gia dụ dỗ nạn nhân mới để làm hài lòng người tình tội phạm!
 Ví dụ điển hình là vụ vượt ngục chấn động năm 2022 tại Alabama, khi nữ quản giáo kỳ cựu Vicky White đã tự tay giúp phạm nhân giết người Casey White trốn khỏi nhà tù vì rơi vào lưới tình thao túng!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - định nghĩa gốc và vị trí thật của thuật ngữ trong lâm sàng)*:
+Định nghĩa gốc của Money hẹp hơn nhiều so với cách dùng phổ biến trên truyền thông.
+Ông nói đến sự hưng phấn tình dục chỉ dành cho người bạn đời có tiền sử gây điều bất đoan lên người khác.
+Điểm đáng chú ý là thuật ngữ này không nằm trong DSM-5-TR, cũng không có trong ICD-11.
+Sách lâm sàng chỉ liệt kê tám nhóm rối loạn liên quan đến tình dục, và tên gọi này không thuộc nhóm đó.
+Vì vậy các chuyên gia khuyến cáo không nên dùng nó như một nhãn chẩn đoán chính thức.
+
+**ĐIỀU TRA VIÊN** *(Góc nhìn thực hành từ hồ sơ điều tra)*:
+Trong hồ sơ điều tra, chúng tôi không bao giờ ghi rằng người phụ nữ ấy bị bệnh.
+Chúng tôi chỉ ghi những gì quan sát được: cô ấy viết thư, gửi tiền và theo dõi từng phiên tòa.
+
 ---
 
 ## HỒI 2: GIẢI PHẪU 4 ĐỘNG CƠ TÂM LÝ ẨN SAU HỘI CHỨNG HYBRISTOPHILIA
@@ -45,6 +63,18 @@ Nhà báo và nhà nghiên cứu Sheila Isenberg, người đã phỏng vấn tr
 Động cơ thứ nhất là **"Phức cảm Người Cứu Rỗi" (The Savior Complex / "Tôi có thể thay đổi anh ấy")**!
 Nhiều người tin rằng đằng sau vẻ ngoài tàn bạo của kẻ sát nhân là một "đứa trẻ bị tổn thương sâu sắc" chỉ cần tình yêu thương vô điều kiện của riêng họ để được cảm hóa và cứu rỗi!
 Họ muốn cảm thấy mình thật đặc biệt — rằng trong khi cả thế giới căm ghét hắn, chỉ có duy nhất mình nhìn thấy "phần thiện" bên trong con quái vật đó!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - phương pháp và giới hạn của nghiên cứu Isenberg)*:
+Cuốn sách của bà xuất bản năm 1991, dựa trên hơn ba mươi phỏng vấn sâu với phụ nữ đang có quan hệ với tù nhân.
+Bà không chỉ nghe một phía mà còn phỏng vấn cả tù nhân, luật sư, cán bộ quản giáo và chuyên gia tâm lý.
+Điểm chung lớn nhất mà bà tìm ra là mọi người phụ nữ được hỏi đều từng chịu sang chấn, và bà phân loại sang chấn thành bạo lực thể chất, tình dục và tâm lý.
+Trong bản in lại, chính Isenberg đã đính chính quan niệm phức cảm người cứu rỗi mà bà từng được hiểu là động lực chung.
+Bà cho rằng người phụ nữ không hề muốn cứu kẻ gây án, mà đang cố cứu chính mình khỏi sang chấn và sự mất kiểm soát.
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - góc nhìn của giáo sư Katherine Ramsland)*:
+Tại Đại học DeSales, giáo sư Katherine Ramsland đã đặt cho nhóm phụ nữ này một nhãn riêng là người hâm mộ tội phạm.
+Bà mô tả trạng thái cốt lõi của họ là ảo tưởng cứu rỗi, tin rằng mình có thể thay đổi một con người tàn nhẫn và quyền lực.
+Theo bài viết trên báo The Independent, bà viết rằng cô ấy muốn tin rằng mình có khả năng cảm hóa một người như vậy.
 
 **CHUYÊN GIA TÂM LÝ** *(Phân tích 3 động cơ tiếp theo: An toàn ảo, Sang chấn cũ và Khao khát nổi tiếng)*:
 Động cơ thứ hai là **Nghịch lý "Người bạn đời An toàn Tuyệt đối" (The Perfect Boyfriend Illusion)**!
@@ -59,6 +89,10 @@ Còn dưới góc độ điều tra, chúng tôi phải nói thẳng một sự 
 Đại đa số các kẻ sát nhân hàng loạt như Ted Bundy hay Richard Ramirez đều mang đặc điểm **Thái nhân cách (Psychopathy)** — chúng hoàn toàn KHÔNG có khả năng yêu thương thật sự!
 Đối với chúng, những người hâm mộ gửi thư vào tù chỉ là **nguồn cung cấp tài nguyên miễn phí**: tiền nạp tài khoản căn-tin trại giam, tiền thuê luật sư kháng cáo, sự vuốt ve cho cái tôi ái kỷ khổng lồ, và đôi khi là công cụ để hỗ trợ trốn trại!
 Ted Bundy thậm chí đã cầu hôn Carole Ann Boone ngay giữa phiên tòa xét xử án tử hình năm 1980 không phải vì tình yêu sâu đậm, mà như một vở kịch truyền thông nhằm đánh bóng hình ảnh "người đàn ông có gia đình" trước bồi thẩm đoàn!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung: hiện tượng này không chỉ xảy ra với phụ nữ)*:
+Một nghiên cứu đăng năm 2019 trên Journal of Forensic Psychiatry và Psychology đã mô tả một ca dạng chủ động ở nam giới.
+Trường hợp đó cho thấy hiện tượng này không phải đặc quyền của phụ nữ, dù tỷ lệ xuất hiện ở nam rất thấp.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - vỡ lẽ trước nghịch lý "Người bạn đời an toàn trong tù")*:
 Phân tích về "Nghịch lý người bạn đời an toàn tuyệt đối" thực sự quá sâu sắc!
@@ -79,11 +113,30 @@ Nhận định của bạn hoàn toàn trúng tim đen của thời đại số!
 Nếu vào thập niên 1980, hội chứng Hybristophilia chỉ giới hạn ở một số ít người tự tìm địa chỉ nhà tù để gửi thư tay, thì ngày nay, thuật toán mạng xã hội đã khuếch đại nó lên hàng triệu lần!
 Hiện tượng **Hiệu ứng Hào quang Ngoại hình (Halo Effect)** kết hợp với việc các bộ phim tài liệu đôi khi tập trung quá mức vào sự quyến rũ giả tạo của hung thủ đã khiến một bộ phận người xem trẻ tuổi quên mất nỗi đau của nạn nhân, và rơi vào ảo tưởng lãng mạn hóa kẻ sát nhân!
 
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - không gian ảo và danh tính trực tuyến)*:
+Một nghiên cứu năm 2025 trên tạp chí Deviant Behavior đã phân tích cách các cộng đồng hâm mộ tội phạm dựng danh tính trên TikTok.
+Kết quả cho thấy nền tảng cho phép bày tỏ sự ngưỡng mộ ở quy mô lớn mà người dùng không cần để lộ danh tính thật.
+Trong sách của mình, Isenberg nhận xét nhiều người phụ nữ bắt đầu từ một cảm giác chán nản khi lướt qua những trang bạn thư cho tù nhân.
+
+**ĐIỀU TRA VIÊN** *(Góc nhìn thực hành: lớp kiểm duyệt của hệ thống nhà tù)*:
+Mọi lá thư đều phải qua bước kiểm duyệt của cơ quan quản lý nhà tù trước khi đến tay người nhận.
+Vì vậy khi xảy ra vụ việc hỗ trợ tù nhân ra ngoài, câu hỏi đầu tiên của điều tra luôn là thư từ và các khoản tiền đã đi qua những kênh nào.
+
 **CHUYÊN GIA TÂM LÝ** *(Tác hại tâm lý của việc thần tượng hóa kẻ thủ ác)*:
 Dưới góc độ tâm lý học lâm sàng, việc lãng mạn hóa tội phạm gây ra hai hậu quả nghiêm trọng:
 Thứ nhất: Nó làm **tê liệt khả năng thấu cảm** với nỗi đau thực sự của nạn nhân và gia đình họ — biến những bi kịch đẫm nước mắt thành món hàng giải trí!
 Thứ hai: Nó tạo ra **cơ chế củng cố cho những kẻ có xu hướng phạm tội mới** (Hiệu ứng Copycat)! Khi những kẻ bất mãn xã hội nhìn thấy một tên sát nhân được cả nghìn người gửi thư tình và nổi tiếng toàn cầu, chúng càng có thêm động lực bệnh hoạn để gây án nhằm tìm kiếm sự chú ý!
 Đó là lý do vì sao kênh Amber Eyes luôn giữ vững nguyên tắc cốt lõi: Phân tích tâm lý tội phạm để phòng ngừa và bảo vệ cộng đồng, tuyệt đối KHÔNG bao giờ tôn vinh hay lãng mạn hóa hung thủ!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - vai trò của báo chí trong hiệu ứng copycat)*:
+Chiến dịch Đừng Gọi Tên Họ của Cục Điều tra Liên bang Mỹ ra đời từ nghiên cứu cho thấy mức phủ sóng truyền thông càng lớn thì rủi ro bắt chước càng cao.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - suy nghĩ về bức tường lọc thư tình trong nhà tù)*:
+Tính cả thư tình gửi vào tù, có bao nhiêu lá thư thật sự đến được tay người nhận?
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - cảm xúc bị kích động trước cách gọi tên quen thuộc)*:
+Cái cách xưng hô "anh" và gọi là "người yêu" của những người này nghe thật sự rợn người.
+Họ đang dùng tiền và thời gian của mình để yêu một người không thể chạm tới và không thể kiểm soát.
 
 ---
 
@@ -94,6 +147,16 @@ Thứ hai: Nó tạo ra **cơ chế củng cố cho những kẻ có xu hướng
 **HOST** *(Đặt ranh giới rõ ràng giữa cảm thông nhân đạo và Hybristophilia)*:
 Chúng ta cần phân biệt rõ ràng: Quan tâm đến quyền con người của phạm nhân, ủng hộ công tác giáo dục cải tạo hay làm công tác xã hội trong trại giam là những hành động vô cùng cao đẹp và lành mạnh!
 Nhưng rơi vào sự ám ảnh tình cảm, phủ nhận tội ác của hung thủ, cắt đứt gia đình để dâng hiến tiền bạc và cuộc đời cho một kẻ thái nhân cách sau song sắt lại là một cái bẫy tâm lý tự hủy hoại bản thân!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - dữ liệu thực nghiệm ít được nhắc đến)*:
+Năm 2002, nhà báo Angela Devlin đã phỏng vấn hai mươi tám cặp bạn đời tù nhân trong một nghiên cứu định tính kéo dài ba năm.
+Kết quả đảo ngược với truyền thông: phần lớn các cặp vẫn giữ mối quan hệ sau khi tù nhân ra ngoài.
+Trong số đó, gần hai phần ba người bạn đời từng có tuổi thơ khó khăn hoặc từng chịu lạm dụng.
+
+**ĐIỀU TRA VIÊN** *(Góc nhìn pháp lý và chính sách nhà tù)*:
+Năm 1987, Tòa án Tối cao Hoa Kỳ đã bảo vệ quyền hiến định của tù nhân trong việc kết hôn.
+Theo điều lệ của Cục Quản lý Nhà tù Liên bang, tù nhân vẫn phải xin quản cơ trưởng phê duyệt trước khi kết hôn.
+Mọi chi phí hôn nhân đều do chính tù nhân hoặc bạn đời bên ngoài tự trả, và các cơ sở liên bang không cho phép thăm viên thân mật.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - bài học tỉnh táo trong tình yêu)*:
 Tôi rút ra bài học cực kỳ quan trọng ngay cả trong các mối quan hệ bình thường ngoài xã hội:
@@ -142,6 +205,13 @@ Nguyên tắc 1: Nguyên Tắc "Đánh Giá Bằng Lịch Sử Hành Vi Thực T
 Kẻ thái nhân cách là bậc thầy viết thư tình và đóng vai nạn nhân đáng thương! Hãy luôn nhìn vào những gì chúng đã thực sự làm với người khác thay vì tin vào những lời hứa thay đổi!
 Nguyên tắc 2: Nguyên Tắc "Chữa Lành Nỗi Cô Đơn & Sang Chấn Cũ Thay Vì Tìm Kiếm Kịch Tính Nguy Hiểm" (Heal Trauma Instead of Chasing Danger).
 Nếu bạn nhận thấy mình liên tục bị thu hút bởi những đối tượng nguy hiểm và độc hại, hãy tìm đến chuyên gia tâm lý để chữa lành những vết thương gắn bó cũ — bạn xứng đáng với một tình yêu bình yên, tôn trọng và an toàn thực sự!
+
+**CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - bài tự kiểm để nhìn lại chính mình)*:
+Một cách tự kiểm đơn giản là hỏi xem mối quan hệ này còn khiến bạn bình an ở nhiều mặt hay không.
+Nếu một mối quan hệ chỉ còn lại sự hưng phấn, căng thẳng và hy sinh, hãy xem lại toàn bộ động cơ của nó.
+
+**ĐIỀU TRA VIÊN** *(Góc nhìn khép lại từ phía điều tra)*:
+Bước đầu tiên không phải là gửi thêm một lá thư, mà là kể đúng sự thật cho một chuyên gia độc lập ngoài nhà tù.
 
 **HOST** *(Lời chào kết và giới thiệu Tập 127)*:
 Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong Tập 126 đầy thú vị và sâu sắc hôm nay.
