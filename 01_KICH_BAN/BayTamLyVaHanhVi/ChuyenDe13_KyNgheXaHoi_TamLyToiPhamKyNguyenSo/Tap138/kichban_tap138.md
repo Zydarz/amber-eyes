@@ -72,7 +72,7 @@ Và nếu là trường hợp sau, đó chính là cấu trúc Ponzi.
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - giải mã "FOMO — Nỗi sợ Bỏ lỡ" dưới góc nhìn Thần kinh học)*:
 Nhiều người nghĩ rằng nạn nhân của các vụ lừa đảo tiền ảo chỉ đơn thuần là "tham lam".
 Nhưng khoa học thần kinh hành vi chỉ ra một động lực còn mạnh hơn cả lòng tham: Đó là **FOMO (Fear of Missing Out — Nỗi sợ bị bỏ lại phía sau)**!
-Theo **Thuyết Triển vọng (Prospect Theory)** của hai nhà kinh tế học đoạt giải Nobel Daniel Kahneman và Amos Tversky, nỗi đau của việc *mất đi một cơ hội* mạnh gấp ĐÔI niềm vui của việc *đạt được một khoản lời tương đương*!
+Theo **Thuyết Triển vọng (Prospect Theory)** của Daniel Kahneman và Amos Tversky, con người thường phản ứng mạnh với thua lỗ và mất cơ hội hơn là với một khoản lợi tương đương!
 Khi bạn thấy người hàng xóm, đồng nghiệp hay những tài khoản trên mạng liên tục khoe khoang kiếm được hàng trăm triệu nhờ đồng coin X, vùng hạch hạnh nhân của bạn kích hoạt một nỗi đau xã hội dữ dội: "Mọi người xung quanh đang giàu lên hết rồi, chỉ có mỗi mình là kẻ ngốc đứng ngoài nhìn!".
 Nỗi đau FOMO đó mạnh đến mức làm tê liệt hoàn toàn vỏ não trước trán — bạn vội vàng bấm nút mua mà không thèm kiểm tra xem dự án đó có thật hay không, vì bạn sợ "chậm 5 phút nữa giá sẽ tăng gấp đôi"!
 

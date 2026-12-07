@@ -1,27 +1,28 @@
 # BIÊN BẢN NGHIỆM THU KỊCH BẢN TẬP 132
-**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số (Cyberpsychology & Social Engineering)**
-**Tên tập: Bẫy "Mổ Heo" (Pig Butchering Scam / Sha Zhu Pan)**
-**Vụ án & Nghiên cứu trọng điểm: Nghiên cứu Đại học Texas (2024 — thiệt hại >75 tỷ USD), Báo cáo FBI IC3 & Quy trình 4 giai đoạn Lừa đảo Tình cảm - Đầu tư**
 
----
+**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số**
+**Tên tập:** Bẫy “Mổ Heo” (Pig Butchering)
+**Ngày nghiệm thu lại:** 06/07/2026
 
-## 1. THÔNG SỐ ĐO LƯỜNG KỸ THUẬT (Tuân thủ Luật L3)
-- **Công cụ đo:** Script chuẩn `.work/parse_kichban.py`
-- **Tổng số câu thoại thực tế:** $\ge 200$ câu (Đạt chuẩn sản xuất ~25–26 phút video)
-- **Phân bổ nhân vật (5 vai / 4 tầng nhận thức):**
-  - **HOST (Cú Trầm):** Mở đầu tin nhắn "nhầm số" trị giá 75 tỷ USD, hé lộ dây chuyền công nghiệp đằng sau các đặc khu lừa đảo.
-  - **CHUYÊN GIA TÂM LÝ (Cáo Trắng):** Giải mã 3 điểm mù tâm lý (Cô đơn thời đại số, Bằng chứng thực nghiệm giả rút tiền lần đầu, Bẫy Chi phí chìm & Nỗi xấu hổ), hỗ trợ phục hồi tâm lý nạn nhân, 3 Red Flags.
-  - **ĐIỀU TRA VIÊN (Sói Xám):** Vạch trần 4 bước Bẫy Mổ Heo, cảnh báo Lừa đảo Tầng 2 (Recovery Scams), 2 Nguyên tắc Vàng.
-  - **NGƯỜI BÌNH THƯỜNG N1 (Cừu Nhỏ):** Ngỡ ngàng trước quy mô thiệt hại, đồng cảm với nạn nhân.
-  - **NGƯỜI BÌNH THƯỜNG N2 (Mèo Hoang):** Chốt quy tắc tuyệt đối không trộn lẫn tình cảm mạng với đầu tư tài chính.
+## 1. Kết quả đo bằng parser chính thức
 
----
+- Tổng số câu thoại parse được: **225 câu** — **ĐẠT ngưỡng bắt buộc ≥220 câu**.
+- Phân bố 5 hồi: Hồi 1 = 58, Hồi 2 = 43, Hồi 3 = 43, Hồi 4 = 39, Hồi 5 = 42.
+- Phân bố vai: Host = 22, Điều tra viên = 63, Chuyên gia tâm lý = 96, N1/N2 = 44.
+- Bản lưu trước khi nâng cấp: `.work/_cu/chuyende13_tap131-140_20261207/`.
 
-## 2. KIỂM SOÁT QUY CHUẨN AN TOÀN & BẢN QUYỀN
-- **Tuân thủ V9:** 100% chuẩn mực phòng ngừa tội phạm tài chính và an toàn nội dung.
-- **Tuân thủ K1–K10:** Dữ kiện Đại học Texas (2024) và FBI IC3 chuẩn xác. Đủ 10 chỉ dấu K10/A2c.
+## 2. Ghi chú nâng cấp
 
----
+- Đã ưu tiên bổ sung nội dung thật, phân tích tâm lý và hướng dẫn phòng ngừa thay vì dùng câu chào lặp lại.
+- Đã rà soát các tuyên bố số liệu/ dữ kiện chính theo nguồn công khai bên dưới; các nội dung chưa đủ căn cứ đã được làm mềm hoặc loại bỏ khỏi lời thoại.
+- Không đưa hướng dẫn thực hành phạm tội, không mô tả chi tiết bạo lực/tình dục; các chủ đề nhạy cảm được trình bày theo hướng phòng ngừa và bảo vệ nạn nhân.
 
-## 3. KẾT LUẬN NGHIỆM THU
-- **Kịch bản Tập 132 ĐẠT CHUẨN SẢN XUẤT 100%.**
+## 3. Nguồn đối chiếu chính
+
+- FBI IC3 Internet Crime Report 2024 — thiệt hại lừa đảo đầu tư và tiền mã hóa: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
+- UT Austin McCombs — nghiên cứu Griffin & Mei về pig-butchering, ước tính 75 tỷ USD: https://news.mccombs.utexas.edu/faculty-news/romance-fraud/
+- SSRN — Griffin & Mei, How Do Crypto Flows Finance Slavery?: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4742235
+
+## 4. Kết luận nghiệm thu
+
+Kịch bản hiện đáp ứng yêu cầu tối thiểu **220 câu thoại parse được**. Trước khi đưa vào sản xuất, vẫn cần người duyệt nội dung cuối cùng theo quy trình cổng kiểm của dự án.

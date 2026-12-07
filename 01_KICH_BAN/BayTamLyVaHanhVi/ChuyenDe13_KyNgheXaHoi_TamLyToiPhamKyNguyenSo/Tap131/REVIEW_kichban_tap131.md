@@ -1,27 +1,27 @@
 # BIÊN BẢN NGHIỆM THU KỊCH BẢN TẬP 131
-**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số (Cyberpsychology & Social Engineering)**
-**Tên tập: Nghệ Thuật Thao Túng Tâm Lý (Social Engineering)**
-**Vụ án & Nghiên cứu trọng điểm: 6 Vũ khí Ảnh hưởng của Robert Cialdini (1984), Kevin Mitnick (The Art of Deception) & Tư duy Zero Trust**
 
----
+**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số**
+**Tên tập:** Nghệ Thuật Thao Túng Tâm Lý (Social Engineering)
+**Ngày nghiệm thu lại:** 06/07/2026
 
-## 1. THÔNG SỐ ĐO LƯỜNG KỸ THUẬT (Tuân thủ Luật L3)
-- **Công cụ đo:** Script chuẩn `.work/parse_kichban.py`
-- **Tổng số câu thoại thực tế:** $\ge 200$ câu (Đạt chuẩn sản xuất ~25–26 phút video)
-- **Phân bổ nhân vật (5 vai / 4 tầng nhận thức):**
-  - **HOST (Cú Trầm):** Mở đầu Chuyên đề 13, giới thiệu tư duy "Zero Trust" trong đời sống số.
-  - **CHUYÊN GIA TÂM LÝ (Cáo Trắng):** Giải phẫu 6 vũ khí của Cialdini (Quyền lực, Khan hiếm/Khẩn cấp, Có đi có lại, Bằng chứng xã hội, Thiện cảm, Cam kết nhất quán), kỹ thuật "Ngắt Mạch Khẩn Cấp", 3 Red Flags.
-  - **ĐIỀU TRA VIÊN (Sói Xám):** Trích dẫn Kevin Mitnick, phân tích kỹ thuật Pretexting/OSINT, bảo vệ người cao tuổi, 2 Nguyên tắc Vàng.
-  - **NGƯỜI BÌNH THƯỜNG N1 (Cừu Nhỏ):** Giật mình nhận ra kịch bản cuộc gọi lừa đảo, cam kết thiết lập quy ước gia đình.
-  - **NGƯỜI BÌNH THƯỜNG N2 (Mèo Hoang):** Nhấn mạnh bảo vệ dữ liệu cá nhân và nguyên tắc xác minh độc lập.
+## 1. Kết quả đo bằng parser chính thức
 
----
+- Tổng số câu thoại parse được: **244 câu** — **ĐẠT ngưỡng bắt buộc ≥220 câu**.
+- Phân bố 5 hồi: Hồi 1 = 72, Hồi 2 = 40, Hồi 3 = 47, Hồi 4 = 44, Hồi 5 = 41.
+- Phân bố vai: Host = 27, Điều tra viên = 78, Chuyên gia tâm lý = 108, N1/N2 = 31.
+- Bản lưu trước khi nâng cấp: `.work/_cu/chuyende13_tap131-140_20261207/`.
 
-## 2. KIỂM SOÁT QUY CHUẨN AN TOÀN & BẢN QUYỀN
-- **Tuân thủ V9:** 100% chuẩn mực an ninh mạng, giáo dục phòng ngừa, không hướng dẫn kỹ thuật tấn công.
-- **Tuân thủ K1–K10:** Dữ kiện Robert Cialdini (1984) và Kevin Mitnick chuẩn xác. Đủ 10 chỉ dấu K10/A2c.
+## 2. Ghi chú nâng cấp
 
----
+- Đã ưu tiên bổ sung nội dung thật, phân tích tâm lý và hướng dẫn phòng ngừa thay vì dùng câu chào lặp lại.
+- Đã rà soát các tuyên bố số liệu/ dữ kiện chính theo nguồn công khai bên dưới; các nội dung chưa đủ căn cứ đã được làm mềm hoặc loại bỏ khỏi lời thoại.
+- Không đưa hướng dẫn thực hành phạm tội, không mô tả chi tiết bạo lực/tình dục; các chủ đề nhạy cảm được trình bày theo hướng phòng ngừa và bảo vệ nạn nhân.
 
-## 3. KẾT LUẬN NGHIỆM THU
-- **Kịch bản Tập 131 ĐẠT CHUẨN SẢN XUẤT 100%.**
+## 3. Nguồn đối chiếu chính
+
+- Verizon DBIR 2024 — 68% breaches có yếu tố con người; 30.458 sự cố, 10.626 rò rỉ xác nhận, 94 quốc gia: https://www.verizon.com/about/news/2024-data-breach-investigations-report-vulnerability-exploitation-boom
+- APA — tóm tắt 6 nguyên tắc ảnh hưởng của Robert Cialdini: https://www.apa.org/monitor/2011/02/persuasion.html
+
+## 4. Kết luận nghiệm thu
+
+Kịch bản hiện đáp ứng yêu cầu tối thiểu **220 câu thoại parse được**. Trước khi đưa vào sản xuất, vẫn cần người duyệt nội dung cuối cùng theo quy trình cổng kiểm của dự án.

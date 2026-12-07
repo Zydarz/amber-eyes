@@ -30,7 +30,7 @@ Tại sao rất nhiều em học sinh bị bắt nạt trên mạng lại chọn
 Dưới góc độ tâm lý học lứa tuổi và pháp y, Cyberbullying gây sát thương tâm lý sâu sắc hơn bắt nạt truyền thống vì **3 đặc điểm tàn khốc**:
 Thứ nhất là **Tính Vĩnh Viễn & Lan Truyền (Permanence & Virality)**: Một lời chế giễu ở sân trường sẽ bay đi theo gió, nhưng một bức ảnh hay đoạn video bôi nhọ đăng lên mạng có thể bị lưu lại vĩnh viễn và chia sẻ cho hàng nghìn người chỉ trong vài phút!
 Thứ hai là **Tính Không Lối Thoát 24/7 (Relentless 24/7 Access)**: Nạn nhân không có bất kỳ khoảng lặng nào để hệ thần kinh hạ nhiệt Cortisol!
-Thứ ba là **Tâm lý Sợ Bị Tịch Thu Điện Thoại & Xấu Hổ**: Lý do lớn nhất khiến hơn 60% trẻ em bị Cyberbullying giấu kín cha mẹ là vì các em sợ rằng nếu kể ra, cha mẹ sẽ lập tức **mắng chửi và tịch thu điện thoại** — cắt đứt luôn kết nối của các em với bạn bè tốt, hoặc các em sợ bị kẻ bắt nạt trả thù nặng hơn!
+Thứ ba là **Tâm lý Sợ Bị Tịch Thu Điện Thoại & Xấu Hổ**: Nhiều trẻ bị Cyberbullying giấu kín cha mẹ vì sợ bị mắng, sợ mất quyền sử dụng điện thoại hoặc sợ kẻ bắt nạt trả thù nặng hơn nếu sự việc bị phơi bày!
 
 **ĐIỀU TRA VIÊN** *(Bổ sung dữ liệu khảo sát về cyberbullying)*:
 Theo khảo sát của Pew Research Center năm 2022 với thanh thiếu niên Mỹ từ mười ba đến mười bảy tuổi, bốn mươi sáu phần trăm cho biết đã từng trải qua ít nhất một trong sáu hành vi bắt nạt hoặc quấy rối trực tuyến được khảo sát.

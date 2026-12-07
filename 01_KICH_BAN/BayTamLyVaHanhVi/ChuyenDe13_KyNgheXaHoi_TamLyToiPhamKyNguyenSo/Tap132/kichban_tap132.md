@@ -183,7 +183,7 @@ Theo báo cáo của Văn phòng Cao ủy Nhân quyền Liên Hợp Quốc năm 
 Riêng tại Myanmar, các nguồn tin đáng tin cậy ước tính ít nhất 120.000 người có thể đang bị giữ để thực hiện các vụ lừa đảo trực tuyến.
 Tại Campuchia, con số tương tự được ước tính khoảng 100.000 người.
 Nhiều người trong số họ từng là sinh viên, kỹ sư, giáo viên, nhân viên văn phòng.
-Họ bị dụ bằng lời hứa “việc nhẹ lương cao”, rồi bị giữ hộ chiếu, bị đánh đập, bị ép làm việc.
+Họ bị dụ bằng lời hứa “việc nhẹ lương cao”, rồi bị giữ hộ chiếu, bị cưỡng ép và bị bắt làm việc trong điều kiện không tự do.
 Nói cách khác, trong cùng một căn phòng có thể có hai loại nạn nhân: người bị lừa mất tiền, và người bị ép đi lừa người khác.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - rùng mình và đồng cảm sâu sắc với nạn nhân)*:
