@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471040438022522",
+   "file_name": "tk12_unanswered_question_diorama.jpg"
+  },
+  {
+   "node_id": "471040993034343",
+   "file_name": "tk12_milgram_experiment_shock_generator.jpg"
+  },
+  {
+   "node_id": "471040770380145",
+   "file_name": "tk12_closed_circle_of_stools.jpg"
+  },
+  {
+   "node_id": "471040930861410",
+   "file_name": "tk12_staircase_into_blackness.jpg"
+  }
+ ],
+ "failed_items": []
+}

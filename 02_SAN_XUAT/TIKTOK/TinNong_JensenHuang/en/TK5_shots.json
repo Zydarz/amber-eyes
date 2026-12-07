@@ -1,0 +1,68 @@
+[
+ {
+  "bg": "jhtk_tk5_01_vault_keyhole",
+  "ids": [
+   1
+  ],
+  "s0": 0.0,
+  "s1": 4.55,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk5_02_newspaper_kiosk",
+  "ids": [
+   2
+  ],
+  "s0": 4.55,
+  "s1": 12.18,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk5_03_rooftop_watcher",
+  "ids": [
+   3,
+   4
+  ],
+  "s0": 12.18,
+  "s1": 22.88,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk5_04_taipei_flash",
+  "ids": [
+   5
+  ],
+  "s0": 22.88,
+  "s1": 30.07,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk5_05_boxes_touching",
+  "ids": [
+   6
+  ],
+  "s0": 30.07,
+  "s1": 33.66,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk5_06_glass_meeting_room",
+  "ids": [
+   7,
+   8
+  ],
+  "s0": 33.66,
+  "s1": 46.08,
+  "cam": "still"
+ },
+ {
+  "bg": "jhtk_tk5_07_endcard",
+  "ids": [
+   9,
+   10
+  ],
+  "s0": 46.08,
+  "s1": 55.43,
+  "cam": "push"
+ }
+]

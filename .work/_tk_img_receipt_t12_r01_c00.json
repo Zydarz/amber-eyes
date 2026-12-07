@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471040062292205",
+   "file_name": "tk12_racial_harmony_facade.jpg"
+  },
+  {
+   "node_id": "471040591073550",
+   "file_name": "tk12_charity_soup_kitchen_bread.jpg"
+  },
+  {
+   "node_id": "471040238309729",
+   "file_name": "tk12_city_hall_political_alliances.jpg"
+  },
+  {
+   "node_id": "471040592302341",
+   "file_name": "tk12_san_francisco_temple_expansion.jpg"
+  }
+ ],
+ "failed_items": []
+}

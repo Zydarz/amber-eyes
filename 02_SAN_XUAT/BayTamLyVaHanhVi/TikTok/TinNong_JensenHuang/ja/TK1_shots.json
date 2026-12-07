@@ -1,0 +1,60 @@
+[
+ {
+  "bg": "jhtk_tk1_01_hearing_witness",
+  "ids": [
+   1,
+   2
+  ],
+  "s0": 0.0,
+  "s1": 14.58,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk1_02_rings_letter",
+  "ids": [
+   3
+  ],
+  "s0": 14.58,
+  "s1": 20.61,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk1_03_dais_lawmakers",
+  "ids": [
+   4,
+   5
+  ],
+  "s0": 20.61,
+  "s1": 37.19,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk1_04_phone_comment",
+  "ids": [
+   6
+  ],
+  "s0": 37.19,
+  "s1": 44.7,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk1_05_closed_door_light",
+  "ids": [
+   7,
+   8
+  ],
+  "s0": 44.7,
+  "s1": 55.92,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk1_06_fogged_mirror",
+  "ids": [
+   9,
+   10
+  ],
+  "s0": 55.92,
+  "s1": 67.67,
+  "cam": "still"
+ }
+]

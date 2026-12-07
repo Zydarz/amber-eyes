@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470608386916421",
+   "file_name": "jhtk_tk3_04_cafe_two_commenters.jpg"
+  },
+  {
+   "node_id": "470608135508238",
+   "file_name": "jhtk_tk3_05_empty_head_chair.jpg"
+  },
+  {
+   "node_id": "470607204340094",
+   "file_name": "jhtk_tk3_06_endcard.jpg"
+  },
+  {
+   "node_id": "470608135508243",
+   "file_name": "jhtk_tk4_01_two_doors.jpg"
+  },
+  {
+   "node_id": "470607402430571",
+   "file_name": "jhtk_tk4_02_singapore_datacenter.jpg"
+  }
+ ],
+ "failed_items": []
+}

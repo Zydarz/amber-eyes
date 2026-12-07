@@ -8,7 +8,7 @@ import subprocess, sys, time, zipfile, os
 from pathlib import Path
 W = Path(__file__).parent
 USER = "chiduong2026"
-QUEUE = [int(a) for a in sys.argv[1:]] or [50, 51, 52, 53, 54, 55]
+QUEUE = [int(a) for a in sys.argv[1:] if a.isdigit()] or [50, 51, 52, 53, 54, 55]
 running, dl, done, failed = [], {}, [], []
 env = dict(os.environ, PYTHONIOENCODING="utf-8")
 
@@ -37,6 +37,7 @@ def push(t):
 
 
 nxt = [t for t in QUEUE]
+if '--running' in sys.argv: running.extend(nxt); nxt.clear()  # kernel đã push sẵn
 while len(running) < 2 and nxt: push(nxt.pop(0))
 while running or dl or nxt:
     for t in list(running):

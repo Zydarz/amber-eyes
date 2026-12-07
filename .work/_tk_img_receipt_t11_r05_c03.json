@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471015415521644",
+   "file_name": "tk11_mockery_of_justice_tears.jpg"
+  },
+  {
+   "node_id": "471015998927206",
+   "file_name": "tk11_victim_playing_camouflage_mirror.jpg"
+  },
+  {
+   "node_id": "471016631316807",
+   "file_name": "tk11_weaponized_victim_playing.jpg"
+  },
+  {
+   "node_id": "471016838254851",
+   "file_name": "tk11_fragile_beauty_manipulation.jpg"
+  }
+ ],
+ "failed_items": []
+}

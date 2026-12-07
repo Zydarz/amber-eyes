@@ -1,0 +1,93 @@
+[
+ {
+  "bg": "jhtk_tk8_01_rail_tracks",
+  "ids": [
+   1,
+   2
+  ],
+  "s0": 0.0,
+  "s1": 7.42,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk8_02_board_new_chairs",
+  "ids": [
+   3
+  ],
+  "s0": 7.42,
+  "s1": 19.65,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk8_03_security_room",
+  "ids": [
+   4
+  ],
+  "s0": 19.65,
+  "s1": 25.72,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk8_04_storm_capitol",
+  "ids": [
+   5
+  ],
+  "s0": 25.72,
+  "s1": 33.47,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk8_05_jacket_chair",
+  "ids": [
+   6
+  ],
+  "s0": 33.47,
+  "s1": 42.94,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk8_06_singapore_gov",
+  "ids": [
+   7
+  ],
+  "s0": 42.94,
+  "s1": 50.85,
+  "cam": "still"
+ },
+ {
+  "bg": "jhtk_tk8_07_house_window",
+  "ids": [
+   8
+  ],
+  "s0": 50.85,
+  "s1": 61.32,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk8_08_bench_talk",
+  "ids": [
+   9
+  ],
+  "s0": 61.32,
+  "s1": 67.91,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk8_09_boxes_light",
+  "ids": [
+   10
+  ],
+  "s0": 67.91,
+  "s1": 73.78,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk8_10_endcard",
+  "ids": [
+   11
+  ],
+  "s0": 73.78,
+  "s1": 80.94,
+  "cam": "push"
+ }
+]

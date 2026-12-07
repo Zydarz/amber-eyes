@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470753757774099",
+   "file_name": "jhtk_tk7_04_tv_camera.jpg"
+  },
+  {
+   "node_id": "470751669375355",
+   "file_name": "jhtk_tk7_05_factory_phone.jpg"
+  },
+  {
+   "node_id": "470753237831972",
+   "file_name": "jhtk_tk7_06_therapy_couch.jpg"
+  },
+  {
+   "node_id": "470753752449366",
+   "file_name": "jhtk_tk7_07_two_hands.jpg"
+  },
+  {
+   "node_id": "470753757774103",
+   "file_name": "jhtk_tk7_08_crowd_defending.jpg"
+  }
+ ],
+ "failed_items": []
+}

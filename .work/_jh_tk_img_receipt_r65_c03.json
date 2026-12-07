@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470753952092250",
+   "file_name": "jhtk_tk8_05_jacket_chair.jpg"
+  },
+  {
+   "node_id": "470754302902336",
+   "file_name": "jhtk_tk8_06_singapore_gov.jpg"
+  },
+  {
+   "node_id": "470753244434744",
+   "file_name": "jhtk_tk8_07_house_window.jpg"
+  },
+  {
+   "node_id": "470753757774114",
+   "file_name": "jhtk_tk8_08_bench_talk.jpg"
+  },
+  {
+   "node_id": "470753933869271",
+   "file_name": "jhtk_tk8_09_boxes_light.jpg"
+  }
+ ],
+ "failed_items": []
+}

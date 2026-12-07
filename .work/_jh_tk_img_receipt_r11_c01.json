@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470679423496443",
+   "file_name": "jhtk_tk5_01_vault_keyhole.jpg"
+  },
+  {
+   "node_id": "470680478072927",
+   "file_name": "jhtk_tk5_02_newspaper_kiosk.jpg"
+  },
+  {
+   "node_id": "470680480362771",
+   "file_name": "jhtk_tk5_03_rooftop_watcher.jpg"
+  },
+  {
+   "node_id": "470680833331267",
+   "file_name": "jhtk_tk5_04_taipei_flash.jpg"
+  },
+  {
+   "node_id": "470679698894963",
+   "file_name": "jhtk_tk5_05_boxes_touching.jpg"
+  }
+ ],
+ "failed_items": []
+}

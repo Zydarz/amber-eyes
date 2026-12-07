@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470961871139078",
+   "file_name": "tk11_expert_desk_lamp.jpg"
+  },
+  {
+   "node_id": "470961334272210",
+   "file_name": "tk11_pink_house_winter_dusk.jpg"
+  },
+  {
+   "node_id": "470960737607912",
+   "file_name": "tk11_amber_eyes_closing_dossier_bernardo.jpg"
+  },
+  {
+   "node_id": "470960737607916",
+   "file_name": "tk11_investigation_board_four_stages.jpg"
+  }
+ ],
+ "failed_items": []
+}

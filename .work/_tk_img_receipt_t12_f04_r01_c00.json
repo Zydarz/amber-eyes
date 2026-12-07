@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471106791846104",
+   "file_name": "tk12_groupthink_hostile_mob_shadows.jpg"
+  },
+  {
+   "node_id": "471107483545920",
+   "file_name": "tk12_cognitive_dissonance_scales.jpg"
+  },
+  {
+   "node_id": "471107076304978",
+   "file_name": "tk12_old_radio_receiver_dark.jpg"
+  },
+  {
+   "node_id": "471106487672958",
+   "file_name": "tk12_knife_attack_scuffle_pavilion.jpg"
+  }
+ ],
+ "failed_items": []
+}

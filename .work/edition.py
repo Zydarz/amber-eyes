@@ -20,7 +20,8 @@ EN = LANG == "en"
 KO = LANG == "ko"
 JA = LANG == "ja"
 EPN = os.environ.get("AE_EP", "01").strip().zfill(2)
-if (EN or KO or JA) and not (EPN.isdigit() and 1 <= int(EPN) <= 39):
+SPECIAL_EPS = ("JH",)   # tập đặc biệt NGOÀI chuỗi số (Tin nóng Jensen Huang, 05/12/2026): hậu tố _tJH, thư mục riêng
+if (EN or KO or JA) and not (EPN in SPECIAL_EPS or (EPN.isdigit() and 1 <= int(EPN) <= 39)):
     raise SystemExit("Bản tiếng Anh/Hàn/Nhật hỗ trợ từ Tập 01 đến Tập 39 (AE_EP=01..39).")
 SUF = ("_EN" if EN else ("_KO" if KO else ("_JA" if JA else ""))) + ("" if EPN == "01" else f"_t{EPN}")
 
@@ -2401,7 +2402,8 @@ EPISODES = {
         "combo": {}, "inset": {}, "bg2": {},
         "flag_hold_shots": (),
         "route_pins": {},
-        "thumb": ("3.096 NGÀY DƯỚI ĐẤT", "NATASCHA KAMPUSCH"),
+        "thumb": ("3,096 DAYS UNDERGROUND", "NATASCHA KAMPUSCH") if EN else ("地下の3096日", "ナターシャ・カンプシュ") if JA else ("3.096 NGÀY DƯỚI ĐẤT", "NATASCHA KAMPUSCH"),
+        "thumb_bg": "t33_a2_01_bunker_windowless_low_ceiling",   # H11: nền thumbnail của đúng tập (mặc định house_police là của Tập 01)
         "title": "Hồ Sơ Natascha Kampusch — 3.096 Ngày Dưới Lòng Đất & Ý Chí Sinh Tồn Đánh Bại Thao Túng",
         "act_titles": {
             1: "Hồi 1 · Sự biến mất bên đường và chiếc bẫy trắng ngoại ô Vienna",
@@ -2433,14 +2435,18 @@ EPISODES = {
             "H": ("HOST", "Your Narrator"),
             "D": ("INVESTIGATOR", "FBI UNABOM Task Force"),
             "C": ("PSYCHOLOGIST", "Forensic & Behavioral Psychology"),
+            "N1": ("WITNESS", ""),
+            "N2": ("WITNESS 2", ""),
         },
         "roles_ja": {
             "H": ("ホスト", "ナレーター"),
             "D": ("捜査官", "FBIユナボマー特捜班"),
             "C": ("心理学者", "犯罪心理学・行動分析"),
+            "N1": ("証言者", ""),
+            "N2": ("証言者2", ""),
         },
-        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST"},
-        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者"},
+        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "WITNESS", "N2": "WITNESS 2"},
+        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "証言者", "N2": "証言者2"},
         "act1_cue": "1.02#1", "silence_cue": "1.05", "click_cues": ("1.03", "3.05"),
         "bed": {
             1: "bgm_cello_sad.mp3",
@@ -2454,6 +2460,7 @@ EPISODES = {
         "flag_hold_shots": (),
         "route_pins": {},
         "thumb": ("TED KACZYNSKI", "UNABOMBER"),
+        "thumb_bg": "t34_a1_05_montana_log_cabin_deep_pines_dusk",   # H11: nền thumbnail của đúng tập (06/12/2026)
         "title": "Hồ Sơ Ted Kaczynski (Unabomber) — Cơn Cuồng Nộ Trí Thức & Bước Đột Phá Của Giám Định Ngôn Ngữ Học Pháp Y",
         "act_titles": {
             1: "Hồi 1 · Khởi nguồn vụ việc và dấu vết đầu tiên",
@@ -2644,6 +2651,48 @@ EPISODES = {
         "cast": None,
     },
 
+    # ------------------------------------------------------------------ TẬP ĐẶC BIỆT "JH" — Tin nóng Jensen Huang (05/12/2026)
+    # Chạy song song, KHÔNG thuộc chuỗi tập 01–68: AE_EP=JH [AE_LANG=en|ja]. Hậu tố file .work = _tJH (VD timeline_s_EN_tJH.json).
+    # Thư mục: 02_SAN_XUAT/BayTamLyVaHanhVi/TinNong_JensenHuang/TinNong_JensenHuang[_EN|_JA]/xuat_ban (master + srt do người dùng giao).
+    # Không có acting/sfx/bed: audio do người dùng làm xong (chỉ render hình). Mã câu = <hồi>.<lượt 2 số>#<câu> của kichban_JensenHuang_NHAP.md (jh_shots.py).
+    "JH": {
+        "special": True,
+        "base": "BayTamLyVaHanhVi/TinNong_JensenHuang",
+        "script": WORK / "script_tJH.json",
+        "dir": "TinNong_JensenHuang_EN" if EN else ("TinNong_JensenHuang_JA" if JA else "TinNong_JensenHuang"),
+        "plan": "KeHoach_Video_JH.md",
+        "master": "JensenHuang_EN_master" if EN else ("JensenHuang_JA_master" if JA else "JensenHuang_master"),
+        "srt": "JensenHuang_EN.srt" if EN else ("JensenHuang_JA.srt" if JA else "JensenHuang.srt"),
+        # intro kênh gốc (nội dung chung, không mang số tập); JA dùng intro JA có sẵn của Tập 29 (cùng thẻ miễn trừ JA)
+        "intro": "intro_kenh_EN.mov" if EN else ("intro_kenh_JA_t29.mov" if JA else "intro_kenh.mov"),
+        "mux_af": "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+        "n_element": {},
+        "acting": None,
+        "sfx_sheet": None,
+        "bed": {},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Jensen Huang — Ba chiếc hộp, một bí mật và mười một ngày (Tin nóng: tâm lý hành vi)",
+        "case": "Jensen Huang",
+        "thumb": ("JENSEN HUANG", "THREE BOXES") if EN else ("ジェンセン・フアン", "三つの箱") if JA else ("JENSEN HUANG", "BA CHIẾC HỘP"),
+        "thumb_bg": "jh_a1_01_server_hall_night",
+        "roles_vi": {"H": ("HOST", "Người dẫn chuyện"), "D": ("ĐIỀU TRA VIÊN", "Tin nóng Jensen Huang"),
+                     "C": ("CHUYÊN GIA TÂM LÝ", "Tâm lý hành vi"),
+                     "N1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội"), "N2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội")},
+        "roles_en": {"H": ("HOST", "Your narrator"), "D": ("INVESTIGATOR", "Breaking-news file"),
+                     "C": ("PSYCHOLOGIST", "Behavioral psychology"),
+                     "N1": ("VIEWER 1", "Social media comment"), "N2": ("VIEWER 2", "Social media comment")},
+        "roles_ja": {"H": ("ホスト", "ストーリーテラー"), "D": ("捜査官", "ニュース記録"), "C": ("心理学者", "行動心理学"),
+                     "N1": ("視聴者1", "SNSのコメント"), "N2": ("視聴者2", "SNSのコメント")},
+        "n1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "n2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "summary": ("1.01#1", "3.01#1"),
+        "need": [],
+        "cast": None,
+    },
 }
 if EPN not in EPISODES:
     raise SystemExit(f"Chưa khai báo tập {EPN} trong edition.EPISODES")
@@ -2666,7 +2715,7 @@ if KO:
     EP["intro"] = f"intro_kenh_KO_t{EPN}.mov"
     if not KO_SRC.exists():
         raise SystemExit(f"Chưa có kịch bản tiếng Hàn: {KO_SRC}")
-if JA:
+if JA and not EP.get("special"):
     EP = dict(EP)
     EP["script"] = WORK / EP.get("script_ja", WORK / f"script_tap{EPN}_JA.json")
     EP["dir"] = f"Tap{EPN}_JA"
@@ -2679,7 +2728,7 @@ if JA:
         raise SystemExit(f"Chưa có kịch bản tiếng Nhật: {JA_SRC}")
 
 SCRIPT_JSON = EP["script"]
-EP_DIR = ROOT / "02_SAN_XUAT" / "Ho_So_Toi_Pham" / EP["dir"]
+EP_DIR = ROOT / "02_SAN_XUAT" / EP.get("base", "Ho_So_Toi_Pham") / EP["dir"]
 OUT_DIR = EP_DIR / "xuat_ban"
 PLAN = EP_DIR / EP["plan"]
 MASTER = EP["master"]
@@ -2706,9 +2755,10 @@ ROLE_NAME = ((EP.get("roles_en") or
               {"H": ("호스트", "내레이터"), "D": ("수사관", f"사건 기록 {EP['case']}"),
                "C": ("심리학자", "범죄심리학"),
                "N1": ("증인", "당사자"), "N2": ("시청자", "사건을 지켜본 사람")}) if KO else
-             {"H": ("HOST", "Người dẫn chuyện"), "D": ("ĐIỀU TRA VIÊN", f"Hồ sơ vụ án {EP['case']}"),
-              "C": ("CHUYÊN GIA TÂM LÝ", "Tâm lý học tội phạm"),
-              "N1": EP["n1"][:2], "N2": EP["n2"][:2]})
+             (EP.get("roles_vi") or
+              {"H": ("HOST", "Người dẫn chuyện"), "D": ("ĐIỀU TRA VIÊN", f"Hồ sơ vụ án {EP['case']}"),
+               "C": ("CHUYÊN GIA TÂM LÝ", "Tâm lý học tội phạm"),
+               "N1": EP["n1"][:2], "N2": EP["n2"][:2]}))
 SUB_TAG = ((EP.get("sub_tags_en") or
             {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "RESIDENT", "N2": "VIEWER"}) if EN else
            (EP.get("sub_tags_ja") or

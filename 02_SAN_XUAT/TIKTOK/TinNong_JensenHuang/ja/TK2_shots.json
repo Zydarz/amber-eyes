@@ -1,0 +1,60 @@
+[
+ {
+  "bg": "jhtk_tk2_01_penthouse_window",
+  "ids": [
+   1,
+   2
+  ],
+  "s0": 0.0,
+  "s1": 11.94,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk2_02_psych_study",
+  "ids": [
+   3,
+   4
+  ],
+  "s0": 11.94,
+  "s1": 26.48,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk2_03_yes_men_table",
+  "ids": [
+   5
+  ],
+  "s0": 26.48,
+  "s1": 30.15,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk2_04_poker_chips",
+  "ids": [
+   6
+  ],
+  "s0": 30.15,
+  "s1": 38.9,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk2_05_late_worker",
+  "ids": [
+   7
+  ],
+  "s0": 38.9,
+  "s1": 47.25,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk2_06_spotlight_stage",
+  "ids": [
+   8,
+   9,
+   10
+  ],
+  "s0": 47.25,
+  "s1": 67.55,
+  "cam": "still"
+ }
+]

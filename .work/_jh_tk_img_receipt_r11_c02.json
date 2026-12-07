@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470680002617644",
+   "file_name": "jhtk_tk5_06_glass_meeting_room.jpg"
+  },
+  {
+   "node_id": "470680477167909",
+   "file_name": "jhtk_tk5_07_endcard.jpg"
+  },
+  {
+   "node_id": "470680478072932",
+   "file_name": "jhtk_tk6_01_plaza_phones.jpg"
+  },
+  {
+   "node_id": "470680002617646",
+   "file_name": "jhtk_tk6_02_hourglass.jpg"
+  },
+  {
+   "node_id": "470680699904328",
+   "file_name": "jhtk_tk6_03_port_crates.jpg"
+  }
+ ],
+ "failed_items": []
+}

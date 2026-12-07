@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470753564311821",
+   "file_name": "jhtk_tk6_09_two_windows.jpg"
+  },
+  {
+   "node_id": "470753588261064",
+   "file_name": "jhtk_tk6_10_endcard.jpg"
+  },
+  {
+   "node_id": "470752347861307",
+   "file_name": "jhtk_tk7_01_hearing_mic.jpg"
+  },
+  {
+   "node_id": "470752458461565",
+   "file_name": "jhtk_tk7_02_dais_above.jpg"
+  },
+  {
+   "node_id": "470752419922033",
+   "file_name": "jhtk_tk7_03_capitol_dusk.jpg"
+  }
+ ],
+ "failed_items": []
+}
