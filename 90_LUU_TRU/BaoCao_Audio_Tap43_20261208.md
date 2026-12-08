@@ -224,3 +224,34 @@
 - **CER bản tiếng Nhật có sàn ~9–10%** do Whisper phiên âm kanji/kana khác chữ kịch bản; mức này khớp baseline Tập 42 (median 9,84%). Ngưỡng multi-take JA là 15% — đã chạy 2 vòng take, không sinh lại hàng loạt (A15).
 - **CER bản tiếng Việt là CẬN TRÊN** (A15): Whisper Base cắt mất âm tiết đầu ở file ngắn; ngưỡng multi-take VI là 15% — chỉ sinh lại câu có vấn đề thật, không sinh lại hàng loạt.
 - **N2 của Tập 43 là Daniel Cravinhos (giọng nam trong hướng dẫn kịch bản) nhưng dùng chung clip N2 (`W5_HIGH` VI / `N2_*` EN-JA) với Tập 41/42** để giữ nhất quán diện mạo kênh. Đổi giọng mẫu cần người dùng duyệt (L4 + G8/G13) ⇒ giữ nguyên, ghi rõ hạn chế này.
+
+## 6. Tồn đọng đã biết — đã dừng theo yêu cầu người dùng (08/12/2026)
+
+Các mục dưới đây **đã được đo và xác nhận**, nhưng **không sửa** vì người dùng yêu cầu dừng toàn bộ và xuất file master. Số đo dưới đây là số đo thật trên master đã giao, không phải suy đoán.
+
+### 6.1 Câu lỗi M3b còn lại trong master
+
+| Ngôn ngữ | Câu | Hiện trạng đã đo |
+|---|---|---|
+| Tiếng Việt | `2.08#2` | có lời 61 % — câu dài bị cắt giữa chừng |
+| Tiếng Việt | `4.03#8` | có lời 69 % |
+| Tiếng Việt | `4.09#9` | câm giữa câu 1,9 s |
+| Tiếng Việt | `4.03#4` | Whisper chép được 1 ký tự (CER 99,2 %) nhưng audio vẫn có năng lượng bình thường (−17,3 dB, 8,44 s) ⇒ nghi vấn **âm thanh đầu câu**, **không** kết luận "thiếu chữ" (A15) |
+| Tiếng Nhật | `3.07#2` | có lời 64 %, có sẵn từ trước |
+
+### 6.2 Lỗi đầu-câu (M3h) còn lại trong master EN — 22/240 câu
+
+- Cổng quét M3h trên master EN: **218/240 câu sạch · 22 câu còn lỗi đầu-câu** (2 lần nghe độc lập, cùng kết luận).
+- Danh sách 22 câu: `.work/_t43_headfail_en.txt`.
+- **Take sinh lại cho 22 câu này đã chuẩn bị sẵn** tại `.work/audio_s_higgs_EN_t43_var12/` — **chưa nghe kiểm, chưa nhận**, không đưa vào master (đúng nguyên tắc M3g+M3h: chỉ nhận take đạt `ONSET=OK` **và** `HAS_WORD=YES` ở **cả 2 vòng**; take không đạt ⇒ giữ bản gốc, không ghi đè).
+
+### 6.3 Quét M3h cho JA/VI — chưa chạy
+
+Cổng quét đầu-câu cho **JA và VI đã bị dừng** theo yêu cầu người dùng ⇒ **chưa có số liệu** lỗi đầu-câu còn lại cho hai ngôn ngữ này. Cột "Đầu câu bị cắt — phát hiện (v2)" ở bảng §3.5 là số lúc quét **take**, không phải số lỗi còn lại trong master.
+
+### 6.4 Điều kiện khởi động lại (nếu cần sửa)
+
+1. Quét đầu-câu: `python .work/_t43_head_sweep.py ja` rồi `vi` — **tuần tự** (connector bị giới hạn mạnh khi gọi song song: 3 s/câu tuần tự vs 23 s/câu khi chạy 3 ngôn ngữ cùng lúc).
+2. Nghe kiểm take `var12` (EN, 22 câu) theo M3g+M3h; nhận take đạt, giữ bản gốc cho take không đạt.
+3. Sinh take cho 5 câu M3b ở bảng 6.1.
+4. Dựng lại 3 master + chạy lại toàn bộ cổng QC (CER · UTMOS · G9 · A13 · M3b · V4) và cập nhật báo cáo này.
