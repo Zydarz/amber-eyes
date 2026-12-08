@@ -2117,67 +2117,6 @@ EPISODES = {
         "n2": ("THÂN NHÂN NẠN NHÂN", "Đại diện thân nhân tại tòa Milwaukee", "THÂN NHÂN"),
         "cast": None,
     },
-    '34': {
-        'title': 'Vỏ Bọc Sinh Viên Ưu Tú & Sự Tê Liệt Cảm Xúc Sau Chiếc Kính Cận (Hồ Sơ Nguyễn Đức Nghĩa)',
-        'dir': 'Tap34',
-        'script': ROOT / '.work' / 'script_tap34.json',
-        'acting': ROOT / '.work' / 'acting_tap34.json',
-        'sfx_sheet': ROOT / '.work' / 'sfx_tap34.json',
-        'plan': 'KeHoach_Video_Tap34.md',
-        'master': 'Tap34_master',
-        'srt': 'Tap34.srt',
-        'case': 'NguyenDucNghia',
-        'cast': None,
-        'act1_cue': '1.02',
-        'silence_cue': '1.04',
-        'click_cues': ('1.02', '4.02'),
-        'act_titles': {
-            1: 'Hồi 1 · Án mạng trên tầng thượng & Điểm mù đô thị',
-            2: 'Hồi 2 · Vỏ bọc thư sinh & Cạm bẫy của sự quen thuộc',
-            3: 'Hồi 3 · Cuộc đấu trí trong phòng thẩm vấn & Sự sụp đổ bản ngã',
-            4: 'Hồi 4 · Bản chất sự hối hận & Bi kịch hai người cha',
-            5: 'Hồi 5 · Bản án tối hậu, sự tha thứ & Bài học cảnh báo đỏ'
-        },
-        'bed': {
-            1: 'bgm_ambient_deep.mp3',
-            2: 'bgm_cello_sad.mp3',
-            3: 'bgm_piano_minimal.mp3',
-            4: 'bgm_violin_heart.mp3',
-            5: 'bgm_piano_warm.mp3'
-        },
-        'n1': ('CƯ DÂN G4', 'Người chứng kiến', 'CƯ DÂN'),
-        'n2': ('HOÀNG THỊ YẾN', 'Bạn gái kiêm đồng phạm không tố giác', 'YẾN'),
-        'n_element': {'1.04': 'N1', '4.04': 'N2', '5.04': 'N1'},
-        'roles_en': {
-            'H': ('HOST', 'Your Narrator'),
-            'D': ('INVESTIGATOR', 'Nguyen Duc Nghia Case File'),
-            'C': ('PSYCHOLOGIST', 'Behavioral & Forensic Dynamics'),
-            'N1': ('G4 RESIDENT', 'Community Witness'),
-            'N2': ('HOANG THI YEN', 'Girlfriend and Accessory')
-        },
-        'roles_ja': {
-            'H': ('ホスト', 'ナレーター'),
-            'D': ('捜査官', '事件記録 グエン・ドゥック・ギア'),
-            'C': ('心理学者', '犯罪心理学'),
-            'N1': ('G4住民', '地域社会の証人'),
-            'N2': ('ホアン・ティ・イエン', '交際相手・不通報幇助者')
-        },
-        'sub_tags_en': {'H': 'HOST', 'D': 'INVESTIGATOR', 'C': 'PSYCHOLOGIST', 'N1': 'RESIDENT', 'N2': 'YEN'},
-        'sub_tags_ja': {'H': 'ホスト', 'D': '捜査官', 'C': '心理学者', 'N1': '住民', 'N2': 'イエン'},
-        'summary': ('1.02#1', '3.02#1'),
-        'thumb': ('KÍNH CẬN TRÍ THỨC', 'ÁC QUỶ KHÔNG MẶT'),
-        'thumb_bg': 't34_apartment_g4_rooftop_shadow',
-        'hashtags': '#TrueCrime #NguyenDucNghia #G4TrungYen #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn',
-        'mux_af': 'alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1',
-        'bg2': {},
-        'combo': {},
-        'flag_hold_shots': (),
-        'inset': {},
-        'need': [],
-        'route_pins': {},
-        'sfx_cues': [],
-        'text_scrim': []
-    },
 # 08/12/2026 (merge 2 nhánh): khối '36' bản Kip Kinkel ở đây đã bị GỠ —
     # số tập Kinkel đã được đánh lại thành 44 (xem khối "44" bên dưới). Trước đây khối
     # này là DEAD CODE (dict literal lấy khoá trùng ở lần xuất hiện SAU CÙNG; block
