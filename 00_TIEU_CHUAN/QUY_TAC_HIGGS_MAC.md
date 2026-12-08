@@ -192,6 +192,8 @@ Higgs Audio v3 sinh âm thanh thường để lại khoảng lặng kéo dài sa
 
 ## 7. Quy trình 7 Bước Sản xuất Audio Hoàn chỉnh trên Mac
 
+> **CHẠY TỰ ĐỘNG (08/12/2026, khuyến nghị):** `python3 .work/run_audio_qc.py --ep XX --lang vi|en|ja --notify` chạy trọn bước 1–7 (gen → M3b → ASR → `qc_head_gate` → tối đa 3 vòng sinh lại + chọn take có xét đầu câu → A16 → UTMOS → finalize), có watchdog 30 phút (L11), chạy lại = chạy tiếp. Xem tình trạng: `.work/logs/run_audio_qc_<TAG>.status.json` · kết quả + danh sách cần nghe: `.work/logs/run_audio_qc_<TAG>_ketqua.md`. Exit 0 ĐẠT · 1 còn lỗi cứng (người quyết) · 2 lỗi vận hành. Cần script tập có `--phase` (mẫu: `generate_higgs_prod_t43.py`). `--dry-run` để xem trước lệnh. Tiêu chuẩn A11 #206.
+
 ```mermaid
 flowchart TD
     A["Bước 1: Chuẩn bị Payload & Manifest (Kịch bản EN)"] --> B["Bước 2: Nạp Higgs & Pre-encode 5 Giọng mẫu (MLX)"]

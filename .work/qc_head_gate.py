@@ -12,7 +12,8 @@ Vì sao cần: lỗi "đầu câu bị cắt" cho CER = 0 % và `qc_voice_senten
 
 M3e + M3h (đầu câu) — phép đo TẤT ĐỊNH, cục bộ, KHÔNG dùng connector (connector tự mâu thuẫn
 giữa 2 lượt và bộ lọc an toàn chặn ~19 % câu):
-  1. cắt CROP_SEC (2,5 s) đầu file ⇒ Whisper chép nguyên văn đoạn crop (không có ngữ cảnh để "đoán bù");
+  1. cắt CROP_SEC (2,5 s) đầu file, đệm PAD_SEC (0,7 s) im lặng phía trước (A15: Whisper VI cắt
+     âm tiết đầu của file ngắn ⇒ nếu không đệm sẽ ra CUT giả) ⇒ Whisper chép nguyên văn đoạn crop (không có ngữ cảnh để "đoán bù");
   2. căn chỉnh mờ (difflib) đoạn chép vào kịch bản đã chuẩn hoá ⇒ offset = vị trí đoạn chép bắt đầu:
         offset 0..1 ⇒ OK · offset ≥ 2 ⇒ CUT (mất đầu câu, KỂ CẢ cắt đúng ranh giới từ "The moment" → "moment",
         lỗi M3h mà phép hỏi "âm đầu có bị cắt giữa từ không" trả lời OK)
@@ -41,7 +42,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 CROP_SEC = 2.5
-CUT_OFFSET = 2            # ký tự đã chuẩn hoá bị mất ở đầu ⇒ CUT
+PAD_SEC = 0.7             # A15: đệm im lặng TRƯỚC crop — Whisper VI cắt âm tiết đầu file ngắn ⇒ CUT giả
+CUT_OFFSET = 2          # ký tự đã chuẩn hoá bị mất ở đầu ⇒ CUT
 MIN_BLOCK = {"vi": 3, "en": 3, "ja": 2}
 MIN_TAIL = {"vi": 6, "en": 6, "ja": 4}
 LEAD_STRIP = " .…·-–—\"“”「"
@@ -93,7 +95,7 @@ def crop_head(src, dst):
         o.setnchannels(ch)
         o.setsampwidth(sw)
         o.setframerate(sr)
-        o.writeframes(frames)
+        o.writeframes(b"\x00" * (int(sr * PAD_SEC) * ch * sw) + frames)
 
 
 def asr_text(model, path, lang):
