@@ -8,7 +8,7 @@
 
 | Category | Standard Specifications for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 36: Voices in the Mind — Early-Onset Psychosis & The Thurston High Catastrophe (The Kip Kinkel Case) |
+| **Episode Title** | Episode 44: Voices in the Mind — Early-Onset Psychosis & The Thurston High Catastrophe (The Kip Kinkel Case) |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – **Host** anchors the core narrative spine, connecting historical evidence, balancing emotional dynamics, and inviting professional perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic nodes. |
 | **Estimated Runtime** | 28 – 32 minutes (5 narrative acts + tense acoustic scene transitions) |
 | **Recommended BGM** | Oppressive Dark Ambient, Somber Solo Cello, Minimalist Piano fused with chilling electronic drones, Agonizing Courtroom Violins, and Warm Solemn Piano for final reflections. Volume: -26dB under speech, rising to -14dB at scene shifts. |

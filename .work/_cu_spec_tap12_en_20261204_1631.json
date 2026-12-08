@@ -1,0 +1,572 @@
+{
+  "_readme": "SPEC_AUDIO_CLIP_TAP12.json — audio specification for generating WAVs for 6 TikTok clips of Episode 12 (EN).",
+  "_episode": "12",
+  "_title": "The Jonestown Tragedy — Jim Jones & Peoples Temple (6 TK)",
+  "_measured_rates": {
+    "H": 0.3549,
+    "N1": 0.3459,
+    "D": 0.4155,
+    "C": 0.4047,
+    "N2": 0.2956
+  },
+  "_clips_summary": {
+    "TK1": {
+      "name": "The Rainbow Family & Political Blind Spots",
+      "lines_count": 8,
+      "est_dur_s": 52.7
+    },
+    "TK2": {
+      "name": "Jungle Paradise Turned Inescapable Prison Camp",
+      "lines_count": 8,
+      "est_dur_s": 49.5
+    },
+    "TK3": {
+      "name": "Milgram's Trap: Why Did 918 People Obey?",
+      "lines_count": 8,
+      "est_dur_s": 43.6
+    },
+    "TK4": {
+      "name": "Groupthink: The Massive Blind Spot",
+      "lines_count": 8,
+      "est_dur_s": 45.0
+    },
+    "TK5": {
+      "name": "Death Tape Q 042: 44 Fateful Minutes",
+      "lines_count": 9,
+      "est_dur_s": 53.2
+    },
+    "TK6": {
+      "name": "Christine Miller: The Lone Voice of Conscience",
+      "lines_count": 8,
+      "est_dur_s": 50.5
+    }
+  },
+  "clips": {
+    "TK1": {
+      "title": "The Rainbow Family & Political Blind Spots",
+      "bgm": "bgm_cello_sad.mp3",
+      "lines": [
+        {
+          "id": "TK1.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_racial_harmony_facade",
+          "motion": "pull",
+          "text": "Opening soup kitchens, adopting children of all races. How was an entire society lulled to sleep?"
+        },
+        {
+          "id": "TK1.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_charity_soup_kitchen_bread",
+          "motion": "push",
+          "text": "Jim Jones built the image of a passionate philanthropist and called his household the 'Rainbow Family'."
+        },
+        {
+          "id": "TK1.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_city_hall_political_alliances",
+          "motion": "still",
+          "text": "Behind this flawless moral facade, he befriended politicians and became Chairman of the San Francisco Housing Authority."
+        },
+        {
+          "id": "TK1.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_san_francisco_temple_expansion",
+          "motion": "pan",
+          "text": "The Halo Effect combined with Political Blind Spots created an invisible shield protecting the organization."
+        },
+        {
+          "id": "TK1.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_san_francisco_temple_expansion",
+          "motion": "push",
+          "text": "Politicians needed a symbol of racial harmony and the disciplined voting bloc of thousands of followers."
+        },
+        {
+          "id": "TK1.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_city_hall_political_alliances",
+          "motion": "pull",
+          "text": "Public pressure paralyzed oversight, allowing every warning sign to be ignored for years."
+        },
+        {
+          "id": "TK1.01#7",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_iron_fist_behind_velvet_curtain",
+          "motion": "still",
+          "text": "Behind that ornate curtain of charity lay a closed totalitarian empire run on violence."
+        },
+        {
+          "id": "TK1.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    },
+    "TK2": {
+      "title": "Jungle Paradise Turned Inescapable Prison Camp",
+      "bgm": "bgm_ambient_deep.mp3",
+      "lines": [
+        {
+          "id": "TK2.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_property_surrender_passbooks",
+          "motion": "pull",
+          "text": "Selling their homes, surrendering their passports. When a promised paradise becomes an inescapable cage."
+        },
+        {
+          "id": "TK2.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_catharsis_session_interrogation",
+          "motion": "push",
+          "text": "Jim Jones held 'Catharsis' sessions, destroying family bonds and forcing followers to hand over all their assets."
+        },
+        {
+          "id": "TK2.01#3",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_utopian_promise_mirage",
+          "motion": "still",
+          "text": "The moment we arrived at Jonestown in Guyana, all of our passports and money were confiscated at the gate."
+        },
+        {
+          "id": "TK2.01#4",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_confiscated_passports_trunk",
+          "motion": "pan",
+          "text": "Every day meant eleven hours of forced labor under the scorching sun, with rations of just plain rice and watery broth."
+        },
+        {
+          "id": "TK2.01#5",
+          "role": "N1",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_equatorial_forced_labor_fields",
+          "motion": "still",
+          "text": "Armed security guards patrolled the perimeter of the settlement day and night."
+        },
+        {
+          "id": "TK2.01#6",
+          "role": "N1",
+          "emotion": "sad",
+          "speed_delta": -0.04,
+          "pause_after": 0.5,
+          "bg": "t12_inescapable_labor_camp_cage",
+          "motion": "push",
+          "text": "A mother's intuition told me that a terrible catastrophe was hanging over my child's head."
+        },
+        {
+          "id": "TK2.01#7",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.6,
+          "bg": "t12_inescapable_labor_camp_cage",
+          "motion": "pull",
+          "text": "The dream paradise had turned into a closed psychological prison camp deep in the equatorial jungle."
+        },
+        {
+          "id": "TK2.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    },
+    "TK3": {
+      "title": "Milgram's Trap: Why Did 918 People Obey?",
+      "bgm": "bgm_piano_minimal.mp3",
+      "lines": [
+        {
+          "id": "TK3.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_unanswered_question_diorama",
+          "motion": "pull",
+          "text": "Why did hundreds of people walk together to their deaths without any resistance?"
+        },
+        {
+          "id": "TK3.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_unanswered_question_diorama",
+          "motion": "pan",
+          "text": "Looking back at the Jonestown tragedy, the biggest question haunting humanity for decades is: Why?"
+        },
+        {
+          "id": "TK3.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_milgram_experiment_shock_generator",
+          "motion": "push",
+          "text": "The core mechanism driving this tragedy is 'Obedience to Authority', demonstrated in Stanley Milgram's experiment."
+        },
+        {
+          "id": "TK3.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_milgram_experiment_shock_generator",
+          "motion": "still",
+          "text": "When facing a legitimate authority figure, people tend to transfer moral responsibility to the one giving orders."
+        },
+        {
+          "id": "TK3.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_closed_circle_of_stools",
+          "motion": "pan",
+          "text": "This mechanism is reinforced by the psychological technique of 'Escalation of Commitment', or Foot-in-the-Door."
+        },
+        {
+          "id": "TK3.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "pull",
+          "text": "From small initial concessions, they gradually lost complete autonomy over their own lives."
+        },
+        {
+          "id": "TK3.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "still",
+          "text": "It is the perfect escalating psychological trap, imprisoning people in blind, voluntary submission."
+        },
+        {
+          "id": "TK3.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    },
+    "TK4": {
+      "title": "Groupthink: The Massive Blind Spot",
+      "bgm": "bgm_piano_minimal.mp3",
+      "lines": [
+        {
+          "id": "TK4.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "pull",
+          "text": "When blind loyalty matters more than the truth, an entire group will walk itself into the abyss."
+        },
+        {
+          "id": "TK4.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "still",
+          "text": "Jim Jones ruthlessly exploited group pressure to suffocate every independent thought."
+        },
+        {
+          "id": "TK4.01#3",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_cognitive_dissonance_scales",
+          "motion": "push",
+          "text": "Psychologist Irving Janis called this phenomenon 'Groupthink'."
+        },
+        {
+          "id": "TK4.01#4",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_cognitive_dissonance_scales",
+          "motion": "pan",
+          "text": "It explains how a group of people can make completely irrational and self-destructive decisions."
+        },
+        {
+          "id": "TK4.01#5",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_closed_circle_of_stools",
+          "motion": "still",
+          "text": "When the need for internal harmony overrides reality testing, the group creates a massive blind spot."
+        },
+        {
+          "id": "TK4.01#6",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_groupthink_hostile_mob_shadows",
+          "motion": "pull",
+          "text": "Anyone who dared to voice doubt was immediately isolated and labeled a traitor."
+        },
+        {
+          "id": "TK4.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_staircase_into_blackness",
+          "motion": "still",
+          "text": "The voice of reason was silenced, giving way to an irreversible collective fanaticism."
+        },
+        {
+          "id": "TK4.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    },
+    "TK5": {
+      "title": "Death Tape Q 042: 44 Fateful Minutes",
+      "bgm": "bgm_violin_heart.mp3",
+      "lines": [
+        {
+          "id": "TK5.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_old_radio_receiver_dark",
+          "motion": "pull",
+          "text": "The 44-minute declassified FBI cassette tape recorded the entire fateful afternoon at Jonestown."
+        },
+        {
+          "id": "TK5.01#2",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_knife_attack_scuffle_pavilion",
+          "motion": "still",
+          "text": "U.S. archives call it one of the most haunting pieces of evidence in history: 'Death Tape Q 042'."
+        },
+        {
+          "id": "TK5.01#3",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_knife_attack_scuffle_pavilion",
+          "motion": "push",
+          "text": "The tape captures the raw audio of events at the pavilion on the afternoon of November 18, 1978."
+        },
+        {
+          "id": "TK5.01#4",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_old_radio_receiver_dark",
+          "motion": "pan",
+          "text": "On the tape, Jim Jones announces that Congressman Leo Ryan's delegation has been ambushed at the airstrip."
+        },
+        {
+          "id": "TK5.01#5",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "still",
+          "text": "He declares that the plane is about to crash into the jungle and there is no turning back for anyone."
+        },
+        {
+          "id": "TK5.01#6",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "push",
+          "text": "Immediately after, the cult leader orders the execution of the mass suicide plan."
+        },
+        {
+          "id": "TK5.01#7",
+          "role": "D",
+          "emotion": "sad",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "pull",
+          "text": "An atmosphere of panic and despair engulfed the entire settlement deep in the Guyanese jungle."
+        },
+        {
+          "id": "TK5.01#8",
+          "role": "D",
+          "emotion": "neutral",
+          "speed_delta": -0.03,
+          "pause_after": 0.6,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "still",
+          "text": "It seemed everyone would submit in silence, yet one voice still dared to speak up."
+        },
+        {
+          "id": "TK5.01#9",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    },
+    "TK6": {
+      "title": "Christine Miller: The Lone Voice of Conscience",
+      "bgm": "bgm_violin_heart.mp3",
+      "lines": [
+        {
+          "id": "TK6.01#1",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.4,
+          "bg": "t12_miller_silhouette_at_microphone",
+          "motion": "pull",
+          "text": "Amidst a blindly obedient crowd, a 60-year-old woman was the only one who dared to stand up and question the cult leader."
+        },
+        {
+          "id": "TK6.01#2",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_miller_silhouette_at_microphone",
+          "motion": "push",
+          "text": "She was Christine Miller, a Black female follower who had been with the organization for many years."
+        },
+        {
+          "id": "TK6.01#3",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "still",
+          "text": "When she heard Jones announce the mass suicide plan, she did not hesitate to object before the entire community."
+        },
+        {
+          "id": "TK6.01#4",
+          "role": "H",
+          "emotion": "fearful",
+          "speed_delta": -0.03,
+          "pause_after": 0.5,
+          "bg": "t12_empty_microphone_after_crowd",
+          "motion": "pan",
+          "text": "Her voice rings out clearly on the tape: 'I feel like as long as there's life, there's hope.'"
+        },
+        {
+          "id": "TK6.01#5",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_raised_fist_behind_microphone",
+          "motion": "still",
+          "text": "Yet, faced with her reasoned questioning, Jim Jones responded only with anger and harsh dismissal."
+        },
+        {
+          "id": "TK6.01#6",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.5,
+          "bg": "t12_brass_compass_on_bare_table",
+          "motion": "push",
+          "text": "Christine Miller's stand is a shining symbol of 'Independent Conscience'."
+        },
+        {
+          "id": "TK6.01#7",
+          "role": "C",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.6,
+          "bg": "t12_brass_compass_on_bare_table",
+          "motion": "still",
+          "text": "She dared to cross the boundary of fear to defend the lives of children until the very last second."
+        },
+        {
+          "id": "TK6.01#8",
+          "role": "H",
+          "emotion": "neutral",
+          "speed_delta": -0.02,
+          "pause_after": 0.0,
+          "bg": "t12_amber_eyes_closing_dossier",
+          "motion": "still",
+          "text": "Episode twelve of Amber Eyes. Check the full dossier at the link in bio."
+        }
+      ]
+    }
+  }
+}

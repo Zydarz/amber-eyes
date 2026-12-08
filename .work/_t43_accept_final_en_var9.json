@@ -1,0 +1,495 @@
+[
+ {
+  "id": "1.04#6",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "1.06#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "1.07#1",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "1.07#5",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "1.11#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "2.06#1",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.06#11",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "2.06#12",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.06#2",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.06#3",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "2.06#4",
+  "listen": "UNKNOWN/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.06#9",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.10#3",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.10#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.10#5",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "2.10#6",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "3.02#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "3.05#5",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "3.07#1",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "YES"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.07#10",
+  "listen": "OK/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.07#11",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.07#2",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.07#3",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "3.07#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "3.07#9",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.09#1",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.09#2",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.09#3",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.09#6",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "3.09#8",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.05#1",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.05#3",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "4.05#5",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.05#6",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.05#7",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.05#8",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#1",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#10",
+  "listen": "OK/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#11",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#2",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ },
+ {
+  "id": "4.09#5",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "4.09#8",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#1",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#2",
+  "listen": "OK/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#4",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#5",
+  "listen": "CUT/CUT",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#6",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "NO",
+   "NO"
+  ],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.03#7",
+  "listen": "CUT/OK",
+  "listen_ok": false,
+  "probe": [],
+  "probe_ok": false,
+  "accept": false
+ },
+ {
+  "id": "5.05#15",
+  "listen": "OK/OK",
+  "listen_ok": true,
+  "probe": [
+   "YES",
+   "YES"
+  ],
+  "probe_ok": true,
+  "accept": true
+ }
+]

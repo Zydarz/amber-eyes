@@ -1,0 +1,384 @@
+{
+ "episode": "43",
+ "lang": "vi",
+ "f0_medians": {
+  "H": 119.6,
+  "N1": 181.8,
+  "D": 86.9,
+  "C": 206.9,
+  "N2": 287.4
+ },
+ "role_sequence": [
+  {
+   "role": "H",
+   "element": "1.02"
+  },
+  {
+   "role": "N1",
+   "element": "1.07"
+  },
+  {
+   "role": "H",
+   "element": "1.09"
+  },
+  {
+   "role": "D",
+   "element": "1.10"
+  },
+  {
+   "role": "H",
+   "element": "1.11"
+  },
+  {
+   "role": "D",
+   "element": "2.04"
+  },
+  {
+   "role": "H",
+   "element": "2.05"
+  },
+  {
+   "role": "C",
+   "element": "2.06"
+  },
+  {
+   "role": "H",
+   "element": "2.07"
+  },
+  {
+   "role": "D",
+   "element": "2.08"
+  },
+  {
+   "role": "H",
+   "element": "2.09"
+  },
+  {
+   "role": "C",
+   "element": "2.10"
+  },
+  {
+   "role": "H",
+   "element": "2.11"
+  },
+  {
+   "role": "D",
+   "element": "3.05"
+  },
+  {
+   "role": "H",
+   "element": "3.06"
+  },
+  {
+   "role": "C",
+   "element": "3.07"
+  },
+  {
+   "role": "H",
+   "element": "3.08"
+  },
+  {
+   "role": "C",
+   "element": "3.09"
+  },
+  {
+   "role": "H",
+   "element": "3.10"
+  },
+  {
+   "role": "D",
+   "element": "4.03"
+  },
+  {
+   "role": "H",
+   "element": "4.04"
+  },
+  {
+   "role": "N2",
+   "element": "4.05"
+  },
+  {
+   "role": "H",
+   "element": "4.07"
+  },
+  {
+   "role": "D",
+   "element": "4.08"
+  },
+  {
+   "role": "C",
+   "element": "4.09"
+  },
+  {
+   "role": "H",
+   "element": "4.10"
+  },
+  {
+   "role": "C",
+   "element": "5.03"
+  },
+  {
+   "role": "D",
+   "element": "5.04"
+  },
+  {
+   "role": "H",
+   "element": "5.05"
+  }
+ ],
+ "pairs": [
+  {
+   "from": "H",
+   "to": "N1",
+   "from_el": "1.02",
+   "to_el": "1.07",
+   "semitones": 7.26,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "N1",
+   "to": "H",
+   "from_el": "1.07",
+   "to_el": "1.09",
+   "semitones": 7.26,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "1.09",
+   "to_el": "1.10",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "1.10",
+   "to_el": "1.11",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "1.11",
+   "to_el": "2.04",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "2.04",
+   "to_el": "2.05",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "C",
+   "from_el": "2.05",
+   "to_el": "2.06",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "H",
+   "from_el": "2.06",
+   "to_el": "2.07",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "2.07",
+   "to_el": "2.08",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "2.08",
+   "to_el": "2.09",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "C",
+   "from_el": "2.09",
+   "to_el": "2.10",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "H",
+   "from_el": "2.10",
+   "to_el": "2.11",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "2.11",
+   "to_el": "3.05",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "3.05",
+   "to_el": "3.06",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "C",
+   "from_el": "3.06",
+   "to_el": "3.07",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "H",
+   "from_el": "3.07",
+   "to_el": "3.08",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "C",
+   "from_el": "3.08",
+   "to_el": "3.09",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "H",
+   "from_el": "3.09",
+   "to_el": "3.10",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "3.10",
+   "to_el": "4.03",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "4.03",
+   "to_el": "4.04",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "N2",
+   "from_el": "4.04",
+   "to_el": "4.05",
+   "semitones": 15.19,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "N2",
+   "to": "H",
+   "from_el": "4.05",
+   "to_el": "4.07",
+   "semitones": 15.19,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "D",
+   "from_el": "4.07",
+   "to_el": "4.08",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "C",
+   "from_el": "4.08",
+   "to_el": "4.09",
+   "semitones": 15.02,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "H",
+   "from_el": "4.09",
+   "to_el": "4.10",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "H",
+   "to": "C",
+   "from_el": "4.10",
+   "to_el": "5.03",
+   "semitones": 9.5,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "C",
+   "to": "D",
+   "from_el": "5.03",
+   "to_el": "5.04",
+   "semitones": 15.02,
+   "same_gender": false,
+   "pass": true
+  },
+  {
+   "from": "D",
+   "to": "H",
+   "from_el": "5.04",
+   "to_el": "5.05",
+   "semitones": 5.53,
+   "same_gender": true,
+   "pass": true
+  }
+ ],
+ "failures": []
+}

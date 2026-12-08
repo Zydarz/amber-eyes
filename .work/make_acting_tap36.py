@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Generate .work/acting_tap36.json — Acting and pauses for Episode 36 (Kip Kinkel).
+"""Generate .work/acting_tap36.json — Acting and pauses for Episode 36 (Quái Vật Florence).
+
+Tập 36 trước 23/11/2026 mang số 41; sau khi đánh số lại, kịch bản Florence nằm ở Tap36
+(xem 90_LUU_TRU/BaoCao_Fix_NhamSoTap36_44_20261208.md).
+
 Follows rules G1-G8, G10, A13, and qc_pause_gate standards.
+Cảm xúc chỉ dùng 4 trạng thái an toàn: neutral · sad · fearful · surprised (G3).
 """
 import json
 import re
@@ -10,13 +15,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / ".work"
-SCRIPT_PATH = WORK / "script_tap36.json"
+LANG_SUFFIX = sys.argv[1].upper() if len(sys.argv) > 1 else ""   # "" | "_EN" | "_JA" | "_KO"
+SCRIPT_PATH = WORK / f"script_tap36{LANG_SUFFIX}.json"
 
 if not SCRIPT_PATH.exists():
     raise FileNotFoundError(f"Missing {SCRIPT_PATH}")
 
 SCRIPT = json.loads(SCRIPT_PATH.read_text(encoding="utf-8"))
-N_ELEMENT = {"1.07": "N1", "4.05": "N2"}
+# N1 = nhân chứng hàng xóm Signa (1.07) · N2 = Giancarlo Lotti, kẻ đồng lõa tự thú (4.04)
+# Sửa 08/12/2026: bản cũ ghi "4.05" -> N2 (số tập cũ của Kinkel); ở Florence element
+# 4.05 là CHUYÊN GIA TÂM LÝ, Lotti nói ở 4.04.
+N_ELEMENT = {"1.07": "N1", "4.04": "N2"}
 
 # Base speed deltas per character
 BASE_DELTA = {"H": -0.02, "D": -0.02, "C": -0.02, "N1": -0.02, "N2": -0.02}
@@ -24,8 +33,9 @@ BASE_DELTA = {"H": -0.02, "D": -0.02, "C": -0.02, "N1": -0.02, "N2": -0.02}
 # Default emotion per act and role
 ACT_MOOD = {
     ("1", "H"): ("neutral", 0.0),
-    ("1", "N1"): ("sad", -0.02),
+    ("1", "N1"): ("sad", -0.03),
     ("1", "D"): ("neutral", 0.0),
+    ("1", "C"): ("neutral", 0.0),
     ("2", "H"): ("neutral", 0.0),
     ("2", "D"): ("neutral", 0.0),
     ("2", "C"): ("neutral", 0.0),
@@ -33,9 +43,9 @@ ACT_MOOD = {
     ("3", "D"): ("neutral", 0.0),
     ("3", "C"): ("neutral", 0.0),
     ("4", "H"): ("neutral", 0.0),
-    ("4", "D"): ("neutral", 0.0),
     ("4", "N2"): ("sad", -0.03),
     ("4", "C"): ("neutral", 0.0),
+    ("4", "D"): ("neutral", 0.0),
     ("5", "H"): ("neutral", 0.0),
     ("5", "C"): ("neutral", 0.0),
     ("5", "D"): ("neutral", 0.0),
@@ -43,76 +53,77 @@ ACT_MOOD = {
 
 # Special sentence emotions and speed tweaks
 SPECIAL_EMOTIONS = {
-    # Act 1: School shooting and chaos
-    "1.02#6": ("sad", -0.02),
-    "1.02#12": ("fearful", -0.02),
-    "1.04#5": ("fearful", -0.02),
-    "1.04#6": ("fearful", -0.03),
-    "1.06#2": ("fearful", -0.03),
-    "1.06#3": ("fearful", -0.02),
-    "1.06#5": ("sad", -0.02),
-    "1.07#1": ("fearful", -0.02),
-    "1.07#2": ("fearful", -0.03),
-    "1.07#3": ("fearful", -0.02),
+    # Hồi 1: đêm 21/08/1968 tại Signa — cảm xúc báo động và tang thương
+    "1.02#13": ("fearful", -0.02),
+    "1.02#14": ("sad", -0.02),
+    "1.04#3": ("fearful", -0.02),
+    "1.04#5": ("fearful", -0.03),
+    "1.04#6": ("sad", -0.03),
+    "1.04#7": ("sad", -0.03),
+    "1.04#8": ("sad", -0.02),
+    "1.04#9": ("sad", -0.02),
+    "1.04#10": ("sad", -0.02),
+    "1.06#12": ("sad", -0.02),
+    "1.07#4": ("sad", -0.03),
     "1.07#5": ("sad", -0.03),
-    "1.09#3": ("fearful", -0.02),
-    "1.10#3": ("sad", -0.02),
-    "1.10#7": ("fearful", -0.03),
-    "1.11#3": ("sad", -0.03),
-    # Act 2: Domestic crime scene and voices
-    "2.02#1": ("fearful", -0.02),
-    "2.02#3": ("sad", -0.02),
-    "2.02#6": ("fearful", -0.02),
-    "2.04#8": ("fearful", -0.02),
-    "2.04#9": ("fearful", -0.03),
-    "2.04#10": ("sad", -0.03),
-    "2.05#4": ("fearful", -0.02),
-    "2.06#3": ("fearful", -0.02),
-    "2.06#4": ("fearful", -0.03),
-    "2.06#11": ("sad", -0.02),
-    "2.08#6": ("fearful", -0.02),
-    "2.09#4": ("sad", -0.03),
-    "2.10#5": ("fearful", -0.02),
-    # Act 3: Arrest, patricide and cafeteria storm
-    "3.02#2": ("fearful", -0.02),
-    "3.04#4": ("fearful", -0.02),
-    "3.05#6": ("sad", -0.03),
-    "3.05#7": ("sad", -0.03),
-    "3.06#2": ("sad", -0.02),
-    "3.06#4": ("fearful", -0.03),
-    "3.07#4": ("fearful", -0.03),
-    "3.07#9": ("fearful", -0.03),
-    "3.07#11": ("sad", -0.03),
-    "3.08#2": ("fearful", -0.03),
-    "3.08#4": ("sad", -0.03),
-    "3.08#7": ("fearful", -0.03),
-    "3.09#4": ("fearful", -0.02),
-    "3.09#8": ("sad", -0.03),
-    # Act 4: Interrogation breakdown and 2021 remorse
-    "4.02#5": ("fearful", -0.02),
-    "4.03#3": ("fearful", -0.03),
-    "4.03#4": ("fearful", -0.03),
-    "4.03#5": ("sad", -0.03),
-    "4.03#8": ("fearful", -0.03),
-    "4.04#2": ("sad", -0.02),
-    "4.05#1": ("sad", -0.02),
-    "4.05#3": ("fearful", -0.02),
-    "4.05#5": ("sad", -0.03),
-    "4.05#7": ("sad", -0.03),
-    "4.05#8": ("sad", -0.03),
-    "4.07#5": ("sad", -0.02),
-    "4.09#8": ("sad", -0.02),
-    "4.10#1": ("sad", -0.02),
-    # Act 5: Sentence and survival wisdom
-    "5.02#2": ("sad", -0.02),
+    "1.07#6": ("fearful", -0.02),
+    # Hồi 2: leo thang 1974-1981 và chữ ký đêm không trăng
+    "2.02#3": ("fearful", -0.02),
+    "2.02#4": ("fearful", -0.03),
+    "2.02#5": ("sad", -0.02),
+    "2.02#6": ("sad", -0.03),
+    "2.02#9": ("sad", -0.02),
+    "2.02#10": ("sad", -0.02),
+    "2.02#11": ("sad", -0.02),
+    "2.02#12": ("sad", -0.02),
+    "2.02#13": ("sad", -0.02),
+    "2.04#5": ("sad", -0.02),
+    "2.04#9": ("fearful", -0.02),
+    "2.07#5": ("fearful", -0.02),
+    "2.07#10": ("sad", -0.02),
+    # Hồi 3: thư nặc danh, khám xét nhà Pacciani, bản đồ hành vi
+    "3.02#2": ("sad", -0.02),
+    "3.02#11": ("sad", -0.02),
+    "3.02#13": ("sad", -0.02),
+    "3.02#15": ("sad", -0.03),
+    "3.04#3": ("fearful", -0.02),
+    "3.04#5": ("sad", -0.02),
+    "3.04#9": ("sad", -0.03),
+    "3.04#15": ("sad", -0.03),
+    "3.04#16": ("sad", -0.02),
+    "3.05#13": ("sad", -0.02),
+    "3.05#14": ("sad", -0.02),
+    "3.05#15": ("sad", -0.03),
+    # Hồi 4: lật án 1994, lời thú tội của Lotti, kết án 2000
+    "4.02#2": ("surprised", -0.02),
+    "4.02#3": ("sad", -0.02),
+    "4.02#5": ("surprised", -0.02),
+    "4.02#10": ("sad", -0.02),
+    "4.02#15": ("sad", -0.03),
+    "4.02#16": ("sad", -0.02),
+    "4.04#1": ("fearful", -0.02),
+    "4.04#2": ("fearful", -0.02),
+    "4.04#3": ("fearful", -0.03),
+    "4.04#4": ("fearful", -0.03),
+    "4.04#5": ("fearful", -0.03),
+    "4.04#6": ("sad", -0.03),
+    "4.04#7": ("sad", -0.03),
+    "4.04#8": ("sad", -0.03),
+    "4.04#9": ("sad", -0.03),
+    "4.04#10": ("sad", -0.02),
+    "4.04#11": ("sad", -0.02),
+    "4.05#12": ("sad", -0.02),
+    "4.05#13": ("sad", -0.03),
+    "4.05#14": ("sad", -0.03),
+    "4.06#4": ("sad", -0.02),
+    # Hồi 5: bài học cảnh báo đỏ sinh tồn
+    "5.02#3": ("sad", -0.02),
     "5.02#4": ("sad", -0.02),
-    "5.03#2": ("neutral", 0.0),
-    "5.04#4": ("neutral", 0.0),
-    "5.05#2": ("sad", -0.02),
-    "5.05#5": ("sad", -0.02),
-    "5.05#6": ("sad", -0.03),
-    "5.05#8": ("sad", -0.02),
+    "5.02#5": ("sad", -0.03),
+    "5.02#6": ("sad", -0.03),
+    "5.02#9": ("sad", -0.02),
 }
+
 
 def pause_for(script, el_idx, s_idx, n_sent, role, text):
     """Determine pause_after for each sentence following qc_pause_gate rules."""
@@ -132,6 +143,7 @@ def pause_for(script, el_idx, s_idx, n_sent, role, text):
     if len(text.split()) >= 25:
         return 0.4
     return 0.3
+
 
 # Build acting structure
 acting = {}
@@ -169,7 +181,7 @@ print(f"Số câu có nhịp nghỉ pause_after: {len(pause_after)} / {total_sen
 output_data = {
     "_meta": {
         "episode": "36",
-        "description": "Acting & Pause parameters for Tap 36 (240 sentences)",
+        "description": f"Acting & Pause parameters for Tap 36{LANG_SUFFIX}",
         "total_sentences": total_sents,
         "pause_count": len(pause_after),
     },
@@ -177,6 +189,6 @@ output_data = {
 }
 output_data.update(acting)
 
-out_file = WORK / "acting_tap36.json"
+out_file = WORK / f"acting_tap36{LANG_SUFFIX}.json"
 out_file.write_text(json.dumps(output_data, ensure_ascii=False, indent=2), encoding="utf-8")
 print(f"Đã xuất file diễn xuất: {out_file}")

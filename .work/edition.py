@@ -2543,9 +2543,17 @@ EPISODES = {
         "plan_ko": "Production_Plan_Tap36_KO.md",
         "master": "Tap36_EN_master" if EN else ("Tap36_JA_master" if JA else "Tap36_master"),
         "srt": "Tap36_EN.srt" if EN else ("Tap36_JA.srt" if JA else "Tap36.srt"),
-        "n_element": {"1.07": "N1", "4.05": "N2"},
+        # Tập 36 (Florence): N1 = 1.07 (thân nhân nạn nhân), N2 = 4.04 (Giancarlo Lotti).
+        # Sửa 08/12/2026: bản cũ ghi "4.05" -> N2 (số tập cũ của Kinkel) nhưng ở Florence
+        # element 4.05 là CHUYÊN GIA TÂM LÝ, còn Lotti nói ở 4.04.
+        "n_element": {"1.07": "N1", "4.04": "N2"},
         "n1": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
         "n2": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
+        # Thiếu khối này thì phụ đề EN/JA rơi về nhãn cứng "RESIDENT"/"VIEWER" (SỐNG).
+        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST",
+                        "N1": "WITNESS", "N2": "WITNESS"},
+        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者",
+                        "N1": "目撃者", "N2": "目撃者"},
         "case": "Quái Vật Florence (Ý, 1968–1985)",
         "title": "Quái Vật Florence — Cơn Ác Mộng Đồi Tuscany & Phân Tích Địa Lý Hành Vi",
         "acting": WORK / ("acting_tap36_EN.json" if EN else ("acting_tap36_JA.json" if JA else "acting_tap36.json")),

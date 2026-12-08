@@ -1,0 +1,818 @@
+{
+  "vi": {
+    "role_f0_pyin": {
+      "H": 122.8,
+      "N2": 292.1,
+      "C": 209.5,
+      "D": 83.8
+    },
+    "per_clip": {
+      "TK1": {
+        "roles": [
+          "C",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "C": 205.9,
+          "H": 125.7,
+          "N2": 287.1
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            8.55
+          ],
+          [
+            "C",
+            "N2",
+            5.75
+          ],
+          [
+            "H",
+            "N2",
+            14.3
+          ]
+        ],
+        "g9": true
+      },
+      "TK2": {
+        "roles": [
+          "D",
+          "H"
+        ],
+        "f0": {
+          "D": 84.0,
+          "H": 125.1
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            6.9
+          ]
+        ],
+        "g9": true
+      },
+      "TK3": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 203.0,
+          "D": 83.4,
+          "H": 117.6
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            15.4
+          ],
+          [
+            "C",
+            "H",
+            9.45
+          ],
+          [
+            "D",
+            "H",
+            5.95
+          ]
+        ],
+        "g9": true
+      },
+      "TK4": {
+        "roles": [
+          "D",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "D": 84.1,
+          "H": 118.7,
+          "N2": 301.6
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            5.97
+          ],
+          [
+            "D",
+            "N2",
+            22.11
+          ],
+          [
+            "H",
+            "N2",
+            16.15
+          ]
+        ],
+        "g9": true
+      },
+      "TK5": {
+        "roles": [
+          "C",
+          "H"
+        ],
+        "f0": {
+          "C": 211.9,
+          "H": 124.6
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            9.2
+          ]
+        ],
+        "g9": true
+      },
+      "TK6": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 214.4,
+          "D": 86.8,
+          "H": 121.4
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            15.65
+          ],
+          [
+            "C",
+            "H",
+            9.85
+          ],
+          [
+            "D",
+            "H",
+            5.81
+          ]
+        ],
+        "g9": true
+      }
+    },
+    "all_clips_pass": true,
+    "adjacent_pairs": [
+      {
+        "pair": "H→N2",
+        "at": "TK1.01#4→TK1.01#5",
+        "semitones": 15.0,
+        "ok": true
+      },
+      {
+        "pair": "N2→C",
+        "at": "TK1.01#5→TK1.01#6",
+        "semitones": 5.75,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK1.01#7→TK1.01#8",
+        "semitones": 9.25,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK2.01#5→TK2.01#6",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK2.01#7→TK2.01#8",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK3.01#1→TK3.01#2",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK3.01#6→TK3.01#7",
+        "semitones": 15.87,
+        "ok": true
+      },
+      {
+        "pair": "C→D",
+        "at": "TK3.01#7→TK3.01#8",
+        "semitones": 15.87,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK3.01#8→TK3.01#9",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "H→N2",
+        "at": "TK4.01#2→TK4.01#3",
+        "semitones": 15.0,
+        "ok": true
+      },
+      {
+        "pair": "N2→D",
+        "at": "TK4.01#4→TK4.01#5",
+        "semitones": 21.63,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK4.01#7→TK4.01#8",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "H→C",
+        "at": "TK5.01#1→TK5.01#2",
+        "semitones": 9.25,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK5.01#7→TK5.01#8",
+        "semitones": 9.25,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK6.01#3→TK6.01#4",
+        "semitones": 6.63,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK6.01#4→TK6.01#5",
+        "semitones": 15.87,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK6.01#7→TK6.01#8",
+        "semitones": 9.25,
+        "ok": true
+      }
+    ],
+    "adjacent_fail": []
+  },
+  "en": {
+    "role_f0_pyin": {
+      "H": 110.0,
+      "N2": 248.5,
+      "C": 186.9,
+      "D": 75.8
+    },
+    "per_clip": {
+      "TK1": {
+        "roles": [
+          "C",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "C": 187.2,
+          "H": 113.6,
+          "N2": 257.2
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            8.65
+          ],
+          [
+            "C",
+            "N2",
+            5.5
+          ],
+          [
+            "H",
+            "N2",
+            14.15
+          ]
+        ],
+        "g9": true
+      },
+      "TK2": {
+        "roles": [
+          "D",
+          "H"
+        ],
+        "f0": {
+          "D": 77.3,
+          "H": 107.8
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            5.75
+          ]
+        ],
+        "g9": true
+      },
+      "TK3": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 194.9,
+          "D": 71.8,
+          "H": 112.3
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            17.3
+          ],
+          [
+            "C",
+            "H",
+            9.54
+          ],
+          [
+            "D",
+            "H",
+            7.76
+          ]
+        ],
+        "g9": true
+      },
+      "TK4": {
+        "roles": [
+          "D",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "D": 80.3,
+          "H": 108.5,
+          "N2": 229.3
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            5.2
+          ],
+          [
+            "D",
+            "N2",
+            18.17
+          ],
+          [
+            "H",
+            "N2",
+            12.96
+          ]
+        ],
+        "g9": true
+      },
+      "TK5": {
+        "roles": [
+          "C",
+          "H"
+        ],
+        "f0": {
+          "C": 187.8,
+          "H": 110.8
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            9.12
+          ]
+        ],
+        "g9": true
+      },
+      "TK6": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 184.0,
+          "D": 79.4,
+          "H": 110.3
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            14.55
+          ],
+          [
+            "C",
+            "H",
+            8.85
+          ],
+          [
+            "D",
+            "H",
+            5.7
+          ]
+        ],
+        "g9": true
+      }
+    },
+    "all_clips_pass": true,
+    "adjacent_pairs": [
+      {
+        "pair": "H→N2",
+        "at": "TK1.01#4→TK1.01#5",
+        "semitones": 14.11,
+        "ok": true
+      },
+      {
+        "pair": "N2→C",
+        "at": "TK1.01#5→TK1.01#6",
+        "semitones": 4.93,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK1.01#7→TK1.01#8",
+        "semitones": 9.18,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK2.01#5→TK2.01#6",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK2.01#7→TK2.01#8",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK3.01#1→TK3.01#2",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK3.01#6→TK3.01#7",
+        "semitones": 15.64,
+        "ok": true
+      },
+      {
+        "pair": "C→D",
+        "at": "TK3.01#7→TK3.01#8",
+        "semitones": 15.64,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK3.01#8→TK3.01#9",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "H→N2",
+        "at": "TK4.01#2→TK4.01#3",
+        "semitones": 14.11,
+        "ok": true
+      },
+      {
+        "pair": "N2→D",
+        "at": "TK4.01#4→TK4.01#5",
+        "semitones": 20.57,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK4.01#7→TK4.01#8",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "H→C",
+        "at": "TK5.01#1→TK5.01#2",
+        "semitones": 9.18,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK5.01#7→TK5.01#8",
+        "semitones": 9.18,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK6.01#3→TK6.01#4",
+        "semitones": 6.46,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK6.01#4→TK6.01#5",
+        "semitones": 15.64,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK6.01#7→TK6.01#8",
+        "semitones": 9.18,
+        "ok": true
+      }
+    ],
+    "adjacent_fail": []
+  },
+  "ja": {
+    "role_f0_pyin": {
+      "H": 116.6,
+      "N2": 279.7,
+      "C": 219.2,
+      "D": 81.5
+    },
+    "per_clip": {
+      "TK1": {
+        "roles": [
+          "C",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "C": 211.7,
+          "H": 120.7,
+          "N2": 279.7
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            9.73
+          ],
+          [
+            "C",
+            "N2",
+            4.82
+          ],
+          [
+            "H",
+            "N2",
+            14.55
+          ]
+        ],
+        "g9": true
+      },
+      "TK2": {
+        "roles": [
+          "D",
+          "H"
+        ],
+        "f0": {
+          "D": 82.0,
+          "H": 114.6
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            5.81
+          ]
+        ],
+        "g9": true
+      },
+      "TK3": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 216.3,
+          "D": 81.4,
+          "H": 121.2
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            16.92
+          ],
+          [
+            "C",
+            "H",
+            10.02
+          ],
+          [
+            "D",
+            "H",
+            6.9
+          ]
+        ],
+        "g9": true
+      },
+      "TK4": {
+        "roles": [
+          "D",
+          "H",
+          "N2"
+        ],
+        "f0": {
+          "D": 86.6,
+          "H": 119.8,
+          "N2": 286.4
+        },
+        "pairs_semitones": [
+          [
+            "D",
+            "H",
+            5.63
+          ],
+          [
+            "D",
+            "N2",
+            20.71
+          ],
+          [
+            "H",
+            "N2",
+            15.08
+          ]
+        ],
+        "g9": true
+      },
+      "TK5": {
+        "roles": [
+          "C",
+          "H"
+        ],
+        "f0": {
+          "C": 212.6,
+          "H": 117.1
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "H",
+            10.32
+          ]
+        ],
+        "g9": true
+      },
+      "TK6": {
+        "roles": [
+          "C",
+          "D",
+          "H"
+        ],
+        "f0": {
+          "C": 227.8,
+          "D": 81.0,
+          "H": 116.2
+        },
+        "pairs_semitones": [
+          [
+            "C",
+            "D",
+            17.9
+          ],
+          [
+            "C",
+            "H",
+            11.65
+          ],
+          [
+            "D",
+            "H",
+            6.25
+          ]
+        ],
+        "g9": true
+      }
+    },
+    "all_clips_pass": true,
+    "adjacent_pairs": [
+      {
+        "pair": "H→N2",
+        "at": "TK1.01#4→TK1.01#5",
+        "semitones": 15.15,
+        "ok": true
+      },
+      {
+        "pair": "N2→C",
+        "at": "TK1.01#5→TK1.01#6",
+        "semitones": 4.22,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK1.01#7→TK1.01#8",
+        "semitones": 10.92,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK2.01#5→TK2.01#6",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK2.01#7→TK2.01#8",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK3.01#1→TK3.01#2",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK3.01#6→TK3.01#7",
+        "semitones": 17.12,
+        "ok": true
+      },
+      {
+        "pair": "C→D",
+        "at": "TK3.01#7→TK3.01#8",
+        "semitones": 17.12,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK3.01#8→TK3.01#9",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "H→N2",
+        "at": "TK4.01#2→TK4.01#3",
+        "semitones": 15.15,
+        "ok": true
+      },
+      {
+        "pair": "N2→D",
+        "at": "TK4.01#4→TK4.01#5",
+        "semitones": 21.35,
+        "ok": true
+      },
+      {
+        "pair": "D→H",
+        "at": "TK4.01#7→TK4.01#8",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "H→C",
+        "at": "TK5.01#1→TK5.01#2",
+        "semitones": 10.92,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK5.01#7→TK5.01#8",
+        "semitones": 10.92,
+        "ok": true
+      },
+      {
+        "pair": "H→D",
+        "at": "TK6.01#3→TK6.01#4",
+        "semitones": 6.2,
+        "ok": true
+      },
+      {
+        "pair": "D→C",
+        "at": "TK6.01#4→TK6.01#5",
+        "semitones": 17.12,
+        "ok": true
+      },
+      {
+        "pair": "C→H",
+        "at": "TK6.01#7→TK6.01#8",
+        "semitones": 10.92,
+        "ok": true
+      }
+    ],
+    "adjacent_fail": []
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "qc_results": [
+    {
+      "lang": "VI",
+      "tk": 1,
+      "lufs": -16.0,
+      "true_peak_dBTP": -1.65,
+      "dur_s": 50.18,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 2,
+      "lufs": -15.81,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 60.92,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 3,
+      "lufs": -16.01,
+      "true_peak_dBTP": -1.65,
+      "dur_s": 43.02,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "VI",
+      "tk": 4,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.27,
+      "dur_s": 44.34,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "VI",
+      "tk": 5,
+      "lufs": -15.91,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 51.2,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 6,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.39,
+      "dur_s": 41.9,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "EN",
+      "tk": 1,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.05,
+      "dur_s": 45.66,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 2,
+      "lufs": -16.05,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 55.32,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 3,
+      "lufs": -16.03,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 41.02,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "EN",
+      "tk": 4,
+      "lufs": -16.05,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 45.62,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 5,
+      "lufs": -16.05,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 49.6,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 6,
+      "lufs": -16.01,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 39.86,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "JA",
+      "tk": 1,
+      "lufs": -16.0,
+      "true_peak_dBTP": -3.52,
+      "dur_s": 54.18,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 2,
+      "lufs": -16.01,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 69.04,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 3,
+      "lufs": -16.0,
+      "true_peak_dBTP": -1.96,
+      "dur_s": 50.02,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 4,
+      "lufs": -16.02,
+      "true_peak_dBTP": -1.6,
+      "dur_s": 51.3,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 5,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.05,
+      "dur_s": 57.0,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 6,
+      "lufs": -16.0,
+      "true_peak_dBTP": -1.72,
+      "dur_s": 46.5,
+      "silence_count": 0,
+      "pass": true
+    }
+  ],
+  "all_pass": false
+}

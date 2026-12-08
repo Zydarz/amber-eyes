@@ -1,0 +1,140 @@
+{
+  "qc_results": [
+    {
+      "lang": "VI",
+      "tk": 1,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.46,
+      "dur_s": 75.54,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 2,
+      "lufs": -15.92,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 81.98,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 3,
+      "lufs": -15.88,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 81.06,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 4,
+      "lufs": -16.0,
+      "true_peak_dBTP": -1.72,
+      "dur_s": 87.3,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "VI",
+      "tk": 5,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.16,
+      "dur_s": 91.46,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 1,
+      "lufs": -15.98,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 79.18,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 2,
+      "lufs": -16.02,
+      "true_peak_dBTP": -1.61,
+      "dur_s": 82.14,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 3,
+      "lufs": -15.97,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 85.46,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 4,
+      "lufs": -16.01,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 82.82,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "EN",
+      "tk": 5,
+      "lufs": -16.0,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 78.74,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 1,
+      "lufs": -15.98,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 95.26,
+      "silence_count": 0,
+      "pass": false
+    },
+    {
+      "lang": "JA",
+      "tk": 2,
+      "lufs": -15.95,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 92.78,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 3,
+      "lufs": -15.96,
+      "true_peak_dBTP": -1.5,
+      "dur_s": 93.5,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 4,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.57,
+      "dur_s": 90.78,
+      "silence_count": 0,
+      "pass": true
+    },
+    {
+      "lang": "JA",
+      "tk": 5,
+      "lufs": -16.0,
+      "true_peak_dBTP": -2.77,
+      "dur_s": 91.84,
+      "silence_count": 0,
+      "pass": true
+    }
+  ],
+  "all_pass": false
+}
