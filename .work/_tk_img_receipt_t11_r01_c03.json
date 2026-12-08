@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470962128220489",
+   "file_name": "tk11_church_parking_lot_ambush.jpg"
+  },
+  {
+   "node_id": "470962128273491",
+   "file_name": "tk11_church_parking_daytime_abduction.jpg"
+  },
+  {
+   "node_id": "470961871139096",
+   "file_name": "tk11_coupled_shadows_mirror.jpg"
+  },
+  {
+   "node_id": "470961334272237",
+   "file_name": "tk11_folie_a_deux_resonance.jpg"
+  }
+ ],
+ "failed_items": []
+}

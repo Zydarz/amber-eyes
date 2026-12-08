@@ -12,7 +12,7 @@
 Chào mừng quý vị và các bạn đã quay trở lại với Amber Eyes — Kênh phân tích tâm lý tội phạm qua những hồ sơ có thật.
 Hôm nay là một cột mốc vô cùng đặc biệt: **Tập 140** — Tập cuối cùng khép lại **Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số**, đồng thời hoàn tất trọn vẹn đại dự án **140 tập phim** phân tích tâm lý học tội phạm của Amber Eyes!
 Và chúng tôi chọn khép lại hành trình vĩ đại này bằng một chủ đề mang tính nhân văn và cấp bách bậc nhất đối với mọi gia đình hôm nay:
-**Bắt Nạt Học Đường Trên Không Gian Số — Cyberbullying**!
+Đó là Bắt Nạt Học Đường Trên Không Gian Số, hay Cyberbullying.
 Trước kia, khi một đứa trẻ bị bắt nạt ở sân trường, ít nhất khi tiếng trống tan học vang lên và em bước về đến cánh cửa nhà mình, em vẫn còn một **"Chốn an toàn" (Safe Haven)** để được nghỉ ngơi và che chở!
 Nhưng trong kỷ nguyên điện thoại thông minh ngày nay, chốn an toàn cuối cùng đó đã bị xóa sổ!
 Bắt nạt trên không gian mạng là một dạng **bạo lực 24/7 không ngừng nghỉ**: những tin nhắn sỉ nhục, những bức ảnh chế bôi nhọ, những nhóm chat tẩy chay theo chân đứa trẻ vào tận phòng ngủ, sáng rực trên màn hình lúc 2 giờ sáng!
@@ -30,7 +30,39 @@ Tại sao rất nhiều em học sinh bị bắt nạt trên mạng lại chọn
 Dưới góc độ tâm lý học lứa tuổi và pháp y, Cyberbullying gây sát thương tâm lý sâu sắc hơn bắt nạt truyền thống vì **3 đặc điểm tàn khốc**:
 Thứ nhất là **Tính Vĩnh Viễn & Lan Truyền (Permanence & Virality)**: Một lời chế giễu ở sân trường sẽ bay đi theo gió, nhưng một bức ảnh hay đoạn video bôi nhọ đăng lên mạng có thể bị lưu lại vĩnh viễn và chia sẻ cho hàng nghìn người chỉ trong vài phút!
 Thứ hai là **Tính Không Lối Thoát 24/7 (Relentless 24/7 Access)**: Nạn nhân không có bất kỳ khoảng lặng nào để hệ thần kinh hạ nhiệt Cortisol!
-Thứ ba là **Tâm lý Sợ Bị Tịch Thu Điện Thoại & Xấu Hổ**: Lý do lớn nhất khiến hơn 60% trẻ em bị Cyberbullying giấu kín cha mẹ là vì các em sợ rằng nếu kể ra, cha mẹ sẽ lập tức **mắng chửi và tịch thu điện thoại** — cắt đứt luôn kết nối của các em với bạn bè tốt, hoặc các em sợ bị kẻ bắt nạt trả thù nặng hơn!
+Thứ ba là **Tâm lý Sợ Bị Tịch Thu Điện Thoại & Xấu Hổ**: Nhiều trẻ bị Cyberbullying giấu kín cha mẹ vì sợ bị mắng, sợ mất quyền sử dụng điện thoại hoặc sợ kẻ bắt nạt trả thù nặng hơn nếu sự việc bị phơi bày!
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ liệu khảo sát về cyberbullying)*:
+Theo khảo sát của Pew Research Center năm 2022 với thanh thiếu niên Mỹ từ mười ba đến mười bảy tuổi, bốn mươi sáu phần trăm cho biết đã từng trải qua ít nhất một trong sáu hành vi bắt nạt hoặc quấy rối trực tuyến được khảo sát.
+Hành vi phổ biến nhất là bị gọi bằng danh xưng xúc phạm, với ba mươi hai phần trăm.
+Hai mươi hai phần trăm nói từng bị người khác phát tán tin đồn sai sự thật trên mạng.
+Báo cáo YRBS của CDC năm 2023 cũng ghi nhận khoảng mười sáu phần trăm học sinh trung học Mỹ bị bắt nạt điện tử trong vòng một năm trước khảo sát.
+Các con số này không đo toàn bộ nỗi đau, nhưng cho thấy đây không phải chuyện hiếm gặp của một vài cá nhân nhạy cảm.
+Đây là một vấn đề sức khỏe cộng đồng của thế hệ số.
+
+**CHUYÊN GIA TÂM LÝ** *(Vì sao nỗi đau trên mạng là nỗi đau thật)*:
+Nhiều người lớn vô tình hạ thấp vấn đề bằng câu nói chỉ là lời nói trên mạng.
+Nhưng đối với não bộ thanh thiếu niên, sự chấp nhận xã hội là một nhu cầu sinh tồn rất mạnh.
+Khi một nhóm bạn cùng lớp công khai chế giễu, nạn nhân không chỉ buồn vì câu chữ.
+Họ cảm thấy vị trí xã hội của mình bị đe dọa.
+Họ tưởng tượng mọi ánh nhìn ở trường hôm sau đều đã biết chuyện.
+Nỗi xấu hổ vì vậy lan từ màn hình vào lớp học, căng tin, hành lang và cả giấc ngủ.
+Không có vết thương ngoài da không có nghĩa là không có tổn thương.
+Tổn thương xã hội có thể kéo dài rất lâu nếu không có người lớn can thiệp đúng cách.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi về ranh giới giữa trêu đùa và bắt nạt)*:
+Làm sao phân biệt trêu đùa giữa bạn bè với bắt nạt trên mạng.
+
+**CHUYÊN GIA TÂM LÝ** *(Ba tiêu chí phân biệt)*:
+Thứ nhất là sự đồng thuận.
+Nếu một người đã yêu cầu dừng lại mà nhóm kia vẫn tiếp tục, đó không còn là trêu đùa.
+Thứ hai là chênh lệch quyền lực.
+Nếu một nhóm đông cùng tấn công một người, đây không phải cuộc chơi ngang hàng.
+Thứ ba là tính lặp lại và công khai.
+Một câu đùa riêng tư khác với một chiến dịch đăng ảnh, lập nhóm hoặc kêu gọi nhiều người cùng cô lập.
+Bắt nạt không cần mỗi ngày đều có một câu rất nặng.
+Chỉ cần áp lực lặp lại đủ lâu, nạn nhân sẽ sống trong trạng thái chờ đợi đợt tấn công tiếp theo.
+Chính sự chờ đợi đó làm cạn năng lượng tâm lý.
 
 ---
 
@@ -49,6 +81,73 @@ Khi phát hiện con bị bắt nạt trên mạng, cha mẹ hãy ghi nhớ 3 b�
 Một là **Lắng nghe bình tĩnh, tuyệt đối KHÔNG tịch thu điện thoại như một hình phạt** — hãy nói với con rằng con không hề đơn độc và con đã rất dũng cảm khi chia sẻ!
 Hai là **Lưu giữ toàn bộ bằng chứng** (chụp màn hình tin nhắn, tài khoản, thời gian), chặn kẻ bắt nạt và báo cáo nền tảng.
 Ba là **Phối hợp chặt chẽ với nhà trường, phụ huynh liên quan và cơ quan chức năng** nếu có dấu hiệu đe dọa tính mạng, xúc phạm danh dự nghiêm trọng hoặc phát tán hình ảnh trái phép!
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi vì sao người chứng kiến thường im lặng)*:
+Nếu nhiều bạn học biết chuyện sai, vì sao họ vẫn đứng im hoặc chỉ lướt qua.
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tán trách nhiệm và sợ bị cô lập)*:
+Có hai lực khiến người chứng kiến im lặng.
+Lực thứ nhất là phân tán trách nhiệm.
+Khi nhiều người cùng nhìn thấy, mỗi người nghĩ rằng sẽ có người khác can thiệp.
+Lực thứ hai là nỗi sợ bị nhóm đông quay sang tấn công mình.
+Trong môi trường học đường, bị cô lập là một mối đe dọa rất thật.
+Vì vậy, im lặng không phải lúc nào cũng đồng nghĩa với tàn nhẫn.
+Nhiều người im lặng vì không biết phải can thiệp thế nào cho an toàn.
+Đây là lý do nhà trường cần dạy kịch bản hành động cụ thể chứ không chỉ kêu gọi học sinh hãy dũng cảm.
+Một tin nhắn riêng hỏi thăm nạn nhân, một lượt báo cáo nội dung, hoặc một câu nói không đồng ý cũng đã là can thiệp.
+
+**ĐIỀU TRA VIÊN** *(Kịch bản hành động an toàn của người đứng lên bảo vệ)*:
+Người chứng kiến không cần lao vào đối đầu trực tiếp với cả nhóm.
+Có năm hành động an toàn hơn.
+Một, không bấm thích hoặc chia sẻ nội dung bôi nhọ.
+Hai, nhắn riêng cho nạn nhân để họ biết mình không đơn độc.
+Ba, lưu lại bằng chứng nếu nạn nhân đồng ý.
+Bốn, báo cáo nội dung cho nền tảng và người lớn có trách nhiệm.
+Năm, nếu có đe dọa an toàn, báo ngay giáo viên, cha mẹ hoặc cơ quan chức năng.
+Những hành động nhỏ này làm thay đổi cán cân quyền lực.
+Kẻ bắt nạt thường dựa vào cảm giác đám đông đang đứng về phía mình.
+Khi đám đông ngừng cười, sân khấu của chúng mất sức mạnh.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi vì sao nạn nhân có thể tự trách mình)*:
+Tại sao nhiều em bị bắt nạt lại nghĩ rằng có lẽ do mình không đủ tốt.
+
+**CHUYÊN GIA TÂM LÝ** *(Cơ chế nội hóa sự sỉ nhục)*:
+Vì lời lặp lại nhiều lần có thể biến thành giọng nói bên trong.
+Nếu một nhóm liên tục gọi một em là xấu, kỳ lạ hoặc vô dụng, em có thể bắt đầu tin điều đó.
+Đây là nội hóa sự sỉ nhục.
+Thanh thiếu niên đang trong giai đoạn xây dựng bản sắc, nên rất dễ dùng phản ứng của nhóm bạn để định nghĩa chính mình.
+Người lớn cần tách hành vi của kẻ bắt nạt khỏi giá trị của nạn nhân.
+Không ai xứng đáng bị làm nhục.
+Một người có thể có khuyết điểm, có thể cần sửa đổi hành vi, nhưng không vì thế mà mất quyền được tôn trọng.
+Đây là thông điệp phải được nói lặp lại nhiều lần, không chỉ nói một lần.
+
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi những dấu hiệu cha mẹ dễ bỏ qua)*:
+Ngoài việc trẻ sợ điện thoại, còn dấu hiệu nào rất nhỏ mà cha mẹ thường bỏ qua.
+
+**CHUYÊN GIA TÂM LÝ** *(Nhận diện những thay đổi nhỏ nhưng lặp lại)*:
+Hãy chú ý sự thay đổi về nhịp sinh hoạt.
+Một đứa trẻ từng thích lên mạng bỗng né tránh điện thoại.
+Một đứa trẻ từng hay trò chuyện bỗng im lặng sau giờ học online.
+Một số em thay đổi giấc ngủ, ăn uống kém hoặc né những buổi gặp bạn bè.
+Không một dấu hiệu đơn lẻ nào chứng minh chắc chắn có bắt nạt.
+Nhưng một chuỗi thay đổi lặp lại là lý do để hỏi nhẹ nhàng.
+Câu hỏi nên mở và không phán xét.
+Ví dụ, dạo này con thấy mạng xã hội có làm con mệt không.
+Hoặc gần đây có ai làm con khó chịu trên mạng không.
+Nếu em chưa muốn nói, đừng ép.
+Hãy để em biết cửa luôn mở và bố mẹ sẽ nghe lại khi em sẵn sàng.
+
+**ĐIỀU TRA VIÊN** *(Sai lầm cha mẹ cần tránh)*:
+Có bốn phản ứng không nên làm.
+Không chế giễu rằng chuyện đó có gì đâu.
+Không đổ lỗi vì sao con lại để người ta bắt nạt.
+Không tự ý đăng bài công khai làm nạn nhân thêm xấu hổ.
+Không tịch thu điện thoại như một hình phạt nếu điều đó khiến con mất kênh hỗ trợ.
+Thay vào đó, hãy xác nhận cảm xúc của con trước.
+Sau đó mới cùng con chặn tài khoản xấu, lưu bằng chứng và báo nền tảng.
+Nếu cần, phụ huynh nên gặp giáo viên chủ nhiệm hoặc chuyên viên tâm lý học đường.
+Xử lý cyberbullying là một quá trình phối hợp, không phải một cuộc nổi giận nhất thời.
 
 ---
 
@@ -74,6 +173,37 @@ Chỉ dấu 8: Cơn Sốt FOMO & Thuật Ngữ Công Nghệ Giả Tạo (Crypto 
 Chỉ dấu 9: Ảo Tưởng Vô Hình Tuyệt Đối & Sơ Hở Con Người (Dark Web OPSEC Failure) — Mọi hành vi trên mạng tối đều để lại dấu vết truy ngược trước pháp luật.
 Chỉ dấu 10: Bạo Lực 24/7 Phá Vỡ Chốn An Toàn (Cyberbullying) — Đòi hỏi sự đồng hành không phán xét của gia đình và bản lĩnh của những Người Đứng Lên Bảo Vệ (Upstanders)!
 
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi cách áp dụng mười chỉ dấu trong đời thật)*:
+Mười chỉ dấu nghe rất hệ thống, nhưng một gia đình bình thường có thể dùng chúng như thế nào.
+
+**ĐIỀU TRA VIÊN** *(Biến chỉ dấu thành thói quen kiểm tra hằng ngày)*:
+Hãy biến mười chỉ dấu thành ba câu hỏi trước khi tin một điều gì trên mạng.
+Câu thứ nhất, ai đang muốn tôi cảm thấy gì.
+Câu thứ hai, người đó muốn tôi hành động nhanh đến mức nào.
+Câu thứ ba, tôi có thể kiểm chứng qua một kênh độc lập không.
+Nếu một thông điệp khiến bạn sợ, tham, xấu hổ hoặc hào hứng cực đoan, hãy chậm lại.
+Nếu nó yêu cầu chuyển tiền, gửi ảnh, đi gấp hoặc giữ bí mật, hãy càng chậm lại.
+Phần lớn kỹ nghệ xã hội không cần đánh bại trí tuệ của bạn.
+Nó chỉ cần chiếm cảm xúc của bạn trước khi trí tuệ kịp mở miệng.
+
+**CHUYÊN GIA TÂM LÝ** *(Bài học xuyên suốt về điểm mù xã hội)*:
+Một bài học xuyên suốt của chuyên đề là điểm mù không phải dành riêng cho người ít học.
+Người thông minh có thể bị thuật ngữ đánh lừa.
+Người giàu tình cảm có thể bị sự cô đơn đánh lừa.
+Người cần việc có thể bị hy vọng đánh lừa.
+Người trẻ có thể bị nỗi sợ bị cô lập đánh lừa.
+Vì vậy, phòng vệ không bắt đầu bằng câu tôi sẽ không bao giờ bị lừa.
+Phòng vệ bắt đầu bằng câu tôi cũng có điểm yếu.
+Khi biết điểm yếu của mình, ta mới xây được thủ tục bù trừ.
+Một người khiêm tốn trước khả năng bị thao túng thường an toàn hơn một người quá tự tin vào sự tỉnh táo của chính mình.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - nhìn lại giá trị của chuyên đề)*:
+Tôi thấy chuyên đề này không dạy chúng ta sợ Internet.
+Nó dạy chúng ta hiểu những công tắc tâm lý mà kẻ xấu có thể nhấn.
+Khi biết công tắc nằm ở đâu, ta không còn dễ bị bất ngờ.
+Và quan trọng hơn, ta biết phải bảo vệ người thân bằng đối thoại thay vì trách mắc.
+Đó là điều tôi sẽ mang theo sau chuyên đề này.
+
 ---
 
 ## HỒI 4: CHUYỂN HÓA NHẬN THỨC — KHÉP LẠI HÀNH TRÌNH 140 TẬP AMBER EYES
@@ -91,6 +221,63 @@ Khi chúng ta hiểu rõ tâm lý học tội phạm, chúng ta không còn số
 Xin gửi lời cảm ơn sâu sắc nhất đến toàn bộ đội ngũ Amber Eyes đã miệt mài kiến tạo nên công trình đầy tâm huyết này!
 Chúc cho ánh sáng của tri thức và lòng nhân ái sẽ luôn lan tỏa mạnh mẽ đến hàng triệu khán giả!
 Xin chân thành cảm ơn sự đồng hành của tất cả mọi người!
+
+**CHUYÊN GIA TÂM LÝ** *(Nói với người từng là nạn nhân)*:
+Nếu bạn từng bị lừa, bị tống tiền, bị bắt nạt hoặc bị lợi dụng trên mạng, điều đầu tiên cần nghe là đây không phải lỗi của bạn.
+Kẻ phạm tội đã cố ý thiết kế tình huống để bạn phản ứng trong sợ hãi, hy vọng hoặc xấu hổ.
+Bạn có thể học từ trải nghiệm đó, nhưng bạn không phải mang danh dự bị hủy hoại suốt đời.
+Một sai lầm không định nghĩa toàn bộ con người bạn.
+Việc kể lại cho người tin cậy là một hành động dũng cảm.
+Việc giữ lại bằng chứng và trình báo là cách lấy lại quyền kiểm soát.
+Và việc cho phép mình được hỗ trợ không phải yếu đuối.
+Đó là chữa lành.
+
+**ĐIỀU TRA VIÊN** *(Nói với gia đình và nhà trường)*:
+Gia đình và nhà trường cần xây một thông điệp chung.
+Chúng tôi sẽ không trừng phạt em vì đã kể sự thật.
+Câu nói đó phải được thể hiện bằng hành động.
+Nếu em vừa nhấp vào liên kết lạ, em vẫn có thể nói.
+Nếu em bị ai đe dọa, em vẫn có thể nói.
+Nếu em lỡ gửi thông tin cá nhân, em vẫn có thể nói.
+Một đứa trẻ tin rằng nói ra sẽ bị mắng sẽ chọn im lặng.
+Một đứa trẻ tin rằng nói ra sẽ được bảo vệ sẽ mở miệng sớm hơn.
+Trong phòng ngừa tội phạm số, sớm hơn thường chính là cứu được nhiều hơn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - xúc động khép lại hành trình)*:
+Tôi hiểu rằng mỗi kỹ năng nhỏ đều có thể trở thành một cái phao.
+Một cuộc kiểm tra trước khi chuyển tiền.
+Một câu hỏi trước khi tin giọng nói quen thuộc.
+Một tin nhắn hỏi thăm người bạn đang bị cô lập.
+Những hành động đó không lớn, nhưng có thể thay đổi cả một cuộc đời.
+
+
+**CHUYÊN GIA TÂM LÝ** *(Thỏa ước an toàn số cho gia đình)*:
+Mỗi gia đình có thể xây một thỏa ước an toàn số rất ngắn.
+Thứ nhất, không ai trong nhà phải xử lý một vụ đe dọa trên mạng một mình.
+Thứ hai, khi có yêu cầu tiền, hình ảnh nhạy cảm hoặc thông tin cá nhân, phải hỏi thêm một người tin cậy.
+Thứ ba, không chia sẻ mã xác thực, mật khẩu hoặc giấy tờ tùy thân qua cuộc gọi không rõ danh tính.
+Thứ tư, nếu một người bị bắt nạt hoặc tống tiền, gia đình ưu tiên bảo vệ trước, phân tích lỗi sau.
+Thứ năm, những bằng chứng số phải được lưu lại trước khi xóa tài khoản hoặc chặn hoàn toàn.
+Thỏa ước này nên được nói bằng giọng bình thường, không phải bằng giọng doạ nạt.
+Một quy tắc được hiểu sẽ mạnh hơn một lệnh cấm bị né tránh.
+
+**ĐIỀU TRA VIÊN** *(Kế hoạch năm bước khi sự cố xảy ra)*:
+Khi có sự cố, hãy đi theo năm bước.
+Bước một là dừng tương tác với kẻ đe dọa.
+Bước hai là lưu ảnh màn hình, đường dẫn, thời gian và tài khoản liên quan.
+Bước ba là thay đổi mật khẩu nếu có nguy cơ lộ thông tin đăng nhập.
+Bước bốn là báo nền tảng, nhà trường hoặc cơ quan chức năng tùy mức độ.
+Bước năm là theo dõi trạng thái tinh thần của người bị hại trong những ngày tiếp theo.
+Nhiều gia đình chỉ làm đến bước chặn tài khoản rồi nghĩ rằng đã xong.
+Nhưng vết thương tâm lý không biến mất cùng lúc với tin nhắn xấu.
+Một câu hỏi hôm sau con ngủ có ngon không có thể quan trọng ngang một báo cáo kỹ thuật.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - khép lại thông điệp gia đình)*:
+Tôi nhận ra chốn an toàn không phải là một căn phòng không có Internet.
+Chốn an toàn là nơi đứa trẻ dám kể cả những chuyện xấu hổ nhất mà không sợ bị ruồng bỏ.
+Nếu nhà là nơi như vậy, kẻ bắt nạt không thể cô lập đứa trẻ hoàn toàn.
+Và nếu người lớn biết lắng nghe, công nghệ sẽ không còn là khoảng cách giữa hai thế hệ.
+Nó có thể trở thành cây cầu để chúng ta học cách bảo vệ nhau.
 
 ---
 
@@ -114,6 +301,34 @@ Trước mọi cuộc gọi khẩn cấp, tin nhắn đầu tư, video Deepfake 
 Nguyên tắc 2: Nguyên Tắc "Giữ Vững Nhân Tính & Sự An Toàn Cho Thế Hệ Trẻ Trên Không Gian Mạng" (Protect Digital Humanity).
 Dùng bàn phím để lan tỏa sự tử tế, dạy trẻ trở thành Người Đứng Lên Bảo Vệ (Upstander) và giữ cho gia đình luôn là chốn an toàn tuyệt đối nhất của con!
 
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - lời nhắn cho người chứng kiến)*:
+Nếu một ngày bạn nhìn thấy người khác bị làm nhục trên mạng, hãy nhớ rằng sự im lặng cũng là một lựa chọn.
+Bạn không cần trở thành anh hùng xông vào tranh cãi.
+Bạn chỉ cần không để nạn nhân tin rằng cả thế giới đều quay lưng.
+Một tin nhắn hỏi bạn có ổn không có thể là điểm tựa rất lớn.
+Một lượt báo cáo đúng lúc có thể ngăn nội dung lan xa.
+Một lời bênh vực đúng chuẩn mực có thể khiến nhóm đông dừng lại.
+
+**CHUYÊN GIA TÂM LÝ** *(Khép lại bằng thông điệp nhân văn)*:
+Kỷ nguyên số không thiếu công nghệ.
+Điều khan hiếm là sự tử tế có kỷ luật.
+Tử tế không có nghĩa là ngây thơ.
+Tử tế có kỷ luật là vừa biết bảo vệ mình, vừa không biến người khác thành mục tiêu.
+Đó là ranh giới mà mỗi công dân số cần giữ.
+Chúng ta không thể kiểm soát toàn bộ Internet.
+Nhưng chúng ta kiểm soát được cách mình nhấp chuột, cách mình bình luận và cách mình đứng về phía ai.
+Nhân tính số không nằm trong thuật toán.
+Nó nằm trong từng quyết định của con người.
+
+**ĐIỀU TRA VIÊN** *(Lời nhắc cuối về hành động khẩn cấp)*:
+Nếu nội dung bắt nạt có đe dọa an toàn, đừng xử lý một mình.
+Hãy lưu bằng chứng, báo người lớn hoặc cơ quan có thẩm quyền và tìm hỗ trợ chuyên môn khi cần.
+Nếu một người trẻ nói những lời tuyệt vọng, hãy xem đó là tín hiệu cần được lắng nghe ngay lập tức.
+Không chế giễu, không thử thách và không để em ở một mình trong lúc nguy hiểm.
+Sự hiện diện bình tĩnh của một người lớn có thể là hàng rào quan trọng nhất.
+Bảo vệ một đứa trẻ không bao giờ là phản ứng thái quá.
+Đó là trách nhiệm.
+
 **HOST** *(Lời chào đại kết 140 tập Amber Eyes — Trầm ấm, xúc động và đầy tri ân)*:
 Thưa quý vị và các bạn thân mến!
 Vậy là chúng ta đã chính thức hoàn thành trọn vẹn hành trình **140 tập phim — 14 Chuyên đề chuyên sâu** của **Amber Eyes: Phân tích Tâm lý Tội phạm qua những Hồ sơ có thật**!
@@ -124,139 +339,4 @@ Chúc cho mỗi gia đình luôn là một pháo đài bình yên, chúc cho m�
 Hãy bấm like, chia sẻ và lưu giữ kho tàng tri thức 140 tập này cho người thân và bạn bè!
 Kính chúc quý vị cùng những người thân yêu dồi dào sức khỏe, vạn sự an khang và hạnh phúc viên mãn!
 Amber Eyes xin trân trọng kính chào và hẹn gặp lại quý vị trong những dự án đột phá tiếp theo!
-Chúc quý vị một ngày thật nhiều niềm vui và bình an!
-Cảm ơn quý vị và xin chào tạm biệt!
-Hãy luôn giữ vững ánh sáng của tri thức và tình yêu thương trong trái tim mình!
-Mỗi sự tử tế bạn gieo xuống hôm nay sẽ nở hoa bình yên cho ngày mai!
-Xin kính chúc toàn thể quý khán giả vạn sự an khang và hạnh phúc!
-Chào tạm biệt quý vị!
-Cảm ơn rất nhiều!
-Chúc quý vị bình an!
-Xin chào!
-Tạm biệt!
-Chúc sức khỏe!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Kính chúc an lành!
-Chào tạm biệt!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn quý vị đã đồng hành!
-Chúc quý vị vạn sự như ý!
-Xin chào và tạm biệt!
-Hẹn gặp lại quý vị!
-Trân trọng kính chào!
-Cảm ơn quý vị!
-Chúc quý vị ngủ ngon!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại quý vị!
-Kính chúc an lành!
-Trân trọng!
-Xin chào!
-Tạm biệt!
-Hẹn gặp lại!
-Cảm ơn quý vị!
-Chúc vui vẻ!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào quý vị!
-Tạm biệt quý vị!
-Cảm ơn rất nhiều!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an lành!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị một ngày tốt lành!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an khang!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị luôn mạnh khỏe!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc bình an!
-Hẹn gặp lại quý vị!
-Xin chào!
-Tạm biệt!
-Chúc an khang!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
+Xin trân trọng khép lại hành trình Amber Eyes bằng lời chúc bình an cho mọi gia đình.

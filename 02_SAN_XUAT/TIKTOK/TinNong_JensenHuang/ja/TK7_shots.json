@@ -1,0 +1,86 @@
+[
+ {
+  "bg": "jhtk_tk7_01_hearing_mic",
+  "ids": [
+   1,
+   2
+  ],
+  "s0": 0.0,
+  "s1": 13.5,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk7_02_dais_above",
+  "ids": [
+   3
+  ],
+  "s0": 13.5,
+  "s1": 24.65,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk7_03_capitol_dusk",
+  "ids": [
+   4
+  ],
+  "s0": 24.65,
+  "s1": 32.88,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk7_04_tv_camera",
+  "ids": [
+   5
+  ],
+  "s0": 32.88,
+  "s1": 42.39,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk7_05_factory_phone",
+  "ids": [
+   6
+  ],
+  "s0": 42.39,
+  "s1": 49.34,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk7_06_therapy_couch",
+  "ids": [
+   7
+  ],
+  "s0": 49.34,
+  "s1": 58.33,
+  "cam": "still"
+ },
+ {
+  "bg": "jhtk_tk7_07_two_hands",
+  "ids": [
+   8
+  ],
+  "s0": 58.33,
+  "s1": 65.68,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk7_08_crowd_defending",
+  "ids": [
+   9
+  ],
+  "s0": 65.68,
+  "s1": 72.35,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk7_09_two_podiums",
+  "ids": [
+   10,
+   11,
+   12
+  ],
+  "s0": 72.35,
+  "s1": 90.41,
+  "cam": "pan"
+ }
+]

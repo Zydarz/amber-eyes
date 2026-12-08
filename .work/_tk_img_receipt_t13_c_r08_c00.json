@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471593198100596",
+   "file_name": "tk13_twenty_years_pride_shattered.jpg"
+  },
+  {
+   "node_id": "471594602545346",
+   "file_name": "tk13_unlocked_front_door_night.jpg"
+  },
+  {
+   "node_id": "471594739167489",
+   "file_name": "tk13_three_intruders_stealth_entry.jpg"
+  },
+  {
+   "node_id": "471593934934095",
+   "file_name": "tk13_panicked_911_call_transcript.jpg"
+  }
+ ],
+ "failed_items": []
+}

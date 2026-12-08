@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470682758435196",
+   "file_name": "jhtk_tk6_04_stylus_sign.jpg"
+  },
+  {
+   "node_id": "470682892902648",
+   "file_name": "jhtk_tk6_05_open_office.jpg"
+  },
+  {
+   "node_id": "470683000741987",
+   "file_name": "jhtk_tk6_06_founders_workshop.jpg"
+  },
+  {
+   "node_id": "470683812274243",
+   "file_name": "jhtk_tk6_07_kitchen_parent.jpg"
+  },
+  {
+   "node_id": "470683000741997",
+   "file_name": "jhtk_tk6_08_halo_figure.jpg"
+  }
+ ],
+ "failed_items": []
+}

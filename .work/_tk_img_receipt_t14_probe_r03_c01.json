@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471601017422154",
+   "file_name": "tk14_early_struggles_sewing_machine.jpg"
+  },
+  {
+   "node_id": "471600069976308",
+   "file_name": "tk14_c03_young_dan_med_books_studying.jpg"
+  }
+ ],
+ "failed_items": []
+}

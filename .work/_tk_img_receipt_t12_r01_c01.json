@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471040045777272",
+   "file_name": "tk12_iron_fist_behind_velvet_curtain.jpg"
+  },
+  {
+   "node_id": "471040866214153",
+   "file_name": "tk12_amber_eyes_closing_dossier.jpg"
+  },
+  {
+   "node_id": "471040562127194",
+   "file_name": "tk12_property_surrender_passbooks.jpg"
+  },
+  {
+   "node_id": "471040591073583",
+   "file_name": "tk12_catharsis_session_interrogation.jpg"
+  }
+ ],
+ "failed_items": []
+}

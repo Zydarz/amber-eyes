@@ -37,3 +37,25 @@
 ### 4. KẾT LUẬN
 Kịch bản Tập 18 đạt chất lượng cao nhất của kênh Amber Eyes, làm sáng tỏ một vấn nạn đạo đức nhức nhối nhất trong lịch sử nhân loại, khẳng định nguyên tắc bất biến về trách nhiệm cá nhân và sự dũng cảm lương tri trước mọi áp lực quyền lực.
 Sẵn sàng đưa vào hệ thống sản xuất âm thanh và bảng shot hình ảnh.
+---
+
+## PHỤ LỤC CẬP NHẬT 06/07/2026 — BỔ SUNG INTERNET VÀ NÂNG CẤP SỐ CÂU
+
+### A. Số đo parser sau nâng cấp
+- **Tổng câu thoại parse được:** **240 câu**.
+- **Phân bố 5 hồi:** Hồi 1 = 42 · Hồi 2 = 42 · Hồi 3 = 47 · Hồi 4 = 54 · Hồi 5 = 55.
+- **Phân bố vai:** Host = 72 · Điều tra viên = 70 · Chuyên gia tâm lý = 70 · Người bình thường = 28.
+- **Tổng số từ trong lời thoại:** 7,744 từ.
+- **Kết luận kỹ thuật:** đạt/vượt ngưỡng mục tiêu khoảng 240 câu; file parse thành công bằng `.work/parse_kichban.py`.
+
+### B. Nội dung bổ sung/chỉnh sửa
+Đã bổ sung 24 câu ở Hồi 4 về nguyên tắc Nuremberg, giới hạn của biện hộ mệnh lệnh cấp trên, tính chủ động trong hành vi của Eichmann, khả năng lựa chọn đạo đức và hồ sơ Calley. Đồng thời sửa cụm “vận chuyển hơn sáu triệu người Do Thái” thành “hàng triệu người Do Thái” để tránh quy kết quá mức vai trò cá nhân.
+
+### C. Nguồn internet đối chiếu trong đợt bổ sung
+- ICRC Casebook, “United States v. William L. Calley, Jr.”: https://casebook.icrc.org/case-study/united-states-united-states-v-william-l-calley-jr
+- Cornell Law, “Defense of Superior Orders in International Criminal Law as Portrayed in Three Trials: Eichmann, Calley and England”: https://scholarship.law.cornell.edu/cgi/viewcontent.cgi?article=1035&context=lps_papers
+- Dickinson Law Review, “Are Subordinate Officials Penally Responsible for Obeying Superior Orders Which Direct Commission of Crime?”: https://ideas.dickinsonlaw.psu.edu/dlra/vol67/iss3/1
+
+### D. Cảnh báo nghiệm thu
+Các số liệu lịch sử có tính ước tính hoặc còn tranh luận đã được viết theo hướng thận trọng (“ước tính”, “cảnh sát cho rằng”, “chỉ xác nhận được một số ít”). Trước khi sản xuất audio/video vẫn cần duyệt lại toàn tập theo cổng K1/K2/V9/K10.
+

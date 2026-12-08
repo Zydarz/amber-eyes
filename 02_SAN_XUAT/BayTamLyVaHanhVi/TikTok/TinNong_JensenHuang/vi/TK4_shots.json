@@ -1,0 +1,93 @@
+[
+ {
+  "bg": "jhtk_tk4_01_two_doors",
+  "ids": [
+   1
+  ],
+  "s0": 0.0,
+  "s1": 3.43,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk4_02_singapore_datacenter",
+  "ids": [
+   2
+  ],
+  "s0": 3.43,
+  "s1": 14.14,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk4_03_sealed_folder",
+  "ids": [
+   3
+  ],
+  "s0": 14.14,
+  "s1": 23.01,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk4_04_balance_scale",
+  "ids": [
+   4
+  ],
+  "s0": 23.01,
+  "s1": 27.72,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk4_05_two_over_blueprints",
+  "ids": [
+   5,
+   6
+  ],
+  "s0": 27.72,
+  "s1": 38.66,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk4_06_doors_chosen",
+  "ids": [
+   7
+  ],
+  "s0": 38.66,
+  "s1": 48.45,
+  "cam": "still"
+ },
+ {
+  "bg": "jhtk_tk4_07_magnifier_folder",
+  "ids": [
+   8
+  ],
+  "s0": 48.45,
+  "s1": 52.12,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk4_08_train_phone",
+  "ids": [
+   9
+  ],
+  "s0": 52.12,
+  "s1": 57.83,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk4_09_forked_road",
+  "ids": [
+   10
+  ],
+  "s0": 57.83,
+  "s1": 65.02,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk4_10_endcard",
+  "ids": [
+   11
+  ],
+  "s0": 65.02,
+  "s1": 70.22,
+  "cam": "push"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470961334272220",
+   "file_name": "tk11_scarborough_night_street_lurking.jpg"
+  },
+  {
+   "node_id": "470960952336750",
+   "file_name": "tk11_silent_christmas_tragedy.jpg"
+  },
+  {
+   "node_id": "470960573702520",
+   "file_name": "tk11_christmas_1990_halothane_bottle.jpg"
+  },
+  {
+   "node_id": "470961871139092",
+   "file_name": "tk11_bayview_basement_concrete.jpg"
+  }
+ ],
+ "failed_items": []
+}

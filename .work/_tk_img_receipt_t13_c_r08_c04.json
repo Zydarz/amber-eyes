@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471594602484058",
+   "file_name": "tk13_forgery_factory_blurring_reality.jpg"
+  },
+  {
+   "node_id": "471594739167505",
+   "file_name": "tk13_mythomania_pathological_lying_trap.jpg"
+  },
+  {
+   "node_id": "471594602545363",
+   "file_name": "tk13_sunk_cost_psychological_quicksand.jpg"
+  },
+  {
+   "node_id": "471594823475468",
+   "file_name": "tk13_deception_body_language_analysis.jpg"
+  }
+ ],
+ "failed_items": []
+}

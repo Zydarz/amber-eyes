@@ -93,7 +93,7 @@ Cuốn sách điều tra của Le Texier đã ra bản tiếng Pháp năm 2018 v
 
 **ĐIỀU TRA VIÊN** *(Giọng Sói Xám - cuộc tranh luận khoa học vẫn còn đang mở)*:
 Zimbardo không im lặng, ông phản biện rằng bài viết của Le Texier quá phê phán, mang tính đích thân, và bỏ qua nhiều dữ liệu trái chiều.
-Đó là một cuộc tranh luận khoa học thật sự, vì năm 2007 có tới bốn mươi ba nhà tâm lý học đã cùng lên tiếng phản đối cách ông diễn giải sức mạnh của hoàn cảnh.
+Đó là một cuộc tranh luận khoa học thật sự, vì ngay trong năm 2007 đã có nhiều nhà tâm lý học cùng lên tiếng phản đối cách ông diễn giải sức mạnh của hoàn cảnh.
 
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - thêm một góc phản biện về phương pháp tuyển chọn người tham gia)*:
 Một nghiên cứu năm 2007 của Carnahan và McFarland đặt ra câu hỏi khác: liệu người tình nguyện cho thí nghiệm này vốn đã mang sẵn xu hướng lạm quyền hay không.
@@ -116,7 +116,7 @@ Nghe vậy mà tôi thấy nghẹt thở, bởi vì hóa ra các cai ngục đã
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - tổng kết đặc trưng của nghiên cứu)*:
 Tóm lại, nhóm nghiên cứu gọi đây là đặc trưng của kịch bản, và người tham gia gần như không bao giờ chìm hẳn vào vai trò.
 
-**NGƯỜI BÌNH THƯờNG** *(Giọng N2 - câu hỏi còn bỏ ngỏ về vai trò và quyền lực)*:
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - câu hỏi còn bỏ ngỏ về vai trò và quyền lực)*:
 Vậy câu hỏi lớn nhất còn lại là: nếu vai trò không tự động biến người ta thành kẻ xấu, thì điều gì thật sự làm nên cuộc tha hóa?
 Đó chính là câu hỏi mà một thí nghiệm khác, diễn ra hơn ba mươi năm sau, sẽ trả lời thay cho Stanford.
 
@@ -151,7 +151,7 @@ Kết luận của ba tác giả rất rõ: kết quả thu được phù hợp 
 Ông vẫn tin rằng lịch sử có những kẻ ác thật sự, chứ không phải ai cũng chỉ bị hoàn cảnh đẩy đi.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - câu trả lời từ thí nghiệm BBC Prison Study)*:
-Thí nghiệm BBC năm 2001 tổ chức lại trò chơi này với mười lăm người trong tám ngày, và kết quả đã đảo ngược cách chúng ta vẫn hiểu.
+Thí nghiệm BBC năm 2002 tổ chức lại trò chơi này với mười lăm người trong tám ngày, và kết quả đã đảo ngược cách chúng ta vẫn hiểu.
 Các cai ngục không hề nhập vai một cách tự nhiên, họ còn mất dần khả năng tổ chức, trong khi các tù nhân được tạo cảm giác nhóm thì đã phản kháng quyền lực.
 Sau đó, chính những người từng chống lại bất công lại lập ra một thể chế bất bình đẳng mới khi không còn đường thoát.
 

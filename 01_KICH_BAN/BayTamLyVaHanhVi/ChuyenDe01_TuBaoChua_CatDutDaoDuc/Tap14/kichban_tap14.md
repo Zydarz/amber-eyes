@@ -76,7 +76,7 @@ Và minh chứng kinh điển nhất cho sự tha hóa nhận thức phủ nhậ
 **HOST** *(Tiếp nối mạch kịch tính, mở ra hồ sơ án)*:
 Stephane Breitwieser, một người bồi bàn bình thường người Pháp nhưng đã trở thành nỗi kinh hoàng lớn nhất và khó nắm bắt nhất trong lịch sử các bảo tàng châu Âu.
 Trong suốt sáu năm từ năm một nghìn chín trăm chín mươi lăm đến năm hai nghìn không trăm lẻ một, hắn đã đột nhập một trăm bảy mươi hai bảo tàng danh giá khắp bảy quốc gia châu Âu.
-Hắn đã đánh cắp trót lọt hai trăm ba mươi chín tác phẩm nghệ thuật vô giá với tổng trị giá ước tính hơn một tỷ bốn trăm triệu đô la Mỹ.
+Hắn đã đánh cắp trót lọt hai trăm ba mươi chín tác phẩm nghệ thuật vô giá với tổng trị giá ước tính khoảng mười bốn đến hai mươi triệu đô la Mỹ.
 Thế nhưng, hắn không bán một bức tranh nào; hắn cất giấu toàn bộ trong căn phòng ngủ nhỏ của mẹ mình để ngắm nhìn mỗi ngày trong bóng tối.
 Hắn luôn miệng khẳng định với các điều tra viên rằng: Hắn không phải là kẻ trộm, hắn là một người cứu rỗi nghệ thuật khỏi sự giam cầm.
 Tại sao một kẻ chiếm đoạt tài sản công quy mô lớn như vậy lại có thể tự huyễn hoặc mình là một người hùng vô tội?
@@ -102,7 +102,7 @@ Ngày 20 tháng 11 năm 2001, tại Bảo tàng Nghệ thuật Richard Wagner �
 Hai ngày sau, hắn tò mò quay trở lại bảo tàng để quan sát phản ứng của cảnh sát thì bị một nhân viên an ninh tinh mắt nhận diện và bắt giữ tại chỗ.
 Cảnh sát Thụy Sĩ lập tức thông báo cho Cảnh sát Quốc gia Pháp tiến hành khám xét khẩn cấp căn hộ của mẹ Breitwieser tại thị trấn Mulhouse, miền đông nước Pháp.
 Khi các điều tra viên bước vào căn phòng ngủ trên tầng áp mái, họ đã chứng kiến một cảnh tượng chấn động toàn bộ giới khảo cổ và nghệ thuật toàn cầu:
-Căn phòng nhỏ bé ngập tràn những kiệt tác nghệ thuật vô giá từ thời Trung cổ và Phục hưng được treo kín các bức tường và đặt la liệt trên giường ngủ, tổng trị giá ước tính lên tới hơn một tỷ bốn trăm triệu đô la Mỹ.
+Căn phòng nhỏ bé ngập tràn những kiệt tác nghệ thuật vô giá từ thời Trung cổ và Phục hưng được treo kín các bức tường và đặt la liệt trên giường ngủ, tổng trị giá ước tính lên tới khoảng mười bốn đến hai mươi triệu đô la Mỹ.
 Không có bất kỳ hệ thống bảo quản độ ẩm hay ánh sáng tiêu chuẩn nào; những bức tranh hàng trăm năm tuổi nằm chen chúc giữa đồ đạc sinh hoạt thường ngày.
 Thế nhưng, điều khiến các thẩm phán và điều tra viên kinh ngạc nhất chính là thái độ tự bào chữa của Breitwieser tại phòng thẩm vấn.
 
@@ -246,6 +246,42 @@ Hắn hiểu ra một cách đau đớn rằng: Những dòng tiền ảo, nhữ
 Công lý không bao giờ để cho sự tinh vi của công nghệ hay những lập luận xảo biện che mờ bản chất của cái ác.
 Mọi hành vi gieo rắc sự tổn thương cho xã hội đều sẽ phải gánh chịu những chế tài trừng phạt tương xứng.
 Không một khoảng cách kỹ thuật số nào, không một hợp đồng bảo hiểm nào có thể xóa nhòa trách nhiệm đạo đức của kẻ trực tiếp gây ra sự mất mát cho cộng đồng.
+
+
+
+**HOST** *(Bổ sung hậu quả văn hóa và tài chính thực tế)*:
+Hai vụ án này cũng cho thấy thiệt hại không chỉ nằm ở giá trị vật chất bị lấy đi.
+Nó còn nằm ở sự phá vỡ niềm tin vào bảo tàng, ngân hàng, hệ thống thanh toán và cả ý nghĩa công bằng trong đời sống thường nhật.
+Một bảo tàng mất tác phẩm không chỉ mất tài sản, mà còn mất khả năng chia sẻ di sản chung với công chúng.
+Một khách hàng bị đánh cắp dữ liệu thẻ không chỉ mất tiền, mà còn phải sống trong lo âu bị mạo danh nhiều năm sau đó.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện pháp lý vụ Breitwieser)*:
+Theo hồ sơ báo chí Pháp và quốc tế, Stephane Breitwieser thừa nhận đánh cắp hai trăm ba mươi chín tác phẩm từ một trăm bảy mươi hai bảo tàng trên khắp châu Âu.
+Tại phiên tòa Strasbourg năm 2005, hắn bị tuyên hai mươi sáu tháng tù, còn mẹ hắn bị tuyên mười tám tháng tù vì phá hủy nhiều tác phẩm để che giấu tang vật.
+Bạn gái cũ của hắn, người đứng cảnh giới trong một số vụ trộm, cũng nhận án tù.
+Cảnh sát sau đó trục vớt được khoảng một trăm hiện vật từ kênh Rhône–Rhine, nhưng nhiều tác phẩm quý đã bị phá hủy hoàn toàn.
+Có những bức tranh không bao giờ được tìm lại, trong đó sự mất mát không thể quy đổi đơn giản thành tiền bạc.
+Đây chính là điểm làm sụp đổ luận điệu không làm ai bị thương: thiệt hại văn hóa có thể là vĩnh viễn, ngay cả khi không có ai bị tổn thương thể xác.
+Kẻ trộm không cứu rỗi nghệ thuật; hắn tước đoạt quyền được chiêm ngưỡng nghệ thuật của cả một cộng đồng.
+
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cách não biến thiệt hại trừu tượng thành không có thật)*:
+Phủ nhận thiệt hại hoạt động mạnh nhất khi nạn nhân không đứng trước mặt kẻ gây hại.
+Một bức tranh bị lấy khỏi bảo tàng không phát ra tiếng kêu đau; một tài khoản ngân hàng bị rút cạn không xuất hiện như một khuôn mặt đang khóc.
+Vì thế, bộ não của kẻ phạm tội dễ gom toàn bộ hậu quả vào một danh mục trừu tượng gọi là thiệt hại vật chất.
+Nhưng thiệt hại tâm lý không cần máu mới tồn tại.
+Cảm giác bị xâm phạm, sự mất an toàn, nỗi lo bị mạo danh và gánh nặng khôi phục cuộc sống đều là những tổn thương có thật.
+Kẻ phạm tội chỉ không nhìn thấy chúng vì hắn cố tình không nhìn.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện pháp lý vụ Albert Gonzalez)*:
+Trong vụ Albert Gonzalez, cơ quan công tố Mỹ cáo buộc nhóm của hắn đánh cắp dữ liệu hơn một trăm bảy mươi triệu thẻ tín dụng và thẻ ghi nợ.
+Theo bản tin Associated Press năm 2009, Gonzalez đồng ý nhận tội trong thỏa thuận có thể đưa hắn vào tù từ mười lăm đến hai mươi lăm năm.
+Hắn phải tịch thu máy tính, căn hộ, xe hơi và tiền mặt, trong đó có khoảng một phẩy một triệu đô la bị chôn tại sân sau nhà cha mẹ.
+Tháng 3 năm 2010, hắn bị tuyên hai mươi năm tù liên bang, một trong những bản án nặng nhất thời điểm đó đối với tội phạm mạng.
+Những con số này cho thấy pháp luật không đánh giá tội ác kỹ thuật số chỉ bằng thương tích vật lý.
+Khi dữ liệu và tiền bạc của hàng triệu người bị xâm phạm, thiệt hại xã hội hoàn toàn là hiện thực pháp lý.
 
 ---
 

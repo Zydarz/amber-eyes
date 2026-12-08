@@ -1,5 +1,2 @@
-# PRODUCTION PLAN EPISODE 41 (JA)
-
-Case: Quái Vật Florence
-Standard: Amber Eyes 4-Language Pipeline
-Status: Script Ready -> Pending Audio Synthesis & Video Assembly.
+> File này đã lỗi thời (ghi "EPISODE 41" còn khi tập này là 36).
+> Kế hoạch chính thức: [`KeHoach_Video_Tap36_JA.md`](./KeHoach_Video_Tap36_JA.md).

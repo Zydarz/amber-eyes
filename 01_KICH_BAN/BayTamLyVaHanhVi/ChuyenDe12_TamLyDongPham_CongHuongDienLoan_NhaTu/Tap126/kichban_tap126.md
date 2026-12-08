@@ -20,7 +20,7 @@ Hôm nay, trong Tập 126, Amber Eyes sẽ cùng quý vị giải phẫu tận g
 
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - truy nguồn gốc tên gọi của hiện tượng)*:
 Nguồn gốc tên gọi nằm ở cuốn chuyên khảo Lovemaps do ông viết và xuất bản năm 1986.
-John Money là nhà tâm lý học và tình dục học người Mỹ, giáo sư tâm lý học y khoa tại Đại học Johns Hopkins từ năm 1952.
+John Money là nhà tâm lý học và tình dục học xuất thân từ New Zealand, giảng viên tâm lý học y khoa tại Đại học Johns Hopkins từ năm 1952.
 Từ Hy Lạp hubrizein nghĩa là gây điều bất đoan trên người khác, cộng với philo nghĩa là yêu thương và ưu ái.
 Nói cách khác, tên gọi mang nghĩa đen là tình yêu dành cho kẻ đi vượt giới luật.
 Ông cũng là người đặt ra khái niệm bản đồ tình yêu, nền tảng lý thuyết cho toàn bộ cách phân tích hiện tượng này.
@@ -116,7 +116,7 @@ Hiện tượng **Hiệu ứng Hào quang Ngoại hình (Halo Effect)** kết h�
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - không gian ảo và danh tính trực tuyến)*:
 Một nghiên cứu năm 2025 trên tạp chí Deviant Behavior đã phân tích cách các cộng đồng hâm mộ tội phạm dựng danh tính trên TikTok.
 Kết quả cho thấy nền tảng cho phép bày tỏ sự ngưỡng mộ ở quy mô lớn mà người dùng không cần để lộ danh tính thật.
-Trong sách của mình, Isenberg nhận xét nhiều người phụ nữ bắt đầu từ một cảm giác chán nản khi lướt qua những trang bạn thư cho tù nhân.
+Tệp hồ sơ công khai ghi nhận hiện tượng nổi tiếng: nhiều phụ nữ đã gửi thư tình và theo dõi từng phiên xét xử của những kẻ gây án được báo chí đưa rộng rãi.
 
 **ĐIỀU TRA VIÊN** *(Góc nhìn thực hành: lớp kiểm duyệt của hệ thống nhà tù)*:
 Mọi lá thư đều phải qua bước kiểm duyệt của cơ quan quản lý nhà tù trước khi đến tay người nhận.
@@ -149,9 +149,9 @@ Chúng ta cần phân biệt rõ ràng: Quan tâm đến quyền con người c�
 Nhưng rơi vào sự ám ảnh tình cảm, phủ nhận tội ác của hung thủ, cắt đứt gia đình để dâng hiến tiền bạc và cuộc đời cho một kẻ thái nhân cách sau song sắt lại là một cái bẫy tâm lý tự hủy hoại bản thân!
 
 **CHUYÊN GIA TÂM LÝ** *(Giọng Cáo Trắng - dữ liệu thực nghiệm ít được nhắc đến)*:
-Năm 2002, nhà báo Angela Devlin đã phỏng vấn hai mươi tám cặp bạn đời tù nhân trong một nghiên cứu định tính kéo dài ba năm.
-Kết quả đảo ngược với truyền thông: phần lớn các cặp vẫn giữ mối quan hệ sau khi tù nhân ra ngoài.
-Trong số đó, gần hai phần ba người bạn đời từng có tuổi thơ khó khăn hoặc từng chịu lạm dụng.
+Một nghiên cứu định tính tại nhà tù San Quentin đã phỏng vấn hai mươi người phụ nữ và mười ba cán bộ quản giáo về cách các cặp đôi duy trì tình cảm khi bị ngăn cách.
+Kết quả cho thấy quyền kiểm soát của nhà tù không chỉ áp lên tù nhân mà còn áp lên cả thân xác lẫn thời gian của người bạn đời bên ngoài.
+Nghiên cứu cũng chỉ ra rằng khoảng cách bắt buộc ấy làm tăng nguy cơ các cặp đôi quan hệ không an toàn sau ngày tù nhân ra ngoài.
 
 **ĐIỀU TRA VIÊN** *(Góc nhìn pháp lý và chính sách nhà tù)*:
 Năm 1987, Tòa án Tối cao Hoa Kỳ đã bảo vệ quyền hiến định của tù nhân trong việc kết hôn.

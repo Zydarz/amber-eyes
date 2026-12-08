@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471016313045255",
+   "file_name": "tk11_cracked_mirror_hallway.jpg"
+  },
+  {
+   "node_id": "471015998927197",
+   "file_name": "tk11_flashlight_shattered_hallway.jpg"
+  },
+  {
+   "node_id": "471016441581632",
+   "file_name": "tk11_interrogation_bruised_facade.jpg"
+  },
+  {
+   "node_id": "471015523524841",
+   "file_name": "tk11_escape_to_parents_porch.jpg"
+  }
+ ],
+ "failed_items": []
+}

@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470608135508232",
+   "file_name": "jhtk_tk2_05_late_worker.jpg"
+  },
+  {
+   "node_id": "470606514942268",
+   "file_name": "jhtk_tk2_06_spotlight_stage.jpg"
+  },
+  {
+   "node_id": "470608200008018",
+   "file_name": "jhtk_tk3_01_three_boxes.jpg"
+  },
+  {
+   "node_id": "470607204340091",
+   "file_name": "jhtk_tk3_02_focused_executive.jpg"
+  },
+  {
+   "node_id": "470608360587588",
+   "file_name": "jhtk_tk3_03_unasked_door.jpg"
+  }
+ ],
+ "failed_items": []
+}

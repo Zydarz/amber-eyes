@@ -191,11 +191,48 @@ TK = [
  ("tk8_10_endcard", [79], "Khung kết clip", "a closed dark dossier in an archive drawer being slid shut, an owl figurine on the cabinet, empty dark space above"),
 ]
 
+# QC mắt 05/12/2026: 24 ảnh sinh lần 1 lỗi (chữ/số/logo AI vẽ, mặt lộ nét, viền sáng). Prompt cảnh viết lại để BỎ hẳn
+# yếu tố gây chữ (biển, kiosk, đồng hồ số, nhãn) thay vì chỉ thêm "no text" (A11 #164/#171: phủ định không đủ).
+OVERRIDE = {
+ "a1_03_senate_hearing_wide": "a wide symmetrical view of a grand legislative hearing room filling the entire frame edge to edge, an empty witness table with two microphones facing a raised curved dais, heavy dark drapes and marble columns, deep shadow in all four corners, no light borders",
+ "a4_13_founders_workshop": "a cramped early-days startup workshop, circuit boards and soldering tools on a cluttered bench under a single lamp, a man seen from behind, bare plain walls with nothing pinned on them, dark edges on all sides",
+ "a3_04_two_over_blueprints": "two silhouettes leaning together over blank unmarked rolled paper plans spread on a table, a lamp between them, both faces completely hidden in shadow, plain bare wall behind",
+ "a6_12_boxes_touching_light": "three plain wooden boxes pushed together on a dark desk, light spilling from where their edges touch, only a pair of hands visible at the edge, no face and no head in the frame",
+ "endcard_closed_dossier": "a closed dark leather dossier and an owl figurine on an empty desk under a single lamp, an empty chair pushed back, a large empty dark wall behind, nobody present",
+ "a3_08_bed_tablet_reader": "a man silhouette sitting up in bed in a dark room, seen from behind and above his shoulder, reading a tablet with a blank glowing screen, his face turned away and hidden, dark edges on all sides",
+ "a4_02_office_door_reopens": "a heavy office door swinging back open, warm light flooding into a dark executive office, a silhouette in the doorway, dark frame edges on all sides",
+ "a4_03_port_chip_crates": "a container port at night, plain brown cardboard crates shrink-wrapped on a pallet under floodlights, a forklift seen only as a dark silhouette with a completely plain body, customs inspector silhouettes in the distance, every surface blank",
+ "a3_09_wet_kiosk_newspapers": "a bare concrete floor under a single hanging bulb with tall bundles of plain blank grey paper tied with string, a man silhouette standing far behind in the dark, an empty plain dark background with no walls and nothing else but the paper",
+ "a4_07_taipei_street_flash": "two small silhouettes walking across a wide wet empty plaza at night, plain round paper lanterns strung overhead, a single distant camera flash, far background only a dark skyline of plain unlit towers, nothing printed anywhere",
+ "a5_07_tv_camera_hearing": "view from behind a camera operator's dark silhouette looking across a dark room toward one distant lit hearing room on a single blank glowing screen, no other screens, no equipment markings",
+ "a6_03_therapist_chair_clock": "a therapist's armchair and an empty client armchair facing each other, a small candle and a tissue box on a side table between them, bare plain wall behind, early morning light",
+ "tk3_04_cafe_two_commenters": "two people silhouettes talking across a small cafe table at night, rain on a tall window behind them, a plain dark wall above the window with no sign",
+ "tk3_05_empty_head_chair": "a boardroom with an empty high-backed head chair seen from behind under a single beam of pale light, deep shadow filling the top and bottom of the frame, no light borders",
+ # 07/12/2026 — H26: 5 nen 9:16 bi FLUX ve chu gia (soi zoom 3-6x tren file thanh).
+ # Sua o day (khong sua truc tiep file .json) de chay lai jh_bg_plan.py van tao dung prompt.
+ # Quy tac: BO tu kich hoat chu (city/skyline/desk/paper/document/circuit board/laptop screen)
+ # va MO TA be mat troi bang tu thuan (blank/plain/unmarked/empty). Khong them tu cam.
+ "tk2_01_penthouse_window": "a lone businessman silhouette standing at a tall floor-to-ceiling window at night, beyond the glass a smooth dark field of soft blurred amber bokeh lights, his faint reflection in the glass, bare dark interior wall",
+ "tk3_01_three_boxes": "three separate closed plain wooden boxes standing in a row on a bare dark desk, each box isolated inside its own narrow cone of light from above, deep darkness separating the three boxes, empty dark space above them, seen from a slightly low angle",
+ "tk4_02_singapore_datacenter": "a massive windowless tower with a completely plain blank facade of smooth flat panels, seen from a dark rooftop terrace at night, two silhouettes beside it, the background a soft field of blurred amber bokeh lights",
+ "tk6_02_hourglass": "an hourglass with fine sand running on a completely bare dark executive desk, one hand resting flat on the empty desk surface, plain empty dark background",
+ "tk6_06_founders_workshop": "a cramped early startup workshop at night, a man seen from behind working at a bare empty metal workbench, only plain smooth gears coiled cables and simple metal parts lying on it, the workbench surface otherwise completely empty, bare plain walls, a single hanging lamp, dark edges on all sides",
+ "tk4_03_sealed_folder": "a closed blank dossier folder tied with string on a dark desk, nothing written on it, no hands, no person, a single lamp",
+ "tk4_07_magnifier_folder": "an extreme close-up of a magnifying glass lying on a blank cream sheet of dossier paper, the paper completely blank and unlined, no person, dark desk",
+ "tk5_02_newspaper_kiosk": "a wet empty street at night in the rain between two bare dark brick walls with no shopfronts, tall bundles of plain blank grey paper stacked on the pavement beside a lamp post, a man silhouette under the streetlamp, no signs, no billboards, no storefronts",
+ "tk5_04_taipei_flash": "a lone silhouette and a second small silhouette on a wide wet empty plaza at night, plain round paper lanterns strung overhead, a single distant camera flash, far background only a dark skyline of plain unlit towers, nothing printed anywhere",
+ "tk5_05_boxes_touching": "a man silhouette seen from behind at a plain desk, in front of him three plain unmarked wooden boxes pushed together with light spilling from where their edges touch, his head clearly in frame with the face hidden in shadow, dark edges on all sides",
+ "tk8_06_singapore_gov": "a colonial-style government building at dawn with a completely plain blank facade and no signboard, palm trees, empty steps",
+ "tk1_06_fogged_mirror": "a fogged mirror with a vague blurred human silhouette reflected, a plain blank sheet of paper on a dark desk below",
+ "tk7_01_hearing_mic": "an extreme close-up of a microphone with a red glowing light and a hand resting beside it, the background fully black with soft out-of-focus lights",
+ "tk6_04_stylus_sign": "a close-up of a hand signing with a stylus on a tablet whose screen is a plain glowing blank rectangle with nothing on it, the person's head completely out of frame, dark background",
+}
 
 def build(table, shots, prefix, ar, per_clip_key=None):
     by = {s["shot"]: s for s in shots}
     jobs, rows, used = [], [], set()
     for name, ids, desc, scene in table:
+        scene = OVERRIDE.get(name, scene)
         name = f"{prefix}_{name}"
         sents = [x for i in ids for x in by[i]["sentences"]]
         used.update(ids)
@@ -243,7 +280,7 @@ if __name__ == "__main__":
         a["sentences"] += b["sentences"]; a["dur"] = round(a["dur"] + b["dur"], 2); a["text"] += " " + b["text"]
     jobs, rows, st = build(LONG, lshots, "jh", "16:9")
     end = {"name": "jh_" + LONG_ENDCARD[0], "shots": ["endcard"], "sentences": "", "desc": LONG_ENDCARD[1],
-           "prompt": scene_only(LONG_ENDCARD[2]), "prompt_full": prompt(LONG_ENDCARD[2], "16:9"), "aspect": "16:9"}
+           "prompt": scene_only(OVERRIDE["endcard_closed_dossier"]), "prompt_full": prompt(OVERRIDE["endcard_closed_dossier"], "16:9"), "aspect": "16:9"}
     jobs.append(end); st["bg"] += 1; st["note"] = "+1 nền thẻ kết riêng (H12/H22)"
     (ROOT / ".work/bg_jobs_jh.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1), encoding="utf-8")
     write_md(OUT_LONG / "Bang_Shot_Anh_JensenHuang.md", "BẢNG SHOT ↔ ẢNH — TẬP DÀI TIN NÓNG JENSEN HUANG (16:9)",

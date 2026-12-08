@@ -1,5 +1,5 @@
 # BÁO CÁO TOÀN DIỆN KHO NỘI DUNG VÀ DỰ ÁN AMBER EYES
-> **Thời điểm cập nhật:** 04/12/2026 13:24 (đợt 8 — **sửa `bg_jobs` Tập 62 & 64, sinh xong ảnh Tập 62–65 bằng Cloudflare — xem mục XIX**) · trước đó: 03/12/2026 14:15 (đợt 7 — **Kaggle FLUX Tập 59–60 sinh xong (307 ảnh), chờ QC, chưa nhập `assets/bg/`; Tập 61 bị chặn do hết hạn mức GPU tuần của Kaggle** — xem mục XVIII · trước đó đợt 6 — **sinh ảnh nền Tập 50–58 trên Kaggle FLUX.2-klein-4B: ĐỦ 1.388/1.388 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 9 tập** — xem mục XVII · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
+> **Thời điểm cập nhật:** 05/12/2026 (đợt 10 — **người dùng QC đạt Tập 59–61: đã nhập 456 ảnh (138 + 169 + 149) vào `assets/bg/`, `--check` + `qc_bg_mapping` ĐẠT cả 3 tập; Tập 61 sinh xong trên Kaggle sau khi hạn mức GPU mở lại** — xem mục XVIII) · trước đó: 05/12/2026 (đợt 9 — **sinh đủ ảnh Tập 66, 67, 68, 69 bằng Cloudflare: 632 ảnh, 4/4 cổng ĐẠT — xem mục XX**) · trước đó: 04/12/2026 13:24 (đợt 8 — **sửa `bg_jobs` Tập 62 & 64, sinh xong ảnh Tập 62–65 bằng Cloudflare — xem mục XIX**) · trước đó: 03/12/2026 14:15 (đợt 7 — **Kaggle FLUX Tập 59–60 sinh xong (307 ảnh), chờ QC, chưa nhập `assets/bg/`; Tập 61 bị chặn do hết hạn mức GPU tuần của Kaggle** — xem mục XVIII · trước đó đợt 6 — **sinh ảnh nền Tập 50–58 trên Kaggle FLUX.2-klein-4B: ĐỦ 1.388/1.388 ảnh, QC đạt, đã nhập `assets/bg/`, `--check` ĐẠT cả 9 tập** — xem mục XVII · trước đó đợt 5 — **sinh ảnh Tập 42/43 xong, Tập 44 dở** · trước đó: 30/11 10:30 đợt 3 — **sinh ảnh nền Tập 31 + Tập 32 bằng Cloudflare FLUX** · kịch bản Tập 31 thêm 8 câu thoại ⇒ bổ sung 2 ảnh mới + sửa 4 job · đối chiếu danh sách tập · viết lại `bg_jobs` Tập 42/44/45 · sinh ảnh Tập 33/34 · hoán đổi Tập 31 ↔ Tập 69)  
 > **Kênh:** Amber eyes — Phân tích tâm lý học tội phạm qua những hồ sơ có thật & Chuyên đề giải mã hành vi.  
 > **Tình trạng nghiệm thu hệ thống:**
 > - **Cấu trúc thư mục chuẩn hóa:** Đã chuyển 100% các tập hồ sơ vào `01_KICH_BAN/Ho_So_Toi_Pham/` (**246 thư mục** — thêm Tập 69 ngày 27/11) và `02_SAN_XUAT/Ho_So_Toi_Pham/` (**245 thư mục**: Tap01–Tap68 × VI/EN/JA/KO theo bộ đã dựng). Gốc `01_KICH_BAN` và `02_SAN_XUAT` hoàn toàn sạch sẽ, 0 thư mục rác/lạc vị trí.
@@ -95,10 +95,10 @@
 | **Tap 63** | Hồ Sơ Moses Sithole — Kẻ Sát Nhân ABC & Cái Bẫy Tuyển Dụng Hậu Apartheid | Nam Phi | **231** | **144** | **144** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 144 ảnh · **04/12: sinh đủ 144/144** |
 | **Tap 64** | Hồ Sơ Chu Khắc Hoa — Sát Nhân Cướp Bóng Ma & Tâm Lý Sói Đơn Độc Cực Đoan | Trung Quốc | **235** | **164** | **164** | 03/12: Đã viết lại kịch bản 235 câu thoại (A2, K10, V9, đối chiếu internet) + tạo `Prompt_Sinh_Anh_Tap64.md` & `.work/bg_jobs_tap64.json` (160 jobs), chờ sinh ảnh · **04/12: viết lại `bg_jobs` (160→164), sinh đủ 164/164, cổng ĐẠT** |
 | **Tap 65** | Hồ Sơ Juana Barraza — Kẻ Giết Các Cụ Bà & Nữ Đấu Sĩ Lucha Libre Phục Thù Người Mẹ | Mexico | **211** | **134** | **134** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 134 ảnh · **04/12: sinh đủ 134/134** |
-| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **241** | **0** | **169** | Đã viết lại kịch bản 241 câu (03/12/2026) & lập `bg_jobs` + `Bang_Shot_Anh_Tap66.md` (169 shot) · còn thiếu 169 ảnh |
-| **Tap 67** | Hồ Sơ Cedric Maake — Kẻ Giết Người Wemmer Pan & Hội Chứng Tắc Kè Hoa | Nam Phi | **220** | **0** | **127** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 127 ảnh |
-| **Tap 68** | Hồ Sơ Chu Khải Lượng — Màn Kịch Tìm Cha Mẹ Trước Ống Kính & Tổn Thương Ái Kỷ Hồng Kông | Hồng Kông | **241** | **0** | **160** | 03/12: Đã viết lại kịch bản 241 câu thoại (A2, K10, V9, đối chiếu internet) + tạo `Bang_Shot_Anh_Tap68.md` (160 shot) · còn thiếu 160 ảnh |
-| **Tap 69** | Hồ Sơ Chris Watts — Chiếc Mặt Nạ Người Chồng Mẫu Mực & Hội Chứng Hủy Diệt Gia Đình | Mỹ | **240** | **0** | **163** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`), đo 30/11/2026 · còn thiếu 163 ảnh |
+| **Tap 66** | Hồ Sơ Mona Fandey — Nụ Cười Bí Ẩn Dưới Giá Treo Cổ & Vở Kịch Quyền Lực Đen Tối | Malaysia | **241** | **172** | **172** | Đã viết lại kịch bản 241 câu (03/12/2026) · **05/12: viết lại `bg_jobs` (nháp cũ hỏng) 172 job, sinh đủ 172/172 (Cloudflare), cổng H28 ĐẠT, chờ QC mắt — xem mục XX** |
+| **Tap 67** | Hồ Sơ Cedric Maake — Kẻ Giết Người Wemmer Pan & Hội Chứng Tắc Kè Hoa | Nam Phi | **220** | **127** | **127** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`) · **05/12: sinh đủ 127/127 (Cloudflare, 7,1 phút, 0 lỗi), cổng ĐẠT, chờ QC mắt — mục XX** |
+| **Tap 68** | Hồ Sơ Chu Khải Lượng — Màn Kịch Tìm Cha Mẹ Trước Ống Kính & Tổn Thương Ái Kỷ Hồng Kông | Hồng Kông | **241** | **170** | **170** | 03/12: viết lại kịch bản 241 câu thoại · **05/12: tạo `bg_jobs` mới 170 job (bảng cũ 160 shot lệch số câu, lặp cảnh "angle N" nên bỏ), sinh đủ 170/170 (Cloudflare), cổng ĐẠT, chờ QC mắt — mục XX** |
+| **Tap 69** | Hồ Sơ Chris Watts — Chiếc Mặt Nạ Người Chồng Mẫu Mực & Hội Chứng Hủy Diệt Gia Đình | Mỹ | **240** | **163** | **163** | Số shot = số ảnh trong bảng mapping H28 (`shot_map`) · **05/12: sinh đủ 163/163 (Cloudflare, 9,2 phút, 0 lỗi), cổng ĐẠT, chờ QC mắt — mục XX** |
 
 ---
 
@@ -962,15 +962,17 @@ Thumbnail 3 ngôn ngữ Tập 50–58 (chưa làm); dựng audio/video theo quy 
 
 | Tập | Job (= ảnh) | `qc_bg_mapping` trước sinh | Ảnh sinh xong | Vị trí | Trạng thái |
 |---|---:|---|---:|---|---|
-| 59 | 138 | ĐẠT | **138/138** (2112×1188) | `.work/_kaggle_out/t59/png/` | Chờ QC · chưa nhập |
-| 60 | 169 | ĐẠT | **169/169** (2112×1188) | `.work/_kaggle_out/t60/png/` | Chờ QC · chưa nhập |
-| 61 | 149 | ĐẠT | **0/149** | — | **Bị chặn: hết hạn mức GPU tuần Kaggle** |
+| 59 | 138 | ĐẠT | **138/138** (2112×1188) | `assets/bg/t59_*.png` | **QC đạt · ĐÃ NHẬP 05/12** · `--check` ĐẠT |
+| 60 | 169 | ĐẠT | **169/169** (2112×1188) | `assets/bg/t60_*.png` | **QC đạt · ĐÃ NHẬP 05/12** · `--check` ĐẠT |
+| 61 | 149 | ĐẠT | **149/149** (2112×1188) | `assets/bg/t61_*.png` | **QC đạt · ĐÃ NHẬP 05/12** · `--check` ĐẠT |
 
 - Kernel `chiduong2026/amber-eyes-flux2-t{59,60}-r1`, push 10:25 03/12; Tập 59 xong 13:32, Tập 60 xong 13:42 (~3 giờ/kernel). Seed `tập×10000+idx` (590001…, 600001…).
 - **Tập 61:** push lúc 13:32 và thử lại 13:59 đều báo `Maximum weekly GPU quota of 30.00 hours reached` (Tập 50–60 ≈ 30 giờ GPU/tuần). Chưa biết ngày reset (xem trang cài đặt Kaggle). Phương án: chờ reset rồi push `.work/_kaggle_push/t61` hoặc sinh bằng Cloudflare FLUX (khác model) — **chờ người dùng chọn**.
 - Quét nội dung prompt Tập 59–61: cờ còn lại là ẩn dụ/tĩnh vật (wounded statue, body language, service pistols trên vải) — không sửa. Chưa rà tay toàn bộ job.
 - **Watcher mới** (`.work/watch_kaggle_flux_t50_55.py`): mọi lệnh `kaggle` có timeout, tải output chạy nền, tự `testzip()` rồi giải nén — tránh lỗi treo 3,5 giờ ngày 02/12. Giám sát định kỳ ≤ 40 phút; không có lần treo nào lần này. Tải zip nhanh hơn trước (699–854 MB trong ~15 phút).
-- **Việc còn lại:** người dùng QC Tập 59–60 ⇒ nhập `assets/bg/` + provenance + `--check`; chọn cách sinh Tập 61; Tập 62, 63, 65 (chưa làm); Tập 64/66/68 chưa có `bg_jobs`.
+- **05/12/2026 — nhập Tập 59–60 (người dùng QC đạt):** `import_kaggle_flux.py 59` ⇒ nhập **138**, lỗi 0, thiếu 0/138; `… 60` ⇒ nhập **169**, lỗi 0, thiếu 0/169 (tổng **307 ảnh**, không ghi đè). `merge_prov_shards.py 59 60` ⇒ +307 dòng, `provenance.json` **9.336 dòng**. Cổng: `map_shot_anh --check` T59 **ĐẠT** (138 shot, lỗi mapping 0) · T60 **ĐẠT** (169 shot, 0) · `qc_bg_mapping` T59 **ĐẠT** (M5 0/216, prompt riêng 138/138) · T60 **ĐẠT** (M5 0/240, prompt riêng 169/169; M3 cảnh báo tên nhân vật có trong job — không phải lỗi). Kho `assets/bg/` hiện **6.676 file** ở gốc.
+- **Tập 61 (05/12):** push `amber-eyes-flux2-t61-r1` 11:15, tải + `testzip` OK 14:52 (không treo). Người dùng QC đạt ⇒ `import_kaggle_flux.py 61` nhập **149**, lỗi 0, thiếu 0/149; `merge_prov_shards.py 61` +149 dòng, `provenance.json` **9.629 dòng**. Cổng: `map_shot_anh --check 61` **ĐẠT** (149 shot, lỗi mapping 0) · `qc_bg_mapping 61` **ĐẠT** (M5 0/240, prompt riêng 149/149; M3 chỉ cảnh báo tên riêng). Kho `assets/bg/` hiện **6.969 file** ở gốc. Tổng đợt Kaggle FLUX: Tập 50–61 = **1.388 + 307 + 149 = 1.844 ảnh**.
+- **Việc còn lại (cập nhật):** thumbnail 3 ngôn ngữ Tập 50–58 (chưa làm, chờ người dùng); Tập 62–65 đã sinh bằng Cloudflare (mục XIX), Tập 67–69 mục XX. *Các số tổng ở mục I/V (7.120 ảnh, 48 tập đủ, 1.252 còn thiếu) chưa đo lại sau đợt 8–10 — cần đo lại bằng script.*
 
 ---
 
@@ -1001,3 +1003,35 @@ Thumbnail 3 ngôn ngữ Tập 50–58 (chưa làm); dựng audio/video theo quy 
 - Job > 75 từ lời: T62 = 8, T64 = 12 (shot dài nhất ước 29 s, 0 shot > 30 s).
 - Provenance: shard `.work/_prov_shard_t62..65.json` chưa gộp vào `provenance.json`; chưa commit (L10).
 - Tập 66, 68 vẫn chưa có `bg_jobs`; Tập 69 chưa sinh.
+
+---
+
+## XX. CẬP NHẬT 05/12/2026 — SINH ẢNH NỀN TẬP 66, 67, 68, 69 (CLOUDFLARE FLUX)
+
+### XX.1. Kết quả (đủ ảnh, 4/4 cổng `map_shot_anh --check` ĐẠT)
+
+| Tập | Hồ sơ | Câu | Job = shot | Ảnh có file | Lỗi sinh | Cổng H28 | Ghi chú |
+|---|---|---:|---:|---:|---:|---|---|
+| 66 | Mona Fandey | 241 | 172 | **172/172** | 0 | ĐẠT | `bg_jobs` viết lại (nháp cũ hỏng) |
+| 67 | Cedric Maake | 220 | 127 | **127/127** | 0 | ĐẠT | `bg_jobs` có sẵn, đã ĐẠT M1–M5 từ trước |
+| 68 | Chu Khải Lượng | 243 mã (parser) | 170 | **170/170** | 0 | ĐẠT | `bg_jobs` tạo mới |
+| 69 | Chris Watts | 240 | 163 | **163/163** | 0 | ĐẠT | `bg_jobs` có sẵn, đã ĐẠT M1–M5 từ trước |
+
+- **Tổng 632 ảnh**, cả 632 file PNG mở được (0 file hỏng). `flux-1-schnell`, steps=4, 2112×1188, Deep Noir (H21), lệnh `py -3 .work/gen_images_cf_tap3739.py XX` (ghim tài khoản bằng `AE_CF_SLOT`). Log: `.work/_gen_cf_t66.log`, `_t66b.log`, `_t67.log`, `_t68.log`, `_t68b.log`, `_t69.log`.
+- **Quota:** lượt đầu T66 dừng ở 90/172 và T68 ở 123/170 vì các tài khoản ghim (6,0,1,2) hết hạn mức; chạy nốt bằng tài khoản 3,4,5 (T68: 47 ảnh/2,9 phút · T66: 82 ảnh/5,0 phút, 0 lỗi).
+- **Provenance:** gộp 632 dòng (`merge_prov_shards.py 66 67 68 69` — script mặc định chỉ gộp 37–39, phải truyền số tập) ⇒ `provenance.json` 8.397 → **9.029 dòng**. Sao lưu: `.work/_cu/provenance_truoc_gop_t66-69_20261205.json`.
+
+### XX.2. Việc đã làm cho T66 và T68 (H27/H28)
+
+- **T66:** bản nháp `bg_jobs` định dạng khác (`shot/image/sentence_ids`), prompt là câu tiếng Việt cắt cụt + mẫu chung, tên ảnh sai (`t66_a1_01_m_i_g`) ⇒ viết lại **172 job phủ 241/241 câu** (69 job 2 câu, 103 job 1 câu). Cổng: `qc_bg_mapping` ĐẠT (M4 172/172) · `scan_bg_content` 0 job >75 từ, 0 V9, 0 từ gợi chữ. Sao lưu nháp: `.work/_cu/bg_jobs_tap66_nhap_truoc_viet_lai_20261205.json`.
+- **T68:** chưa có `bg_jobs`; `Bang_Shot_Anh_Tap68.md` cũ (160 shot) đánh số câu 1..241 lệch parser (243 mã) và chỉ lặp một cảnh với hậu tố "angle 1/2/3/4" ⇒ tạo **170 job phủ 243/243 câu**. Cổng: `qc_bg_mapping` ĐẠT (M4 170/170) · `scan_bg_content` sạch. Sao lưu bảng cũ: `.work/_cu/Bang_Shot_Anh_Tap68_cu_20261205.md`.
+- Cả hai: bảng mới `Bang_Shot_Anh_Tap66/68.md` + `.work/shot_map_tap66/68.json` do `map_shot_anh.py` sinh.
+
+### XX.3. Hạn chế / việc còn lại
+- **Chưa soi mắt ảnh (H2/H19/H26)** cho cả 4 tập và **chưa chạy `review_bg_ep.py`** cho T66, T68. Cổng không đo nghĩa ảnh ↔ lời.
+- **T66, T68: prompt do gộp câu** — job gộp chỉ giữ cảnh của câu đầu ⇒ có thể lệch lời (vd T66 `a1_06` dùng bậc thềm tòa án cho câu về Pahang 7/1993). Nhiều prompt ngắn được nối cụm không khí xoay vòng 8 mẫu (T68: 115 prompt) — phần cảnh chính vẫn khác nhau nhưng gần "mẫu chung" (H27).
+- **H10 (shot 3–15 s):** ước T68 có 57/170 shot >15 s, T66 63/172 shot >15 s (0 shot >30 s). Đo lại trên timeline thật sau khi có audio.
+- Chưa chạy `qc_bg_usage.py`; chưa gán ảnh thẻ kết riêng (`--endcard`, H22) cho 4 tập.
+- Chưa commit (L10: ảnh bị `.gitignore` loại; chỉ commit tài liệu + code + config).
+- Ảnh lỗi/lệch phát hiện khi soi: đổi prompt giữ nguyên tên rồi sinh lại cùng tên (dời ảnh cũ vào `.work/_cu/`).
+

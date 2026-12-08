@@ -1,0 +1,60 @@
+[
+ {
+  "bg": "jhtk_tk3_01_three_boxes",
+  "ids": [
+   1,
+   2,
+   3
+  ],
+  "s0": 0.0,
+  "s1": 14.17,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk3_02_focused_executive",
+  "ids": [
+   4
+  ],
+  "s0": 14.17,
+  "s1": 20.08,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk3_03_unasked_door",
+  "ids": [
+   5
+  ],
+  "s0": 20.08,
+  "s1": 25.51,
+  "cam": "pan"
+ },
+ {
+  "bg": "jhtk_tk3_04_cafe_two_commenters",
+  "ids": [
+   6,
+   7
+  ],
+  "s0": 25.51,
+  "s1": 37.97,
+  "cam": "push"
+ },
+ {
+  "bg": "jhtk_tk3_05_empty_head_chair",
+  "ids": [
+   8,
+   9
+  ],
+  "s0": 37.97,
+  "s1": 44.63,
+  "cam": "pull"
+ },
+ {
+  "bg": "jhtk_tk3_06_endcard",
+  "ids": [
+   10
+  ],
+  "s0": 44.63,
+  "s1": 49.59,
+  "cam": "still"
+ }
+]

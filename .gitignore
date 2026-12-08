@@ -74,6 +74,8 @@ __pycache__/
 02_SAN_XUAT/**/qc_*.jpg
 # Thu muc QC trich frame thu cong (soi mo ta vs video): .work/_qc_frames/ + xuat_ban/_qc_frames/
 02_SAN_XUAT/**/_qc_frames/
+# Thu muc _qc/ (khung hinh bang chung, vd song giong tren badge vai): KHONG commit (L10)
+02_SAN_XUAT/**/_qc/
 # Contact sheet ghep anh tinh theo hoi (Tap04 VN/EN/JA): 36 file PNG ~85,5 MB
 # Chi la QC output — KHONG commit (L10). File van con tren dia.
 02_SAN_XUAT/**/_qc_stills*/

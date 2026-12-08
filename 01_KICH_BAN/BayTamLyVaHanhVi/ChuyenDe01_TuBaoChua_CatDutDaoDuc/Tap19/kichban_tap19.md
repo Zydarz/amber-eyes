@@ -79,7 +79,7 @@ Bằng cách phóng đại tội lỗi của toàn thể thế giới, kẻ th�
 **HOST** *(Chuyển đoạn, đưa khán giả trở về một trong những hồ sơ đen tối nhất lịch sử tư pháp Mỹ)*:
 Trong biên niên sử tội phạm học thế giới, có lẽ hiếm có một kẻ sát nhân nào mang trong mình sự thù ghét đồng loại sâu sắc, man rợ và tuyệt đối như Carl Panzram.
 Sinh năm 1891 tại bang Minnesota, Panzram đã trải qua một tuổi thơ bị bạo hành tàn khốc trong các trại giáo dưỡng và nhà tù thời kỳ đầu của nước Mỹ.
-Khi trưởng thành, hắn đã biến cuộc đời mình thành một cơn cuồng nộ hủy diệt kéo dài khắp các châu lục: Hắn thừa nhận đã sát hại hơn hai mươi mốt người, thực hiện hàng trăm vụ cướp của, đốt phá và cưỡng bức trên khắp nước Mỹ và châu Phi.
+Khi trưởng thành, hắn đã biến cuộc đời mình thành một cơn cuồng nộ hủy diệt kéo dài khắp các châu lục: Hắn thừa nhận đã sát hại hai mươi mốt người, thực hiện hàng trăm vụ cướp của, đốt phá và cưỡng bức trên khắp nước Mỹ và châu Phi.
 Vào năm 1928, sau khi sát hại một quản ngục tại Nhà tù Liên bang Leavenworth ở bang Kansas, Panzram bị kết án tử hình bằng hình thức treo cổ.
 Trong những ngày tháng cuối cùng chờ thi hành án trong xà lim biệt giam, dưới sự khuyến khích của một viên cai ngục tiến bộ mang tên Henry Lesser, Panzram đã viết lại cuốn tự truyện trần trụi và gây sốc nhất lịch sử nước Mỹ.
 Trước đó, khi bị giam tại nhà tù Washington năm 1928, Lesser là người duy nhất đối xử với Panzram bằng sự tử tế cơ bản khi cho hắn một ít tiền mua thuốc lá.
@@ -217,6 +217,53 @@ Khi Charles Sobhraj đầu độc một du khách trẻ tuổi, sinh mạng và 
 Sự so sánh có lợi chỉ là một màn khói tinh thần rẻ tiền do cái tôi ái kỷ tạo ra để tự ru ngủ lương tâm.
 Khi công lý xua tan màn khói đó, xã hội chỉ còn nhìn thấy sự thật trần trụi: Đó là những hành vi cướp đoạt sinh mạng vô nhân đạo xuất phát từ lòng tham, sự thù hận và sự ích kỷ tột cùng của kẻ thủ ác.
 Đó là sự trần trụi của cái ác khi bị tước bỏ mọi chiếc áo khoác ngụy biện.
+
+
+
+**HOST** *(Bổ sung bối cảnh tư liệu và giới hạn của lời tự thuộc)*:
+Với Carl Panzram, chúng ta phải đối diện với một vấn đề đặc biệt của tội phạm học: lời khai tự viết có thể vừa là bằng chứng quý giá, vừa là sân khấu phô trương.
+Panzram tự nhận sát hại hai mươi mốt người, nhưng các nhà nghiên cứu chỉ xác nhận được một số ít trong số đó.
+Điều đáng phân tích không phải là biến hắn thành huyền thoại tội ác, mà là hiểu cách hắn dùng lời kể để xây dựng hình ảnh một kẻ thù ghét toàn bộ nhân loại.
+Bản thảo tự truyện và thư từ của hắn hiện được lưu giữ trong bộ sưu tập Carl Panzram Papers tại Đại học Bang San Diego.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện pháp lý vụ Panzram)*:
+Theo hồ sơ lưu trữ, Panzram bị kết án tử hình vì sát hại Robert Warnke, một quản giáo tại Nhà tù Leavenworth.
+Hắn bị treo cổ vào ngày 5 tháng 9 năm 1930.
+Trong tự truyện, hắn nhiều lần đổ lỗi cho trại cải tạo, nhà tù và xã hội vì đã dạy hắn sống bằng bạo lực.
+Tuy nhiên, việc một người từng bị đối xử tàn tệ không thể biến việc người đó sát hại người khác thành hành vi chính đáng.
+Pháp luật có thể xem xét bối cảnh gây nên tội ác, nhưng không cho phép dùng bối cảnh đó để xóa trách nhiệm cá nhân.
+Đây là điểm mà cơ chế so sánh có lợi thường cố tình làm mờ.
+Nó biến một câu chuyện cần được hiểu thành một chiếc khiên để tránh bị phán xét.
+Hiểu nguồn cơn bạo lực là việc của khoa học; miễn tội cho bạo lực không phải là hệ quả tất yếu của sự hiểu biết đó.
+
+
+**CHUYÊN GIA TÂM LÝ** *(Phân tích cơ chế tương đối hóa cái ác trong tâm trí Panzram)*:
+Trong tâm trí Panzram, chiến tranh, thực dân và nhà tù trở thành những cái ác lớn hơn mà hắn dùng để thu nhỏ tội lỗi của chính mình.
+Đây là thao tác so sánh có lợi điển hình: chọn một thước đo khổng lồ để hành vi cá nhân trông nhỏ bé.
+Nhưng phép so sánh ấy sai ngay từ điểm xuất phát vì nó trộn lẫn trách nhiệm tập thể, trách nhiệm chính trị và trách nhiệm hình sự cá nhân.
+Một hệ thống tàn bạo không làm cho một hành vi giết người cụ thể trở nên nhân đạo hơn.
+Cũng không có nạn nhân nào được hồi sinh vì kẻ giết họ chỉ ra rằng thế giới còn nhiều kẻ xấu khác.
+Trong tâm lý học nhận thức, đây là cách bộ não bảo vệ hình ảnh bản ngã bằng cách thay đổi thước đo thay vì thay đổi hành vi.
+Kẻ phạm tội không cần trở thành người tốt; hắn chỉ cần tìm được một người mà hắn cho là tệ hơn mình.
+Và một khi thước đo đạo đức bị kéo xuống đáy của xã hội, gần như bất kỳ tội ác nào cũng có thể tự xưng là chưa đến mức tồi tệ nhất.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện pháp lý vụ Charles Sobhraj)*:
+Với Charles Sobhraj, Reuters ghi nhận cảnh sát nhiều quốc gia cho rằng hắn liên quan đến cái chết của hơn hai mươi khách du lịch ba lô trẻ trên khắp châu Á trong thập niên 1970 và 1980.
+Tuy nhiên, số vụ được chứng minh bằng bản án cụ thể ít hơn nhiều so với những nghi ngờ truyền thông.
+Sobhraj từng bị kết án tại Ấn Độ, trốn tù rồi bị bắt lại và được trả tự do năm 1997.
+Năm 2003, hắn bị bắt tại Nepal và sau đó bị các tòa án Nepal kết án chung thân trong những vụ giết người khách du lịch.
+Tháng 12 năm 2022, Tòa án Tối cao Nepal ra lệnh trả tự do cho hắn vì tuổi cao và tình trạng sức khỏe sau khi hắn đã ngồi tù mười chín năm.
+Việc được trả tự do vì lý do nhân đạo hay tuổi tác không làm thay đổi bản chất các phán quyết trước đó.
+Nó cũng không biến những lời tự biện hộ chính trị của hắn thành sự thật.
+
+
+**CHUYÊN GIA TÂM LÝ** *(Đúc kết giới hạn của mọi phép so sánh đạo đức)*:
+Bài học cuối cùng là đạo đức không vận hành theo kiểu bảng xếp hạng tội ác.
+Một hành vi sai không trở nên đúng chỉ vì tồn tại một hành vi sai khác lớn hơn.
+Khi chúng ta so sánh mình với kẻ tệ nhất, chúng ta đã vô thức từ bỏ trách nhiệm trở thành người tốt hơn.
+Sự liêm chính bắt đầu từ việc đối diện hành vi của chính mình, không cần thước đo bằng tội lỗi của người khác.
 
 ---
 

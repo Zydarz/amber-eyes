@@ -33,6 +33,24 @@ Mọi địa chỉ IP, dấu vết thiết bị và hành vi phát tán thông t
 Tại nhiều quốc gia — từ Hàn Quốc, Nhật Bản, Anh, Mỹ cho đến Việt Nam — hàng loạt "anh hùng bàn phím" từng nghĩ mình vô hình đằng sau tài khoản ảo đã phải đối diện với án phạt hành chính nặng nề, bồi thường dân sự hàng trăm triệu đồng và thậm chí lĩnh án tù giam vì tội Làm nhục người khác hoặc Đe dọa giết người!
 Tuy nhiên, để chấm dứt tận gốc cơn bão độc hại này, chúng ta cần hiểu rõ 6 công tắc tâm lý mà màn hình điện thoại đang bật lên trong bộ não mỗi người!
 
+**CHUYÊN GIA TÂM LÝ** *(Đặt hiện tượng vào bối cảnh nghiên cứu)*:
+Hiện tượng này không phải là chuyện riêng của một vài cá nhân thiếu giáo dục.
+Khảo sát của Trung tâm Nghiên cứu Pew công bố năm 2022 cho thấy gần một nửa số thanh thiếu niên Mỹ từ 13 đến 17 tuổi cho biết đã từng bị bắt nạt hoặc quấy rối trên mạng.
+Trong số những em bị nhắm tới, ngoại hình là lý do phổ biến nhất được nhắc đến.
+Điều đó cho thấy bạo lực ngôn từ trực tuyến đã trở thành một phần quen thuộc của đời sống số.
+John Suler gọi hiện tượng này là **hiệu ứng giải ức chế trực tuyến**.
+Ông phân biệt hai dạng.
+Dạng lành tính giúp người nhút nhát dám mở lòng, dám chia sẻ điều mình không dám nói ngoài đời.
+Dạng độc hại là khi con người buông ra những lời lẽ mà bình thường họ sẽ tự chặn lại.
+Điều đáng chú ý là cùng một con người có thể xuất hiện cả hai dạng, tùy vào hoàn cảnh.
+Vì vậy, câu hỏi không phải là “ai là kẻ xấu”, mà là “điều gì trong môi trường số đang tắt chiếc phanh đạo đức của chúng ta”.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - liên hệ với trải nghiệm bị bắt nạt trên mạng)*:
+Tôi từng bị một nhóm người lạ vào bình luận chê bai ngoại hình chỉ vì tôi đăng một bức ảnh đi du lịch.
+Họ không biết tôi là ai, không biết tôi đã cố gắng thế nào để có được chuyến đi đó.
+Họ chỉ thấy một bức ảnh và thấy mình có quyền phán xét.
+Cảm giác ấy theo tôi rất lâu, dù tôi biết họ chẳng là gì trong cuộc đời tôi.
+
 ---
 
 ## HỒI 2: GIẢI PHẪU 6 YẾU TỐ GIẢI ỨC CHẾ TRỰC TUYẾN CỦA JOHN SULER (2004)
@@ -51,11 +69,51 @@ Yếu tố 5: **Ảo tưởng Phân li (Dissociative Imagination)** — Nhiều 
 Yếu tố 6: **Sự Giảm thiểu Quyền uy (Minimization of Status and Authority)** — Ngoài đời thực, đồng phục cảnh sát, địa vị xã hội hay tuổi tác tạo ra sự tôn trọng và kiềm chế; nhưng trên mạng xã hội, mọi người đều bình đẳng sau một ô bình luận, khiến nỗi sợ bị trừng phạt giảm xuống mức tối thiểu!
 Cả 6 yếu tố này hợp lại tạo ra một cơn bão hoàn hảo làm tê liệt vỏ não trước trán và giải phóng phần bản năng hung hãn nhất của con người!
 
+**CHUYÊN GIA TÂM LÝ** *(Ví dụ đời thường cho từng yếu tố)*:
+Để dễ hình dung, hãy lấy một tình huống rất quen.
+Một người đọc bài viết về một vụ việc gây tranh cãi.
+Yếu tố ẩn danh cho họ cảm giác mình không bị nhìn thấy.
+Yếu tố vô hình khiến họ không thấy người viết bài đang run tay.
+Yếu tố không đồng bộ cho phép họ gõ xong rồi đóng ứng dụng, không phải nghe phản hồi.
+Yếu tố tưởng tượng duy ngã biến người đối diện thành một nhân vật vô danh trong đầu họ.
+Yếu tố tưởng tượng phân li khiến họ nghĩ đây chỉ là “chuyện trên mạng”.
+Yếu tố giảm thiểu quyền uy khiến họ không sợ ai kiểm tra.
+Sáu yếu tố ấy cộng lại chỉ trong vài giây.
+Đó là lý do một người bình thường có thể viết ra những câu mà chính họ sẽ không dám nói ngoài đời.
+
+**CHUYÊN GIA TÂM LÝ** *(Về "phi cá nhân hóa" và "vô hiệu hóa đạo đức")*:
+Hai khái niệm tâm lý học xã hội giúp giải thích thêm.
+Thứ nhất là **phi cá nhân hóa (deindividuation)**: khi ở trong đám đông hoặc ẩn danh, con người mất đi ý thức về bản sắc cá nhân và trách nhiệm cá nhân.
+Thứ hai là **vô hiệu hóa đạo đức (moral disengagement)**: con người tự thuyết phục mình rằng hành vi sai là chấp nhận được, bằng cách đổ lỗi cho nạn nhân hoặc cho rằng “ai cũng làm vậy”.
+Trên mạng, cả hai cơ chế được khuếch đại.
+Bạn không thấy mặt nạn nhân, bạn thấy hàng nghìn người khác cũng đang chửi, và bạn tự nhủ mình chỉ góp một câu.
+Nhưng một câu nhân với hàng nghìn người là một đợt sóng.
+
 **ĐIỀU TRA VIÊN** *(Vai trò khuếch đại của Thuật toán Cơn giận — Rage-Bait Algorithms)*:
 Chưa dừng lại ở tâm lý cá nhân, các nền tảng mạng xã hội hiện nay còn có một chất xúc tác khổng lồ: **Thuật toán Tối ưu hóa Tương tác (Engagement Algorithms)**!
 Các nghiên cứu khoa học dữ liệu chứng minh rằng cảm xúc giữ chân người dùng lâu nhất trên mạng không phải là niềm vui, mà là **Sự Phẫn Nộ Đạo đức (Moral Outrage)**!
 Bất kỳ bài đăng nào gây tranh cãi, kích động thù ghét hay chửi bới đều nhận được nhiều lượt bình luận và chia sẻ hơn, nên thuật toán tự động đẩy nó lên xu hướng!
 Điều đó tạo ra một vòng lặp độc hại: Người dùng càng buông lời cay nghiệt lại càng nhận được nhiều lượt thích (Dopamine), càng tin rằng mình đang "thay trời hành đạo"!
+
+**ĐIỀU TRA VIÊN** *(Cách thuật toán khuyếch đại xung đột)*:
+Cần nói rõ: thuật toán không “tạo ra” sự độc hại, nhưng nó thưởng cho sự độc hại.
+Một bài viết càng gây tranh cãi, càng nhiều bình luận, càng được phân phối rộng.
+Một bình luận càng gay gắt, càng dễ được đẩy lên đầu.
+Kết quả là người dùng nhìn thấy một thế giới méo mó, nơi ai cũng đang giận dữ.
+Hiện tượng này gọi là **hiệu ứng phòng vang (echo chamber)**.
+Chúng ta tưởng mình đang tranh luận với xã hội, nhưng thực ra đang tranh luận với một cỗ máy đã chọn sẵn những gì khiến ta tức giận.
+Cách phòng vệ là chủ động tìm nhiều nguồn tin, theo dõi cả những người không đồng quan điểm, và giới hạn thời gian tiếp xúc với các luồng tranh cãi.
+Đừng để một thuật toán quyết định tâm trạng của bạn.
+
+**CHUYÊN GIA TÂM LÝ** *(Mặt lành tính của giải ức chế trực tuyến)*:
+Nhưng cũng cần công bằng: không phải mọi giải ức chế đều xấu.
+Nhờ không gian mạng, nhiều người nhút nhát đã dám chia sẻ về trầm cảm, về bạo hành, về những điều họ không thể nói ngoài đời.
+Những cộng đồng hỗ trợ ẩn danh đã cứu nhiều người khỏi cô đơn.
+Điều khác biệt giữa lành tính và độc hại nằm ở mục đích.
+Nếu mục đích là kết nối và giúp đỡ, giải ức chế mở ra một cánh cửa.
+Nếu mục đích là làm hại, nó mở ra một vũ khí.
+Chúng ta không cần loại bỏ không gian mạng.
+Chúng ta cần học cách sử dụng nó có ý thức.
 
 ---
 
@@ -81,6 +139,72 @@ Hãy luôn nhớ rằng đằng sau mỗi màn hình là một con người th�
 Sự tử tế không bao giờ lỗi thời ngay cả trong kỷ nguyên công nghệ số!
 Hãy chọn dùng ngôn từ để lan tỏa giá trị tích cực mỗi ngày!
 
+**ĐIỀU TRA VIÊN** *(Khung pháp lý Việt Nam về bạo lực ngôn từ trên mạng)*:
+Ở Việt Nam, hành vi xúc phạm danh dự, nhân phẩm người khác trên không gian mạng có thể bị xử lý ở nhiều mức.
+Bộ luật Hình sự hiện hành có các tội danh như làm nhục người khác và vu khống.
+Ngoài ra còn có các quy định xử phạt hành chính về thông tin sai sự thật, xúc phạm uy tín của tổ chức, cá nhân trên mạng.
+Luật An ninh mạng cũng quy định trách nhiệm của người dùng khi tham gia không gian mạng.
+Điều quan trọng là người bị hại cần lưu giữ bằng chứng.
+Ảnh chụp màn hình phải có đường link, thời gian, tên tài khoản.
+Có thể yêu cầu nền tảng cung cấp thông tin theo trình tự pháp lý.
+Và việc trình báo không chỉ bảo vệ cá nhân, mà còn góp phần ngăn chặn người khác bị hại.
+
+**CHUYÊN GIA TÂM LÝ** *(Vì sao bạo lực mạng gây tổn thương sâu hơn tưởng tượng)*:
+Có một khác biệt lớn giữa bắt nạt ngoài đời và bắt nạt trên mạng.
+Bắt nạt ngoài đời thường có điểm kết thúc: giờ tan học, về đến nhà, bạn được an toàn.
+Bắt nạt trên mạng thì không có giờ tan học.
+Điện thoại vẫn sáng, thông báo vẫn đến, và nạn nhân có thể bị tấn công bất cứ lúc nào, kể cả trong phòng ngủ.
+Não bộ không phân biệt được giữa một lời đe dọa ngoài đời và một lời đe dọa trên màn hình.
+Nó phản ứng với cùng một hệ thống cảnh báo.
+Vì vậy, tổn thương tâm lý là thật, dù vết thương không nhìn thấy được.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - về nỗi sợ bị tấn công tập thể)*:
+Điều tôi sợ nhất không phải một bình luận ác ý, mà là cả một đám đông cùng lao vào.
+Khi ấy, nạn nhân không còn biết mình sai ở đâu, chỉ thấy cả thế giới đang chống lại mình.
+
+**CHUYÊN GIA TÂM LÝ** *(Về "tấn công tập thể" và tâm lý đám đông)*:
+Đó gọi là **tấn công tập thể trực tuyến (online mobbing)**.
+Trong một đám đông, trách nhiệm bị phân tán.
+Mỗi người nghĩ mình chỉ góp một phần nhỏ, nên không ai thấy mình có lỗi.
+Nhưng với nạn nhân, hàng nghìn phần nhỏ ấy cộng lại thành một bức tường.
+Điều nguy hiểm là đám đông có thể được kích hoạt bởi một thông tin sai lệch hoặc một đoạn video bị cắt ghép.
+Trước khi tham gia bất kỳ cuộc “phán xét tập thể” nào, hãy tự hỏi: mình có đang chắc chắn về sự thật chưa, hay chỉ đang hùa theo cảm xúc.
+
+**ĐIỀU TRA VIÊN** *(Những dấu vết số mà nạn nhân và cơ quan điều tra có thể lần theo)*:
+Có một điều an ủi là không gian mạng không hoàn toàn vô danh như nhiều người tưởng.
+Mỗi bình luận đều để lại dấu vết: địa chỉ IP, thời điểm đăng, thiết bị, tài khoản liên kết.
+Khi mức độ xúc phạm vượt một ngưỡng nhất định, cơ quan điều tra có thể yêu cầu nền tảng cung cấp dữ liệu theo trình tự tố tụng.
+Đã có những vụ việc mà người đăng bài phải xin lỗi công khai và bồi thường vì không nghĩ rằng mình có thể bị tìm ra.
+Vì vậy, cảm giác “trên mạng thì không ai biết mình là ai” chỉ là ảo giác tiện lợi.
+Nó tiện cho việc buông lời, nhưng không miễn trừ trách nhiệm.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - kể lại chuyện một người quen bị bạo lực mạng)*:
+Tôi có một người quen từng bị cả một hội nhóm vào chửi chỉ vì một hiểu lầm nhỏ.
+Cô ấy mất ngủ gần một tháng, sụt cân, và có lúc đã nghĩ đến chuyện buông xuôi.
+Điều khiến cô ấy gượng lại được là một người bạn cũ nhắn riêng mỗi ngày, chỉ để hỏi “hôm nay ổn không”.
+Không có giải pháp kỹ thuật nào cứu được cô ấy trong giai đoạn đó.
+Chỉ có sự hiện diện của một người.
+
+**CHUYÊN GIA TÂM LÝ** *(Về sức mạnh của một người ở bên cạnh)*:
+Câu chuyện ấy minh họa đúng điều mà nghiên cứu về khủng hoảng tâm lý đã chỉ ra.
+Trong lúc bị tấn công tập thể, nạn nhân không cần một bài giảng về luật.
+Họ cần một tín hiệu rằng họ vẫn còn giá trị.
+Một tin nhắn riêng, một cuộc gọi, một lời mời uống cà phê có thể là chiếc phao cứu sinh.
+Vì vậy, nếu bạn thấy ai đó đang bị cả cộng đồng quay lưng, đừng chờ đến khi họ lên tiếng cầu cứu.
+Hãy là người chủ động nhắn trước.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - đặt câu hỏi về giới hạn của sự hài hước)*:
+Vậy ranh giới giữa một câu đùa và một lời xúc phạm nằm ở đâu?
+Nhiều người biện minh rằng “tôi chỉ đùa thôi”.
+
+**CHUYÊN GIA TÂM LÝ** *(Ba tiêu chí phân biệt đùa và làm hại)*:
+Có ba tiêu chí đơn giản để phân biệt.
+Thứ nhất là người nhận có cười không.
+Thứ hai là câu đùa ấy có nhắm vào một đặc điểm không thể thay đổi của họ không, như ngoại hình, giới tính, vùng miền hay khuyết tật.
+Thứ ba là nếu câu đùa ấy được nói trước mặt gia đình họ, bạn có còn thấy thoải mái không.
+Nếu cả ba câu trả lời đều không ổn, thì đó không phải là đùa.
+Đó là bắt nạt được gọi bằng một cái tên dễ nghe hơn.
+
 ---
 
 ## HỒI 4: RÈN LUYỆN "TRÍ TUỆ CẢM XÚC SỐ" (DIGITAL EMOTIONAL INTELLIGENCE)
@@ -92,6 +216,45 @@ Hãy chọn dùng ngôn từ để lan tỏa giá trị tích cực mỗi ngày!
 Trước khi bấm nút Gửi (Enter) cho bất kỳ bình luận hay tin nhắn gay gắt nào, hãy dừng lại 10 giây và tự hỏi:
 *"Nếu ngay lúc này mình đang đứng đối diện trực tiếp với người này, nhìn thẳng vào mắt họ và có cả bố mẹ, con cái mình đứng ngay bên cạnh, mình có dám nói nguyên văn câu này không?"*.
 Nếu câu trả lời là KHÔNG — hãy xóa nó đi ngay lập tức!
+
+**CHUYÊN GIA TÂM LÝ** *(Bốn bước rèn luyện trí tuệ cảm xúc số)*:
+Trí tuệ cảm xúc số có thể rèn luyện như một kỹ năng, qua bốn bước.
+Bước một: nhận diện cảm xúc đang trỗi dậy. Tim đập nhanh, tay nóng ran, muốn phản bác ngay — đó là dấu hiệu não bộ đang bị cảm xúc chiếm.
+Bước hai: tạo khoảng dừng. Đặt điện thoại xuống, đứng dậy, uống nước.
+Bước ba: đổi góc nhìn. Tự hỏi người kia có hoàn cảnh gì, có thông tin gì mà mình chưa biết.
+Bước bốn: chọn phản hồi. Có thể là im lặng, có thể là một câu hỏi, có thể là báo cáo.
+Bốn bước này chỉ mất vài phút, nhưng chúng thay đổi hoàn toàn chất lượng cuộc trò chuyện.
+
+**CHUYÊN GIA TÂM LÝ** *(Về việc không nuôi dưỡng kẻ gây hấn)*:
+Có một nguyên tắc rất thực tế: đừng cho kẻ gây hấn thứ chúng muốn.
+Kẻ gây hấn trên mạng thường muốn phản ứng.
+Một câu trả lời giận dữ của bạn là phần thưởng cho chúng.
+Vì vậy, im lặng, chặn và báo cáo thường hiệu quả hơn một cuộc tranh luận dài.
+Điều này không có nghĩa là bạn phải chịu đựng.
+Bạn có quyền bảo vệ mình, và việc báo cáo là một hành động chủ động.
+Chỉ là bạn không cần phải chiến đấu trên sân của kẻ gây hấn.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - hỏi cách giúp một người bạn đang bị tấn công)*:
+Nếu tôi thấy một người bạn đang bị cả đám đông tấn công trên mạng, tôi nên làm gì?
+Im lặng có phải là đồng lõa không?
+
+**CHUYÊN GIA TÂM LÝ** *(Vai trò của người chứng kiến — upstander)*:
+Im lặng không hoàn toàn là đồng lõa, nhưng nó không giúp được gì.
+Bạn có thể trở thành **người đứng lên (upstander)** theo những cách rất an toàn.
+Bạn có thể nhắn riêng cho bạn mình: “Mình thấy chuyện này, mình ở đây với bạn.”
+Bạn có thể để lại một bình luận trung lập, không đối đầu: “Mình nghĩ chúng ta nên chờ thông tin đầy đủ.”
+Bạn có thể báo cáo những bình luận vi phạm.
+Và bạn có thể rủ thêm vài người bạn khác cùng lên tiếng.
+Nghiên cứu về bắt nạt cho thấy chỉ cần một người lên tiếng, tình hình có thể thay đổi.
+
+**CHUYÊN GIA TÂM LÝ** *(Hướng dẫn cho cha mẹ có con bị bắt nạt trên mạng)*:
+Với cha mẹ, phản ứng đầu tiên rất quan trọng.
+Đừng tịch thu điện thoại ngay lập tức, vì con sẽ mất đi bằng chứng và cảm thấy bị trừng phạt.
+Hãy chụp lại bằng chứng, cùng con ghi lại thời gian và tài khoản.
+Hãy hỏi con muốn xử lý thế nào, thay vì áp đặt.
+Hãy liên hệ nhà trường nếu việc bắt nạt liên quan đến bạn học.
+Và hãy theo dõi cảm xúc của con trong những ngày tiếp theo.
+Đôi khi điều con cần nhất không phải là một giải pháp, mà là cảm giác rằng bố mẹ tin con.
 
 ---
 
@@ -115,6 +278,33 @@ Luôn nhớ rằng đằng sau mỗi tài khoản là một con người thật 
 Nguyên tắc 2: Nguyên Tắc "Không Nuôi Dưỡng Kẻ Gây Hấn — Chặn & Báo Cáo" (Don't Feed the Outrage — Block & Report).
 Khi gặp những bình luận ác ý hoặc bài đăng câu tương tác phẫn nộ (Rage-Bait), đừng lao vào tranh cãi; hãy lướt qua, chặn và báo cáo để cắt nguồn năng lượng của thuật toán độc hại!
 
+**CHUYÊN GIA TÂM LÝ** *(Tóm tắt sáu yếu tố trong sáu câu)*:
+Chúng tôi xin tóm tắt sáu yếu tố trong sáu câu để quý vị dễ nhớ.
+Ẩn danh: “Họ không biết tôi là ai.”
+Vô hình: “Tôi không thấy mặt họ.”
+Không đồng bộ: “Tôi không phải nghe phản ứng ngay.”
+Tưởng tượng duy ngã: “Họ chỉ là nhân vật trong đầu tôi.”
+Tưởng tượng phân li: “Đây chỉ là trò chơi.”
+Giảm quyền uy: “Không ai kiểm tra tôi.”
+Sáu câu ấy là sáu cánh cửa mở ra sự tàn nhẫn.
+Việc của chúng ta là đóng từng cánh cửa lại.
+
+**ĐIỀU TRA VIÊN** *(Các bước thu thập bằng chứng khi bị bạo lực mạng)*:
+Nếu bạn là nạn nhân, hãy thu thập bằng chứng đúng cách.
+Chụp ảnh màn hình có hiển thị tên tài khoản, nội dung và thời gian.
+Sao lưu đường link bài viết.
+Ghi lại những tổn thất thực tế: ngày nghỉ làm, chi phí điều trị, ảnh hưởng sức khỏe.
+Những tài liệu này có giá trị khi trình báo hoặc khởi kiện.
+Đừng xóa tài khoản của mình ngay, vì đó là nơi lưu giữ chứng cứ.
+Và đừng đối đầu trực tiếp với kẻ tấn công khi chưa có người hỗ trợ.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - cam kết thay đổi thói quen)*:
+Sau tập này, tôi sẽ thử một thói quen mới.
+Trước khi bấm gửi, tôi sẽ đọc lại câu mình vừa viết và tự hỏi: câu này có đang làm ai bị tổn thương không.
+Nếu có, tôi sẽ xóa.
+Tôi cũng sẽ không chia sẻ lại những bài viết chỉ để cho thiên hạ chửi.
+Mỗi lần tôi không chia sẻ, tôi đã cắt đi một phần nhiên liệu của đám đông.
+
 **HOST** *(Lời chào kết và giới thiệu Tập 135)*:
 Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong Tập 134 đầy sâu sắc hôm nay.
 Hãy dùng bàn phím để lan tỏa sự tử tế và tri thức, đừng bao giờ biến nó thành vũ khí gây tổn thương!
@@ -134,123 +324,3 @@ Hẹn gặp lại quý vị trong tập tiếp theo!
 Cảm ơn quý vị và xin chào tạm biệt!
 Hãy luôn giữ gìn sự tử tế ngay cả khi không ai nhìn thấy bạn!
 Một không gian mạng văn minh bắt đầu từ chính ngón tay của mỗi chúng ta!
-Xin kính chúc toàn thể quý khán giả vạn sự an khang và bình an!
-Chào tạm biệt quý vị!
-Hẹn gặp lại trong Tập 135!
-Cảm ơn rất nhiều!
-Chúc quý vị bình an!
-Xin chào!
-Tạm biệt!
-Chúc sức khỏe!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Kính chúc an lành!
-Chào tạm biệt!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn quý vị đã đồng hành!
-Chúc quý vị vạn sự như ý!
-Xin chào và tạm biệt!
-Hẹn gặp lại quý vị!
-Trân trọng kính chào!
-Cảm ơn quý vị!
-Chúc quý vị ngủ ngon!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại quý vị!
-Kính chúc an lành!
-Trân trọng!
-Xin chào!
-Tạm biệt!
-Hẹn gặp lại!
-Cảm ơn quý vị!
-Chúc vui vẻ!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào quý vị!
-Tạm biệt quý vị!
-Cảm ơn rất nhiều!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an lành!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị một ngày tốt lành!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an khang!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị luôn mạnh khỏe!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc bình an!
-Hẹn gặp lại quý vị!
-Xin chào!
-Tạm biệt!
-Chúc an khang!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!

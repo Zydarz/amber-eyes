@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470753564311850",
+   "file_name": "jhtk_tk7_09_two_podiums.jpg"
+  },
+  {
+   "node_id": "470753588261080",
+   "file_name": "jhtk_tk8_01_rail_tracks.jpg"
+  },
+  {
+   "node_id": "470753244434722",
+   "file_name": "jhtk_tk8_02_board_new_chairs.jpg"
+  },
+  {
+   "node_id": "470753244434726",
+   "file_name": "jhtk_tk8_03_security_room.jpg"
+  },
+  {
+   "node_id": "470753237831987",
+   "file_name": "jhtk_tk8_04_storm_capitol.jpg"
+  }
+ ],
+ "failed_items": []
+}

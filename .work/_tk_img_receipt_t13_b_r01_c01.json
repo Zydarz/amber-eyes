@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471579475181797",
+   "file_name": "tk13_tiger_parenting_immigrant_anxiety.jpg"
+  },
+  {
+   "node_id": "471581229928771",
+   "file_name": "tk13_locked_bedroom_desk_clock.jpg"
+  },
+  {
+   "node_id": "471580719681871",
+   "file_name": "tk13_forgery_scissors_glue_photocopy.jpg"
+  },
+  {
+   "node_id": "471580942729552",
+   "file_name": "tk13_failing_calculus_exam_dread.jpg"
+  }
+ ],
+ "failed_items": []
+}

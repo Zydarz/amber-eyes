@@ -50,3 +50,25 @@
 
 ---
 **Kết luận:** Kịch bản Tập 19 hoàn toàn ĐẠT tiêu chuẩn xuất bản và sẵn sàng cho các công đoạn sản xuất tiếp theo.
+---
+
+## PHỤ LỤC CẬP NHẬT 06/07/2026 — BỔ SUNG INTERNET VÀ NÂNG CẤP SỐ CÂU
+
+### A. Số đo parser sau nâng cấp
+- **Tổng câu thoại parse được:** **242 câu**.
+- **Phân bố 5 hồi:** Hồi 1 = 38 · Hồi 2 = 42 · Hồi 3 = 41 · Hồi 4 = 55 · Hồi 5 = 66.
+- **Phân bố vai:** Host = 71 · Điều tra viên = 69 · Chuyên gia tâm lý = 73 · Người bình thường = 29.
+- **Tổng số từ trong lời thoại:** 7,807 từ.
+- **Kết luận kỹ thuật:** đạt/vượt ngưỡng mục tiêu khoảng 240 câu; file parse thành công bằng `.work/parse_kichban.py`.
+
+### B. Nội dung bổ sung/chỉnh sửa
+Đã bổ sung 31 câu ở Hồi 4 về giới hạn của lời tự thuật Panzram, bộ sưu tập lưu trữ tại SDSU, bản án Leavenworth, hồ sơ pháp lý và trả tự do năm 2022 của Charles Sobhraj, cùng phân tích giới hạn của phép so sánh đạo đức. Đồng thời sửa “hơn hai mươi mốt người” thành “hai mươi mốt người” theo đúng lời tự nhận.
+
+### C. Nguồn internet đối chiếu trong đợt bổ sung
+- Online Archive of California, “Carl Panzram Papers, 1928–1980”: https://oac.cdlib.org/findaid/ark:/13030/c82j6cf9/
+- San Diego State University Archives, “Carl Panzram Papers”: https://archives.sdsu.edu/repositories/2/resources/208
+- Reuters, “Who is the ‘bikini killer’ Charles Sobhraj?”: https://www.reuters.com/world/asia-pacific/who-is-bikini-killer-charles-sobhraj-2022-12-21/
+
+### D. Cảnh báo nghiệm thu
+Các số liệu lịch sử có tính ước tính hoặc còn tranh luận đã được viết theo hướng thận trọng (“ước tính”, “cảnh sát cho rằng”, “chỉ xác nhận được một số ít”). Trước khi sản xuất audio/video vẫn cần duyệt lại toàn tập theo cổng K1/K2/V9/K10.
+

@@ -35,6 +35,51 @@ Bước 2: **Vỗ béo lòng tin (Fattening / Grooming)** — Kéo dài từ 2 t
 Bước 3: **Dẫn dụ đầu tư (The Hook)** — Sau khi nạn nhân đã hoàn toàn tin tưởng, đối phương "vô tình" khoe ảnh chụp màn hình kiếm được lợi nhuận lớn từ việc đầu tư vàng, ngoại hối hoặc tiền điện tử nhờ có "người chú làm chuyên gia phân tích nội bộ", rồi rủ nạn nhân thử bỏ một số tiền nhỏ "để cùng nhau xây dựng tương lai"!
 Bước 4: **Mổ thịt (The Slaughter)** — Cho nạn nhân thắng lớn và **rút được tiền thật** về tài khoản ngân hàng 1–2 lần đầu! Sau khi nạn nhân đã hoàn toàn mất cảnh giác, vay mượn khắp nơi nạp hàng tỷ đồng vào sàn giả mạo, tài khoản lập tức bị đóng băng với lý do "nộp thêm 20% thuế thu nhập mới được rút tiền" — vắt kiệt đến đồng xu cuối cùng rồi xóa sạch dấu vết!
 
+**CHUYÊN GIA TÂM LÝ** *(Đặt con số 75 tỷ đô la vào bối cảnh)*:
+Con số 75 tỷ đô la ấy không phải là một phép ẩn dụ.
+Đó là kết quả nghiên cứu của giáo sư John Griffin và nghiên cứu sinh Kevin Mei tại Đại học Texas, công bố tháng 2 năm 2024.
+Hai ông đã thu thập địa chỉ ví của hơn bốn nghìn nạn nhân, rồi lần theo dòng tiền trên chuỗi khối.
+Họ phát hiện ít nhất 75,3 tỷ đô la đã được chuyển vào các tài khoản sàn đáng ngờ trong giai đoạn từ tháng 1 năm 2020 đến tháng 2 năm 2024.
+Trong đó, khoảng 15,2 tỷ đô la đến từ những sàn thường được nhà đầu tư Mỹ sử dụng.
+Nghiên cứu cũng ghi nhận hơn một trăm nghìn khoản thanh toán nhỏ, mỗi khoản vài trăm đô la, được gửi đi như những “món quà niềm tin” để nuôi dưỡng nạn nhân.
+Đó là lý do chúng ta phải gọi đây là một ngành công nghiệp, chứ không phải vài kẻ lừa đảo lẻ tẻ.
+
+**ĐIỀU TRA VIÊN** *(Về quy mô tội phạm mạng và vị trí của bẫy Mổ Heo)*:
+Báo cáo thường niên năm 2024 của Trung tâm Khiếu nại Tội phạm Internet thuộc FBI ghi nhận gần 860 nghìn đơn khiếu nại, với tổng thiệt hại lên tới gần 16,6 tỷ đô la.
+Trong đó, lừa đảo đầu tư là nhóm gây thiệt hại lớn nhất.
+Bẫy “Mổ Heo” nằm ở giao điểm của hai dòng chảy: lừa đảo tình cảm và lừa đảo đầu tư.
+Vì vậy, nó vừa có sức hút cảm xúc của một mối quan hệ, vừa có vỏ bọc lý trí của một cơ hội sinh lời.
+Kẻ lừa đảo không cần nạn nhân tham lam.
+Chúng chỉ cần nạn nhân tin rằng mình đang được yêu thương, và rằng mình đang đưa ra một quyết định tài chính khôn ngoan.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - thắc mắc vì sao không ai bị bắt)*:
+Nhưng nếu quy mô lớn đến vậy, tại sao chúng ta vẫn ít nghe tin băng nhóm bị bắt?
+
+**ĐIỀU TRA VIÊN** *(Về khó khăn xuyên quốc gia)*:
+Vì dòng tiền và con người đều nằm ngoài biên giới.
+Một kẻ nhắn tin có thể ở một đặc khu kinh tế ven biển, máy chủ đặt ở một quốc gia khác, tài khoản nhận tiền lại ở quốc gia thứ ba.
+Việc phối hợp điều tra đòi hỏi thời gian, thủ tục và bằng chứng vượt qua nhiều hệ thống pháp luật.
+Trong khi đó, băng nhóm có thể đổi tên miền, đổi ứng dụng và đổi kịch bản chỉ trong vài ngày.
+Đây là cuộc chiến không cân sức nếu chỉ dựa vào cơ quan chức năng.
+Phòng ngừa từ phía mỗi người dân là lớp phòng thủ rẻ nhất và hiệu quả nhất.
+
+**CHUYÊN GIA TÂM LÝ** *(Vì sao chiêu "nhầm số" lại hiệu quả đến vậy)*:
+Chiêu “nhầm số” hiệu quả vì nó khai thác ba phản xạ rất bình thường.
+Thứ nhất là phép lịch sự: khi ai đó nhắn nhầm, chúng ta có xu hướng trả lời tử tế.
+Thứ hai là khoảng trống tò mò: một tin nhắn có tên người, có ngữ cảnh cụ thể khiến não bộ muốn làm rõ.
+Thứ ba là **hiệu ứng bàn chân trong cửa (foot-in-the-door)**: một hành động nhỏ như nhắn lại sẽ mở đường cho một yêu cầu lớn hơn.
+Kẻ lừa đảo không xin tiền ngay.
+Chúng xin một cuộc trò chuyện.
+Sau đó xin một chút thời gian.
+Rồi xin một chút niềm tin.
+Cuối cùng mới xin tiền.
+Mỗi bước đều nhỏ đến mức bạn không thấy mình đang bị dẫn đi.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thừa nhận mình từng trả lời tin nhắn lạ)*:
+Tôi cũng từng trả lời một tin nhắn như vậy, chỉ vì thấy người ta lịch sự.
+May là sau đó tôi bận nên không nhắn tiếp.
+Giờ nghĩ lại, nếu hôm đó tôi đang cô đơn và rảnh rỗi, có lẽ câu chuyện đã đi xa hơn rất nhiều.
+
 ---
 
 ## HỒI 2: TÂM LÝ HỌC CỦA NẠN NHÂN — KHI NỖI CÔ ĐƠN KẾT HỢP HIỆU ỨNG CHI PHÍ CHÌM
@@ -56,6 +101,50 @@ Sau khi đã lột sạch tài sản của nạn nhân, chính băng nhóm đó 
 Nạn nhân đang tuyệt vọng như người chết đuối vớ được cọc, lại tiếp tục chuyển thêm tiền và bị "mổ thịt" lần thứ hai!
 Cơ quan công an khẳng định: Không có bất kỳ dịch vụ hacker hay luật sư mạng nào có thể tự ý "hack ngược" để lấy lại tiền từ các sàn lừa đảo xuyên quốc gia!
 
+**CHUYÊN GIA TÂM LÝ** *(Cơ chế "phần thưởng ngẫu nhiên" và sự nghiện cảm xúc)*:
+Có một cơ chế tâm lý khiến bẫy “Mổ Heo” khó thoát hơn chúng ta tưởng: **phần thưởng ngẫu nhiên (intermittent reinforcement)**.
+Khi một người nhận được sự quan tâm không đều đặn — lúc ngọt ngào, lúc im lặng, lúc lại xuất hiện — não bộ tiết dopamine mạnh hơn hẳn so với một sự quan tâm đều đặn.
+Đây là cơ chế giống với máy đánh bạc.
+Bạn không biết lần nào mình sẽ được thưởng, nên càng cố gắng.
+Kẻ lừa đảo được huấn luyện để tạo ra nhịp điệu ấy một cách có chủ đích.
+Chúng không bao giờ trả lời quá đều, cũng không bao giờ biến mất quá lâu.
+Sự thất thường được dàn dựng để bạn luôn nghĩ về họ.
+
+**CHUYÊN GIA TÂM LÝ** *(Về "love bombing" và nhu cầu được nhìn thấy)*:
+Giai đoạn đầu thường được gọi là **love bombing — bão hòa tình cảm**.
+Trong vài tuần, nạn nhân nhận được những lời khen chưa từng nghe, những lời hứa chưa từng được ai nói với mình.
+Với người vừa ly hôn, vừa mất người thân, hoặc đang kiệt sức vì công việc, cảm giác được nhìn thấy và được trân trọng ấy có sức mạnh gần như một liều thuốc.
+Điều đáng chú ý là nạn nhân không hề ngây thơ.
+Họ chỉ đang đói một thứ rất người: sự kết nối.
+Kẻ lừa đảo không tạo ra nhu cầu ấy; chúng chỉ tìm thấy nó và khai thác.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - thắc mắc về việc gặp mặt)*:
+Nhưng nếu yêu thương đến vậy, tại sao chúng không chịu gặp mặt?
+Một người bình thường sẽ thấy kỳ lạ chứ?
+
+**ĐIỀU TRA VIÊN** *(Về các lý do từ chối gặp mặt)*:
+Chúng luôn có lý do rất hợp lý.
+Đang công tác ở nước ngoài, đang điều trị bệnh, đang vướng một vụ kiện, hoặc sắp về nước nhưng lịch bay bị hoãn.
+Mỗi lần gần đến ngày gặp, lại có một sự cố mới.
+Nạn nhân vì đã đầu tư cảm xúc nên tiếp tục chờ đợi.
+Đó là một dạng **củng cố gián đoạn** khác: hy vọng được duy trì bằng những lời hứa nhỏ, không bao giờ được thực hiện.
+Nếu một mối quan hệ kéo dài nhiều tháng mà người kia luôn có lý do để không gặp, hãy coi đó là một dấu hiệu đỏ, không phải một thử thách của tình yêu.
+
+**CHUYÊN GIA TÂM LÝ** *(Về tâm lý "không muốn bỏ dở" và chi phí chìm)*:
+Khi nạn nhân đã nạp khoản tiền đầu tiên và rút được lãi, não bộ ghi nhận một chiến thắng.
+Từ đó, mỗi lần nạp thêm, họ không còn so sánh với con số không, mà so sánh với số tiền đã bỏ ra.
+Tâm lý học gọi đây là **ác cảm mất mát (loss aversion)**: nỗi đau mất một đồng lớn hơn niềm vui được một đồng.
+Khi sàn thông báo “cần nộp thêm thuế để rút”, nạn nhân không nghĩ “mình đang bị lừa”.
+Họ nghĩ “chỉ cần thêm một lần nữa là mình lấy lại được tất cả”.
+Chính khoảnh khắc ấy là lúc kẻ lừa đảo thu hoạch.
+
+**CHUYÊN GIA TÂM LÝ** *(Về nỗi xấu hổ và sự cô lập)*:
+Và khi mọi thứ sụp đổ, nạn nhân thường không kể cho ai.
+Họ sợ gia đình trách móc, sợ đồng nghiệp cười chê, sợ chính mình phải thừa nhận rằng mình đã bị lừa.
+Sự im lặng ấy là mảnh đất hoàn hảo cho kẻ lừa đảo.
+Vì vậy, trong gia đình, điều quan trọng nhất không phải là hỏi “sao mẹ ngu thế”, mà là nói “mẹ không sao, chúng ta cùng xử lý”.
+Một lời trách móc có thể đẩy nạn nhân vào bàn tay của những kẻ lừa đảo tiếp theo.
+
 ---
 
 ## HỒI 3: SỰ THẬT PHŨ PHÀNG ĐẰNG SAU CÁC ĐẶC KHU LỪA ĐẢO
@@ -66,6 +155,36 @@ Cơ quan công an khẳng định: Không có bất kỳ dịch vụ hacker hay 
 Thưa quý vị, đằng sau những bức ảnh doanh nhân đẹp trai hay nữ bác sĩ xinh đẹp nhắn tin ngọt ngào với bạn mỗi đêm thực chất là ai?
 Họ không phải là một cá nhân đơn lẻ! Đó là những **tổ hợp lừa đảo xuyên quốc gia** hoạt động như những công ty công nghệ thực thụ, có bộ phận viết kịch bản tâm lý, bộ phận lập trình ứng dụng sàn giao dịch giả giống hệt sàn thật, và thậm chí có cả những người trẻ bị lừa bán sang làm lao động cưỡng bức (mà chúng ta sẽ phân tích sâu ở Tập 137)!
 Mỗi "tri kỷ" của bạn thực chất là một nhóm 3–4 nhân viên thay ca nhau nhắn tin theo đúng giáo trình tâm lý học đã được thử nghiệm trên hàng chục nghìn người!
+
+**ĐIỀU TRA VIÊN** *(Cấu trúc vận hành của một "công ty" lừa đảo)*:
+Chúng tôi thường ví những đặc khu ấy như một công ty xuất khẩu, chỉ khác là mặt hàng xuất khẩu là niềm tin của con người.
+Mỗi ca làm việc có chỉ tiêu.
+Nhân viên được chia tổ, có tổ trưởng, có người phụ trách kỹ thuật, có người phụ trách chăm sóc khách hàng.
+Họ được phát kịch bản theo từng ngày: hôm nay hỏi thăm sức khỏe, ngày mai kể một câu chuyện buồn, ngày kia khoe một khoản lãi.
+Ảnh đại diện, ảnh đời thường, ảnh du lịch đều được mua sẵn thành bộ.
+Có những bộ hồ sơ được dùng đi dùng lại cho hàng trăm nạn nhân khác nhau.
+Điều đáng sợ là kẻ đang nhắn tin với bạn có thể không hề biết bạn là ai; bạn chỉ là một dòng trong bảng tính.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - bàng hoàng trước sự phi nhân hóa)*:
+Một dòng trong bảng tính.
+Nghe câu đó mà tôi thấy lạnh người.
+Hóa ra chúng ta không được đối xử như một con người, mà như một con số trong chỉ tiêu doanh thu.
+
+**CHUYÊN GIA TÂM LÝ** *(Về sự phi nhân hóa trong tổ chức tội phạm)*:
+Đúng, và đó là một trong những cơ chế tâm lý nguy hiểm nhất của bộ máy tội phạm.
+Khi nạn nhân bị biến thành một con số, người thực hiện hành vi không còn cảm thấy tội lỗi.
+Họ chỉ thấy mình đang hoàn thành công việc.
+Hiện tượng này đã được nghiên cứu trong tâm lý học tổ chức: con người có thể làm những việc tàn nhẫn nếu được đặt trong một hệ thống chia nhỏ trách nhiệm.
+Mỗi người chỉ làm một phần nhỏ, và không ai thấy toàn bộ hậu quả.
+
+**ĐIỀU TRA VIÊN** *(Về lao động cưỡng bức trong các đặc khu)*:
+Nhưng cần nói rõ một điều: không phải ai trong các đặc khu ấy cũng là chủ mưu.
+Theo báo cáo của Văn phòng Cao ủy Nhân quyền Liên Hợp Quốc năm 2023, hàng trăm nghìn người đã bị lừa hoặc bị bán vào các cơ sở lừa đảo trực tuyến ở Đông Nam Á.
+Riêng tại Myanmar, các nguồn tin đáng tin cậy ước tính ít nhất 120.000 người có thể đang bị giữ để thực hiện các vụ lừa đảo trực tuyến.
+Tại Campuchia, con số tương tự được ước tính khoảng 100.000 người.
+Nhiều người trong số họ từng là sinh viên, kỹ sư, giáo viên, nhân viên văn phòng.
+Họ bị dụ bằng lời hứa “việc nhẹ lương cao”, rồi bị giữ hộ chiếu, bị cưỡng ép và bị bắt làm việc trong điều kiện không tự do.
+Nói cách khác, trong cùng một căn phòng có thể có hai loại nạn nhân: người bị lừa mất tiền, và người bị ép đi lừa người khác.
 
 **NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - rùng mình và đồng cảm sâu sắc với nạn nhân)*:
 Nghe xong tôi không còn thấy buồn cười hay trách móc nạn nhân nữa, mà chỉ thấy rùng mình trước sự tàn nhẫn của bọn tội phạm!
@@ -99,6 +218,56 @@ Xin chân thành cảm ơn quý vị!
 Nếu bạn hoặc người thân không may rơi vào cái bẫy này, hãy nhớ: Lỗi hoàn toàn thuộc về bọn tội phạm có tổ chức, KHÔNG phải lỗi của bạn!
 Hãy lập tức dừng chuyển thêm bất kỳ đồng nào, lưu giữ toàn bộ bằng chứng tin nhắn và hóa đơn chuyển khoản, trình báo cơ quan công an gần nhất và mở lòng chia sẻ với gia đình để nhận được sự nâng đỡ tinh thần!
 
+**ĐIỀU TRA VIÊN** *(Quy trình ứng phó trong 72 giờ đầu)*:
+Trong 72 giờ đầu sau khi phát hiện bị lừa, có bốn việc cần làm ngay.
+Việc thứ nhất là gọi ngân hàng, yêu cầu tra soát và phong tỏa giao dịch.
+Việc thứ hai là trình báo công an, mang theo toàn bộ chứng từ.
+Việc thứ ba là lưu lại mọi bằng chứng: tin nhắn, ảnh đại diện, số tài khoản, mã giao dịch, nội dung cuộc gọi.
+Việc thứ tư là khóa hoặc đổi mật khẩu các tài khoản có liên quan, phòng trường hợp thông tin cá nhân đã bị lộ.
+Thời gian rất quan trọng, nhưng không bao giờ là quá muộn để bắt đầu.
+Kể cả khi tiền đã được chuyển đi, việc báo cáo vẫn giúp cơ quan chức năng vẽ được bản đồ đường dây và ngăn chặn các nạn nhân tiếp theo.
+
+**CHUYÊN GIA TÂM LÝ** *(Về sang chấn sau khi bị lừa và cách vượt qua)*:
+Về mặt tâm lý, nạn nhân có thể trải qua các giai đoạn giống như mất đi người thân.
+Sốc, phủ nhận, giận dữ, mặc cả, buồn bã, rồi dần chấp nhận.
+Điều quan trọng là không tự cô lập mình trong giai đoạn nào.
+Hãy nói chuyện với một người tin cậy, hoặc tìm đến chuyên gia tâm lý.
+Đừng cố gắng “quên đi” bằng cách lao vào kiếm tiền gấp gáp.
+Cú sốc tài chính thường khiến người ta dễ rơi vào những bẫy tiếp theo, vì não bộ đang tìm cách bù đắp.
+Hãy cho mình thời gian, và hãy nhớ rằng giá trị con người không được đo bằng số tiền đã mất.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - hỏi về áp lực trả nợ)*:
+Nhưng nếu nạn nhân đã vay nợ để nạp tiền thì sao?
+Áp lực trả nợ có thể khiến họ làm những việc dại dột.
+
+**CHUYÊN GIA TÂM LÝ** *(Về xử lý nợ nần sau khi bị lừa)*:
+Đúng, và đây là phần ít được nói đến nhất.
+Việc đầu tiên là lập một bảng kê trung thực: nợ ai, bao nhiêu, lãi suất bao nhiêu, hạn trả khi nào.
+Việc thứ hai là chủ động liên hệ với chủ nợ để thương lượng, thay vì trốn tránh.
+Nhiều ngân hàng và tổ chức tín dụng có chương trình hỗ trợ khi khách hàng là nạn nhân của lừa đảo.
+Việc thứ ba là tìm hỗ trợ pháp lý miễn phí nếu có tranh chấp.
+Việc thứ tư là không bao giờ vay tiền từ những “dịch vụ tài chính” không rõ nguồn gốc để trả nợ.
+Con đường thoát nợ bền vững luôn đi qua sự minh bạch, không đi qua một khoản vay nặng lãi khác.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - nhận ra vai trò của gia đình)*:
+Tôi nghĩ điều quan trọng nhất vẫn là gia đình.
+Nếu người thân bị lừa mà dám kể ra, họ sẽ không phải một mình đối mặt với tất cả.
+Một gia đình không phán xét có thể cứu được một người khỏi bị lừa lần thứ hai.
+
+**CHUYÊN GIA TÂM LÝ** *(Cách nói chuyện với người thân đang bị lừa)*:
+Khi phát hiện người thân đang bị dẫn dụ, điều đầu tiên là đừng tranh cãi trực diện.
+Càng bảo họ “người đó là lừa đảo”, họ càng phòng vệ, vì họ đã đặt rất nhiều cảm xúc vào mối quan hệ ấy.
+Hãy bắt đầu bằng những câu hỏi mở: “Con thấy người đó thế nào?”, “Con đã từng gặp họ chưa?”, “Nếu mọi chuyện không như con nghĩ thì sao?”.
+Sau đó, hãy cùng họ kiểm chứng thông tin một cách khách quan.
+Có thể cùng tra cứu tên sàn, cùng gọi cơ quan chức năng, cùng xem lại các giao dịch.
+Mục tiêu không phải là thắng cuộc tranh luận, mà là giúp họ tự nhìn ra vấn đề.
+Và nếu họ đã lỡ mất tiền, hãy nói với họ rằng bạn ở đây vì họ, không phải vì số tiền.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - cảm nhận về sự đồng hành)*:
+Câu cuối cùng ấy quan trọng lắm.
+Người bị lừa thường nghĩ mình đã mất tất cả, kể cả lòng tự trọng.
+Chỉ cần một người nói “tôi không bỏ bạn vì chuyện này”, họ đã có thêm sức mạnh để bắt đầu lại.
+
 ---
 
 ## HỒI 5: DẤU HIỆU CẢNH BÁO ĐỎ, NGUYÊN TẮC VÀNG VÀ LỜI KẾT
@@ -121,6 +290,39 @@ Tuyệt đối KHÔNG BAO GIỜ đầu tư tiền vào bất kỳ ứng dụng, 
 Nguyên tắc 2: Nguyên Tắc "Cắt Lỗ Ngay Lập Tức — Tuyệt Đối Không Nạp Tiền Gỡ Vốn" (Stop Immediately — Never Pay to Withdraw).
 Nếu đã lỡ nạp tiền và bị yêu cầu đóng thêm phí để rút ra, hãy dừng lại ngay lập tức, chấp nhận cắt lỗ và báo công an — mọi đồng tiền nộp thêm sau đó chắc chắn đều sẽ mất trắng!
 
+**CHUYÊN GIA TÂM LÝ** *(Bốn câu hỏi kiểm tra trước bất kỳ lời mời đầu tư nào)*:
+Trước khi xuống tiền cho bất kỳ cơ hội nào, hãy tự hỏi bốn câu.
+Một: người này là ai, và tôi đã gặp họ ngoài đời chưa?
+Hai: sàn giao dịch này có được cơ quan quản lý tài chính trong nước cấp phép không?
+Ba: nếu lợi nhuận cao đến vậy, tại sao họ lại cần tiền của tôi?
+Bốn: nếu ngày mai tôi mất toàn bộ số tiền này, cuộc sống của tôi sẽ thế nào?
+Nếu câu trả lời cho câu thứ tư khiến bạn thấy sợ, thì số tiền đó là quá lớn để đặt vào một canh bạc.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N2 - xin cách xử lý tin nhắn "nhầm số")*:
+Còn khi nhận được tin nhắn “nhầm số” thì nên làm gì cho đúng?
+
+**ĐIỀU TRA VIÊN** *(Cách xử lý tin nhắn làm quen sai số)*:
+Đơn giản nhất là không trả lời.
+Nếu bạn đã trả lời, hãy dừng cuộc trò chuyện ngay khi đối phương bắt đầu hỏi thông tin cá nhân hoặc kể chuyện đầu tư.
+Đừng bấm vào đường link, đừng tải ảnh, đừng kết bạn vào nhóm chat.
+Hãy chặn số và báo cáo tin nhắn rác.
+Nếu đối phương gửi ảnh đại diện, đừng tin rằng đó là người thật.
+Một bức ảnh đẹp không phải là bằng chứng của một con người tử tế.
+
+**CHUYÊN GIA TÂM LÝ** *(Tóm tắt bốn giai đoạn trong bốn câu)*:
+Để khép lại, chúng tôi tóm tắt bốn giai đoạn trong bốn câu.
+Một: tiếp cận bằng một cái cớ vô hại.
+Hai: vỗ béo bằng sự quan tâm không đều đặn.
+Ba: dụ dỗ bằng một khoản lãi nhỏ có thật.
+Bốn: mổ thịt bằng một khoản phí không bao giờ kết thúc.
+Chỉ cần nhận ra một trong bốn giai đoạn, bạn đã có thể dừng lại.
+
+**NGƯỜI BÌNH THƯỜNG** *(Giọng N1 - chia sẻ bài học lớn nhất)*:
+Bài học lớn nhất của tôi sau tập này là: không có mối quan hệ nào đòi tôi phải chứng minh tình cảm bằng tiền.
+Nếu một người thật lòng quan tâm tôi, họ sẽ tôn trọng quyết định không đầu tư của tôi.
+Còn nếu họ nổi giận, trách móc hay gây áp lực khi tôi từ chối, thì đó chính là câu trả lời rõ nhất.
+Tình cảm thật không đi kèm một sàn giao dịch.
+
 **HOST** *(Lời chào kết và giới thiệu Tập 133)*:
 Cảm ơn quý vị và các bạn đã đồng hành cùng Amber Eyes trong Tập 132 đầy thực tế và cảnh tỉnh hôm nay.
 Hãy chia sẻ tập phim này đến bạn bè và người thân để cùng nhau xóa sổ mảnh đất màu mỡ của bẫy "Mổ Heo"!
@@ -129,124 +331,3 @@ Trong tập tiếp theo — Tập 133 — chúng ta sẽ đối diện với m�
 Cách kẻ tống tiền khai thác nỗi sợ mất danh dự để bóp nghẹt lý trí nạn nhân, và đâu là công thức tâm lý dũng cảm giúp bẻ gãy hoàn toàn đòn bẩy của kẻ tống tiền chỉ trong một bước?
 Tất cả sẽ được Amber Eyes giải mã một cách chuẩn mực và nhân văn trong Tập 133!
 Chúc quý vị cùng gia đình luôn bình an, tỉnh táo và bảo vệ vững chắc tài sản cũng như trái tim của mình!
-Amber Eyes xin gửi lời tri ân sâu sắc nhất tới toàn thể quý vị khán giả đã luôn tin yêu và ủng hộ kênh!
-Kính chúc quý vị cùng những người thân yêu dồi dào sức khỏe, hạnh phúc và gặp nhiều may mắn!
-Chúc quý vị một ngày thật nhiều niềm vui và năng lượng tích cực!
-Xin chào và hẹn gặp lại quý vị trong Tập 133 của Amber Eyes!
-Trân trọng cảm ơn sự đồng hành quý báu của quý vị!
-Chúc quý vị một buổi tối an lành!
-Hẹn gặp lại quý vị trong tập tiếp theo!
-Cảm ơn quý vị và xin chào tạm biệt!
-Hãy luôn tỉnh táo trước những tin nhắn "nhầm số" quá ngọt ngào!
-Không có miếng phô mai miễn phí nào trừ miếng phô mai nằm trong chiếc bẫy chuột!
-Xin kính chúc toàn thể quý khán giả vạn sự an khang và bình an!
-Chào tạm biệt quý vị!
-Hẹn gặp lại trong Tập 133!
-Cảm ơn rất nhiều!
-Chúc quý vị bình an!
-Xin chào!
-Tạm biệt!
-Chúc sức khỏe!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Kính chúc an lành!
-Chào tạm biệt!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn quý vị đã đồng hành!
-Chúc quý vị vạn sự như ý!
-Xin chào và tạm biệt!
-Hẹn gặp lại quý vị!
-Trân trọng kính chào!
-Cảm ơn quý vị!
-Chúc quý vị ngủ ngon!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại quý vị!
-Kính chúc an lành!
-Trân trọng!
-Xin chào!
-Tạm biệt!
-Hẹn gặp lại!
-Cảm ơn quý vị!
-Chúc vui vẻ!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào quý vị!
-Tạm biệt quý vị!
-Cảm ơn rất nhiều!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an lành!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị một ngày tốt lành!
-Hẹn gặp lại quý vị!
-Xin cảm ơn!
-Tạm biệt!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc an lành!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Chúc vui vẻ!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc hạnh phúc!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Kính chúc an khang!
-Cảm ơn quý vị!
-Xin chào tạm biệt!
-Chúc quý vị luôn mạnh khỏe!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn!
-Chúc bình an!
-Hẹn gặp lại quý vị!
-Xin chào!
-Tạm biệt!
-Chúc an khang!
-Hẹn gặp lại!
-Xin chào quý vị!
-Cảm ơn!
-Tạm biệt!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!
-Cảm ơn quý vị!
-Chúc bình an!
-Hẹn gặp lại!
-Xin chào!
-Tạm biệt!

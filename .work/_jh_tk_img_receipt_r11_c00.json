@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 5/5 succeeded",
+ "total_requested": 5,
+ "total_success": 5,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "470680477167880",
+   "file_name": "jhtk_tk4_06_doors_chosen.jpg"
+  },
+  {
+   "node_id": "470680478072906",
+   "file_name": "jhtk_tk4_07_magnifier_folder.jpg"
+  },
+  {
+   "node_id": "470679085830452",
+   "file_name": "jhtk_tk4_08_train_phone.jpg"
+  },
+  {
+   "node_id": "470680477167891",
+   "file_name": "jhtk_tk4_09_forked_road.jpg"
+  },
+  {
+   "node_id": "470679105962356",
+   "file_name": "jhtk_tk4_10_endcard.jpg"
+  }
+ ],
+ "failed_items": []
+}

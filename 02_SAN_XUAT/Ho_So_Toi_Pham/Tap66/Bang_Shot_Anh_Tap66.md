@@ -1,177 +1,183 @@
 # BẢNG MAPPING SHOT ↔ ẢNH NỀN · TẬP 66
 
-- Nguồn: `.work/bg_jobs_tap66.json` + kịch bản VN hiện tại · **169 shot · 169 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 241/241 câu
-- Ảnh đã có file `assets/bg/`: **0/169** · Thời lượng thật sẽ cập nhật theo `timeline_s` sau khi có audio (H14).
-- **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap66.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự.
+- Nguồn: `.work/bg_jobs_tap66.json` + kịch bản VN hiện tại · **172 shot · 172 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 241/241 câu
+- Ảnh đã có file `assets/bg/`: **0/172** · Tổng thời lượng ƯỚC LƯỢNG: 36.3 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
+- **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap66.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự. Trước khi dựng chạy `py -3 .work/map_shot_anh.py --check 66` phải ĐẠT.
+- Cách dùng: dựng theo đúng thứ tự dòng; shot bắt đầu ở câu đầu của cột Câu và kéo tới hết câu cuối; ảnh = cột Tên ảnh.
+- Lỗi mapping (cần xử lý): 0
+- Shot dài ước > 15 s (H10, chỉ ước lượng — kiểm lại khi có timeline): 63 · > 30 s (H22): 0
 
 | Shot | Hồi | Câu (đầu – cuối) | Số câu | Ước (s) | Tên ảnh (`assets/bg/<tên>.png`) | Có file | Mô tả cảnh |
 |---|---|---|---|---|---|---|---|
-| 1-001 | 1 | `1.02#1 – 1.02#2` | 2 | 13.5 | `t66_a1_01_m_i_g` | ⏳ | Mỗi góc tối của quyền lực luôn ẩn chứa những thỏa thuận ngầm mà ánh sáng công lý hiếm khi soi r... |
-| 1-002 | 1 | `1.02#3` | 1 | 11.6 | `t66_a1_02_mona_fandey` | ⏳ | Hồ sơ vụ án Mona Fandey tại Malaysia năm một nghìn chín trăm chín mươi ba là một trong những mi... |
-| 1-003 | 1 | `1.02#4 – 1.02#5` | 2 | 20.2 | `t66_a1_03_occult_charm` | ⏳ | Vụ án này không chỉ phơi bày lòng tham không đáy của những kẻ thủ ác, mà còn cho thấy sự mong m... |
-| 1-004 | 1 | `1.02#6` | 1 | 9.1 | `t66_a1_04_v_n_kh` | ⏳ | Vụ án không chỉ làm rúng động cả đất nước Malaysia trong suốt tám năm ròng rã, mà còn để lại mộ... |
-| 1-005 | 1 | `1.02#7 – 1.02#8` | 2 | 17.3 | `t66_a1_05_pahang` | ⏳ | Tại sao một bị cáo đối mặt với bản án cao nhất lại có thể mỉm cười rạng rỡ và vẫy tay trước ống... |
-| 1-006 | 1 | `1.02#9` | 1 | 10.4 | `t66_a1_06_mazlan_idris` | ⏳ | Nạn nhân trong hồ sơ này là Datuk Mazlan Idris, một chính khách bốn mươi bảy tuổi đang giữ chức... |
-| 1-007 | 1 | `1.02#10 – 1.02#11` | 2 | 19.0 | `t66_a1_07_ng_l_m` | ⏳ | Ông là một nhân vật có tầm ảnh hưởng lớn tại địa phương và đang nuôi khát vọng vươn lên những v... |
-| 1-008 | 1 | `1.02#12` | 1 | 9.7 | `t66_a1_08_mazlan_idris` | ⏳ | Thế nhưng, vào những ngày đầu tháng bảy năm đó, Datuk Mazlan Idris bất ngờ biến mất khỏi mọi lị... |
-| 1-009 | 1 | `1.02#13 – 1.02#14` | 2 | 15.4 | `t66_a1_09_gia_nh_ng` | ⏳ | Gia đình, đồng nghiệp và các cử tri tại khu vực Batu Talam hoàn toàn mất liên lạc với ông chỉ s... |
-| 1-010 | 1 | `1.02#15` | 1 | 7.2 | `t66_a1_10_pahang` | ⏳ | Sự im lặng kéo dài bất thường ấy nhanh chóng biến thành nỗi bất an bao trùm cả cơ quan hành chí... |
-| 1-011 | 1 | `1.04#1 – 1.04#2` | 2 | 17.7 | `t66_a1_11_mazlan_idris` | ⏳ | Trong các hồ sơ liên quan đến chính khách mất tích, những giờ đầu tiên luôn mang tính quyết địn... |
-| 1-012 | 1 | `1.04#3` | 1 | 10.8 | `t66_a1_12_raub` | ⏳ | Phải đến ngày mười tám tháng bảy năm một nghìn chín trăm chín mươi ba, chi bộ đảng tại huyện Ra... |
-| 1-013 | 1 | `1.04#4 – 1.04#5` | 2 | 18.5 | `t66_a1_13_mazlan_idris` | ⏳ | Ngay khi tiếp nhận thông tin, chúng tôi lập tức rà soát toàn bộ giao dịch tài chính và lịch sử... |
-| 1-014 | 1 | `1.04#6` | 1 | 7.7 | `t66_a1_14_m_t_kho` | ⏳ | Một khoản tiền mặt khổng lồ như vậy không thể tự nhiên bốc hơi nếu không có một cuộc hẹn bí mật... |
-| 1-015 | 1 | `1.04#7 – 1.04#8` | 2 | 17.9 | `t66_a1_15_mona_fandey` | ⏳ | Khi lần theo dấu vết của dòng tiền, cơ quan điều tra phát hiện nạn nhân có mối liên hệ mật thiế... |
-| 1-016 | 1 | `1.04#9` | 1 | 9.7 | `t66_a1_16_h_s_l` | ⏳ | Hồ sơ lưu trữ cho thấy bà ta sinh năm một nghìn chín trăm năm mươi sáu, từng bước chân vào giới... |
-| 1-017 | 1 | `1.04#10 – 1.04#11` | 2 | 18.1 | `t66_a1_17_mona_fandey` | ⏳ | Sau khi rời bỏ ánh đèn sân khấu, Mona Fandey cùng chồng là Mohamad Nor Affandi Abdul Rahman chu... |
-| 1-018 | 1 | `1.04#12` | 1 | 10.3 | `t66_a1_18_mazlan_idris` | ⏳ | Chính lời đồn thổi về quyền năng siêu nhiên ấy đã thu hút sự chú ý của Datuk Mazlan Idris trong... |
-| 1-019 | 1 | `1.05#1 – 1.05#2` | 2 | 16.2 | `t66_a1_19_mona_fandey` | ⏳ | Khi nghe tin vị nghị sĩ mất tích và cái tên Mona Fandey được nhắc tới, cả khu dân cư chúng tôi... |
-| 1-020 | 1 | `1.05#3` | 1 | 9.0 | `t66_a1_20_affandi` | ⏳ | Không ai ngờ rằng sau khi sự nghiệp ca hát lụi tàn, bà ta cùng người chồng là Mohamad Nor Affan... |
-| 1-021 | 1 | `1.05#4 – 1.05#5` | 2 | 13.8 | `t66_a1_21_ulu_dong` | ⏳ | Họ thường xuyên tiếp đón những người có tiền, có quyền tìm đến với hy vọng đổi vận hoặc thăng t... |
-| 1-022 | 1 | `1.05#6` | 1 | 6.2 | `t66_a1_22_ng_i_nh` | ⏳ | Ngôi nhà ấy nằm khuất sau những rặng cây, hoàn toàn cách biệt với khu dân cư đông đúc bên ngoài... |
-| 1-023 | 1 | `1.05#7 – 1.05#8` | 2 | 14.2 | `t66_a1_23_ritual_house` | ⏳ | Người dân quanh vùng thường thấy những chiếc xe sang trọng lặng lẽ tiến vào con đường đất rồi b... |
-| 1-024 | 1 | `1.05#9` | 1 | 8.1 | `t66_a1_24_ch_nh_s` | ⏳ | Chính sự e ngại của cộng đồng đã vô tình tạo ra một bức màn che chắn hoàn hảo cho mọi hoạt động... |
-| 1-025 | 1 | `1.06#1 – 1.06#2` | 2 | 20.1 | `t66_a1_25_occult_charm` | ⏳ | Dưới góc độ tâm lý học hành vi, vụ án này là một ví dụ điển hình cho sự cộng hưởng nguy hiểm gi... |
-| 1-026 | 1 | `1.06#3` | 1 | 7.1 | `t66_a1_26_mazlan_idris` | ⏳ | Chính khách như Datuk Mazlan Idris mang trong mình áp lực cạnh tranh khốc liệt và nỗi sợ hãi đá... |
-| 1-027 | 1 | `1.06#4 – 1.06#5` | 2 | 15.7 | `t66_a1_27_mona_fandey` | ⏳ | Khi con người rơi vào trạng thái khát khao quyền lực tột độ, khả năng tư duy phản biện của họ b... |
-| 1-028 | 1 | `1.06#6` | 1 | 7.9 | `t66_a1_28_h_n_kh` | ⏳ | Hắn không cần dùng đến vũ lực ngay từ đầu, mà sử dụng chính niềm tin mù quáng của nạn nhân làm... |
-| 1-029 | 1 | `1.06#7 – 1.06#8` | 2 | 15.4 | `t66_a1_29_khi_n_n` | ⏳ | Khi nạn nhân tự nguyện bước vào không gian của kẻ thao túng, mọi rào cản phòng vệ tự nhiên đều... |
-| 1-030 | 1 | `1.07#1` | 1 | 9.0 | `t66_a1_30_s_nh_h` | ⏳ | Sự ảnh hưởng và quan tâm của xã hội đối với vụ án này lớn đến mức nó nhanh chóng vượt ra khỏi r... |
-| 1-031 | 1 | `1.07#2 – 1.07#3` | 2 | 16.2 | `t66_a1_31_occult_charm` | ⏳ | Người dân theo dõi từng bản tin thời sự không chỉ vì danh tiếng của nạn nhân, mà còn vì sự tò m... |
-| 1-032 | 1 | `1.07#4` | 1 | 8.8 | `t66_a1_32_mona_fandey` | ⏳ | Và để hiểu được cách mà Mona Fandey đã giăng bẫy một chính khách dày dạn kinh nghiệm, chúng ta... |
-| 1-033 | 1 | `1.08#1 – 1.08#2` | 2 | 17.8 | `t66_a1_33_mona_fandey` | ⏳ | Theo lời khai và hồ sơ điều tra thu thập được, Datuk Mazlan Idris không phải là người đầu tiên... |
-| 1-034 | 1 | `1.08#3` | 1 | 9.8 | `t66_a1_34_occult_charm` | ⏳ | Họ thường tặng cho khách hàng những vật phẩm được gọi là bùa hộ mệnh, kèm theo những lời tiên t... |
-| 1-035 | 1 | `1.08#4 – 1.08#5` | 2 | 18.5 | `t66_a1_35_mona_fandey` | ⏳ | Khi Datuk Mazlan tìm đến, ông ta đang đối mặt với áp lực phải khẳng định vị thế trong đảng và m... |
-| 1-036 | 1 | `1.08#6` | 1 | 7.8 | `t66_a1_36_ritual_house` | ⏳ | Điều kiện đi kèm là sự bí mật tuyệt đối và một khoản tiền mặt khổng lồ gần ba trăm nghìn ringgi... |
-| 1-037 | 1 | `1.08#7 – 1.08#8` | 2 | 16.3 | `t66_a1_37_ch_nh_s` | ⏳ | Chính sự kết hợp giữa lời hứa ngọt ngào và áp lực giữ bí mật đã đẩy nạn nhân vào thế cô lập hoà... |
-| 1-038 | 1 | `1.08#9` | 1 | 9.4 | `t66_a1_38_mazlan_idris` | ⏳ | Vào ngày hai tháng bảy năm một nghìn chín trăm chín mươi ba, Datuk Mazlan rời khỏi ngân hàng vớ... |
-| 1-039 | 1 | `1.08#10 – 1.08#11` | 2 | 15.7 | `t66_a1_39_kh_ng_ai` | ⏳ | Không ai trong số những người thân cận biết được lịch trình thực sự của ông vào buổi tối định m... |
-| 1-040 | 1 | `1.08#12` | 1 | 8.5 | `t66_a1_40_nh_ng_nh` | ⏳ | Nhưng những kẻ gây án đã không lường trước được rằng chính sự phô trương quá mức của chúng sẽ t... |
-| 2-041 | 2 | `2.02#1 – 2.02#2` | 2 | 16.5 | `t66_a2_01_mona_fandey` | ⏳ | Trước khi trở thành tâm điểm của một vụ án rúng động, Mona Fandey từng khao khát ánh hào quang... |
-| 2-042 | 2 | `2.02#3` | 1 | 8.0 | `t66_a2_02_doanh_s_b` | ⏳ | Doanh số bán đĩa ảm đạm và sự thờ ơ của thị trường âm nhạc đã giáng một đòn mạnh vào cái tôi vố... |
-| 2-043 | 2 | `2.02#4 – 2.02#5` | 2 | 16.6 | `t66_a2_03_mona_fandey` | ⏳ | Thất bại trên con đường nghệ thuật không làm tắt đi ngọn lửa khao khát được người khác ngưỡng m... |
-| 2-044 | 2 | `2.02#6` | 1 | 8.1 | `t66_a2_04_n_u_kh` | ⏳ | Nếu không thể chinh phục công chúng bằng giọng hát, bà ta sẽ chinh phục giới thượng lưu bằng nỗ... |
-| 2-045 | 2 | `2.02#7 – 2.02#8` | 2 | 17.2 | `t66_a2_05_juraimi` | ⏳ | Cùng với người chồng là Mohamad Nor Affandi Abdul Rahman và người trợ lý thân cận Juraimi Hussi... |
-| 2-046 | 2 | `2.03#1` | 1 | 7.9 | `t66_a2_06_narcissistic_mirror` | ⏳ | Trọng tâm bệnh lý trong hồ sơ này chính là sự kết hợp giữa ái kỷ kịch nghệ và cơ chế phân ngăn... |
-| 2-047 | 2 | `2.03#2 – 2.03#3` | 2 | 18.0 | `t66_a2_07_mona_fandey` | ⏳ | Đối với Mona Fandey, thế giới bên ngoài chỉ là một khán đài lớn nơi bà ta bắt buộc phải trở thà... |
-| 2-048 | 2 | `2.03#4` | 1 | 8.1 | `t66_a2_08_narcissistic_mirror` | ⏳ | Trong tâm trí của kẻ mang đặc điểm ái kỷ, giá trị của người khác được đo lường hoàn toàn bằng l... |
-| 2-049 | 2 | `2.03#5 – 2.03#6` | 2 | 18.4 | `t66_a2_09_mona_fandey` | ⏳ | Khi Datuk Mazlan Idris bước vào ngôi nhà ở Ulu Dong cùng gần ba trăm nghìn ringgit tiền mặt, ôn... |
-| 2-050 | 2 | `2.03#7` | 1 | 9.1 | `t66_a2_10_juraimi` | ⏳ | Bà ta thiết lập một hệ thống niềm tin khép kín với người chồng Affandi và trợ lý Juraimi, biến... |
-| 2-051 | 2 | `2.03#8 – 2.03#9` | 2 | 19.6 | `t66_a2_11_trong_t_m` | ⏳ | Trong tâm lý học, hiện tượng này mang đặc điểm của rối loạn chia sẻ hoang tưởng, nơi một cá nhâ... |
-| 2-052 | 2 | `2.03#10` | 1 | 10.4 | `t66_a2_12_ritual_house` | ⏳ | Họ tự xây dựng một hệ thống tự bào chữa tinh vi, tự thuyết phục rằng mọi hành vi tước đoạt đều... |
-| 2-053 | 2 | `2.03#11 – 2.03#12` | 2 | 16.6 | `t66_a2_13_ch_nh_s` | ⏳ | Chính sự tự huyễn hoặc tập thể này đã giúp họ duy trì vẻ ngoài bình thản đáng sợ ngay cả khi vừ... |
-| 2-054 | 2 | `2.05#1` | 1 | 8.0 | `t66_a2_14_police_investigation` | ⏳ | Bước ngoặt thực sự của cuộc điều tra lại đến từ một tình huống tưởng chừng như không liên quan... |
-| 2-055 | 2 | `2.05#2 – 2.05#3` | 2 | 18.7 | `t66_a2_15_juraimi` | ⏳ | Vào ngày mười ba tháng bảy năm một nghìn chín trăm chín mươi ba, trợ lý Juraimi Hussin bị cảnh... |
-| 2-056 | 2 | `2.05#4` | 1 | 9.7 | `t66_a2_16_mona_fandey` | ⏳ | Cùng lúc đó, tổ trinh sát phát hiện vợ chồng Mona Fandey và Affandi đang có những hành vi tiêu... |
-| 2-057 | 2 | `2.05#5 – 2.05#6` | 2 | 20.0 | `t66_a2_17_mazlan_idris` | ⏳ | Chỉ trong vài ngày ngắn ngủi sau khi Datuk Mazlan mất tích, cặp đôi này đã vung tiền mua một ch... |
-| 2-058 | 2 | `2.05#7` | 1 | 8.0 | `t66_a2_18_l_i_s` | ⏳ | Lối sống phô trương đột ngột tại một khu dân cư sầm uất ở thủ đô đã nhanh chóng lọt vào tầm ngắ... |
-| 2-059 | 2 | `2.05#8 – 2.05#9` | 2 | 20.3 | `t66_a2_19_mona_fandey` | ⏳ | Sự đối lập giữa thu nhập thực tế của một thầy bùa và khối tài sản khổng lồ xuất hiện đột ngột l... |
-| 2-060 | 2 | `2.05#10` | 1 | 8.7 | `t66_a2_20_ulu_dong` | ⏳ | Hai ngày sau đó, dựa trên lời khai của Juraimi Hussin, chúng tôi đã tiến hành phong tỏa ngôi nh... |
-| 2-061 | 2 | `2.05#11 – 2.05#12` | 2 | 16.2 | `t66_a2_21_b_n_trong` | ⏳ | Bên trong khu vực nhà kho, lớp xi măng mới đổ vẫn còn giữ nguyên dấu vết thi công vội vã nhằm c... |
-| 2-062 | 2 | `2.05#13` | 1 | 7.0 | `t66_a2_22_pahang` | ⏳ | Những gì được tìm thấy bên dưới lớp bê tông lạnh lẽo đã xác nhận kết cục bi thảm của vị nghị sĩ... |
-| 2-063 | 2 | `2.05#14 – 2.05#15` | 2 | 16.8 | `t66_a2_23_to_n_b` | ⏳ | Toàn bộ vật chứng thu thập được tại hiện trường đều được niêm phong cẩn thận để phục vụ cho quá... |
-| 2-064 | 2 | `2.06#1` | 1 | 9.5 | `t66_a2_24_ulu_dong` | ⏳ | Những người sống gần ngôi nhà ở Ulu Dong kể lại rằng họ từng thấy ánh đèn leo lét và nghe tiếng... |
-| 2-065 | 2 | `2.06#2 – 2.06#3` | 2 | 17.2 | `t66_a2_25_concrete_slab` | ⏳ | Khu vực đó vốn thưa thớt dân cư, lại được bao bọc bởi cây cối rậm rạp nên mọi chuyện diễn ra bê... |
-| 2-066 | 2 | `2.06#4` | 1 | 8.5 | `t66_a2_26_m_i_ng` | ⏳ | Mọi người đứng từ xa nhìn vào, vừa sợ hãi vừa không thể tin nổi một bi kịch khủng khiếp đến vậy... |
-| 2-067 | 2 | `2.07#1 – 2.07#2` | 2 | 17.7 | `t66_a2_27_ulu_dong` | ⏳ | Tại hiện trường ngôi nhà ở Ulu Dong, điều khiến các nhà điều tra rùng mình không chỉ là kết cục... |
-| 2-068 | 2 | `2.07#3` | 1 | 5.9 | `t66_a2_28_y_ch_nh` | ⏳ | Đây chính là điểm giao thoa giữa thủ đoạn hành động và chữ ký tâm lý của nhóm tội phạm này. |
-| 2-069 | 2 | `2.07#4 – 2.07#5` | 2 | 17.4 | `t66_a2_29_mona_fandey` | ⏳ | Thủ đoạn của họ là lợi dụng lòng tin mù quáng vào bùa chú để cô lập nạn nhân cả về mặt vật lý l... |
-| 2-070 | 2 | `2.08#1` | 1 | 10.4 | `t66_a2_30_mona_fandey` | ⏳ | Một khía cạnh rất đáng chú ý trong hồ sơ này là sự phục tùng gần như tuyệt đối của người chồng... |
-| 2-071 | 2 | `2.08#2 – 2.08#3` | 2 | 16.4 | `t66_a2_31_mona_fandey` | ⏳ | Affandi vốn là người am hiểu các nghi lễ truyền thống, nhưng chính Mona Fandey mới là linh hồn... |
-| 2-072 | 2 | `2.08#4` | 1 | 8.6 | `t66_a2_32_s_g_n` | ⏳ | Sự gắn kết giữa ba người này không dựa trên tình cảm gia đình hay tình bạn thông thường, mà dựa... |
-| 2-073 | 2 | `2.08#5 – 2.08#6` | 2 | 19.4 | `t66_a2_33_mona_fandey` | ⏳ | Mona Fandey đóng vai trò là trung tâm phát ra mệnh lệnh, còn hai người đàn ông kia trở thành cá... |
-| 2-074 | 2 | `2.08#7` | 1 | 11.2 | `t66_a2_34_affandi` | ⏳ | Trong trường hợp này, Mohamad Nor Affandi đóng vai trò củng cố niềm tin tâm linh bằng các nghi... |
-| 2-075 | 2 | `2.08#8 – 2.08#9` | 2 | 18.3 | `t66_a2_35_juraimi` | ⏳ | Còn Juraimi Hussin, với tư cách là người làm công lâu năm, lại bị trói buộc bởi sự phụ thuộc ki... |
-| 2-076 | 2 | `2.08#10` | 1 | 10.7 | `t66_a2_36_ulu_dong` | ⏳ | Chính cấu trúc này đã giúp họ thực hiện trót lọt kế hoạch dụ dỗ nạn nhân đến ngôi nhà hẻo lánh... |
-| 2-077 | 2 | `2.08#11` | 1 | 8.7 | `t66_a2_37_tuy_nhi_n` | ⏳ | Tuy nhiên, sự gắn kết dựa trên lợi ích và nỗi sợ hãi luôn chứa đựng mầm mống của sự phản bội ng... |
-| 3-078 | 3 | `3.02#1` | 1 | 11.2 | `t66_a3_01_ulu_dong` | ⏳ | Sau khi lệnh bắt giữ được thực thi tại Wangsa Maju và dấu tích nạn nhân được tìm thấy dưới lớp... |
-| 3-079 | 3 | `3.02#2 – 3.02#3` | 2 | 15.2 | `t66_a3_02_b_n_b` | ⏳ | Bốn bức tường cách âm trở thành đấu trường cân não giữa các điều tra viên dày dạn kinh nghiệm v... |
-| 3-080 | 3 | `3.02#4` | 1 | 9.4 | `t66_a3_03_m_i_ng` | ⏳ | Mỗi người trong số họ mang một cấu trúc tâm lý khác nhau, đòi hỏi cơ quan điều tra phải áp dụng... |
-| 3-081 | 3 | `3.02#5 – 3.02#6` | 2 | 15.5 | `t66_a3_04_mona_fandey` | ⏳ | Nếu như Juraimi nhanh chóng bộc lộ sự dao động trước áp lực pháp lý, thì vợ chồng Mona Fandey l... |
-| 3-082 | 3 | `3.02#7` | 1 | 7.7 | `t66_a3_05_ch_nh_th` | ⏳ | Chính thái độ thách thức đó đã buộc đội ngũ điều tra phải kiên nhẫn bóc tách từng lớp ngụy biện... |
-| 3-083 | 3 | `3.04#1 – 3.04#2` | 2 | 16.8 | `t66_a3_06_mona_fandey` | ⏳ | Khi đối diện với ba đối tượng cùng lúc, nguyên tắc tối thượng của chúng tôi là phải chia rẽ liê... |
-| 3-084 | 3 | `3.04#3` | 1 | 11.1 | `t66_a3_07_juraimi` | ⏳ | Bằng cách đặt ra những câu hỏi đánh thẳng vào nỗi sợ hãi bị bỏ rơi và trách nhiệm cá nhân, chún... |
-| 3-085 | 3 | `3.04#4 – 3.04#5` | 2 | 16.1 | `t66_a3_08_mona_fandey` | ⏳ | Ngược lại, đối với Mona Fandey, mọi sự đe dọa thông thường đều hoàn toàn vô nghĩa trước cái tôi... |
-| 3-086 | 3 | `3.04#6` | 1 | 10.0 | `t66_a3_09_mona_fandey` | ⏳ | Càng nói nhiều để chứng tỏ tầm quan trọng của bản thân, Mona Fandey càng tự để lộ ra những mâu... |
-| 3-087 | 3 | `3.04#7 – 3.04#8` | 2 | 20.8 | `t66_a3_10_mona_fandey` | ⏳ | Khi những biên bản giao dịch ngân hàng của Datuk Mazlan và kết quả giám định hiện trường được đ... |
-| 3-088 | 3 | `3.04#9` | 1 | 8.8 | `t66_a3_11_b_ta_s` | ⏳ | Bà ta sử dụng ánh mắt sắc lạnh và những câu nói mang tính ám thị như thể đang cố gắng thiết lập... |
-| 3-089 | 3 | `3.04#10 – 3.04#11` | 2 | 21.2 | `t66_a3_12_courtroom` | ⏳ | Đối với một điều tra viên, đây chính là dấu hiệu rõ ràng nhất của một nhân cách không biết hối... |
-| 3-090 | 3 | `3.05#1` | 1 | 9.8 | `t66_a3_13_narcissistic_mirror` | ⏳ | Trong khoảnh khắc đối diện với chứng cứ không thể chối cãi, cơ chế phòng vệ của một nhân cách á... |
-| 3-091 | 3 | `3.05#2 – 3.05#3` | 2 | 21.0 | `t66_a3_14_thay_v_s` | ⏳ | Thay vì sụp đổ hay tỏ ra ăn năn hối lỗi, đối tượng thường kích hoạt trạng thái phủ nhận thực tế... |
-| 3-092 | 3 | `3.05#4` | 1 | 9.2 | `t66_a3_15_mona_fandey` | ⏳ | Trong suốt quá trình thẩm vấn và xét xử, Mona Fandey không hề bộc lộ sự hoảng loạn thông thường... |
-| 3-093 | 3 | `3.05#5 – 3.05#6` | 2 | 18.0 | `t66_a3_16_courtroom` | ⏳ | Ngược lại, bà ta chuyển hóa toàn bộ sự căng thẳng thành một màn trình diễn trước công chúng để... |
-| 3-094 | 3 | `3.05#7` | 1 | 8.4 | `t66_a3_17_b_ta_m` | ⏳ | Bà ta mỉm cười tươi tắn, vẫy tay chào các phóng viên như thể phiên tòa xét xử tội giết người là... |
-| 3-095 | 3 | `3.05#8 – 3.05#9` | 2 | 19.5 | `t66_a3_18_press_cameras` | ⏳ | Mỗi bộ trang phục bà ta chọn mặc đến tòa đều mang màu sắc rực rỡ, kiểu dáng thời thượng, thu hú... |
-| 3-096 | 3 | `3.05#10` | 1 | 10.1 | `t66_a3_19_mona_fandey` | ⏳ | Bằng cách biến phòng xử án thành sân khấu cá nhân, Mona Fandey đã tự tạo ra một lớp vỏ bọc tâm... |
-| 3-097 | 3 | `3.05#11 – 3.06#1` | 2 | 17.4 | `t66_a3_20_courtroom` | ⏳ | Đây chính là đỉnh cao của sự lệch lạc nhận thức, nơi ranh giới giữa thực tại pháp lý và sân khấ... |
-| 3-098 | 3 | `3.06#2` | 1 | 8.6 | `t66_a3_21_h_ng_tr` | ⏳ | Hàng trăm người dân và phóng viên chen chúc nhau chỉ để được nhìn tận mắt người phụ nữ từng là... |
-| 3-099 | 3 | `3.06#3 – 3.06#4` | 2 | 11.8 | `t66_a3_22_mona_fandey` | ⏳ | Khi Mona Fandey bước xuống, không ai thấy một chút sợ hãi nào trên gương mặt bà ta. Bà ta cười... |
-| 3-100 | 3 | `3.06#5` | 1 | 9.4 | `t66_a3_23_c_nh_t` | ⏳ | Cảnh tượng đó khiến nhiều người cảm thấy ớn lạnh vì sự tương phản quá lớn giữa tính chất nghiêm... |
-| 3-101 | 3 | `3.07#1 – 3.07#2` | 2 | 18.9 | `t66_a3_24_mona_fandey` | ⏳ | Hiện tượng công chúng đổ xô đi xem và báo chí liên tục đăng tải hình ảnh của Mona Fandey phản á... |
-| 3-102 | 3 | `3.07#3` | 1 | 11.1 | `t66_a3_25_ch_nh_hi` | ⏳ | Chính hiệu ứng hào quang ngược này đã tạo ra một điểm mù nguy hiểm, khiến nhiều người quên mất... |
-| 3-103 | 3 | `3.07#4 – 3.08#1` | 2 | 22.4 | `t66_a3_26_mona_fandey` | ⏳ | Nạn nhân Datuk Mazlan Idris cũng từng rơi vào đúng điểm mù đó khi ông tin rằng sự nổi tiếng và... |
-| 3-104 | 3 | `3.08#2` | 1 | 8.1 | `t66_a3_27_trong_t_m` | ⏳ | Trong tâm lý học truyền thông, hiện tượng này tạo ra sự phân tâm nguy hiểm, làm lu mờ nỗi đau t... |
-| 3-105 | 3 | `3.08#3 – 3.08#4` | 2 | 18.5 | `t66_a3_28_mona_fandey` | ⏳ | Mona Fandey hiểu rất rõ sức mạnh của ống kính máy ảnh và biết cách tận dụng nó để biến mình thà... |
-| 3-106 | 3 | `3.08#5` | 1 | 9.5 | `t66_a3_29_nh_ng_ng` | ⏳ | Nhưng đằng sau lớp mặt nạ tự tin thái quá ấy, thực chất là một cái tôi đang hoảng loạn tìm cách... |
-| 3-107 | 3 | `3.08#6 – 3.08#7` | 2 | 16.1 | `t66_a3_30_mona_fandey` | ⏳ | Những người mắc chứng ái kỷ kịch nghệ thường sợ bị lãng quên còn hơn cả việc bị trừng phạt. Đối... |
-| 3-108 | 3 | `3.08#8` | 1 | 8.8 | `t66_a3_31_l_l_do` | ⏳ | Đó là lý do vì sao trong suốt nhiều tháng diễn ra phiên tòa, bà ta luôn giữ phong thái như một... |
-| 3-109 | 3 | `3.08#9 – 3.08#10` | 2 | 18.4 | `t66_a3_32_enigmatic_smile` | ⏳ | Thái độ đó không chỉ gây sốc cho gia đình nạn nhân mà còn khiến các thẩm phán và luật sư phải n... |
-| 4-110 | 4 | `4.02#1` | 1 | 10.1 | `t66_a4_01_mona_fandey` | ⏳ | Dù vở kịch mà Mona Fandey dựng lên bên ngoài phòng xử án có công phu đến đâu, sự thật khách qua... |
-| 4-111 | 4 | `4.02#2 – 4.02#3` | 2 | 20.5 | `t66_a4_02_ulu_dong` | ⏳ | Phiên tòa lịch sử khai mạc ngày mười hai tháng chín năm một nghìn chín trăm chín mươi bốn đã lậ... |
-| 4-112 | 4 | `4.02#4` | 1 | 8.6 | `t66_a4_03_courtroom` | ⏳ | Đến ngày mười tám tháng mười hai cùng năm, hồ sơ chính thức được chuyển lên Tòa án Tối cao để x... |
-| 4-113 | 4 | `4.02#5 – 4.04#1` | 2 | 23.9 | `t66_a4_04_nh_ng_l` | ⏳ | Những lập luận bào chữa dựa trên yếu tố tâm linh hay sự phủ nhận trách nhiệm đều lần lượt sụp đ... |
-| 4-114 | 4 | `4.04#2` | 1 | 9.1 | `t66_a4_05_mazlan_idris` | ⏳ | Thứ nhất là dấu vết tài chính không thể chối cãi từ số tiền gần ba trăm nghìn ringgit mà Datuk... |
-| 4-115 | 4 | `4.04#3 – 4.04#4` | 2 | 18.9 | `t66_a4_06_mona_fandey` | ⏳ | Thứ hai là hàng loạt tài sản giá trị lớn mà Mona Fandey và chồng đã mua sắm ngay sau ngày định... |
-| 4-116 | 4 | `4.04#5` | 1 | 9.4 | `t66_a4_07_ritual_house` | ⏳ | Lớp bê tông mới đổ cùng những vật chứng thu giữ được tại hiện trường khớp hoàn toàn với lời kha... |
-| 4-117 | 4 | `4.04#6 – 4.04#7` | 2 | 17.4 | `t66_a4_08_occult_charm` | ⏳ | Không có bất kỳ phép màu hay bùa chú nào ở đây cả, chỉ có một cái bẫy được giăng sẵn để chiếm đ... |
-| 4-118 | 4 | `4.04#8` | 1 | 8.5 | `t66_a4_09_b_n_n` | ⏳ | Bản án tử hình bằng hình thức treo cổ được tuyên đọc trước sự chứng kiến của hàng trăm phóng vi... |
-| 4-119 | 4 | `4.04#9 – 4.04#10` | 2 | 16.2 | `t66_a4_10_ph_n_quy` | ⏳ | Phán quyết này được đánh giá là hoàn toàn tương xứng với mức độ tàn nhẫn và tính chất có chủ đí... |
-| 4-120 | 4 | `4.04#11` | 1 | 7.4 | `t66_a4_11_nhi_u_ng` | ⏳ | Nhiều người thân của nạn nhân đã bật khóc vì công lý cuối cùng cũng được thực thi sau gần hai n... |
-| 4-121 | 4 | `4.05#1 – 4.05#2` | 2 | 18.9 | `t66_a4_12_mona_fandey` | ⏳ | Thái độ của Mona Fandey ngay tại thời điểm nghe tuyên án tử hình bằng hình thức treo cổ là một... |
-| 4-122 | 4 | `4.05#3` | 1 | 8.5 | `t66_a4_13_mona_fandey` | ⏳ | Tuy nhiên, Mona Fandey vẫn giữ nguyên nụ cười bí ẩn trên môi và không hề tỏ ra hối hận về những... |
-| 4-123 | 4 | `4.05#4 – 4.05#5` | 2 | 20.0 | `t66_a4_14_courtroom` | ⏳ | Điều này cho thấy hệ thống tự bào chữa và ảo tưởng về sự bất khả xâm phạm của bà ta đã ăn sâu đ... |
-| 4-124 | 4 | `4.06#1` | 1 | 10.9 | `t66_a4_15_mazlan_idris` | ⏳ | Đối với gia đình của Datuk Mazlan Idris và người dân bang Pahang, bản án được tuyên vào tháng h... |
-| 4-125 | 4 | `4.06#2 – 4.06#3` | 2 | 19.6 | `t66_a4_16_courtroom` | ⏳ | Họ đã phải chờ đợi gần hai năm trời trong sự đau đớn và phẫn nộ khi chứng kiến những kẻ gây án... |
-| 4-126 | 4 | `4.07#1` | 1 | 8.1 | `t66_a4_17_b_n_n` | ⏳ | Bản án sơ thẩm năm một nghìn chín trăm chín mươi lăm chưa phải là dấu chấm hết cho hành trình p... |
-| 4-127 | 4 | `4.07#2 – 4.07#3` | 2 | 17.3 | `t66_a4_18_c_c_lu` | ⏳ | Các luật sư bào chữa đã liên tục đệ đơn kháng cáo lên Tòa Phúc thẩm và sau đó là Tòa Liên bang... |
-| 4-128 | 4 | `4.07#4` | 1 | 8.1 | `t66_a4_19_pahang` | ⏳ | Ngày bốn tháng tư năm hai nghìn lẻ một, Hội đồng Ân xá bang Pahang chính thức bác bỏ đơn xin ân... |
-| 4-129 | 4 | `4.07#5 – 4.07#6` | 2 | 15.5 | `t66_a4_20_kajang_prison` | ⏳ | Mọi cánh cửa pháp lý đã hoàn toàn khép lại, dẫn đến một buổi sáng định mệnh tại nhà tù Kajang.... |
-| 4-130 | 4 | `4.07#7` | 1 | 10.1 | `t66_a4_21_mona_fandey` | ⏳ | Không ít người đặt câu hỏi rằng liệu trong những ngày cuối cùng sau song sắt, Mona Fandey có từ... |
-| 4-131 | 4 | `4.07#8 – 4.08#1` | 2 | 22.9 | `t66_a4_22_c_u_tr` | ⏳ | Câu trả lời chỉ thực sự lộ diện vào rạng sáng ngày thi hành án, qua một câu nói ngắn gọn nhưng... |
-| 4-132 | 4 | `4.08#2` | 1 | 11.0 | `t66_a4_23_ulu_dong` | ⏳ | Từ việc lần theo dấu vết dòng tiền ngân hàng, bắt giữ nghi phạm tại Wangsa Maju, cho đến việc k... |
-| 4-133 | 4 | `4.08#3 – 4.08#4` | 2 | 17.7 | `t66_a4_24_ch_nh_s` | ⏳ | Chính sự chặt chẽ của khoa học hình sự đã bác bỏ hoàn toàn những lời biện hộ mang màu sắc mê tí... |
-| 4-134 | 4 | `4.08#5` | 1 | 8.7 | `t66_a4_25_mona_fandey` | ⏳ | Bên cạnh giá trị pháp lý, hồ sơ Mona Fandey còn tạo ra một làn sóng thức tỉnh mạnh mẽ trong xã... |
-| 4-135 | 4 | `4.08#6 – 4.08#7` | 2 | 18.9 | `t66_a4_26_occult_charm` | ⏳ | Nhiều người bắt đầu nhìn nhận lại niềm tin mù quáng vào các thầy bùa tự phong và những lời hứa... |
-| 4-136 | 4 | `4.08#8` | 1 | 9.1 | `t66_a4_27_ulu_dong` | ⏳ | Dù thời gian đã trôi qua nhiều thập kỷ, bài học từ ngôi nhà tại Ulu Dong vẫn còn nguyên giá trị... |
-| 5-137 | 5 | `5.02#1 – 5.02#2` | 2 | 20.7 | `t66_a5_01_mona_fandey` | ⏳ | Rạng sáng ngày hai tháng mười một năm hai nghìn lẻ một, tại nhà tù Kajang thuộc bang Selangor,... |
-| 5-138 | 5 | `5.02#3` | 1 | 10.3 | `t66_a5_02_mona_fandey` | ⏳ | Khi đó, Mona Fandey mới bốn mươi lăm tuổi, khép lại cuộc đời đầy biến động từ một ca sĩ nhạc po... |
-| 5-139 | 5 | `5.02#4 – 5.02#5` | 2 | 17.8 | `t66_a5_03_ritual_house` | ⏳ | Từ ánh đèn rực rỡ của sân khấu âm nhạc đến căn phòng biệt giam lạnh lẽo, hành trình của bà ta l... |
-| 5-140 | 5 | `5.02#6` | 1 | 8.6 | `t66_a5_04_gallows_shadow` | ⏳ | Trước khi bước lên giá treo cổ, câu nói cuối cùng được ghi nhận của bà ta là Aku takkan mati, c... |
-| 5-141 | 5 | `5.02#7 – 5.02#8` | 2 | 19.5 | `t66_a5_05_narcissistic_mirror` | ⏳ | Câu nói ấy vang lên như một lời khẳng định cuối cùng của một cái tôi ái kỷ cực đoan, tin rằng d... |
-| 5-142 | 5 | `5.02#9` | 1 | 9.5 | `t66_a5_06_mona_fandey` | ⏳ | Mona Fandey muốn biến khoảnh khắc kết thúc cuộc đời mình thành một huyền thoại đen tối để công... |
-| 5-143 | 5 | `5.02#10 – 5.02#11` | 2 | 15.5 | `t66_a5_07_th_c_t` | ⏳ | Thực tế lịch sử đã chứng minh rằng tên tuổi của bà ta thực sự trở thành một phần trong những câ... |
-| 5-144 | 5 | `5.02#12 – 5.02#13` | 2 | 19.8 | `t66_a5_08_mona_fandey` | ⏳ | Sự kết thúc của Mona Fandey tại nhà tù Kajang là dấu chấm hết cho một vở kịch quyền lực đen tối... |
-| 5-145 | 5 | `5.03#1` | 1 | 12.4 | `t66_a5_09_mona_fandey` | ⏳ | Từ hồ sơ nạn nhân học của Datuk Mazlan Idris và quỹ đạo leo thang ảo tưởng của Mona Fandey, các... |
-| 5-146 | 5 | `5.03#2` | 1 | 9.3 | `t66_a5_10_ritual_house` | ⏳ | Thứ nhất, hãy tuyệt đối cảnh giác với những lời hứa hẹn về đường tắt quyền lực, tài lộc hay sự... |
-| 5-147 | 5 | `5.03#3` | 1 | 8.6 | `t66_a5_11_m_i_th` | ⏳ | Mọi thành công bền vững đều đòi hỏi năng lực thực chất và thời gian tích lũy, không có phép màu... |
-| 5-148 | 5 | `5.03#4` | 1 | 12.0 | `t66_a5_12_b_t_k` | ⏳ | Bất kỳ ai yêu cầu bạn phải tách biệt khỏi gia đình, giữ bí mật tuyệt đối và mang theo số lượng... |
-| 5-149 | 5 | `5.03#5` | 1 | 9.5 | `t66_a5_13_khi_i_ph` | ⏳ | Khi đối phương cố tình tạo ra cảm giác cấp bách hoặc đe dọa về mặt tâm linh để ép bạn giao tài... |
-| 5-150 | 5 | `5.03#6` | 1 | 8.0 | `t66_a5_14_s_t_nh` | ⏳ | Sự tỉnh táo trước những lời mời gọi siêu nhiên chính là bước phòng vệ đầu tiên giúp bạn không t... |
-| 5-151 | 5 | `5.03#7` | 1 | 9.6 | `t66_a5_15_th_hai_ng` | ⏳ | Thứ hai, đừng bao giờ để vẻ ngoài hào nhoáng, danh tiếng quá khứ hay sự tự tin thái quá của một... |
-| 5-152 | 5 | `5.03#8` | 1 | 10.3 | `t66_a5_16_narcissistic_mirror` | ⏳ | Những kẻ mang nhân cách ái kỷ kịch nghệ rất giỏi trong việc xây dựng hình ảnh quyền năng để đán... |
-| 5-153 | 5 | `5.03#9` | 1 | 7.9 | `t66_a5_17_h_th_ng` | ⏳ | Họ thường tạo ra một hào quang giả tạo khiến nạn nhân lầm tưởng rằng mình đang được tiếp cận vớ... |
-| 5-154 | 5 | `5.03#10` | 1 | 7.6 | `t66_a5_18_h_y_lu` | ⏳ | Hãy luôn kiểm chứng năng lực và động cơ thực sự của bất kỳ ai trước khi đặt niềm tin hay trao đ... |
-| 5-155 | 5 | `5.03#11` | 1 | 7.2 | `t66_a5_19_s_ho_i` | ⏳ | Sự hoài nghi lành mạnh trước những lời hứa hẹn quá mức luôn là công cụ tự vệ hiệu quả nhất tron... |
-| 5-156 | 5 | `5.03#12` | 1 | 11.9 | `t66_a5_20_th_ba_khi` | ⏳ | Thứ ba, khi nhận thấy một mối quan hệ bắt đầu xuất hiện dấu hiệu kiểm soát tâm lý, cô lập không... |
-| 5-157 | 5 | `5.03#13` | 1 | 8.3 | `t66_a5_21_ng_bao_gi` | ⏳ | Đừng bao giờ cố gắng tự giải quyết một mình khi đối phương bắt đầu đưa ra những yêu cầu vượt qu... |
-| 5-158 | 5 | `5.03#14` | 1 | 6.2 | `t66_a5_22_s_im_l` | ⏳ | Sự im lặng và cam chịu chỉ khiến bạn lún sâu hơn vào mạng lưới thao túng mà kẻ xấu đã giăng sẵn... |
-| 5-159 | 5 | `5.03#15` | 1 | 8.9 | `t66_a5_23_h_y_chia` | ⏳ | Hãy chia sẻ thông tin với người thân đáng tin cậy hoặc trình báo cơ quan chức năng trước khi bạ... |
-| 5-160 | 5 | `5.03#16` | 1 | 9.4 | `t66_a5_24_s_minh_b` | ⏳ | Sự minh bạch trong các mối quan hệ và khả năng kiểm chứng thông tin là hai vũ khí quan trọng nh... |
-| 5-161 | 5 | `5.03#17` | 1 | 8.4 | `t66_a5_25_ng_l_ng` | ⏳ | Đừng để lòng tham nhất thời hay nỗi sợ hãi mơ hồ trở thành cánh cửa mở đường cho những kẻ thao... |
-| 5-162 | 5 | `5.03#18` | 1 | 7.3 | `t66_a5_26_m_i_quy` | ⏳ | Mỗi quyết định tỉnh táo hôm nay chính là sự bảo đảm an toàn cho tương lai của chính bạn và nhữn... |
-| 5-163 | 5 | `5.04#1` | 1 | 12.5 | `t66_a5_27_mona_fandey` | ⏳ | Hồ sơ Mona Fandey là một lời nhắc nhở đắt giá rằng cái ác không phải lúc nào cũng xuất hiện dướ... |
-| 5-164 | 5 | `5.04#2` | 1 | 11.1 | `t66_a5_28_m_i_h` | ⏳ | Mỗi hành trình giải mã tâm lý tội phạm cùng Amber Eyes không nhằm khơi gợi nỗi sợ hãi, mà để th... |
-| 5-165 | 5 | `5.04#3` | 1 | 9.9 | `t66_a5_29_mona_fandey` | ⏳ | Vụ án Mona Fandey cho thấy khi con người đánh mất sự tỉnh táo trước tham vọng và niềm tin mù qu... |
-| 5-166 | 5 | `5.04#4` | 1 | 9.5 | `t66_a5_30_s_t_nh` | ⏳ | Sự tỉnh táo trước cám dỗ của quyền lực và lòng tin đặt đúng chỗ chính là lá chắn vững chắc nhất... |
-| 5-167 | 5 | `5.04#5` | 1 | 9.4 | `t66_a5_31_ng_bao_gi` | ⏳ | Đừng bao giờ trao quyền kiểm soát cuộc đời, tài sản hay lý trí của bạn vào tay bất kỳ ai nhân d... |
-| 5-168 | 5 | `5.04#6` | 1 | 5.4 | `t66_a5_32_c_m_n` | ⏳ | Cảm ơn quý vị khán giả đã luôn đồng hành cùng kênh trong từng tập hồ sơ chuyên sâu. |
-| 5-169 | 5 | `5.04#7` | 1 | 4.5 | `t66_a5_33_xin_ch_o` | ⏳ | Xin chào và hẹn gặp lại quý vị trong những hành trình tiếp theo. |
+| 1-001 | 1 | `1.02#1 – 1.02#2` | 2 | 14.2 | `t66_a1_01_dark_corridor_of_power_half_lit` | ⏳ | Hành lang quyền lực chìm trong bóng tối, chỉ một vệt sáng hẹp; la bàn vỡ trên bàn tối, kim xoay vô định. |
+| 1-002 | 1 | `1.02#3` | 1 | 11.3 | `t66_a1_02_pahang_rainforest_hills_1993_dusk` | ⏳ | Đồi rừng nhiệt đới Pahang lúc chạng vạng năm 1993. |
+| 1-003 | 1 | `1.02#4` | 1 | 9.9 | `t66_a1_03_scales_tilting_under_shadowed_crown` | ⏳ | Cán cân nghiêng dưới bóng một vương miện. |
+| 1-004 | 1 | `1.02#5` | 1 | 10.4 | `t66_a1_04_stage_microphone_beside_ritual_incense` | ⏳ | Micro sân khấu đặt cạnh lư trầm nghi lễ. |
+| 1-005 | 1 | `1.02#6` | 1 | 9.3 | `t66_a1_05_rainy_malaysian_town_long_years` | ⏳ | Thị trấn Malaysia trong mưa, những năm dài bất an. |
+| 1-006 | 1 | `1.02#7 – 1.02#8` | 2 | 18.1 | `t66_a1_06_courthouse_steps_red_carpet_contrast` | ⏳ | Bậc thềm tòa án trải ánh đèn như thảm đỏ; con đường Pahang tháng bảy, thời gian như quay ngược. |
+| 1-007 | 1 | `1.02#9 – 1.02#10` | 2 | 18.4 | `t66_a1_07_politician_silhouette_window_ambition` | ⏳ | Hội trường lập pháp bang Pahang với một ghế trống; bóng một chính khách đứng nhìn ra cửa sổ, đầy khát vọng. |
+| 1-008 | 1 | `1.02#11` | 1 | 9.9 | `t66_a1_08_campaign_rally_crowd_1990s_night` | ⏳ | Đám đông mít tinh chính trị thập niên 90 về đêm. |
+| 1-009 | 1 | `1.02#12 – 1.02#13` | 2 | 16.5 | `t66_a1_09_empty_office_desk_closed_diary` | ⏳ | Bàn làm việc bỏ trống, cuốn sổ công tác đóng kín; hiên nhà gia đình để đèn chờ suốt đêm. |
+| 1-010 | 1 | `1.02#14 – 1.02#15` | 2 | 15.3 | `t66_a1_10_empty_carport_familiar_road` | ⏳ | Chỗ đỗ xe trống, con đường quen không bóng xe; nỗi bất an lan rộng. |
+| 1-011 | 1 | `1.04#1 – 1.04#2` | 2 | 17.0 | `t66_a1_11_police_station_night_first_hours` | ⏳ | Đồn cảnh sát về đêm trong những giờ đầu tiên; lịch trình chính khách thay đổi liên tục, chưa ai báo động. |
+| 1-012 | 1 | `1.04#3` | 1 | 10.4 | `t66_a1_12_raub_party_men_at_police_counter` | ⏳ | Chi bộ đảng huyện Raub trình báo cảnh sát. |
+| 1-013 | 1 | `1.04#4` | 1 | 8.2 | `t66_a1_13_detective_desk_lamp_files` | ⏳ | Bàn điều tra viên dưới đèn bàn, hồ sơ chất chồng. |
+| 1-014 | 1 | `1.04#5 – 1.04#6` | 2 | 17.6 | `t66_a1_14_bank_vault_cash_bundles_brown_paper` | ⏳ | Những bó tiền gói giấy nâu trong ngân hàng. |
+| 1-015 | 1 | `1.04#7` | 1 | 11.0 | `t66_a1_15_money_trail_dirt_road_ulu_dong` | ⏳ | Dòng tiền dẫn về con đường đất vùng Ulu Dong. |
+| 1-016 | 1 | `1.04#8 – 1.04#9` | 2 | 16.2 | `t66_a1_16_woman_silhouette_behind_beaded_curtain` | ⏳ | Bóng người phụ nữ sau tấm rèm hạt cườm; sân khấu cũ với ánh đèn tắt dần. |
+| 1-017 | 1 | `1.04#10 – 1.04#11` | 2 | 16.7 | `t66_a1_17_bomoh_ritual_table_limes_incense` | ⏳ | Cặp vợ chồng rời cửa sau sân khấu bước vào bóng tối; bàn lễ của thầy bùa với chanh, hoa và trầm hương. |
+| 1-018 | 1 | `1.04#12` | 1 | 9.9 | `t66_a1_18_politician_car_headlights_toward_jungle` | ⏳ | Xe chính khách rọi đèn về phía khu rừng. |
+| 1-019 | 1 | `1.05#1 – 1.05#2` | 2 | 16.7 | `t66_a1_19_old_tv_glowing_in_dark_living_room` | ⏳ | Hàng xóm đứng sững trước cửa nhà; chiếc tivi cũ sáng trong phòng khách tối. |
+| 1-020 | 1 | `1.05#3` | 1 | 8.8 | `t66_a1_20_glamour_gown_hanging_beside_charms` | ⏳ | Váy sân khấu lấp lánh treo cạnh túi bùa. |
+| 1-021 | 1 | `1.05#4 – 1.05#5` | 2 | 14.0 | `t66_a1_21_luxury_cars_arriving_at_gate_night` | ⏳ | Những vị khách giàu có lặng lẽ tìm đến; ngôi nhà xây dở biệt lập ở Ulu Dong về đêm. |
+| 1-022 | 1 | `1.05#6 – 1.05#7` | 2 | 13.4 | `t66_a1_22_house_hidden_behind_tree_line_gate` | ⏳ | Ngôi nhà khuất sau rặng cây, cánh cổng nuốt bóng xe. |
+| 1-023 | 1 | `1.05#8 – 1.05#9` | 2 | 16.5 | `t66_a1_23_villagers_turning_away_veil_of_fear` | ⏳ | Dân làng quay mặt đi, nỗi sợ thành bức màn che. |
+| 1-024 | 1 | `1.06#1` | 1 | 10.2 | `t66_a1_24_two_shadows_merging_power_and_ego` | ⏳ | Hai bóng người hòa vào nhau: tham vọng và ái kỷ. |
+| 1-025 | 1 | `1.06#2` | 1 | 10.2 | `t66_a1_25_kuala_lumpur_elite_car_talisman` | ⏳ | Kuala Lumpur đầu thập niên 90, niềm tin truyền thống trong giới tinh hoa. |
+| 1-026 | 1 | `1.06#3 – 1.06#4` | 2 | 14.5 | `t66_a1_26_chess_board_politics_pressure` | ⏳ | Bàn cờ chính trị và nỗi sợ mất vị thế; màn sương che lấp lý trí khi khát khao quyền lực. |
+| 1-027 | 1 | `1.06#5 – 1.06#6` | 2 | 16.2 | `t66_a1_27_blind_spot_doorway_controller_enters` | ⏳ | Kẻ thao túng bước vào điểm mù; sợi dây vô hình của niềm tin trói buộc. |
+| 1-028 | 1 | `1.06#7 – 1.06#8` | 2 | 16.5 | `t66_a1_28_open_gate_seasoned_man_walks_in` | ⏳ | Người đàn ông tự bước qua cánh cổng mở, rào phòng vệ gỡ bỏ. |
+| 1-029 | 1 | `1.07#1` | 1 | 9.6 | `t66_a1_29_news_crowd_outside_shophouse` | ⏳ | Người dân xúm quanh tin tức thời sự. |
+| 1-030 | 1 | `1.07#2` | 1 | 9.6 | `t66_a1_30_mist_over_charms_and_songkok` | ⏳ | Thế giới ngầm của bùa chú và quyền lực. |
+| 1-031 | 1 | `1.07#3 – 1.07#4` | 2 | 15.9 | `t66_a1_31_mist_parting_to_reveal_cold_plan` | ⏳ | Sương tan để lộ kế hoạch lạnh lùng sau vỏ bọc. |
+| 1-032 | 1 | `1.08#1 – 1.08#2` | 2 | 17.0 | `t66_a1_32_network_of_lanterns_spreading` | ⏳ | Lời đồn lan trong giới làm ăn; mạng lưới truyền miệng lan rộng như chuỗi đèn. |
+| 1-033 | 1 | `1.08#3` | 1 | 9.6 | `t66_a1_33_amulet_pouch_given_in_hands` | ⏳ | Lá bùa hộ mệnh trao vào tay khách. |
+| 1-034 | 1 | `1.08#4` | 1 | 9.3 | `t66_a1_34_politician_alone_in_party_meeting_room` | ⏳ | Chính khách một mình trong phòng họp đảng đầy áp lực. |
+| 1-035 | 1 | `1.08#5 – 1.08#6` | 2 | 17.6 | `t66_a1_35_bomoh_woman_gesturing_ritual_promise` | ⏳ | Người phụ nữ hứa hẹn nghi lễ quyền lực tối thượng; ngón tay đặt lên môi và chiếc vali tiền. |
+| 1-036 | 1 | `1.08#7 – 1.08#8` | 2 | 17.0 | `t66_a1_36_man_alone_on_island_of_lamplight` | ⏳ | Nạn nhân cô lập trên ốc đảo ánh đèn, mất lưới an toàn. |
+| 1-037 | 1 | `1.08#9 – 1.08#10` | 2 | 15.6 | `t66_a1_37_leaving_bank_heading_to_raub` | ⏳ | Rời ngân hàng, hướng về huyện Raub; buổi tối định mệnh, không ai biết lịch trình. |
+| 1-038 | 1 | `1.08#11 – 1.08#12` | 2 | 17.3 | `t66_a1_38_two_weeks_rain_erasing_tracks` | ⏳ | Hai tuần mưa xóa dấu vết; sự phô trương để lại dấu vết dẫn đường. |
+| 2-039 | 2 | `2.02#1 – 2.02#2` | 2 | 15.9 | `t66_a2_01_young_singer_backstage_mirror_bulbs` | ⏳ | Ca sĩ trẻ trước gương hậu trường khao khát ánh hào quang; album đầu tay năm 1987 không tạo tiếng vang. |
+| 2-040 | 2 | `2.02#3 – 2.02#4` | 2 | 16.2 | `t66_a2_02_unsold_records_dusty_shop_corner` | ⏳ | Đĩa nhạc ế ẩm phủ bụi; ngọn lửa khát khao vẫn cháy bên trong. |
+| 2-041 | 2 | `2.02#5` | 1 | 9.1 | `t66_a2_03_curtain_opens_on_ritual_chamber` | ⏳ | Sân khấu khác: căn phòng nghi lễ bí ẩn. |
+| 2-042 | 2 | `2.02#6 – 2.02#7` | 2 | 16.2 | `t66_a2_04_three_silhouettes_spiritual_empire` | ⏳ | Giới thượng lưu cúi đầu trước nỗi sợ và niềm tin; ba bóng người dựng nên đế chế tâm linh giả tạo. |
+| 2-043 | 2 | `2.02#8` | 1 | 8.8 | `t66_a2_05_ancient_talismans_on_yellow_silk` | ⏳ | Những lá bùa và nghi lễ cổ xưa được quảng bá. |
+| 2-044 | 2 | `2.03#1 – 2.03#2` | 2 | 16.5 | `t66_a2_06_woman_center_of_empty_arena` | ⏳ | Mặt nạ sân khấu và chiếc hộp nhiều ngăn; thế giới là khán đài, bà ta ở trung tâm. |
+| 2-045 | 2 | `2.03#3 – 2.03#4` | 2 | 19.2 | `t66_a2_07_human_shadow_outweighed_by_cash` | ⏳ | Người khác chỉ còn là nguồn tiền trên bàn cân. |
+| 2-046 | 2 | `2.03#5` | 1 | 8.8 | `t66_a2_08_man_entering_house_with_briefcase` | ⏳ | Bước vào ngôi nhà Ulu Dong với vali tiền. |
+| 2-047 | 2 | `2.03#6 – 2.03#7` | 2 | 17.6 | `t66_a2_09_closed_circle_three_chairs_candle` | ⏳ | Lạnh lùng với người ngoài, gắn bó với người thân; hệ thống niềm tin khép kín với chồng và trợ lý. |
+| 2-048 | 2 | `2.03#8` | 1 | 11.0 | `t66_a2_10_dominant_shadow_over_two_figures` | ⏳ | Nhân cách thống trị áp đặt thế giới quan. |
+| 2-049 | 2 | `2.03#9` | 1 | 8.2 | `t66_a2_11_bubble_world_floating_in_jungle` | ⏳ | Bong bóng nhận thức tách biệt. |
+| 2-050 | 2 | `2.03#10` | 1 | 10.7 | `t66_a2_12_ritual_circle_traced_in_ash` | ⏳ | Nghi lễ tự bào chữa: vòng tròn khép kín. |
+| 2-051 | 2 | `2.03#11 – 2.03#12` | 2 | 17.0 | `t66_a2_13_calm_tea_cups_eerie_stillness` | ⏳ | Vẻ bình thản đáng sợ: chén trà còn ấm; thỏa mãn trước món đồ xa xỉ vừa chiếm đoạt. |
+| 2-052 | 2 | `2.05#1 – 2.05#2` | 2 | 16.7 | `t66_a2_14_local_police_station_corridor_turn` | ⏳ | Bước ngoặt đến từ đồn cảnh sát địa phương; trợ lý bị tạm giữ trên băng ghế đồn. |
+| 2-053 | 2 | `2.05#3` | 1 | 9.6 | `t66_a2_15_interview_room_nervous_hands` | ⏳ | Lời khai mâu thuẫn, đôi tay bồn chồn. |
+| 2-054 | 2 | `2.05#4` | 1 | 9.3 | `t66_a2_16_kuala_lumpur_night_shopping_couple` | ⏳ | Vợ chồng tiêu tiền đáng ngờ ở Kuala Lumpur. |
+| 2-055 | 2 | `2.05#5` | 1 | 12.1 | `t66_a2_17_new_mercedes_under_showroom_lights` | ⏳ | Xe sang Mercedes, trang sức, đất đai mua vội. |
+| 2-056 | 2 | `2.05#6` | 1 | 7.1 | `t66_a2_18_cash_slapped_on_glass_counter` | ⏳ | Thanh toán bằng tiền mặt trước mắt mọi người. |
+| 2-057 | 2 | `2.05#7 – 2.05#8` | 2 | 17.0 | `t66_a2_19_detectives_watching_from_parked_car` | ⏳ | Trinh sát theo dõi lối sống phô trương. |
+| 2-058 | 2 | `2.05#9` | 1 | 11.6 | `t66_a2_20_wangsa_maju_raid_police_lights` | ⏳ | Cảnh sát ập vào ngôi nhà ở Wangsa Maju. |
+| 2-059 | 2 | `2.05#10 – 2.05#11` | 2 | 15.9 | `t66_a2_21_fresh_cement_patch_storeroom` | ⏳ | Phong tỏa ngôi nhà xây dở ở Ulu Dong; lớp xi măng mới đổ trong nhà kho. |
+| 2-060 | 2 | `2.05#12` | 1 | 9.1 | `t66_a2_22_floodlights_forensic_team_night` | ⏳ | Đội kỹ thuật làm việc dưới đèn pha suốt nhiều giờ. |
+| 2-061 | 2 | `2.05#13 – 2.05#14` | 2 | 15.1 | `t66_a2_23_sealed_evidence_boxes_plain` | ⏳ | Bên dưới lớp bê tông lạnh lẽo là sự thật bi thảm; vật chứng được niêm phong cẩn thận. |
+| 2-062 | 2 | `2.05#15` | 1 | 9.1 | `t66_a2_24_investigation_room_red_string_board` | ⏳ | Vụ mất tích chuyển thành điều tra trọng án. |
+| 2-063 | 2 | `2.06#1` | 1 | 9.9 | `t66_a2_25_faint_lamp_through_jungle_night` | ⏳ | Ánh đèn leo lét giữa rừng đêm. |
+| 2-064 | 2 | `2.06#2` | 1 | 10.2 | `t66_a2_26_isolated_clearing_thick_foliage` | ⏳ | Khu đất thưa dân, cây cối bao bọc. |
+| 2-065 | 2 | `2.06#3 – 2.06#4` | 2 | 16.2 | `t66_a2_27_villagers_watching_from_distance` | ⏳ | Thiết bị phá bê tông được mang tới, cả vùng đông cứng; dân làng đứng từ xa nhìn vào. |
+| 2-066 | 2 | `2.07#1` | 1 | 11.3 | `t66_a2_28_tidy_interior_eerie_calm` | ⏳ | Sự bình thản lạnh người tại hiện trường. |
+| 2-067 | 2 | `2.07#2 – 2.07#3` | 2 | 14.0 | `t66_a2_29_overlapping_shadows_mo_signature` | ⏳ | Vỏ bọc nghi lễ che đậy vụ cướp; giao thoa giữa thủ đoạn và chữ ký tâm lý. |
+| 2-068 | 2 | `2.07#4 – 2.07#5` | 2 | 18.4 | `t66_a2_30_plank_bridge_into_dark_jungle` | ⏳ | Cô lập nạn nhân về thể chất lẫn tâm lý; dấu ấn: sân khấu hóa và nhu cầu khẳng định quyền lực. |
+| 2-069 | 2 | `2.08#1` | 1 | 9.9 | `t66_a2_31_puppet_strings_two_men` | ⏳ | Sự phục tùng tuyệt đối của chồng và trợ lý. |
+| 2-070 | 2 | `2.08#2 – 2.08#3` | 2 | 15.3 | `t66_a2_32_ritual_master_and_director` | ⏳ | Affandi am hiểu nghi lễ, Mona là linh hồn kịch bản; juraimi làm việc nặng và giữ hiện trường. |
+| 2-071 | 2 | `2.08#4 – 2.08#5` | 2 | 17.8 | `t66_a2_33_command_center_extended_arms` | ⏳ | Gắn kết dựa trên cấu trúc quyền lực lệch lạc; mona phát lệnh, hai người đàn ông là cánh tay nối dài. |
+| 2-072 | 2 | `2.08#6` | 1 | 10.4 | `t66_a2_34_ink_dissolving_in_ritual_water` | ⏳ | Ranh giới đạo đức hòa tan vào mục tiêu chung. |
+| 2-073 | 2 | `2.08#7` | 1 | 10.4 | `t66_a2_35_husband_sprinkling_ritual_water` | ⏳ | Affandi củng cố niềm tin bằng nghi thức truyền thống. |
+| 2-074 | 2 | `2.08#8` | 1 | 11.3 | `t66_a2_36_young_worker_under_looming_shadow` | ⏳ | Juraimi bị trói buộc bởi phụ thuộc kinh tế và nỗi sợ. |
+| 2-075 | 2 | `2.08#9` | 1 | 8.0 | `t66_a2_37_three_candles_in_triangle` | ⏳ | Tam giác tâm lý khép kín duy trì ảo tưởng. |
+| 2-076 | 2 | `2.08#10` | 1 | 11.3 | `t66_a2_38_secluded_house_ordinary_twilight` | ⏳ | Kế hoạch trót lọt, bên ngoài không dấu hiệu bất thường. |
+| 2-077 | 2 | `2.08#11` | 1 | 9.3 | `t66_a2_39_cracking_glass_triangle_betrayal` | ⏳ | Mầm mống phản bội trước áp lực pháp luật. |
+| 3-078 | 3 | `3.02#1` | 1 | 11.0 | `t66_a3_01_interrogation_corridor_doors` | ⏳ | Cuộc chiến chuyển vào phòng thẩm vấn. |
+| 3-079 | 3 | `3.02#2 – 3.02#3` | 2 | 15.1 | `t66_a3_02_puzzle_pieces_on_table` | ⏳ | Bốn bức tường cách âm, đấu trường cân não; mảnh ghép sự thật đặt lên bàn đối chất. |
+| 3-080 | 3 | `3.02#4 – 3.02#5` | 2 | 17.8 | `t66_a3_03_trembling_young_man_vs_calm_couple` | ⏳ | Ba bị can, ba cấu trúc tâm lý khác nhau; juraimi dao động, vợ chồng Mona bình tĩnh đáng kinh ngạc. |
+| 3-081 | 3 | `3.02#6 – 3.02#7` | 2 | 15.1 | `t66_a3_04_veils_peeled_under_lamp` | ⏳ | Niềm tin lệch lạc rằng không ai chạm tới được; kiên nhẫn bóc tách từng lớp ngụy biện. |
+| 3-082 | 3 | `3.04#1 – 3.04#2` | 2 | 17.3 | `t66_a3_05_wedge_splitting_three_stones` | ⏳ | Chia rẽ liên minh tâm lý; juraimi là mắt xích yếu nhất. |
+| 3-083 | 3 | `3.04#3` | 1 | 11.0 | `t66_a3_06_young_man_puppet_cut_strings` | ⏳ | Juraimi nhận ra mình bị lợi dụng làm vật thế thân. |
+| 3-084 | 3 | `3.04#4 – 3.04#5` | 2 | 16.7 | `t66_a3_07_giant_ego_shadow_in_small_room` | ⏳ | Cái tôi khổng lồ trước mọi đe dọa; để bà ta tự nói về quyền năng. |
+| 3-085 | 3 | `3.04#6` | 1 | 9.9 | `t66_a3_08_cracked_hourglass_and_cash` | ⏳ | Mâu thuẫn chết người về thời gian và nguồn tiền. |
+| 3-086 | 3 | `3.04#7` | 1 | 9.6 | `t66_a3_09_folder_and_evidence_bag_placed` | ⏳ | Biên bản ngân hàng và kết quả giám định đặt lên bàn. |
+| 3-087 | 3 | `3.04#8` | 1 | 9.6 | `t66_a3_10_silent_woman_turned_away` | ⏳ | Im lặng, trả lời vòng vo đầy thách thức. |
+| 3-088 | 3 | `3.04#9 – 3.04#10` | 2 | 17.8 | `t66_a3_11_piercing_gaze_in_shadow` | ⏳ | Ánh mắt sắc lạnh như muốn chiếm lại quyền lực; dấu hiệu nhân cách không biết hối cải. |
+| 3-089 | 3 | `3.04#11` | 1 | 12.4 | `t66_a3_12_evidence_fortress_locking_exits` | ⏳ | Dùng chứng cứ vật chất khóa chặt mọi đường lui. |
+| 3-090 | 3 | `3.05#1` | 1 | 9.6 | `t66_a3_13_mirror_armor_defense_mechanism` | ⏳ | Cơ chế phòng vệ ái kỷ hoạt động. |
+| 3-091 | 3 | `3.05#2` | 1 | 9.3 | `t66_a3_14_portrait_over_cracked_glass` | ⏳ | Phủ nhận thực tế để bảo vệ hình ảnh hoàn hảo. |
+| 3-092 | 3 | `3.05#3` | 1 | 12.4 | `t66_a3_15_three_defendants_dock_1994` | ⏳ | Ba bị cáo không nhận tội khi xét xử tháng 9/1994. |
+| 3-093 | 3 | `3.05#4 – 3.05#5` | 2 | 17.3 | `t66_a3_16_stage_beams_inside_courtroom` | ⏳ | Không hề hoảng loạn trước án tử; biến căng thẳng thành màn trình diễn. |
+| 3-094 | 3 | `3.05#6` | 1 | 10.2 | `t66_a3_17_colorful_outfit_stepping_from_van` | ⏳ | Bước ra từ xe thùng cảnh sát với trang phục rực rỡ. |
+| 3-095 | 3 | `3.05#7 – 3.05#8` | 2 | 18.4 | `t66_a3_18_waving_to_press_like_award_show` | ⏳ | Mỉm cười vẫy tay như lễ trao giải; mọi ống kính hướng về bộ trang phục thời thượng. |
+| 3-096 | 3 | `3.05#9` | 1 | 9.9 | `t66_a3_19_empty_dressing_room_ghost_star` | ⏳ | Nỗ lực tuyệt vọng giữ hình ảnh ngôi sao. |
+| 3-097 | 3 | `3.05#10` | 1 | 10.4 | `t66_a3_20_courtroom_with_stage_curtains` | ⏳ | Biến phòng xử án thành sân khấu cá nhân. |
+| 3-098 | 3 | `3.05#11` | 1 | 9.3 | `t66_a3_21_floor_split_court_and_stage` | ⏳ | Ranh giới thực tại và ảo tưởng bị xóa nhòa. |
+| 3-099 | 3 | `3.06#1 – 3.06#2` | 2 | 17.3 | `t66_a3_22_high_court_exterior_crowd_1994` | ⏳ | Bên ngoài Tòa án Tối cao cuối năm 1994; hàng trăm người dân và phóng viên chen chúc. |
+| 3-100 | 3 | `3.06#3 – 3.06#4` | 2 | 12.0 | `t66_a3_23_posing_amid_flashbulbs` | ⏳ | Bước xuống không chút sợ hãi; tạo dáng trước loạt ống kính chớp đèn. |
+| 3-101 | 3 | `3.06#5` | 1 | 9.3 | `t66_a3_24_onlooker_shiver_contrast` | ⏳ | Sự tương phản khiến nhiều người ớn lạnh. |
+| 3-102 | 3 | `3.07#1` | 1 | 8.8 | `t66_a3_25_kiosk_stacks_blank_pages` | ⏳ | Báo chí liên tục đăng hình ảnh của bà ta. |
+| 3-103 | 3 | `3.07#2` | 1 | 11.0 | `t66_a3_26_crowd_drawn_like_moths` | ⏳ | Xã hội vừa lên án vừa bị cuốn hút. |
+| 3-104 | 3 | `3.07#3` | 1 | 11.0 | `t66_a3_27_reverse_halo_blind_spot` | ⏳ | Hiệu ứng hào quang ngược tạo điểm mù. |
+| 3-105 | 3 | `3.07#4` | 1 | 11.8 | `t66_a3_28_politician_dazzled_by_aura` | ⏳ | Nạn nhân cũng từng rơi vào điểm mù đó. |
+| 3-106 | 3 | `3.08#1` | 1 | 10.4 | `t66_a3_29_wall_of_tv_sets_shop_window` | ⏳ | Truyền thông đưa tin từng bộ váy, nụ cười. |
+| 3-107 | 3 | `3.08#2 – 3.08#3` | 2 | 18.1 | `t66_a3_30_grieving_family_in_dim_room` | ⏳ | Nỗi đau thực sự của gia đình bị lu mờ; biết tận dụng sức mạnh ống kính. |
+| 3-108 | 3 | `3.08#4` | 1 | 9.1 | `t66_a3_31_waving_hand_before_stone_pillars` | ⏳ | Vẫy tay như khẳng định không bị khuất phục. |
+| 3-109 | 3 | `3.08#5` | 1 | 9.6 | `t66_a3_32_cracking_smiling_mask` | ⏳ | Đằng sau mặt nạ tự tin là cái tôi hoảng loạn. |
+| 3-110 | 3 | `3.08#6 – 3.08#7` | 2 | 16.2 | `t66_a3_33_fading_spotlight_villain_cape` | ⏳ | Sợ bị lãng quên hơn bị trừng phạt, thà làm phản diện lộng lẫy. |
+| 3-111 | 3 | `3.08#8` | 1 | 9.1 | `t66_a3_34_blowing_kisses_courthouse_seasons` | ⏳ | Phong thái minh tinh giao lưu người hâm mộ suốt nhiều tháng. |
+| 3-112 | 3 | `3.08#9` | 1 | 10.4 | `t66_a3_35_judges_bench_stunned_pause` | ⏳ | Thẩm phán và luật sư kinh ngạc trước sự chai lì. |
+| 3-113 | 3 | `3.08#10` | 1 | 8.5 | `t66_a3_36_flash_reflection_crescent_smile` | ⏳ | Mỗi nụ cười là tuyên ngôn ngầm. |
+| 4-114 | 4 | `4.02#1` | 1 | 10.2 | `t66_a4_01_outside_chaos_inside_evidence` | ⏳ | Bên ngoài là vở kịch, bên trong là chứng cứ khoa học. |
+| 4-115 | 4 | `4.02#2` | 1 | 9.6 | `t66_a4_02_historic_trial_opens_sept_1994` | ⏳ | Phiên tòa lịch sử khai mạc 12/9/1994. |
+| 4-116 | 4 | `4.02#3` | 1 | 11.3 | `t66_a4_03_raub_magistrate_court_1993` | ⏳ | Phiên điều trần sơ bộ tại Tòa Sơ thẩm Raub. |
+| 4-117 | 4 | `4.02#4 – 4.02#5` | 2 | 17.3 | `t66_a4_04_case_file_up_marble_staircase` | ⏳ | Hồ sơ chuyển lên Tòa án Tối cao; lập luận bào chữa tâm linh sụp đổ. |
+| 4-118 | 4 | `4.04#1` | 1 | 15.2 | `t66_a4_05_prosecutor_before_string_board` | ⏳ | Công tố chứng minh liên kết động cơ, hành vi, hiện trường. |
+| 4-119 | 4 | `4.04#2` | 1 | 9.1 | `t66_a4_06_cash_trail_bank_to_jungle_house` | ⏳ | Thứ nhất: dấu vết tài chính. |
+| 4-120 | 4 | `4.04#3` | 1 | 9.9 | `t66_a4_07_seized_luxury_goods_evidence_room` | ⏳ | Thứ hai: tài sản lớn mua sắm không rõ nguồn gốc. |
+| 4-121 | 4 | `4.04#4` | 1 | 9.3 | `t66_a4_08_excavated_storeroom_floodlit` | ⏳ | Thứ ba: kết quả khai quật nhà kho Ulu Dong. |
+| 4-122 | 4 | `4.04#5 – 4.04#6` | 2 | 18.1 | `t66_a4_09_bare_ritual_table_snare_cord` | ⏳ | Lớp bê tông khớp hoàn toàn lời khai; không có phép màu, chỉ có cái bẫy. |
+| 4-123 | 4 | `4.04#7` | 1 | 9.9 | `t66_a4_10_verdict_feb_1995_judge` | ⏳ | 9/2/1995 Tòa tuyên cả ba có tội. |
+| 4-124 | 4 | `4.04#8 – 4.04#9` | 2 | 15.6 | `t66_a4_11_courtroom_frozen_gallery` | ⏳ | Bản án tử hình tuyên trước hàng trăm phóng viên; phán quyết tương xứng với tội ác. |
+| 4-125 | 4 | `4.04#10 – 4.04#11` | 2 | 16.2 | `t66_a4_12_hushed_room_camera_shutters` | ⏳ | Khán phòng im phăng phắc, chỉ còn tiếng máy ảnh; người thân nạn nhân bật khóc. |
+| 4-126 | 4 | `4.05#1` | 1 | 9.9 | `t66_a4_13_composed_profile_in_dock` | ⏳ | Thái độ khi nghe tuyên án khiến giới chuyên môn nghiên cứu. |
+| 4-127 | 4 | `4.05#2 – 4.05#3` | 2 | 17.3 | `t66_a4_14_smiling_lip_rim_light` | ⏳ | Thông thường con người sẽ sốc hoặc suy sụp; vẫn giữ nụ cười, không hối hận. |
+| 4-128 | 4 | `4.05#4` | 1 | 10.4 | `t66_a4_15_glass_fortress_gavel_shadow` | ⏳ | Hệ thống tự bào chữa không thể phá vỡ. |
+| 4-129 | 4 | `4.05#5` | 1 | 10.7 | `t66_a4_16_woman_on_pedestal_above_crowd` | ⏳ | Tin mình đứng trên các quy luật thông thường. |
+| 4-130 | 4 | `4.06#1` | 1 | 10.4 | `t66_a4_17_family_relief_veranda_sunrise` | ⏳ | Gia đình nạn nhân và người dân Pahang được giải tỏa. |
+| 4-131 | 4 | `4.06#2` | 1 | 9.6 | `t66_a4_18_grieving_woman_window_blank_pages` | ⏳ | Hai năm chờ đợi trong đau đớn và phẫn nộ. |
+| 4-132 | 4 | `4.06#3` | 1 | 10.2 | `t66_a4_19_courthouse_columns_dawn` | ⏳ | Không thế lực ngầm nào đứng trên pháp luật. |
+| 4-133 | 4 | `4.07#1 – 4.07#2` | 2 | 17.3 | `t66_a4_20_appellate_corridor_long_road` | ⏳ | Hành trình pháp lý chưa dừng lại; luật sư liên tục kháng cáo lên Tòa Phúc thẩm và Liên bang. |
+| 4-134 | 4 | `4.07#3` | 1 | 9.1 | `t66_a4_21_appeal_panel_closing_book` | ⏳ | Mọi cấp tòa giữ nguyên phán quyết. |
+| 4-135 | 4 | `4.07#4 – 4.07#5` | 2 | 15.1 | `t66_a4_22_kajang_prison_wall_grey_sky` | ⏳ | Hội đồng Ân xá bác đơn ngày 4/4/2001; mọi cánh cửa khép lại, dẫn đến nhà tù Kajang. |
+| 4-136 | 4 | `4.07#6` | 1 | 9.9 | `t66_a4_23_coffee_shop_debate_years` | ⏳ | Tám năm dư luận chưa ngừng bàn tán. |
+| 4-137 | 4 | `4.07#7` | 1 | 9.9 | `t66_a4_24_woman_in_cell_facing_wall` | ⏳ | Liệu có từng đối diện sự thật sau song sắt. |
+| 4-138 | 4 | `4.07#8` | 1 | 9.9 | `t66_a4_25_dawn_through_high_cell_window` | ⏳ | Câu trả lời lộ diện vào rạng sáng thi hành án. |
+| 4-139 | 4 | `4.08#1` | 1 | 13.5 | `t66_a4_26_countryside_road_through_seasons` | ⏳ | Hành trình 1993–2001 đòi hỏi sự kiên trì. |
+| 4-140 | 4 | `4.08#2` | 1 | 10.4 | `t66_a4_27_chain_linking_briefcase_key_concrete` | ⏳ | Mọi mắt xích phải chính xác tuyệt đối. |
+| 4-141 | 4 | `4.08#3` | 1 | 8.5 | `t66_a4_28_forensic_lab_microscope` | ⏳ | Khoa học hình sự bác bỏ biện hộ mê tín. |
+| 4-142 | 4 | `4.08#4` | 1 | 10.2 | `t66_a4_29_sunlight_bursting_into_ritual_room` | ⏳ | Không vỏ bọc tâm linh nào che giấu được tội ác. |
+| 4-143 | 4 | `4.08#5 – 4.08#6` | 2 | 18.1 | `t66_a4_30_town_waking_at_dawn` | ⏳ | Làn sóng thức tỉnh về vấn nạn mê tín; nhìn nhận lại niềm tin mù quáng vào thầy bùa tự phong. |
+| 4-144 | 4 | `4.08#7 – 4.08#8` | 2 | 18.4 | `t66_a4_31_ulu_dong_house_overgrown` | ⏳ | Tăng cường kiểm soát hoạt động tâm linh biến tướng; bài học từ ngôi nhà Ulu Dong vẫn còn nguyên giá trị. |
+| 5-145 | 5 | `5.02#1` | 1 | 11.0 | `t66_a5_01_kajang_prison_dawn_nov_2001` | ⏳ | Rạng sáng 2/11/2001 tại nhà tù Kajang. |
+| 5-146 | 5 | `5.02#2 – 5.02#3` | 2 | 18.4 | `t66_a5_02_wet_courtyard_streetlamp_silence` | ⏳ | Cổng nhà tù tĩnh lặng, đèn đường hắt xuống sân ướt; từ ca sĩ nhạc pop đến tâm điểm vụ án. |
+| 5-147 | 5 | `5.02#4` | 1 | 9.9 | `t66_a5_03_stage_light_to_cold_cell` | ⏳ | Từ ánh đèn sân khấu đến phòng biệt giam lạnh lẽo. |
+| 5-148 | 5 | `5.02#5 – 5.02#6` | 2 | 16.7 | `t66_a5_04_dawn_corridor_walking_away` | ⏳ | Danh vọng, tài sản, nghi lễ tan biến trước pháp luật; câu nói cuối: Aku takkan mati. |
+| 5-149 | 5 | `5.02#7` | 1 | 10.7 | `t66_a5_05_enormous_shadow_on_prison_wall` | ⏳ | Lời khẳng định của cái tôi ái kỷ cực đoan. |
+| 5-150 | 5 | `5.02#8` | 1 | 10.2 | `t66_a5_06_cracked_hand_mirror_crowned` | ⏳ | Ảo tưởng toàn năng trước hữu hạn. |
+| 5-151 | 5 | `5.02#9` | 1 | 9.1 | `t66_a5_07_smoke_twisting_into_crown` | ⏳ | Muốn biến khoảnh khắc cuối thành huyền thoại đen tối. |
+| 5-152 | 5 | `5.02#10 – 5.02#11` | 2 | 15.3 | `t66_a5_08_stained_glittering_gown` | ⏳ | Tên tuổi trở thành chuyện truyền miệng tại Malaysia; nổi tiếng gắn với tội ác chỉ là vết nhơ. |
+| 5-153 | 5 | `5.02#12` | 1 | 9.1 | `t66_a5_09_curtain_falling_on_dark_stage` | ⏳ | Dấu chấm hết cho vở kịch quyền lực đen tối. |
+| 5-154 | 5 | `5.02#13` | 1 | 11.3 | `t66_a5_10_door_opening_to_sunlit_path` | ⏳ | Bài học thực tế để bảo vệ bản thân. |
+| 5-155 | 5 | `5.03#1` | 1 | 12.1 | `t66_a5_11_three_red_warning_lanterns` | ⏳ | Ba nguyên tắc cảnh báo đỏ sinh tồn. |
+| 5-156 | 5 | `5.03#2 – 5.03#3` | 2 | 18.1 | `t66_a5_12_shortcut_path_into_dark_thicket` | ⏳ | Cảnh giác với lời hứa đường tắt quyền lực; thành công bền vững cần thời gian tích lũy. |
+| 5-157 | 5 | `5.03#4` | 1 | 12.1 | `t66_a5_13_lone_figure_case_remote_track` | ⏳ | Bị yêu cầu tách gia đình, giữ bí mật, mang tài sản đến nơi hẻo lánh. |
+| 5-158 | 5 | `5.03#5 – 5.03#6` | 2 | 17.8 | `t66_a5_14_candle_blown_out_window_clears` | ⏳ | Bị ép bằng sự cấp bách thì phải rút lui; sự tỉnh táo là bước phòng vệ đầu tiên. |
+| 5-159 | 5 | `5.03#7` | 1 | 10.2 | `t66_a5_15_stage_facade_from_behind` | ⏳ | Đừng để vẻ ngoài hào nhoáng làm lu mờ đánh giá. |
+| 5-160 | 5 | `5.03#8 – 5.03#9` | 2 | 17.8 | `t66_a5_16_fake_halo_of_cheap_bulbs` | ⏳ | Kẻ ái kỷ kịch nghệ xây hình ảnh quyền năng; hào quang giả tạo. |
+| 5-161 | 5 | `5.03#10 – 5.03#11` | 2 | 15.3 | `t66_a5_17_magnifying_glass_over_talisman` | ⏳ | Kiểm chứng năng lực và động cơ; hoài nghi lành mạnh là công cụ tự vệ. |
+| 5-162 | 5 | `5.03#12` | 1 | 11.6 | `t66_a5_18_raised_palm_halting_shadow` | ⏳ | Dấu hiệu kiểm soát, cô lập, giao dịch bất thường: dừng lại. |
+| 5-163 | 5 | `5.03#13 – 5.03#14` | 2 | 15.3 | `t66_a5_19_alone_at_foggy_crossroads` | ⏳ | Đừng tự giải quyết một mình; im lặng cam chịu chỉ lún sâu hơn. |
+| 5-164 | 5 | `5.03#15` | 1 | 8.8 | `t66_a5_20_family_kitchen_table_sharing` | ⏳ | Chia sẻ với người thân hoặc trình báo cơ quan chức năng. |
+| 5-165 | 5 | `5.03#16` | 1 | 9.6 | `t66_a5_21_glass_house_transparency` | ⏳ | Minh bạch và kiểm chứng là vũ khí tự vệ. |
+| 5-166 | 5 | `5.03#17 – 5.03#18` | 2 | 16.2 | `t66_a5_22_door_ajar_shadow_and_coins` | ⏳ | Đừng để lòng tham, nỗi sợ mở cửa cho kẻ thao túng; quyết định tỉnh táo hôm nay bảo đảm tương lai. |
+| 5-167 | 5 | `5.04#1` | 1 | 12.7 | `t66_a5_23_smiling_mask_hollow_inside` | ⏳ | Cái ác khoác lên nụ cười rạng rỡ. |
+| 5-168 | 5 | `5.04#2` | 1 | 11.3 | `t66_a5_24_amber_lantern_forest_path` | ⏳ | Thắp sáng sự hiểu biết. |
+| 5-169 | 5 | `5.04#3` | 1 | 9.9 | `t66_a5_25_tall_candle_snuffed_out` | ⏳ | Đánh mất tỉnh táo, cái giá là sinh mệnh. |
+| 5-170 | 5 | `5.04#4` | 1 | 9.6 | `t66_a5_26_steady_figure_hill_dawn_aura` | ⏳ | Lá chắn vững chắc trước cạm bẫy vô hình. |
+| 5-171 | 5 | `5.04#5` | 1 | 9.3 | `t66_a5_27_hands_holding_own_key` | ⏳ | Đừng trao quyền kiểm soát cuộc đời vào tay ai. |
+| 5-172 | 5 | `5.04#6 – 5.04#7` | 2 | 10.1 | `t66_a5_28_noir_archive_amber_lamp_owl` | ⏳ | Lời cảm ơn và hẹn gặp lại. |

@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471040438022512",
+   "file_name": "tk12_utopian_promise_mirage.jpg"
+  },
+  {
+   "node_id": "471040866214169",
+   "file_name": "tk12_confiscated_passports_trunk.jpg"
+  },
+  {
+   "node_id": "471040770380129",
+   "file_name": "tk12_equatorial_forced_labor_fields.jpg"
+  },
+  {
+   "node_id": "471040930861385",
+   "file_name": "tk12_inescapable_labor_camp_cage.jpg"
+  }
+ ],
+ "failed_items": []
+}

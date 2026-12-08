@@ -1,27 +1,28 @@
-# BIÊN BẢN NGHIỆM THU KỊCH BẢN TẬP 140 (ĐẠI KẾT TOÀN DỰ ÁN 140/140 TẬP)
-**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số (Cyberpsychology & Social Engineering)**
-**Tên tập: Bắt Nạt Học Đường Trên Không Gian Số (Cyberbullying) & Tập Tổng Kết Chuyên Đề 13**
-**Vụ án & Nghiên cứu trọng điểm: Cơ chế Bạo lực 24/7 phá vỡ Chốn an toàn, Vai trò Người Đứng Lên Bảo Vệ (Upstanders) & Tổng kết 10 Chỉ dấu Chuyên đề 13**
+# BIÊN BẢN NGHIỆM THU KỊCH BẢN TẬP 140
 
----
+**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số**
+**Tên tập:** Cyberbullying & Đại Kết Chuyên Đề 13
+**Ngày nghiệm thu lại:** 06/07/2026
 
-## 1. THÔNG SỐ ĐO LƯỜNG KỸ THUẬT (Tuân thủ Luật L3)
-- **Công cụ đo:** Script chuẩn `.work/parse_kichban.py`
-- **Tổng số câu thoại thực tế:** $\ge 200$ câu (Đạt chuẩn sản xuất ~25–26 phút video)
-- **Phân bổ nhân vật (5 vai / 4 tầng nhận thức):**
-  - **HOST (Cú Trầm):** Mở đầu về Cyberbullying 24/7, đúc kết hành trình Chuyên đề 13 và lời tri ân đại kết trọn vẹn 140 tập Amber Eyes.
-  - **CHUYÊN GIA TÂM LÝ (Cáo Trắng):** Phân tích vai trò Upstanders (Người Đứng Lên Bảo Vệ), 3 bước vàng cha mẹ ứng xử khi con bị Cyberbullying, trình bày 5 chỉ dấu Thao túng & Ảo ảnh số, 3 Red Flags.
-  - **ĐIỀU TRA VIÊN (Sói Xám):** Phân tích 3 đặc điểm tàn khốc của Cyberbullying, trình bày 5 chỉ dấu Tội phạm Mạng & An toàn số, 2 Nguyên tắc Vàng tổng kết Chuyên đề 13.
-  - **NGƯỜI BÌNH THƯỜNG N1 (Cừu Nhỏ):** Xót xa trước nỗi cô đơn của trẻ em, xúc động nhìn lại hành trình 140 tập.
-  - **NGƯỜI BÌNH THƯỜNG N2 (Mèo Hoang):** Tổng kết sợi chỉ đỏ "Tri thức khoa học là lá chắn bảo vệ mạnh mẽ nhất trước bóng tối".
+## 1. Kết quả đo bằng parser chính thức
 
----
+- Tổng số câu thoại parse được: **229 câu** — **ĐẠT ngưỡng bắt buộc ≥220 câu**.
+- Phân bố 5 hồi: Hồi 1 = 48, Hồi 2 = 50, Hồi 3 = 43, Hồi 4 = 44, Hồi 5 = 44.
+- Phân bố vai: Host = 21, Điều tra viên = 72, Chuyên gia tâm lý = 99, N1/N2 = 37.
+- Bản lưu trước khi nâng cấp: `.work/_cu/chuyende13_tap131-140_20261207/`.
 
-## 2. KIỂM SOÁT QUY CHUẨN AN TOÀN & BẢN QUYỀN
-- **Tuân thủ V9:** 100% chuẩn mực bảo vệ trẻ em, nhân văn và an toàn nội dung.
-- **Tuân thủ K1–K10:** Đúc kết trọn vẹn 10 chỉ dấu K10/A2c của toàn bộ Chuyên đề 13.
+## 2. Ghi chú nâng cấp
 
----
+- Đã ưu tiên bổ sung nội dung thật, phân tích tâm lý và hướng dẫn phòng ngừa thay vì dùng câu chào lặp lại.
+- Đã rà soát các tuyên bố số liệu/ dữ kiện chính theo nguồn công khai bên dưới; các nội dung chưa đủ căn cứ đã được làm mềm hoặc loại bỏ khỏi lời thoại.
+- Không đưa hướng dẫn thực hành phạm tội, không mô tả chi tiết bạo lực/tình dục; các chủ đề nhạy cảm được trình bày theo hướng phòng ngừa và bảo vệ nạn nhân.
 
-## 3. KẾT LUẬN NGHIỆM THU
-- **Kịch bản Tập 140 ĐẠT CHUẨN SẢN XUẤT 100%**, chính thức khép lại đại dự án **140/140 tập** của Amber Eyes!
+## 3. Nguồn đối chiếu chính
+
+- Pew Research Center 15/12/2022 — 46% thanh thiếu niên Mỹ từng trải qua ít nhất một hành vi cyberbullying được khảo sát: https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/
+- CDC YRBS 2013–2023 — dữ liệu bắt nạt điện tử ở học sinh trung học: https://www.cdc.gov/yrbs/dstr/pdf/YRBS-2023-Data-Summary-Trend-Report.pdf
+- CDC MMWR 2024 — sử dụng mạng xã hội thường xuyên và trải nghiệm bắt nạt: https://www.cdc.gov/mmwr/volumes/73/su/su7304a3.htm
+
+## 4. Kết luận nghiệm thu
+
+Kịch bản hiện đáp ứng yêu cầu tối thiểu **220 câu thoại parse được**. Trước khi đưa vào sản xuất, vẫn cần người duyệt nội dung cuối cùng theo quy trình cổng kiểm của dự án.

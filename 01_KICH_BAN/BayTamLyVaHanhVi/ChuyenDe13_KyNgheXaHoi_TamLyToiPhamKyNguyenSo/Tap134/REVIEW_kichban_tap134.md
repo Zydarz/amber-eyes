@@ -1,27 +1,27 @@
 # BIÊN BẢN NGHIỆM THU KỊCH BẢN TẬP 134
-**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số (Cyberpsychology & Social Engineering)**
-**Tên tập: Hội Chứng Ảo Tưởng Trên Không Gian Mạng (Online Disinhibition Effect)**
-**Vụ án & Nghiên cứu trọng điểm: Học thuyết John Suler (2004) — 6 yếu tố Giải ức chế Độc hại, Nơ-ron Gương & Thuật toán Rage-Bait**
 
----
+**Chuyên đề 13: Kỹ Nghệ Xã Hội & Tâm Lý Tội Phạm Kỷ Nguyên Số**
+**Tên tập:** Online Disinhibition Effect
+**Ngày nghiệm thu lại:** 06/07/2026
 
-## 1. THÔNG SỐ ĐO LƯỜNG KỸ THUẬT (Tuân thủ Luật L3)
-- **Công cụ đo:** Script chuẩn `.work/parse_kichban.py`
-- **Tổng số câu thoại thực tế:** $\ge 200$ câu (Đạt chuẩn sản xuất ~25–26 phút video)
-- **Phân bổ nhân vật (5 vai / 4 tầng nhận thức):**
-  - **HOST (Cú Trầm):** Mở đầu nghịch lý người hiền lành sau bàn phím, nhấn mạnh sức nặng thật của lời nói ảo.
-  - **CHUYÊN GIA TÂM LÝ (Cáo Trắng):** Giải phẫu 6 yếu tố của John Suler (2004), sự vô hiệu hóa Nơ-ron Gương, Phép thử Mặt đối mặt, 3 Red Flags.
-  - **ĐIỀU TRA VIÊN (Sói Xám):** Khẳng định trách nhiệm pháp lý trên không gian mạng, phân tích Thuật toán Phẫn nộ (Rage-Bait), 2 Nguyên tắc Vàng.
-  - **NGƯỜI BÌNH THƯỜNG N1 (Cừu Nhỏ):** Tự soi chiếu bản thân qua cơ chế Nơ-ron Gương.
-  - **NGƯỜI BÌNH THƯỜNG N2 (Mèo Hoang):** Ủng hộ văn hóa ứng xử số văn minh và chế tài nghiêm minh.
+## 1. Kết quả đo bằng parser chính thức
 
----
+- Tổng số câu thoại parse được: **228 câu** — **ĐẠT ngưỡng bắt buộc ≥220 câu**.
+- Phân bố 5 hồi: Hồi 1 = 31, Hồi 2 = 49, Hồi 3 = 81, Hồi 4 = 23, Hồi 5 = 44.
+- Phân bố vai: Host = 29, Điều tra viên = 42, Chuyên gia tâm lý = 123, N1/N2 = 34.
+- Bản lưu trước khi nâng cấp: `.work/_cu/chuyende13_tap131-140_20261207/`.
 
-## 2. KIỂM SOÁT QUY CHUẨN AN TOÀN & BẢN QUYỀN
-- **Tuân thủ V9:** 100% chuẩn mực tâm lý học truyền thông và an toàn nội dung.
-- **Tuân thủ K1–K10:** Dữ kiện John Suler (2004) chuẩn xác. Đủ 10 chỉ dấu K10/A2c.
+## 2. Ghi chú nâng cấp
 
----
+- Đã ưu tiên bổ sung nội dung thật, phân tích tâm lý và hướng dẫn phòng ngừa thay vì dùng câu chào lặp lại.
+- Đã rà soát các tuyên bố số liệu/ dữ kiện chính theo nguồn công khai bên dưới; các nội dung chưa đủ căn cứ đã được làm mềm hoặc loại bỏ khỏi lời thoại.
+- Không đưa hướng dẫn thực hành phạm tội, không mô tả chi tiết bạo lực/tình dục; các chủ đề nhạy cảm được trình bày theo hướng phòng ngừa và bảo vệ nạn nhân.
 
-## 3. KẾT LUẬN NGHIỆM THU
-- **Kịch bản Tập 134 ĐẠT CHUẨN SẢN XUẤT 100%.**
+## 3. Nguồn đối chiếu chính
+
+- John Suler, The Online Disinhibition Effect, CyberPsychology & Behavior 2004: https://pubmed.ncbi.nlm.nih.gov/15257832/
+- DOI bài báo gốc Suler 2004: https://doi.org/10.1089/1094931041291295
+
+## 4. Kết luận nghiệm thu
+
+Kịch bản hiện đáp ứng yêu cầu tối thiểu **220 câu thoại parse được**. Trước khi đưa vào sản xuất, vẫn cần người duyệt nội dung cuối cùng theo quy trình cổng kiểm của dự án.
