@@ -20,8 +20,8 @@ EN = LANG == "en"
 KO = LANG == "ko"
 JA = LANG == "ja"
 EPN = os.environ.get("AE_EP", "01").strip().zfill(2)
-if (EN or KO or JA) and not (EPN.isdigit() and 1 <= int(EPN) <= 39):
-    raise SystemExit("Bản tiếng Anh/Hàn/Nhật hỗ trợ từ Tập 01 đến Tập 39 (AE_EP=01..39).")
+if (EN or KO or JA) and not (EPN.isdigit() and 1 <= int(EPN) <= 99):
+    raise SystemExit("Bản tiếng Anh/Hàn/Nhật hỗ trợ từ Tập 01 đến Tập 99 (AE_EP=01..99).")
 SUF = ("_EN" if EN else ("_KO" if KO else ("_JA" if JA else ""))) + ("" if EPN == "01" else f"_t{EPN}")
 
 
@@ -2174,67 +2174,8 @@ EPISODES = {
         'sfx_cues': [],
         'text_scrim': []
     },
-    '36': {
-        'title': 'Tiếng Nói Trong Tâm Trí — Khởi Phát Tâm Thần Phân Liệt & Cơn Địa Chấn Thurston High (Hồ Sơ Kip Kinkel)',
-        'dir': 'Tap36',
-        'script': ROOT / '.work' / 'script_tap36.json',
-        'acting': ROOT / '.work' / 'acting_tap36.json',
-        'sfx_sheet': ROOT / '.work' / 'sfx_tap36.json',
-        'plan': 'KeHoach_Video_Tap36.md',
-        'master': 'Tap36_master',
-        'srt': 'Tap36.srt',
-        'case': 'KipKinkel',
-        'cast': None,
-        'act1_cue': '1.02',
-        'silence_cue': '1.04',
-        'click_cues': ('1.02', '4.02'),
-        'act_titles': {
-            1: 'Hồi 1 · Cơn địa chấn Thurston High & Ảo tưởng bình yên thôn dã',
-            2: 'Hồi 2 · Điểm mù gia đình giáo viên & Quỹ đạo leo thang ảo giác',
-            3: 'Hồi 3 · Ngòi nổ điểm gãy 20/05/1998 & Cơn ác mộng căn tin',
-            4: 'Hồi 4 · Phòng hỏi cung, ảo thanh mệnh lệnh & Bản chất sự hối hận',
-            5: 'Hồi 5 · Bản án 111 năm, sự thức tỉnh sau 23 năm & Bài học sinh tồn'
-        },
-        'bed': {
-            1: 'bgm_cello_sad.mp3',
-            2: 'bgm_ambient_deep.mp3',
-            3: 'bgm_piano_minimal.mp3',
-            4: 'bgm_violin_heart.mp3',
-            5: 'bgm_piano_warm.mp3'
-        },
-        'n1': ('BẠN HỌC THURSTON', 'Nhân chứng hiện trường', 'BẠN HỌC'),
-        'n2': ('KIP KINKEL (2021)', 'Kẻ thủ ác sau 23 năm', 'KIP'),
-        'n_element': {'1.07': 'N1', '4.05': 'N2'},
-        'roles_en': {
-            'H': ('HOST', 'Your Narrator'),
-            'D': ('INVESTIGATOR', 'Kip Kinkel Case File'),
-            'C': ('PSYCHOLOGIST', 'Behavioral & Forensic Dynamics'),
-            'N1': ('THURSTON CLASSMATE', 'Eyewitness Peer'),
-            'N2': ('KIP KINKEL (2021)', 'Perpetrator Testimony')
-        },
-        'roles_ja': {
-            'H': ('ホスト', 'ナレーター'),
-            'D': ('捜査官', '事件記録 キップ・キンケル'),
-            'C': ('心理学者', '犯罪心理学'),
-            'N1': ('サーストン高校同級生', '現場の目撃者'),
-            'N2': ('キップ・キンケル (2021)', '23年後の自白')
-        },
-        'sub_tags_en': {'H': 'HOST', 'D': 'INVESTIGATOR', 'C': 'PSYCHOLOGIST', 'N1': 'CLASSMATE', 'N2': 'KIP'},
-        'sub_tags_ja': {'H': 'ホスト', 'D': '捜査官', 'C': '心理学者', 'N1': '同級生', 'N2': 'キップ'},
-        'summary': ('1.02#1', '3.02#1'),
-        'thumb': ('TIẾNG NÓI TRONG TÂM TRÍ', 'KIP KINKEL 1998'),
-        'thumb_bg': 't36_thurston_high_cafeteria_shadow',
-        'hashtags': '#TrueCrime #KipKinkel #ThurstonHigh #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn',
-        'mux_af': 'alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1',
-        'bg2': {},
-        'combo': {},
-        'flag_hold_shots': (),
-        'inset': {},
-        'need': [],
-        'route_pins': {},
-        'sfx_cues': [],
-        'text_scrim': []
-    },
+    # Gỡ khối '36' (Kip Kinkel) cũ — số tập Kinkel đã được đánh lại thành 44 (xem khối "44" bên dưới).
+    # Trước đây khối này bị GHI ĐÈ bởi khối "36" (Quái Vật Florence) trong cùng dict ⇒ luôn chết.
     "30": {
         "script": WORK / ("script_tap30_EN.json" if EN else ("script_tap30_JA.json" if JA else "script_tap30.json")),
         "dir": "Tap30_EN" if EN else ("Tap30_JA" if JA else "Tap30"),
@@ -2591,16 +2532,25 @@ EPISODES = {
         "cast": None,
     },
     "36": {
+        # Hồ Sơ Quái Vật Florence — cũ là số 41, đã đánh số lại thành 36 (23/11/2026).
         "script": WORK / ("script_tap36_EN.json" if EN else ("script_tap36_JA.json" if JA else "script_tap36.json")),
+        "script_ja": WORK / "script_tap36_JA.json",
+        "script_ko": WORK / "script_tap36_KO.json",
         "dir": "Tap36_EN" if EN else ("Tap36_JA" if JA else "Tap36"),
-        "plan": "KeHoach_Video_Tap36_EN.md" if EN else ("KeHoach_Video_Tap36_JA.md" if JA else "KeHoach_Video_Tap36.md"),
+        "dir_ja": "Tap36_JA",
+        "plan": "Production_Plan_Tap36_EN.md" if EN else ("Production_Plan_Tap36_JA.md" if JA else "KeHoach_Video_Tap36.md"),
+        "plan_ja": "Production_Plan_Tap36_JA.md",
+        "plan_ko": "Production_Plan_Tap36_KO.md",
         "master": "Tap36_EN_master" if EN else ("Tap36_JA_master" if JA else "Tap36_master"),
         "srt": "Tap36_EN.srt" if EN else ("Tap36_JA.srt" if JA else "Tap36.srt"),
         "n_element": {"1.07": "N1", "4.05": "N2"},
         "n1": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
         "n2": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
         "case": "Quái Vật Florence (Ý, 1968–1985)",
+        "title": "Quái Vật Florence — Cơn Ác Mộng Đồi Tuscany & Phân Tích Địa Lý Hành Vi",
         "acting": WORK / ("acting_tap36_EN.json" if EN else ("acting_tap36_JA.json" if JA else "acting_tap36.json")),
+        "acting_ja": WORK / "acting_tap36_JA.json",
+        "acting_ko": WORK / "acting_tap36_KO.json",
         "sfx_sheet": WORK / ("sfx_tap36_EN.json" if EN else ("sfx_tap36_JA.json" if JA else "sfx_tap36.json")),
         "mux_af": ("alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
                    "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
@@ -2612,10 +2562,27 @@ EPISODES = {
                      "N1": ("目撃者", "目撃者"), "N2": ("目撃者", "目撃者")},
         "summary": ("1.02#1", "1.04#1"),
         "act1_cue": "1.06#1",
+        "act_titles": {
+            1: "Hồi 1 · Bóng ma trên đồi Tuscany & Tiếng chuông báo động đầu tiên",
+            2: "Hồi 2 · Chữ ký tâm lý đêm không trăng & Thế giới ngầm rình mò",
+            3: "Hồi 3 · Cuộc đấu trí tâm lý & Sự sụp đổ của kẻ ái kỷ",
+            4: "Hồi 4 · Những người bạn ăn nhẹ & Cơ chế hối hận của kẻ đồng lõa",
+            5: "Hồi 5 · Nỗi đau thế hệ & Những bài học cảnh báo đỏ sinh tồn"
+        },
+        "thumb": (("MONSTER OF", "FLORENCE") if EN else
+                  ("フィレンツェの", "怪物") if JA else
+                  ("몬스터 오브", "피렌체") if KO else
+                  ("QUÁI VẬT", "FLORENCE")),
+        "thumb_bg": "t36_a1_33_giant_looming_shadow_over_lone_car",
+        "hashtags": "#QuáiVậtFlorence #Tuscany #GeographicProfiling #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn",
         "bed": {1: "bgm_piano_minimal.mp3", 2: "bgm_ambient_deep.mp3",
                 3: "bgm_sub_drone.mp3", 4: "bgm_cello_sad.mp3", 5: "bgm_piano_warm.mp3"},
         "sfx_cues": [],
         "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "need": [],
         "cast": None,
     },
     "39": {
@@ -2643,6 +2610,226 @@ EPISODES = {
         "need": [],
         "cast": None,
     },
+    "40": {
+        "script": WORK / "script_tap40.json",
+        "dir": "Tap40",
+        "plan": "KeHoach_Video_Tap40.md",
+        "master": "Tap40_master",
+        "srt": "Tap40.srt",
+        "n_element": {"1.07": "N1", "4.06": "N2"},
+        "acting": WORK / "acting_tap40.json",
+        "sfx_sheet": WORK / "sfx_tap40.json",
+        "act1_cue": "1.02#1",
+        "bed": {1: "bgm_cello_sad.mp3", 2: "bgm_ambient_deep.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_piano_warm.mp3"},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Hồ Sơ Ted Bundy — Cái Bẫy Của Lòng Trắc Ẩn & Ảo Tưởng Kiểm Soát Tuyệt Đối",
+        "case": "TedBundy",
+        "n1": ("NHÂN CHỨNG 1", "Nhân chứng vụ án", "NHÂN CHỨNG"),
+        "n2": ("NHÂN CHỨNG 2", "Nhân chứng vụ án", "NHÂN CHỨNG"),
+        "summary": ("1.02#1", "3.02#1"),
+        "need": [],
+        "cast": None,
+    },
+    "41": {
+        "script": WORK / ("script_tap41_EN.json" if EN else "script_tap41.json"),
+        "dir": "Tap41_EN" if EN else "Tap41",
+        "plan": "KeHoach_Video_Tap41_EN.md" if EN else "KeHoach_Video_Tap41.md",
+        "master": "Tap41_EN_master" if EN else "Tap41_master",
+        "srt": "Tap41_EN.srt" if EN else "Tap41.srt",
+        "n_element": {"1.05": "N1", "3.03": "N2"},
+        "acting": WORK / ("acting_tap41_EN.json" if EN else "acting_tap41.json"),
+        "sfx_sheet": WORK / "sfx_tap41.json",
+        "act1_cue": "1.02#1",
+        "bed": {1: "bgm_cello_sad.mp3", 2: "bgm_ambient_deep.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_piano_warm.mp3"},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Hồ Sơ Dr. Harold Shipman — Thiên Thần Tử Thần & Phức Cảm Thượng Đế Y Khoa",
+        "case": "HaroldShipman",
+        "n1": ("NHÂN CHỨNG 1", "Nhân chứng vụ án", "NHÂN CHỨNG"),
+        "n2": ("NHÂN CHỨNG 2", "Nhân chứng vụ án", "NHÂN CHỨNG"),
+        "summary": ("1.02#1", "3.02#1"),
+        "need": [],
+        "cast": None,
+    },
+    "42": {
+        "script": WORK / ("script_tap42_EN.json" if EN else "script_tap42.json"),
+        "script_ja": WORK / "script_tap42_JA.json",
+        "dir": "Tap42_EN" if EN else "Tap42",
+        "dir_ja": "Tap42_JA",
+        "plan": "KeHoach_Video_Tap42_EN.md" if EN else "KeHoach_Video_Tap42.md",
+        "plan_ja": "KeHoach_Video_Tap42_JA.md",
+        "master": "Tap42_EN_master" if EN else "Tap42_master",
+        "master_ja": "Tap42_JA_master",
+        "srt": "Tap42_EN.srt" if EN else "Tap42.srt",
+        "srt_ja": "Tap42_JA.srt",
+        # N = "NGƯỜI TRONG CUỘC": 1.08/3.07/5.05 = ký giả điều tra (N2) · 4.03 = người cha (N1)
+        "n_element": {"1.08": "N2", "3.07": "N2", "4.03": "N1", "5.05": "N2"},
+        "acting": WORK / ("acting_tap42_EN.json" if EN else "acting_tap42.json"),
+        "acting_ja": WORK / "acting_tap42_JA.json",
+        "sfx_sheet": WORK / "sfx_tap42.json",
+        "act1_cue": "1.02#1",
+        # A10: bed mỗi hồi theo thẻ [BGM] đầu tiên của hồi đó trong kịch bản Tap42
+        # H1 ve mùa hè / dark ambient · H2 synth rền rĩ · H3 gõ phím lạnh · H4 trống căng thẳng · H5 cello bi tráng
+        "bed": {1: "bgm_ambient_deep.mp3", 2: "bgm_sub_drone.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_cello_sad.mp3"},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Hồ Sơ Tsutomu Miyazaki — Căn Phòng 5.763 Cuốn Băng & Vực Thẳm Tách Rời Thực Tại",
+        "case": "TsutomuMiyazaki",
+        "n1": ("NGƯỜI TRONG CUỘC", "Người cha tại Hachioji", "NGƯỜI TRONG CUỘC"),
+        "n2": ("NGƯỜI TRONG CUỘC", "Ký giả điều tra", "NGƯỜI TRONG CUỘC"),
+        "summary": ("1.02#1", "3.02#1"),
+        "need": [],
+        "cast": None,
+    },
+    "43": {
+        "script": WORK / ("script_tap43_EN.json" if EN else "script_tap43.json"),
+        "script_ja": WORK / "script_tap43_JA.json",
+        "dir": "Tap43_EN" if EN else "Tap43",
+        "dir_ja": "Tap43_JA",
+        "plan": "Production_Plan_Tap43_EN.md" if EN else "KeHoach_Video_Tap43.md",
+        "plan_ja": "Production_Plan_Tap43_JA.md",
+        "master": "Tap43_EN_master" if EN else "Tap43_master",
+        "master_ja": "Tap43_JA_master",
+        "srt": "Tap43_EN.srt" if EN else "Tap43.srt",
+        "srt_ja": "Tap43_JA.srt",
+        # N = "NGƯỜI BÌNH THƯỜNG": 1.07 = nhân chứng hàng xóm Brooklin (N1) · 4.05 = Daniel Cravinhos (N2)
+        "n_element": {"1.07": "N1", "4.05": "N2"},
+        "acting": WORK / ("acting_tap43_EN.json" if EN else "acting_tap43.json"),
+        "acting_ja": WORK / "acting_tap43_JA.json",
+        "sfx_sheet": WORK / "sfx_tap43.json",
+        "act1_cue": "1.02#1",
+        # A10: bed mỗi hồi theo thẻ [BGM] đầu tiên của hồi đó trong kịch bản Tap43
+        # H1 cello u buồn · H2 dark ambient + kim đồng hồ · H3 dương cầm tối giản · H4 vĩ cầm giằng xé · H5 piano ấm áp
+        "bed": {1: "bgm_cello_sad.mp3", 2: "bgm_ambient_deep.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_piano_warm.mp3"},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Hồ Sơ Suzane von Richthofen — Màn Kịch Đẫm Nước Mắt & Chiếc Mặt Nạ Hối Hận",
+        "case": "SuzaneVonRichthofen",
+        "n1": ("NHÂN CHỨNG", "Nhân chứng hàng xóm Brooklin", "NHÂN CHỨNG"),
+        "n2": ("NGƯỜI TRONG CUỘC", "Daniel Cravinhos", "NGƯỜI TRONG CUỘC"),
+        "summary": ("1.02#1", "3.02#1"),
+        "need": [],
+        "cast": None,
+    },
+    "44": {
+        # Hồ Sơ Kip Kinkel — từng mang số 36 cho tới 23/11/2026, đã đánh số lại thành 44.
+        # Kịch bản: 01_KICH_BAN/Ho_So_Toi_Pham/Tap44/kichban_tap44_19112026.md (VN) + Tap44_EN/_JA/_KO.
+        "script": WORK / ("script_tap44_EN.json" if EN else "script_tap44.json"),
+        "script_ja": WORK / "script_tap44_JA.json",
+        "script_ko": WORK / "script_tap44_KO.json",
+        "dir": "Tap44_EN" if EN else "Tap44",
+        "dir_ja": "Tap44_JA",
+        "plan": "Production_Plan_Tap44_EN.md" if EN else "KeHoach_Video_Tap44.md",
+        "plan_ja": "Production_Plan_Tap44_JA.md",
+        "plan_ko": "Production_Plan_Tap44_KO.md",
+        "master": "Tap44_EN_master" if EN else "Tap44_master",
+        "master_ja": "Tap44_JA_master",
+        "srt": "Tap44_EN.srt" if EN else "Tap44.srt",
+        "srt_ja": "Tap44_JA.srt",
+        "acting": WORK / ("acting_tap44_EN.json" if EN else "acting_tap44.json"),
+        "acting_ja": WORK / "acting_tap44_JA.json",
+        "acting_ko": WORK / "acting_tap44_KO.json",
+        "sfx_sheet": WORK / "sfx_tap44.json",
+        "title": "Tiếng Nói Trong Tâm Trí — Khởi Phát Tâm Thần Phân Liệt & Cơn Địa Chấn Thurston High (Hồ Sơ Kip Kinkel)",
+        "case": "KipKinkel",
+        "cast": None,
+        "act1_cue": "1.02",
+        "silence_cue": "1.04",
+        "click_cues": ("1.02", "4.02"),
+        "act_titles": {
+            1: "Hồi 1 · Cơn địa chấn Thurston High & Ảo tưởng bình yên thôn dã",
+            2: "Hồi 2 · Điểm mù gia đình giáo viên & Quỹ đạo leo thang ảo giác",
+            3: "Hồi 3 · Ngòi nổ điểm gãy 20/05/1998 & Cơn ác mộng căn tin",
+            4: "Hồi 4 · Phòng hỏi cung, ảo thanh mệnh lệnh & Bản chất sự hối hận",
+            5: "Hồi 5 · Bản án 111 năm, sự thức tỉnh sau 23 năm & Bài học sinh tồn"
+        },
+        "bed": {1: "bgm_cello_sad.mp3", 2: "bgm_ambient_deep.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_piano_warm.mp3"},
+        "n1": ("BẠN HỌC THURSTON", "Nhân chứng hiện trường", "BẠN HỌC"),
+        "n2": ("KIP KINKEL (2021)", "Kẻ thủ ác sau 23 năm", "KIP"),
+        # N1 = bạn học Thurston (1.07) · N2 = lời tự thú của Kinkel năm 2021 (4.05)
+        "n_element": {"1.07": "N1", "4.05": "N2"},
+        "roles_en": {"H": ("HOST", "Your Narrator"), "D": ("INVESTIGATOR", "Kip Kinkel Case File"),
+                     "C": ("PSYCHOLOGIST", "Behavioral & Forensic Dynamics"),
+                     "N1": ("THURSTON CLASSMATE", "Eyewitness Peer"),
+                     "N2": ("KIP KINKEL (2021)", "Perpetrator Testimony")},
+        "roles_ja": {"H": ("ホスト", "ナレーター"), "D": ("捜査官", "事件記録 キップ・キンケル"),
+                     "C": ("心理学者", "犯罪心理学"),
+                     "N1": ("サーストン高校同級生", "現場の目撃者"),
+                     "N2": ("キップ・キンケル (2021)", "23年後の自白")},
+        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "CLASSMATE", "N2": "KIP"},
+        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "同級生", "N2": "キップ"},
+        "summary": ("1.02#1", "3.02#1"),
+        "thumb": ("TIẾNG NÓI TRONG TÂM TRÍ", "KIP KINKEL 1998"),
+        "thumb_bg": "t44_a1_26_motionless_silhouette_end_of_smoky_corridor_long_coat",
+        "hashtags": "#TrueCrime #KipKinkel #ThurstonHigh #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn",
+        "mux_af": ("alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
+                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
+        "bg2": {}, "combo": {}, "flag_hold_shots": (), "inset": {}, "need": [],
+        "route_pins": {}, "sfx_cues": [], "text_scrim": [],
+    },
+    # Tin nóng Jensen Huang — chuyên đề Bẫy tâm lý & hành vi (audio-only, không phải tập đánh số).
+    # Dùng khoá 70 để đi qua edition/paths; thư mục và tên thành phẩm giữ tên riêng.
+    "70": {
+        "script": WORK / ("jh_script_en.json" if EN else "jh_script_vi.json"),
+        "script_ja": WORK / "jh_script_ja.json",
+        "src_ja": ROOT / "01_KICH_BAN" / "BayTamLyVaHanhVi" / "TinNong_JensenHuang" / "kichban_JensenHuang_JA.md",
+        "dir": "TinNong_JensenHuang_JA" if JA else ("TinNong_JensenHuang_EN" if EN else "TinNong_JensenHuang"),
+        "dir_ja": "TinNong_JensenHuang_JA",
+        "plan": "KeHoach_Audio_JensenHuang.md",
+        "master": ("JensenHuang_JA_master" if JA else ("JensenHuang_EN_master" if EN else "JensenHuang_master")),
+        "srt": ("JensenHuang_JA.srt" if JA else ("JensenHuang_EN.srt" if EN else "JensenHuang.srt")),
+        "n_element": {"1.02": "N1", "2.01": "N1", "2.05": "N2", "3.03": "N2",
+                      "4.03": "N1", "4.06": "N2", "5.04": "N1", "5.06": "N1",
+                      "6.02": "N2", "6.05": "N1"},
+        "acting": WORK / ("acting_jh_ja.json" if JA else ("acting_jh_en.json" if EN else "acting_jh_vi.json")),
+        "acting_ja": WORK / "acting_tap70_JA.json",
+        "plan_ja": "KeHoach_Audio_JensenHuang_JA.md",
+        "master_ja": "JensenHuang_JA_master",
+        "srt_ja": "JensenHuang_JA.srt",
+        "sfx_sheet": None,
+        "act1_cue": "",
+        "silence_cue": None,
+        "click_cues": [],
+        "bed": {1: "bgm_piano_minimal.mp3", 2: "bgm_cello_sad.mp3",
+                3: "bgm_ambient_deep.mp3", 4: "bgm_violin_heart.mp3",
+                5: "bgm_piano_minimal_v2.mp3", 6: "bgm_piano_warm.mp3"},
+        "sfx_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Jensen Huang — Ba chiếc hộp, một bí mật và mười một ngày",
+        "case": "JensenHuang",
+        "n1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "n2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "roles_en": {"H": ("HOST", "Your narrator"), "D": ("INVESTIGATOR", "Case file Jensen Huang"),
+                     "C": ("PSYCHOLOGIST", "Behavioral analysis"), "N1": ("VIEWER 1", "Social comment"), "N2": ("VIEWER 2", "Social comment")},
+        "roles_ja": {"H": ("ホスト", "ナレーター"), "D": ("捜査官", "ジェンセン・フアン記録"),
+                     "C": ("心理学者", "行動分析"), "N1": ("視聴者1", "SNSコメント"), "N2": ("視聴者2", "SNSコメント")},
+        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "VIEWER 1", "N2": "VIEWER 2"},
+        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "視聴者1", "N2": "視聴者2"},
+        "summary": ("1.01#1", "3.01#1"),
+        "need": [],
+        "cast": None,
+        "mux_af": "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+    },
 
 }
 if EPN not in EPISODES:
@@ -2654,26 +2841,26 @@ EP = EPISODES[EPN]
 # Kịch bản JA: 01_KICH_BAN/Ho_So_Toi_Pham/TapXX_JA/kichban_tapXX_JA.md  (chuẩn: 00_TIEU_CHUAN/CHU_CO_DINH_JA.md)
 # Cùng mã câu với bản VN nên dùng chung được acting_tapXX.json / shots.json / sfx_tapXX.json.
 KO_SRC = ROOT / "01_KICH_BAN" / "Ho_So_Toi_Pham" / f"Tap{EPN}_KO" / f"kichban_tap{EPN}_KO.md"
-JA_SRC = ROOT / "01_KICH_BAN" / "Ho_So_Toi_Pham" / f"Tap{EPN}_JA" / f"kichban_tap{EPN}_JA.md"
+JA_SRC = EP.get("src_ja") or (ROOT / "01_KICH_BAN" / "Ho_So_Toi_Pham" / f"Tap{EPN}_JA" / f"kichban_tap{EPN}_JA.md")
 if KO:
     EP = dict(EP)
     EP["script"] = WORK / EP.get("script_ko", WORK / f"script_tap{EPN}_KO.json")
     EP["dir"] = f"Tap{EPN}_KO"
-    EP["plan"] = f"KeHoach_Video_Tap{EPN}_KO.md"
+    EP["plan"] = EP.get("plan_ko", f"KeHoach_Video_Tap{EPN}_KO.md")
     EP["master"] = f"Tap{EPN}_KO_master"
     EP["srt"] = f"Tap{EPN}_KO.srt"
-    EP["acting"] = WORK / f"acting_tap{EPN}_KO.json"
+    EP["acting"] = EP.get("acting_ko", WORK / f"acting_tap{EPN}_KO.json")
     EP["intro"] = f"intro_kenh_KO_t{EPN}.mov"
     if not KO_SRC.exists():
         raise SystemExit(f"Chưa có kịch bản tiếng Hàn: {KO_SRC}")
 if JA:
     EP = dict(EP)
     EP["script"] = WORK / EP.get("script_ja", WORK / f"script_tap{EPN}_JA.json")
-    EP["dir"] = f"Tap{EPN}_JA"
-    EP["plan"] = f"KeHoach_Video_Tap{EPN}_JA.md"
-    EP["master"] = f"Tap{EPN}_JA_master"
-    EP["srt"] = f"Tap{EPN}_JA.srt"
-    EP["acting"] = WORK / f"acting_tap{EPN}_JA.json"
+    EP["dir"] = EP.get("dir_ja", f"Tap{EPN}_JA")
+    EP["plan"] = EP.get("plan_ja", f"KeHoach_Video_Tap{EPN}_JA.md")
+    EP["master"] = EP.get("master_ja", f"Tap{EPN}_JA_master")
+    EP["srt"] = EP.get("srt_ja", f"Tap{EPN}_JA.srt")
+    EP["acting"] = EP.get("acting_ja", WORK / f"acting_tap{EPN}_JA.json")
     EP["intro"] = f"intro_kenh_JA_t{EPN}.mov"
     if not JA_SRC.exists():
         raise SystemExit(f"Chưa có kịch bản tiếng Nhật: {JA_SRC}")
