@@ -1,0 +1,25 @@
+{
+ "episode": "43",
+ "lang": "en",
+ "sentences": 240,
+ "cer_median": 0.0,
+ "cer_mean": 1.294,
+ "cer_max": 35.115,
+ "cer_trigger_pct": 2.0,
+ "utmos_mean": 3.436,
+ "utmos_min": 2.641,
+ "utmos_max": 4.078,
+ "f0_medians": {
+  "H": 110.6,
+  "N1": 170.2,
+  "D": 84.4,
+  "C": 186.0,
+  "N2": 243.7
+ },
+ "timeline_total": 1990.69,
+ "pause_median": 0.65,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "3.2"
+}

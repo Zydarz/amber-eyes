@@ -2,8 +2,8 @@
 # usage: py -3 .work/parse_kichban.py <kichban.md> <out.json>
 import re, json, sys
 
-ROLES={'HOST':'H','NGƯỜI BÌNH THƯỜNG':'N','ĐIỀU TRA VIÊN':'D','CHUYÊN GIA TÂM LÝ':'C',
-       'ORDINARY PERSON':'N','INVESTIGATOR':'D','PSYCHOLOGIST':'C',
+ROLES={'HOST':'H','NGƯỜI BÌNH THƯỜNG':'N','NGƯỜI DÂN':'N','NGƯỜI TRONG CUỘC':'N','ĐIỀU TRA VIÊN':'D','CHUYÊN GIA TÂM LÝ':'C',
+       'ORDINARY PERSON':'N','WITNESS':'N','INVESTIGATOR':'D','PSYCHOLOGIST':'C',
        'ĐẶC VỤ FBI':'D','CẢNH SÁT ĐỊA PHƯƠNG':'N',
        # Korean edition: 막 = act · 호스트/수사관/심리학자/일반인 + 2 vai đặc biệt
        '호스트':'H','수사관':'D','심리학자':'C','일반인':'N',
@@ -54,6 +54,14 @@ def vn_quotes(paras):
 
 # câu VN/EN/Hàn: . ? ! … (kể cả .”) rồi tới chữ hoa / chữ Hán / chữ Hangeul
 LATIN_SPLIT = r'(?:(?<=[.?!…])|(?<=[.?!…]”))\s+(?=[A-ZÀ-ỸĐ가-힣“(])'
+
+# K9: chức danh / viết tắt có dấu chấm ("Mrs.", "Dr.", "St.") KHÔNG phải cuối câu.
+# Trước khi tách câu, thay dấu chấm cuối viết tắt bằng placeholder để regex không cắt,
+# rồi trả lại nguyên văn sau khi tách. (Tập 41 EN: "Mrs. Kathleen", "Dr. Harold" từng
+# bị cắt thành câu riêng "Mrs." / "Harold Shipman." — 27 chỗ.)
+ABBR_END = re.compile(
+    r'\b(Mr|Mrs|Ms|Dr|Prof|St|Jr|Sr|No|vs|etc|Inc|Ltd|Co|Gen|Col|Sgt|Capt|Lt|Rev|Hon|Mt|Ft)\.(?=\s|$)')
+ABBR_MARK = '\u0001'
 
 # Vai CHỈ có trong bản tiếng Việt -> nhận diện bản VN (bản EN/Hàn/Nhật dùng
 # dấu nháy cong ‘…’ cho trích dẫn, còn dấu ' là dấu nháy kép của tiếng Anh).
@@ -108,7 +116,9 @@ def parse_lines(src):
                 if any(ch in para for ch in '。！？'):
                     parts.extend(ja_split(para))
                 else:
-                    parts.extend(re.split(LATIN_SPLIT,para))
+                    # che dấu chấm của chức danh/viết tắt trước khi tách câu (K9)
+                    prot = ABBR_END.sub(lambda m: m.group(1) + ABBR_MARK, para)
+                    parts.extend(p.replace(ABBR_MARK, '.') for p in re.split(LATIN_SPLIT, prot))
             e['text']=' '.join(e['paras']); e.pop('paras')
             e['sentences']=[dict(id=f"{e['id']}#{k}",text=p,words=len(p.split())) for k,p in enumerate(parts,1)]
     return els

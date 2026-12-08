@@ -1,0 +1,759 @@
+{
+  "vi": [
+    {
+      "clip": "TK1",
+      "duration_s": 51.52,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.17,
+      "raw_sample_peak_db": -0.771522,
+      "wav": "master_audio_TK1.wav",
+      "mp3": "master_audio_TK1.mp3",
+      "voice_stem": "TK1_voice_stem.mp3",
+      "bgm": "bgm_cello_sad.mp3"
+    },
+    {
+      "clip": "TK2",
+      "duration_s": 50.4,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.55,
+      "raw_sample_peak_db": -1.239309,
+      "wav": "master_audio_TK2.wav",
+      "mp3": "master_audio_TK2.mp3",
+      "voice_stem": "TK2_voice_stem.mp3",
+      "bgm": "bgm_ambient_deep.mp3"
+    },
+    {
+      "clip": "TK3",
+      "duration_s": 46.0,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.78,
+      "raw_sample_peak_db": -2.02264,
+      "wav": "master_audio_TK3.wav",
+      "mp3": "master_audio_TK3.mp3",
+      "voice_stem": "TK3_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK4",
+      "duration_s": 45.48,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.19,
+      "raw_sample_peak_db": -1.253997,
+      "wav": "master_audio_TK4.wav",
+      "mp3": "master_audio_TK4.mp3",
+      "voice_stem": "TK4_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK5",
+      "duration_s": 53.94,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.08,
+      "raw_sample_peak_db": -1.070363,
+      "wav": "master_audio_TK5.wav",
+      "mp3": "master_audio_TK5.mp3",
+      "voice_stem": "TK5_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    },
+    {
+      "clip": "TK6",
+      "duration_s": 52.32,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.1,
+      "raw_sample_peak_db": -0.415625,
+      "wav": "master_audio_TK6.wav",
+      "mp3": "master_audio_TK6.mp3",
+      "voice_stem": "TK6_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    }
+  ],
+  "en": [
+    {
+      "clip": "TK1",
+      "duration_s": 49.0,
+      "lufs": -16.02,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": -0.202749,
+      "wav": "master_audio_TK1.wav",
+      "mp3": "master_audio_TK1.mp3",
+      "voice_stem": "TK1_voice_stem.mp3",
+      "bgm": "bgm_cello_sad.mp3"
+    },
+    {
+      "clip": "TK2",
+      "duration_s": 48.08,
+      "lufs": -16.04,
+      "true_peak_dbfs": -1.71,
+      "raw_sample_peak_db": 0.0,
+      "wav": "master_audio_TK2.wav",
+      "mp3": "master_audio_TK2.mp3",
+      "voice_stem": "TK2_voice_stem.mp3",
+      "bgm": "bgm_ambient_deep.mp3"
+    },
+    {
+      "clip": "TK3",
+      "duration_s": 48.68,
+      "lufs": -16.0,
+      "true_peak_dbfs": -1.71,
+      "raw_sample_peak_db": -1.544851,
+      "wav": "master_audio_TK3.wav",
+      "mp3": "master_audio_TK3.mp3",
+      "voice_stem": "TK3_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK4",
+      "duration_s": 45.76,
+      "lufs": -15.98,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": -0.303181,
+      "wav": "master_audio_TK4.wav",
+      "mp3": "master_audio_TK4.mp3",
+      "voice_stem": "TK4_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK5",
+      "duration_s": 56.26,
+      "lufs": -16.03,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": 0.0,
+      "wav": "master_audio_TK5.wav",
+      "mp3": "master_audio_TK5.mp3",
+      "voice_stem": "TK5_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    },
+    {
+      "clip": "TK6",
+      "duration_s": 45.92,
+      "lufs": -16.0,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": -0.530108,
+      "wav": "master_audio_TK6.wav",
+      "mp3": "master_audio_TK6.mp3",
+      "voice_stem": "TK6_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    }
+  ],
+  "ja": [
+    {
+      "clip": "TK1",
+      "duration_s": 55.52,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.04,
+      "raw_sample_peak_db": -0.934109,
+      "wav": "master_audio_TK1.wav",
+      "mp3": "master_audio_TK1.mp3",
+      "voice_stem": "TK1_voice_stem.mp3",
+      "bgm": "bgm_cello_sad.mp3"
+    },
+    {
+      "clip": "TK2",
+      "duration_s": 55.64,
+      "lufs": -16.01,
+      "true_peak_dbfs": -1.84,
+      "raw_sample_peak_db": -0.698534,
+      "wav": "master_audio_TK2.wav",
+      "mp3": "master_audio_TK2.mp3",
+      "voice_stem": "TK2_voice_stem.mp3",
+      "bgm": "bgm_ambient_deep.mp3"
+    },
+    {
+      "clip": "TK3",
+      "duration_s": 56.92,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.31,
+      "raw_sample_peak_db": -1.104914,
+      "wav": "master_audio_TK3.wav",
+      "mp3": "master_audio_TK3.mp3",
+      "voice_stem": "TK3_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK4",
+      "duration_s": 55.4,
+      "lufs": -16.0,
+      "true_peak_dbfs": -2.28,
+      "raw_sample_peak_db": -1.161392,
+      "wav": "master_audio_TK4.wav",
+      "mp3": "master_audio_TK4.mp3",
+      "voice_stem": "TK4_voice_stem.mp3",
+      "bgm": "bgm_piano_minimal.mp3"
+    },
+    {
+      "clip": "TK5",
+      "duration_s": 65.42,
+      "lufs": -15.94,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": -0.291385,
+      "wav": "master_audio_TK5.wav",
+      "mp3": "master_audio_TK5.mp3",
+      "voice_stem": "TK5_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    },
+    {
+      "clip": "TK6",
+      "duration_s": 54.76,
+      "lufs": -16.0,
+      "true_peak_dbfs": -1.5,
+      "raw_sample_peak_db": 0.0,
+      "wav": "master_audio_TK6.wav",
+      "mp3": "master_audio_TK6.mp3",
+      "voice_stem": "TK6_voice_stem.mp3",
+      "bgm": "bgm_violin_heart.mp3"
+    }
+  ],
+  "_voice_qc": {
+    "vi": {
+      "asr_model": "large-v3",
+      "cer_metric": "cer_pair chuẩn hoá 2 vế (Q3a)",
+      "total_lines": 49,
+      "avg_cer_all": 0.0219,
+      "avg_cer_body": 0.0196,
+      "max_cer": 0.0833,
+      "n_cer_over_2pct": 20,
+      "n_cer_over_2pct_body": 16,
+      "n_multitake": 21,
+      "cer_note": "Câu CTA cố định ('Amber Eyes…') tách riêng: JA bị phồng vì ASR ghi tên Latin thành katakana (アンバーアイズ), VI bị rơi chữ đầu 'Tập'.",
+      "f0_medians_hz": {
+        "H": 114.5,
+        "C": 206.9,
+        "D": 87.4,
+        "N1": 184.9
+      },
+      "g9_per_clip_passed": true,
+      "g9_per_clip": {
+        "TK1": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              14.92
+            ],
+            [
+              "C",
+              "H",
+              10.24
+            ],
+            [
+              "D",
+              "H",
+              4.68
+            ]
+          ],
+          "pass": true
+        },
+        "TK2": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              4.68
+            ],
+            [
+              "D",
+              "N1",
+              12.97
+            ],
+            [
+              "H",
+              "N1",
+              8.29
+            ]
+          ],
+          "pass": true
+        },
+        "TK3": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              10.24
+            ]
+          ],
+          "pass": true
+        },
+        "TK4": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              14.92
+            ],
+            [
+              "C",
+              "H",
+              10.24
+            ],
+            [
+              "D",
+              "H",
+              4.68
+            ]
+          ],
+          "pass": true
+        },
+        "TK5": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              4.68
+            ]
+          ],
+          "pass": true
+        },
+        "TK6": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              10.24
+            ]
+          ],
+          "pass": true
+        }
+      },
+      "g9_whole_set_passed": false,
+      "g9_note": "G9 cả bộ TRƯỢT do cặp C–N1 (1,95–2,24 nửa cung) — hai vai này KHÔNG cùng xuất hiện trong clip nào; trong từng clip cặp gần nhất là D–H 4,68 (VI) / 5,60 (EN) / 6,59 (JA) nửa cung",
+      "cer_gate_G12_body": "ĐẠT"
+    },
+    "en": {
+      "asr_model": "large-v3",
+      "cer_metric": "cer_pair chuẩn hoá 2 vế (Q3a)",
+      "total_lines": 49,
+      "avg_cer_all": 0.0052,
+      "avg_cer_body": 0.0055,
+      "max_cer": 0.0476,
+      "n_cer_over_2pct": 6,
+      "n_cer_over_2pct_body": 6,
+      "n_multitake": 0,
+      "cer_note": "Câu CTA cố định ('Amber Eyes…') tách riêng: JA bị phồng vì ASR ghi tên Latin thành katakana (アンバーアイズ), VI bị rơi chữ đầu 'Tập'.",
+      "f0_medians_hz": {
+        "H": 114.0,
+        "C": 186.8,
+        "D": 82.5,
+        "N1": 164.1
+      },
+      "g9_per_clip_passed": true,
+      "g9_per_clip": {
+        "TK1": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              14.15
+            ],
+            [
+              "C",
+              "H",
+              8.55
+            ],
+            [
+              "D",
+              "H",
+              5.6
+            ]
+          ],
+          "pass": true
+        },
+        "TK2": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              5.6
+            ],
+            [
+              "D",
+              "N1",
+              11.91
+            ],
+            [
+              "H",
+              "N1",
+              6.31
+            ]
+          ],
+          "pass": true
+        },
+        "TK3": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              8.55
+            ]
+          ],
+          "pass": true
+        },
+        "TK4": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              14.15
+            ],
+            [
+              "C",
+              "H",
+              8.55
+            ],
+            [
+              "D",
+              "H",
+              5.6
+            ]
+          ],
+          "pass": true
+        },
+        "TK5": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              5.6
+            ]
+          ],
+          "pass": true
+        },
+        "TK6": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              8.55
+            ]
+          ],
+          "pass": true
+        }
+      },
+      "g9_whole_set_passed": false,
+      "g9_note": "G9 cả bộ TRƯỢT do cặp C–N1 (1,95–2,24 nửa cung) — hai vai này KHÔNG cùng xuất hiện trong clip nào; trong từng clip cặp gần nhất là D–H 4,68 (VI) / 5,60 (EN) / 6,59 (JA) nửa cung",
+      "cer_gate_G12_body": "ĐẠT"
+    },
+    "ja": {
+      "asr_model": "large-v3",
+      "cer_metric": "cer_pair chuẩn hoá 2 vế (Q3a)",
+      "total_lines": 49,
+      "avg_cer_all": 0.0404,
+      "avg_cer_body": 0.0138,
+      "max_cer": 0.2308,
+      "n_cer_over_2pct": 15,
+      "n_cer_over_2pct_body": 9,
+      "n_multitake": 0,
+      "cer_note": "Câu CTA cố định ('Amber Eyes…') tách riêng: JA bị phồng vì ASR ghi tên Latin thành katakana (アンバーアイズ), VI bị rơi chữ đầu 'Tập'.",
+      "f0_medians_hz": {
+        "H": 123.1,
+        "C": 222.2,
+        "D": 84.1,
+        "N1": 212.4
+      },
+      "g9_per_clip_passed": true,
+      "g9_per_clip": {
+        "TK1": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              16.82
+            ],
+            [
+              "C",
+              "H",
+              10.23
+            ],
+            [
+              "D",
+              "H",
+              6.59
+            ]
+          ],
+          "pass": true
+        },
+        "TK2": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              6.59
+            ],
+            [
+              "D",
+              "N1",
+              16.04
+            ],
+            [
+              "H",
+              "N1",
+              9.45
+            ]
+          ],
+          "pass": true
+        },
+        "TK3": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              10.23
+            ]
+          ],
+          "pass": true
+        },
+        "TK4": {
+          "pairs_semitones": [
+            [
+              "C",
+              "D",
+              16.82
+            ],
+            [
+              "C",
+              "H",
+              10.23
+            ],
+            [
+              "D",
+              "H",
+              6.59
+            ]
+          ],
+          "pass": true
+        },
+        "TK5": {
+          "pairs_semitones": [
+            [
+              "D",
+              "H",
+              6.59
+            ]
+          ],
+          "pass": true
+        },
+        "TK6": {
+          "pairs_semitones": [
+            [
+              "C",
+              "H",
+              10.23
+            ]
+          ],
+          "pass": true
+        }
+      },
+      "g9_whole_set_passed": false,
+      "g9_note": "G9 cả bộ TRƯỢT do cặp C–N1 (1,95–2,24 nửa cung) — hai vai này KHÔNG cùng xuất hiện trong clip nào; trong từng clip cặp gần nhất là D–H 4,68 (VI) / 5,60 (EN) / 6,59 (JA) nửa cung",
+      "cer_gate_G12_body": "ĐẠT"
+    }
+  },
+  "_master_qc": {
+    "all_pass": true,
+    "results": {
+      "VI_TK1": {
+        "lang": "VI",
+        "tk": 1,
+        "lufs": -16.0,
+        "true_peak_wav": -2.17,
+        "true_peak_mp3": -2.17,
+        "lra": 1.8,
+        "dur_s": 51.52,
+        "silence_count": 0,
+        "pass": true
+      },
+      "VI_TK2": {
+        "lang": "VI",
+        "tk": 2,
+        "lufs": -16.0,
+        "true_peak_wav": -2.55,
+        "true_peak_mp3": -2.55,
+        "lra": 2.1,
+        "dur_s": 50.4,
+        "silence_count": 0,
+        "pass": true
+      },
+      "VI_TK3": {
+        "lang": "VI",
+        "tk": 3,
+        "lufs": -16.0,
+        "true_peak_wav": -2.78,
+        "true_peak_mp3": -2.78,
+        "lra": 1.6,
+        "dur_s": 46.0,
+        "silence_count": 0,
+        "pass": true
+      },
+      "VI_TK4": {
+        "lang": "VI",
+        "tk": 4,
+        "lufs": -16.0,
+        "true_peak_wav": -2.19,
+        "true_peak_mp3": -2.19,
+        "lra": 2.3,
+        "dur_s": 45.48,
+        "silence_count": 0,
+        "pass": true
+      },
+      "VI_TK5": {
+        "lang": "VI",
+        "tk": 5,
+        "lufs": -16.0,
+        "true_peak_wav": -2.08,
+        "true_peak_mp3": -2.09,
+        "lra": 2.7,
+        "dur_s": 53.94,
+        "silence_count": 0,
+        "pass": true
+      },
+      "VI_TK6": {
+        "lang": "VI",
+        "tk": 6,
+        "lufs": -16.0,
+        "true_peak_wav": -2.1,
+        "true_peak_mp3": -2.1,
+        "lra": 1.9,
+        "dur_s": 52.32,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK1": {
+        "lang": "EN",
+        "tk": 1,
+        "lufs": -16.02,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.5,
+        "lra": 3.3,
+        "dur_s": 49.0,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK2": {
+        "lang": "EN",
+        "tk": 2,
+        "lufs": -16.04,
+        "true_peak_wav": -1.71,
+        "true_peak_mp3": -1.71,
+        "lra": 2.7,
+        "dur_s": 48.08,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK3": {
+        "lang": "EN",
+        "tk": 3,
+        "lufs": -16.0,
+        "true_peak_wav": -1.71,
+        "true_peak_mp3": -1.71,
+        "lra": 2.3,
+        "dur_s": 48.68,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK4": {
+        "lang": "EN",
+        "tk": 4,
+        "lufs": -15.98,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.5,
+        "lra": 3.3,
+        "dur_s": 45.76,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK5": {
+        "lang": "EN",
+        "tk": 5,
+        "lufs": -16.03,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.49,
+        "lra": 2.5,
+        "dur_s": 56.26,
+        "silence_count": 0,
+        "pass": true
+      },
+      "EN_TK6": {
+        "lang": "EN",
+        "tk": 6,
+        "lufs": -16.0,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.5,
+        "lra": 2.2,
+        "dur_s": 45.92,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK1": {
+        "lang": "JA",
+        "tk": 1,
+        "lufs": -16.0,
+        "true_peak_wav": -2.04,
+        "true_peak_mp3": -2.04,
+        "lra": 2.3,
+        "dur_s": 55.52,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK2": {
+        "lang": "JA",
+        "tk": 2,
+        "lufs": -16.01,
+        "true_peak_wav": -1.84,
+        "true_peak_mp3": -1.85,
+        "lra": 3.3,
+        "dur_s": 55.64,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK3": {
+        "lang": "JA",
+        "tk": 3,
+        "lufs": -16.0,
+        "true_peak_wav": -2.31,
+        "true_peak_mp3": -2.31,
+        "lra": 2.7,
+        "dur_s": 56.92,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK4": {
+        "lang": "JA",
+        "tk": 4,
+        "lufs": -16.0,
+        "true_peak_wav": -2.28,
+        "true_peak_mp3": -2.28,
+        "lra": 3.2,
+        "dur_s": 55.4,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK5": {
+        "lang": "JA",
+        "tk": 5,
+        "lufs": -15.94,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.49,
+        "lra": 4.1,
+        "dur_s": 65.42,
+        "silence_count": 0,
+        "pass": true
+      },
+      "JA_TK6": {
+        "lang": "JA",
+        "tk": 6,
+        "lufs": -16.0,
+        "true_peak_wav": -1.5,
+        "true_peak_mp3": -1.5,
+        "lra": 2.2,
+        "dur_s": 54.76,
+        "silence_count": 0,
+        "pass": true
+      }
+    },
+    "gates": "I −17…−15 LUFS · TP ≤ −1,5 dBFS (wav+mp3) · 45–95 s · 0 khoảng câm > 0,3 s @ −60 dB"
+  },
+  "_adjustments": [
+    "Đệm đầu 0,20 s + đệm cuối 0,90 s cho mọi clip (trước đó chữ cuối bị cắt ngang và 4 clip dưới 45 s)",
+    "EN TK4: nới pause_after 0,4/0,5×5/0,6 → 0,8/0,9×5/1,0 (+2,8 s) để đạt 45,76 s — đã cập nhật SPEC_AUDIO_CLIP_TAP12.json (bản EN) và est_dur_s 45,0 → 45,8",
+    "Multi-take 21 câu VI (chọn bản tốt nhất theo CER đo bằng Whisper large-v3, bản cũ lưu ở .work/audio_s_tk_t12_vi/_truoc_multitake/)"
+  ]
+}
