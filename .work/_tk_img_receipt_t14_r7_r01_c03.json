@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471671018459250",
+   "file_name": "tk14_legal_brief_restraining_orders.jpg"
+  },
+  {
+   "node_id": "471672284303434",
+   "file_name": "tk14_fine_deduction_ledger.jpg"
+  },
+  {
+   "node_id": "471671139357013",
+   "file_name": "tk14_vulnerable_narcissist_mask.jpg"
+  },
+  {
+   "node_id": "471671018459252",
+   "file_name": "tk14_b3_shattered_hourglass_flowing_sand.jpg"
+  }
+ ],
+ "failed_items": []
+}

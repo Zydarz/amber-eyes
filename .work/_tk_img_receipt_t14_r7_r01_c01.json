@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471670895202603",
+   "file_name": "tk14_gaslighting_accusations_living_room.jpg"
+  },
+  {
+   "node_id": "471671018459238",
+   "file_name": "tk14_silent_dinner_table_suspicion.jpg"
+  },
+  {
+   "node_id": "471670230024566",
+   "file_name": "tk14_gaslighting_whispers_corridor.jpg"
+  },
+  {
+   "node_id": "471671139357003",
+   "file_name": "tk14_unanswered_rotary_phone.jpg"
+  }
+ ],
+ "failed_items": []
+}

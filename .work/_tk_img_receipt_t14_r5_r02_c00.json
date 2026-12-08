@@ -1,0 +1,21 @@
+{
+ "code": 0,
+ "message": "all 2 failed: image generation needs at least 100 credits, or the equivalent plan allowance, available before it starts (1 paid image). This amount is reserved in advance so the finished images can be paid for, for a smoother experience; it is not the price — the actual charge is based on usage after generation. Tell the user to top up credits or free up plan allowance, or ask for fewer images. Account credits come in two kinds: purchased credits and free check-in credits; free check-in credits normally cannot be used for image or video generation (only during promotional periods can they be used), so a balance that looks sufficient can still be rejected when most of it is free check-in credits — tell the user that this generation is paid from purchased credits.",
+ "summary": "Batch processing completed: 0/2 succeeded",
+ "total_requested": 2,
+ "total_success": 0,
+ "total_failed": 2,
+ "success_items": [],
+ "failed_items": [
+  {
+   "index": 0,
+   "error_msg": "image generation needs at least 100 credits, or the equivalent plan allowance, available before it starts (1 paid image). This amount is reserved in advance so the finished images can be paid for, for a smoother experience; it is not the price — the actual charge is based on usage after generation. Tell the user to top up credits or free up plan allowance, or ask for fewer images. Account credits come in two kinds: purchased credits and free check-in credits; free check-in credits normally cannot be used for image or video generation (only during promotional periods can they be used), so a balance that looks sufficient can still be rejected when most of it is free check-in credits — tell the user that this generation is paid from purchased credits.",
+   "err_code": 402
+  },
+  {
+   "index": 1,
+   "error_msg": "image generation needs at least 100 credits, or the equivalent plan allowance, available before it starts (1 paid image). This amount is reserved in advance so the finished images can be paid for, for a smoother experience; it is not the price — the actual charge is based on usage after generation. Tell the user to top up credits or free up plan allowance, or ask for fewer images. Account credits come in two kinds: purchased credits and free check-in credits; free check-in credits normally cannot be used for image or video generation (only during promotional periods can they be used), so a balance that looks sufficient can still be rejected when most of it is free check-in credits — tell the user that this generation is paid from purchased credits.",
+   "err_code": 402
+  }
+ ]
+}

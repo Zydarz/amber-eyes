@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471671311884397",
+   "file_name": "tk14_coercive_control_invisible_cage.jpg"
+  },
+  {
+   "node_id": "471670441828467",
+   "file_name": "tk14_temporary_rental_isolation.jpg"
+  },
+  {
+   "node_id": "471671024230632",
+   "file_name": "tk14_boiling_rage_darkened_room.jpg"
+  },
+  {
+   "node_id": "471670941999206",
+   "file_name": "tk14_crested_stationery_threatening_letters.jpg"
+  }
+ ],
+ "failed_items": []
+}

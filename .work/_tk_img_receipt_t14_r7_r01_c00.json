@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471671018459232",
+   "file_name": "tk14_bar_association_president_office.jpg"
+  },
+  {
+   "node_id": "471670574616873",
+   "file_name": "tk14_san_diego_bar_association_gala.jpg"
+  },
+  {
+   "node_id": "471670230024556",
+   "file_name": "tk14_b1_san_diego_coastal_fog_morning.jpg"
+  },
+  {
+   "node_id": "471670895202595",
+   "file_name": "tk14_young_secretary_reception_desk.jpg"
+  }
+ ],
+ "failed_items": []
+}

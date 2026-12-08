@@ -201,18 +201,23 @@ def main():
             print("\n=== DA DU %d/%d nen ===" % (total, total), flush=True)
             return
         round_no += 1
-        print("\n########## VONG %d | con thieu %d nen (da co %d) | %s ##########"
-              % (round_no, len(todo), have_count(), time.strftime("%H:%M:%S")), flush=True)
+        print("\n########## VONG %d | con thieu %d nen (da co %d) | batch=%d | %s ##########"
+              % (round_no, len(todo), have_count(), batch, time.strftime("%H:%M:%S")), flush=True)
 
         blocked = False
-        for i in range(0, len(todo), batch):
+        i = 0
+        while i < len(todo):
             chunk = todo[i:i + batch]
             reqs = [build(n) for n, _ in chunk]
-            rc, j = generate(reqs, "%s_r%02d_c%02d" % (RUN, round_no, i // batch))
+            rc, j = generate(reqs, "%s_r%02d_c%02d" % (RUN, round_no, i // max(1, batch)))
             print("--- goi MiniMax (n=%d) rc=%d [%s]" % (len(reqs), rc, time.strftime("%H:%M:%S")), flush=True)
             if is_allowance_error(j):
                 blocked = True
-                print("!! 402 ALLOWANCE: %s" % json.dumps(j, ensure_ascii=False)[:400], flush=True)
+                print("!! 402 ALLOWANCE (batch %d): %s" % (batch, json.dumps(j, ensure_ascii=False)[:260]), flush=True)
+                # credit con du co the chi du cho vai anh -> thu batch nho hon
+                if batch > 1:
+                    batch = max(1, batch // 2)
+                    print("   giam batch xuong %d de dung het credit du" % batch, flush=True)
                 break
             items = j.get("success_items") or []
             fail = j.get("failed_items") or []
@@ -220,6 +225,10 @@ def main():
             for it in fail[:6]:
                 print("    FAIL %s" % str(it.get("error_msg", it))[:250], flush=True)
             download(items)
+            # neu batch thoi -> thu lai batch lon hon (dung het credit)
+            if fail and batch < 10:
+                batch = min(10, batch + 1)
+            i += batch
             time.sleep(2)
 
         if not blocked and not todo_list():
