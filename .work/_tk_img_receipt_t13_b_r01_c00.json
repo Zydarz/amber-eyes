@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471580942729542",
+   "file_name": "tk13_markham_suburb_residential_dusk.jpg"
+  },
+  {
+   "node_id": "471580579422553",
+   "file_name": "tk13_golden_child_portrait_silhouette.jpg"
+  },
+  {
+   "node_id": "471579477852278",
+   "file_name": "tk13_tiger_parent_looming_shadow.jpg"
+  },
+  {
+   "node_id": "471579477852282",
+   "file_name": "tk13_rushing_home_school_curfew.jpg"
+  }
+ ],
+ "failed_items": []
+}

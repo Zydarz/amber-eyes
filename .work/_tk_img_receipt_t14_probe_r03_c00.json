@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471600854335767",
+   "file_name": "tk14_c04_betty_teaching_kindergarten_classroom.jpg"
+  },
+  {
+   "node_id": "471601017422152",
+   "file_name": "tk14_tupperware_avon_sales_struggle.jpg"
+  }
+ ],
+ "failed_items": []
+}

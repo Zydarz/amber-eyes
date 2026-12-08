@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471599961256046",
+   "file_name": "tk13_unheard_plea_emotional_wall.jpg"
+  },
+  {
+   "node_id": "471600069976299",
+   "file_name": "tk13_safe_haven_sanctuary_lost.jpg"
+  },
+  {
+   "node_id": "471599853629822",
+   "file_name": "tk13_amber_eyes_closing_dossier_jennifer.jpg"
+  }
+ ],
+ "failed_items": []
+}

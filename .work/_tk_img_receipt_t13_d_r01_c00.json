@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471599961256021",
+   "file_name": "tk13_supreme_court_ontario_verdict (1).jpg"
+  },
+  {
+   "node_id": "471600598802507",
+   "file_name": "tk13_court_appeals_conscience_sentence.jpg"
+  },
+  {
+   "node_id": "471599564824941",
+   "file_name": "tk13_irreparable_family_fracture.jpg"
+  },
+  {
+   "node_id": "471599853629813",
+   "file_name": "tk13_conditional_expectations_chasm.jpg"
+  }
+ ],
+ "failed_items": []
+}

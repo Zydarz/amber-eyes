@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471579475181805",
+   "file_name": "tk13_house_of_cards_first_lie.jpg"
+  },
+  {
+   "node_id": "471580579422584",
+   "file_name": "tk13_fake_university_acceptance_letter.jpg"
+  },
+  {
+   "node_id": "471580942729564",
+   "file_name": "tk13_public_library_reading_hours.jpg"
+  },
+  {
+   "node_id": "471580579422586",
+   "file_name": "tk13_empty_hospital_roster_shock.jpg"
+  }
+ ],
+ "failed_items": []
+}

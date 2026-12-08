@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471599961256017",
+   "file_name": "tk13_final_fabrication_suicide_excuse.jpg"
+  },
+  {
+   "node_id": "471599599390804",
+   "file_name": "tk13_unraveling_hitman_suicide_story.jpg"
+  },
+  {
+   "node_id": "471599961256015",
+   "file_name": "tk13_first_degree_murder_life_verdict.jpg"
+  },
+  {
+   "node_id": "471597993693487",
+   "file_name": "tk13_supreme_court_ontario_verdict.jpg"
+  }
+ ],
+ "failed_items": []
+}

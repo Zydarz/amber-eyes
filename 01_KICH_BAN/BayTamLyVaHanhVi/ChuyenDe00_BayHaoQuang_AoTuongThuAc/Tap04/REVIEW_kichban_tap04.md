@@ -71,3 +71,26 @@
 
 * Kịch bản đã được kiểm tra bằng công cụ tự động `.work/parse_kichban.py`: **ĐẠT 100% CÚ PHÁP**, 0 lỗi vai, 0 câu UNKNOWN.
 * Đường dẫn file kịch bản: `01_KICH_BAN/BayTamLyVaHanhVi/Tap04/kichban_tap04.md`.
+---
+
+## PHỤ LỤC CẬP NHẬT 06/07/2026 — BỔ SUNG INTERNET VÀ NÂNG CẤP SỐ CÂU
+
+### A. Số đo parser sau nâng cấp
+- **Tổng câu thoại parse được:** **240 câu**.
+- **Phân bố 5 hồi:** Hồi 1 = 46 · Hồi 2 = 50 · Hồi 3 = 37 · Hồi 4 = 61 · Hồi 5 = 46.
+- **Phân bố vai:** Host = 69 · Điều tra viên = 85 · Chuyên gia tâm lý = 62 · Người bình thường = 24.
+- **Tổng số từ trong lời thoại:** 6,816 từ.
+- **Kết luận kỹ thuật:** đạt/vượt ngưỡng mục tiêu khoảng 240 câu; file parse thành công bằng `.work/parse_kichban.py`.
+
+### B. Nội dung bổ sung/chỉnh sửa
+Đã bổ sung 32 câu ở Hồi 4 về báo cáo Shipman Inquiry, sai sót điều tra năm 1998, di chúc Kathleen Grundy, giới hạn suy luận động cơ, hồ sơ chuyển vùng của Michael Swango và số nạn nhân ước tính cần trình bày thận trọng. Đồng thời sửa câu cũ nói hệ thống Mỹ “thiết lập” cơ sở dữ liệu quốc gia sau vụ án thành “siết chặt khai báo/tra cứu/chia sẻ thông tin”, tránh khẳng định lịch sử chưa chính xác.
+
+### C. Nguồn internet đối chiếu trong đợt bổ sung
+- BBC News, “At-a-glance: The Shipman reports”: http://news.bbc.co.uk/2/hi/uk_news/4211985.stm
+- BMJ/PMC, “Shipman murdered more than 200 patients, inquiry finds”: https://pmc.ncbi.nlm.nih.gov/articles/PMC1123718/
+- BMJ/PMC, “US doctor may have killed 60”: https://pmc.ncbi.nlm.nih.gov/articles/PMC1118552/
+- PMC, “When Physicians Go Bad: Doctors Who Killed Their Patients”: https://pmc.ncbi.nlm.nih.gov/articles/PMC9324717/
+
+### D. Cảnh báo nghiệm thu
+Các số liệu lịch sử có tính ước tính hoặc còn tranh luận đã được viết theo hướng thận trọng (“ước tính”, “cảnh sát cho rằng”, “chỉ xác nhận được một số ít”). Trước khi sản xuất audio/video vẫn cần duyệt lại toàn tập theo cổng K1/K2/V9/K10.
+

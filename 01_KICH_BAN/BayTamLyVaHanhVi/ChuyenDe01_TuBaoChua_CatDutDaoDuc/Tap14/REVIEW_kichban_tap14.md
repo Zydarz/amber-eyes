@@ -47,3 +47,25 @@
 ### 4. KẾT LUẬN
 Kịch bản Tập 14 đạt tiêu chuẩn sản xuất cao nhất của kênh Amber Eyes, hội đủ chiều sâu tâm lý học pháp y, sự hấp dẫn ly kỳ của hồ sơ trinh thám thực tế và giá trị giáo dục phòng vệ cộng đồng.
 Sẵn sàng đưa vào hệ thống sản xuất âm thanh và bảng shot hình ảnh.
+---
+
+## PHỤ LỤC CẬP NHẬT 06/07/2026 — BỔ SUNG INTERNET VÀ NÂNG CẤP SỐ CÂU
+
+### A. Số đo parser sau nâng cấp
+- **Tổng câu thoại parse được:** **240 câu**.
+- **Phân bố 5 hồi:** Hồi 1 = 48 · Hồi 2 = 45 · Hồi 3 = 45 · Hồi 4 = 52 · Hồi 5 = 50.
+- **Phân bố vai:** Host = 72 · Điều tra viên = 73 · Chuyên gia tâm lý = 65 · Người bình thường = 30.
+- **Tổng số từ trong lời thoại:** 8,831 từ.
+- **Kết luận kỹ thuật:** đạt/vượt ngưỡng mục tiêu khoảng 240 câu; file parse thành công bằng `.work/parse_kichban.py`.
+
+### B. Nội dung bổ sung/chỉnh sửa
+Đã bổ sung 23 câu ở Hồi 4 về giá trị văn hóa không thể hoàn lại, bản án Breitwieser/mẹ/bạn gái, số hiện vật trục vớt, thiệt hại tâm lý của nạn nhân dữ liệu, hồ sơ plea agreement và án tù của Albert Gonzalez. Đồng thời sửa giá trị tranh bị đánh cắp từ “hơn 1,4 tỷ USD” xuống khoảng 14–20 triệu USD theo AP/The Guardian.
+
+### C. Nguồn internet đối chiếu trong đợt bổ sung
+- The Guardian, “Court jails art thief, girlfriend and mother”: https://www.theguardian.com/world/2005/jan/08/arttheft.france
+- NBC News/AP, “French art thief gets 26-month sentence”: https://www.nbcnews.com/id/wbna6800610
+- Daily Herald/AP, “Man in credit card data theft accepts plea”: https://www.dailyherald.com/2009/08/28/man-in-credit-card-data-theft-accepts-plea/
+
+### D. Cảnh báo nghiệm thu
+Các số liệu lịch sử có tính ước tính hoặc còn tranh luận đã được viết theo hướng thận trọng (“ước tính”, “cảnh sát cho rằng”, “chỉ xác nhận được một số ít”). Trước khi sản xuất audio/video vẫn cần duyệt lại toàn tập theo cổng K1/K2/V9/K10.
+

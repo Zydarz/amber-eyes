@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471595309375811",
+   "file_name": "tk13_third_interrogation_november_22.jpg"
+  },
+  {
+   "node_id": "471593934934107",
+   "file_name": "tk13_forensic_cellphone_text_evidence.jpg"
+  },
+  {
+   "node_id": "471594739167503",
+   "file_name": "tk13_crumbling_mask_confession.jpg"
+  },
+  {
+   "node_id": "471594225987689",
+   "file_name": "tk13_handcuffs_iron_bars_closed.jpg"
+  }
+ ],
+ "failed_items": []
+}

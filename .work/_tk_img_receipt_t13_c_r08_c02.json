@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471595031155010",
+   "file_name": "tk13_father_broken_voice_testimony.jpg"
+  },
+  {
+   "node_id": "471594225987683",
+   "file_name": "tk13_hospital_icu_miraculous_awakening.jpg"
+  },
+  {
+   "node_id": "471594324123731",
+   "file_name": "tk13_father_memory_unmasked_daughter.jpg"
+  },
+  {
+   "node_id": "471593198100606",
+   "file_name": "tk13_unbound_hands_broken_heart.jpg"
+  }
+ ],
+ "failed_items": []
+}

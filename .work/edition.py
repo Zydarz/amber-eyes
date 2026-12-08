@@ -2175,67 +2175,9 @@ EPISODES = {
         'sfx_cues': [],
         'text_scrim': []
     },
-    '36': {
-        'title': 'Tiếng Nói Trong Tâm Trí — Khởi Phát Tâm Thần Phân Liệt & Cơn Địa Chấn Thurston High (Hồ Sơ Kip Kinkel)',
-        'dir': 'Tap36',
-        'script': ROOT / '.work' / 'script_tap36.json',
-        'acting': ROOT / '.work' / 'acting_tap36.json',
-        'sfx_sheet': ROOT / '.work' / 'sfx_tap36.json',
-        'plan': 'KeHoach_Video_Tap36.md',
-        'master': 'Tap36_master',
-        'srt': 'Tap36.srt',
-        'case': 'KipKinkel',
-        'cast': None,
-        'act1_cue': '1.02',
-        'silence_cue': '1.04',
-        'click_cues': ('1.02', '4.02'),
-        'act_titles': {
-            1: 'Hồi 1 · Cơn địa chấn Thurston High & Ảo tưởng bình yên thôn dã',
-            2: 'Hồi 2 · Điểm mù gia đình giáo viên & Quỹ đạo leo thang ảo giác',
-            3: 'Hồi 3 · Ngòi nổ điểm gãy 20/05/1998 & Cơn ác mộng căn tin',
-            4: 'Hồi 4 · Phòng hỏi cung, ảo thanh mệnh lệnh & Bản chất sự hối hận',
-            5: 'Hồi 5 · Bản án 111 năm, sự thức tỉnh sau 23 năm & Bài học sinh tồn'
-        },
-        'bed': {
-            1: 'bgm_cello_sad.mp3',
-            2: 'bgm_ambient_deep.mp3',
-            3: 'bgm_piano_minimal.mp3',
-            4: 'bgm_violin_heart.mp3',
-            5: 'bgm_piano_warm.mp3'
-        },
-        'n1': ('BẠN HỌC THURSTON', 'Nhân chứng hiện trường', 'BẠN HỌC'),
-        'n2': ('KIP KINKEL (2021)', 'Kẻ thủ ác sau 23 năm', 'KIP'),
-        'n_element': {'1.07': 'N1', '4.05': 'N2'},
-        'roles_en': {
-            'H': ('HOST', 'Your Narrator'),
-            'D': ('INVESTIGATOR', 'Kip Kinkel Case File'),
-            'C': ('PSYCHOLOGIST', 'Behavioral & Forensic Dynamics'),
-            'N1': ('THURSTON CLASSMATE', 'Eyewitness Peer'),
-            'N2': ('KIP KINKEL (2021)', 'Perpetrator Testimony')
-        },
-        'roles_ja': {
-            'H': ('ホスト', 'ナレーター'),
-            'D': ('捜査官', '事件記録 キップ・キンケル'),
-            'C': ('心理学者', '犯罪心理学'),
-            'N1': ('サーストン高校同級生', '現場の目撃者'),
-            'N2': ('キップ・キンケル (2021)', '23年後の自白')
-        },
-        'sub_tags_en': {'H': 'HOST', 'D': 'INVESTIGATOR', 'C': 'PSYCHOLOGIST', 'N1': 'CLASSMATE', 'N2': 'KIP'},
-        'sub_tags_ja': {'H': 'ホスト', 'D': '捜査官', 'C': '心理学者', 'N1': '同級生', 'N2': 'キップ'},
-        'summary': ('1.02#1', '3.02#1'),
-        'thumb': ('TIẾNG NÓI TRONG TÂM TRÍ', 'KIP KINKEL 1998'),
-        'thumb_bg': 't36_thurston_high_cafeteria_shadow',
-        'hashtags': '#TrueCrime #KipKinkel #ThurstonHigh #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn',
-        'mux_af': 'alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1',
-        'bg2': {},
-        'combo': {},
-        'flag_hold_shots': (),
-        'inset': {},
-        'need': [],
-        'route_pins': {},
-        'sfx_cues': [],
-        'text_scrim': []
-    },
+    # 07/12/2026 (Tập 36): block '36' bản Kip Kinkel ở đây đã bị XOÁ — nó là
+    # DEAD CODE (dict literal lấy khoá trùng ở lần xuất hiện SAU CÙNG; block
+    # '36' còn sống nằm ở cuối EPISODES). Tập 36 chính thức = "Quái Vật Florence".
     "30": {
         "script": WORK / ("script_tap30_EN.json" if EN else ("script_tap30_JA.json" if JA else "script_tap30.json")),
         "dir": "Tap30_EN" if EN else ("Tap30_JA" if JA else "Tap30"),
@@ -2575,6 +2517,9 @@ EPISODES = {
         "plan": "KeHoach_Video_Tap35_EN.md" if EN else ("KeHoach_Video_Tap35_JA.md" if JA else "KeHoach_Video_Tap35.md"),
         "master": "Tap35_EN_master" if EN else ("Tap35_JA_master" if JA else "Tap35_master"),
         "srt": "Tap35_EN.srt" if EN else ("Tap35_JA.srt" if JA else "Tap35.srt"),
+        # 07/12/2026 (Tập 35): bản EN dùng intro kênh EN (T33/T34 không khai ⇒ rơi về
+        # intro VI). JA bị khoá cứng ở edition.py:2726 => intro_kenh_JA_t35.mov.
+        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
         "n_element": {"1.04": "N1"},
         "n1": ("NHÂN CHỨNG", "Nhân chứng thiếu niên 14 tuổi", "NHÂN CHỨNG"),
         "n2": ("—", "—", "—"),
@@ -2596,6 +2541,39 @@ EPISODES = {
         "sfx_cues": [],
         "click_cues": [],
         "cast": None,
+        # 07/12/2026 (Tập 35): các khoá còn thiếu so với Tập 33/34 — build_video3.py
+        # đọc THẲNG EP["flag_hold_shots"] (không .get) nên thiếu là KeyError lúc render.
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        # H11: nền thumbnail phải của đúng tập 35 (Tiêm Sa Chủy 1999).
+        "thumb_bg": "t35_a1_01_tsim_sha_tsui_granville_road_neon_crowds",
+        "thumb": (("HELLO KITTY CASE", "HONG KONG 1999") if EN else
+                  ("ハローキティ事件", "香港 1999") if JA else
+                  ("VỤ ÁN HELLO KITTY", "HỒNG KÔNG 1999")),
+        "title": ("The Hello Kitty Case — Gang Psychology & the Escalation of Dehumanization in Hong Kong (1999)" if EN else
+                  "ハローキティ事件 — 群衆心理と非人間化のエスカレーション（香港・1999年）" if JA else
+                  "Hồ Sơ Vụ Án Hello Kitty — Tâm Lý Bầy Đàn & Bước Thang Phi Nhân Hóa Nạn Nhân Tại Hồng Kông (1999)"),
+        "act_titles": (
+            {1: "Act 1 · The Neon Shadows of Tsim Sha Tsui & a 14-Year-Old Witness's Confession",
+             2: "Act 2 · A Small Debt Becomes a Coercive Trap & the Kowloon Gang",
+             3: "Act 3 · The Escalation of Dehumanization & the Collapse of the Self",
+             4: "Act 4 · The 2000 Trial, the 2004 Appeal & the Judgment of the Court",
+             5: "Act 5 · The Aftermath, the Bystander Effect & 3 Survival Lessons"}
+            if EN else
+            {1: "第1幕 · 尖沙咀のネオンと影、14歳の証人の告白",
+             2: "第2幕 · 小さな借金と強制統制の罠、九龍西のグループ",
+             3: "第3幕 · 非人間化のエスカレーションと自己の崩壊",
+             4: "第4幕 · 2000年の裁判、2004年の控訴審と判決",
+             5: "第5幕 · 残る爪跡、傍観者効果、そして3つの生き残り教訓"}
+            if JA else
+            {1: "Hồi 1 · Bóng tối sau ánh đèn Tiêm Sa Chủy và lời thú nhận của nhân chứng 14 tuổi",
+             2: "Hồi 2 · Món nợ nhỏ thành cạm bẫy kiểm soát cưỡng chế và băng đảng Hòa Thắng Hòa",
+             3: "Hồi 3 · Leo thang phi nhân hóa nạn nhân và sụp đổ cái tôi trong nhóm",
+             4: "Hồi 4 · Phiên tòa 2000, phiên phúc thẩm 2004 và bản án của tòa",
+             5: "Hồi 5 · Dư chấn đô thị, hiệu ứng người ngoài cuộc và 3 bài học sinh tồn"}),
+        "need": [],
+        "hashtags": "#AmberEyes #TrueCrime #HongKong #HelloKitty #TamLyToiPham #HoSoToiPham #CriminalPsychology #TsimShaTsui",
     },
     "36": {
         "script": WORK / ("script_tap36_EN.json" if EN else ("script_tap36_JA.json" if JA else "script_tap36.json")),
@@ -2603,9 +2581,14 @@ EPISODES = {
         "plan": "KeHoach_Video_Tap36_EN.md" if EN else ("KeHoach_Video_Tap36_JA.md" if JA else "KeHoach_Video_Tap36.md"),
         "master": "Tap36_EN_master" if EN else ("Tap36_JA_master" if JA else "Tap36_master"),
         "srt": "Tap36_EN.srt" if EN else ("Tap36_JA.srt" if JA else "Tap36.srt"),
-        "n_element": {"1.07": "N1", "4.05": "N2"},
-        "n1": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
-        "n2": ("NHÂN CHỨNG", "Nhân chứng vụ án Florence", "NHÂN CHỨNG"),
+        # 07/12/2026 (Tập 36): EN dùng intro kênh EN. JA bị khoá cứng ở
+        # edition.py:2762 => intro_kenh_JA_t36.mov (copy từ t35, cùng MD5).
+        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
+        # 07/12/2026: element N của Florence là 1.07 (N1) và 4.04 (N2) —
+        # bản cũ ghi 4.05 (sai, 4.05 là vai C của Chuyên gia tâm lý).
+        "n_element": {"1.07": "N1", "4.04": "N2"},
+        "n1": ("NHÂN CHỨNG", "Thân nhân nạn nhân trẻ", "NHÂN CHỨNG"),
+        "n2": ("NHÂN CHỨNG", "Giancarlo Lotti, kẻ đồng lõa", "NHÂN CHỨNG"),
         "case": "Quái Vật Florence (Ý, 1968–1985)",
         "acting": WORK / ("acting_tap36_EN.json" if EN else ("acting_tap36_JA.json" if JA else "acting_tap36.json")),
         "sfx_sheet": WORK / ("sfx_tap36_EN.json" if EN else ("sfx_tap36_JA.json" if JA else "sfx_tap36.json")),
@@ -2613,17 +2596,50 @@ EPISODES = {
                    "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
         "roles_en": {"H": ("HOST", "Your Narrator"), "D": ("INVESTIGATOR", "Florence Police Squad"),
                      "C": ("PSYCHOLOGIST", "Forensic & Clinical Psychology"),
-                     "N1": ("WITNESS", "Witness"), "N2": ("WITNESS", "Witness")},
+                     "N1": ("WITNESS", "Bereaved Relative"), "N2": ("WITNESS", "Giancarlo Lotti")},
         "roles_ja": {"H": ("ホスト", "ナレーター"), "D": ("捜査官", "フィレンツェ警察"),
                      "C": ("心理学者", "犯罪心理学・臨床心理学"),
-                     "N1": ("目撃者", "目撃者"), "N2": ("目撃者", "目撃者")},
-        "summary": ("1.02#1", "1.04#1"),
+                     "N1": ("目撃者", "遺族"), "N2": ("目撃者", "ジャンカルロ・ロッティ")},
+        "summary": ("1.02#1", "1.02#2", "1.04#1"),
         "act1_cue": "1.06#1",
         "bed": {1: "bgm_piano_minimal.mp3", 2: "bgm_ambient_deep.mp3",
                 3: "bgm_sub_drone.mp3", 4: "bgm_cello_sad.mp3", 5: "bgm_piano_warm.mp3"},
         "sfx_cues": [],
         "click_cues": [],
         "cast": None,
+        # 07/12/2026 (Tập 36): build_video3.py đọc THẲNG EP["flag_hold_shots"]
+        # (không .get) nên thiếu là KeyError lúc render — phải khai báo đủ.
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        # H11: nền thumbnail phải của đúng tập 36 (Tuscany 1968-1985).
+        "thumb_bg": "t36_a1_01_tuscany_rolling_hills_golden_sunset",
+        "thumb": (("MONSTER OF FLORENCE", "TUSCANY 1968-1985") if EN else
+                  ("フィレンツェの怪物", "トスカーナ 1968-1985") if JA else
+                  ("QUÁI VẬT FLORENCE", "TUSCANY 1968–1985")),
+        "title": ("The Monster of Florence — The Tuscan Hills Nightmare & Behavioral Geographic Profiling" if EN else
+                  "フィレンツェの怪物事件 — トスカーナの丘の悪夢と行動地理的プロファイリング" if JA else
+                  "Hồ Sơ Quái Vật Florence — Cơn Ác Mộng Đồi Tuscany & Giải Mã Tâm Lý Địa Lý Hành Vi"),
+        "act_titles": (
+            {1: "Act 1 · The Phantom on the Tuscan Hills & the First Alarm",
+             2: "Act 2 · The Moonless-Night Psychological Signature & the Voyeuristic Underworld",
+             3: "Act 3 · The Psychological Duel & the Collapse of the Narcissist",
+             4: "Act 4 · The Snack Buddies & the Remorse Mechanism of the Accomplice",
+             5: "Act 5 · Generational Trauma & the Red Alert Survival Lessons"}
+            if EN else
+            {1: "第1幕 · トスカーナの丘の亡霊と最初の警鐘",
+             2: "第2幕 · 新月の夜の心理的シグネチャーと覗き魔の暗部",
+             3: "第3幕 · 心理戦の法廷と自己愛の崩壊",
+             4: "第4幕 · おやつ仲間たちと共犯者の後悔メカニズム",
+             5: "第5幕 · 世代を超えた傷痕とレッドアラートの生存則"}
+            if JA else
+            {1: "Hồi 1 · Bóng ma trên đồi Tuscany & tiếng chuông báo động đầu tiên",
+             2: "Hồi 2 · Chữ ký tâm lý đêm không trăng & thế giới ngầm rình mò",
+             3: "Hồi 3 · Cuộc đấu trí tâm lý & sự sụp đổ của kẻ ái kỷ",
+             4: "Hồi 4 · Những người bạn ăn nhẹ & cơ chế hối hận của kẻ đồng lõa",
+             5: "Hồi 5 · Nỗi đau thế hệ & những bài học cảnh báo đỏ sinh tồn"}),
+        "need": [],
+        "hashtags": "#AmberEyes #TrueCrime #MonsterOfFlorence #Tuscany #TamLyToiPham #HoSoToiPham #CriminalPsychology #Italy",
     },
     "39": {
         "script": WORK / "script_tap39.json",

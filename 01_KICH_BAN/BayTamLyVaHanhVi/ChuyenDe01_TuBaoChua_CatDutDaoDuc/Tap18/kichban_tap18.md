@@ -83,7 +83,7 @@ Họ không còn bận tâm về tính đúng sai của hành vi; mối bận t�
 **HOST** *(Chuyển đoạn, đưa khán giả trở về phiên tòa lịch sử chấn động thế giới năm 1961)*:
 Năm 1961, tại phòng xử án của Tòa án Tối cao Jerusalem, toàn bộ thế giới nín thở dõi theo một người đàn ông trung niên gầy gò, hói đầu, đeo kính cận, ngồi bên trong một chiếc buồng kính chống đạn đặc biệt.
 Người đàn ông đó tên là Adolf Eichmann — Trung tá SS, Trưởng ban IV B4 của Cơ quan An ninh Trung ương Đức Quốc Xã.
-Dưới sự chỉ đạo của Hitler và Reinhard Heydrich, Eichmann chính là người được giao trọng trách điều phối toàn bộ mạng lưới hậu cần khổng lồ cho "Giải pháp Cuối cùng", vận chuyển hơn sáu triệu người Do Thái từ khắp các quốc gia châu Âu bị chiếm đóng tới các trại tập trung hủy diệt Auschwitz, Treblinka và Sobibor.
+Dưới sự chỉ đạo của Hitler và Reinhard Heydrich, Eichmann chính là người được giao trọng trách điều phối toàn bộ mạng lưới hậu cần khổng lồ cho "Giải pháp Cuối cùng", vận chuyển hàng triệu người Do Thái từ khắp các quốc gia châu Âu bị chiếm đóng tới các trại tập trung hủy diệt Auschwitz, Treblinka và Sobibor.
 Mười lăm năm sau khi Thế chiến thứ hai kết thúc, Eichmann đã sống dưới vỏ bọc giả mang tên Ricardo Klement tại một vùng ngoại ô nghèo ở Buenos Aires, Argentina.
 Trước đó, sau khi Đức Quốc Xã sụp đổ, hắn đã trốn thoát khỏi trại giam tù binh của Mỹ, ẩn náu tại Đức rồi vượt biên sang Argentina vào năm 1950 bằng giấy tờ thông hành do Hội Chữ thập đỏ cấp dưới danh tính giả.
 Thế nhưng, các điệp viên của Cơ quan Tình báo Mossad Israel đã thực hiện một chiến dịch bắt cóc táo bạo chưa từng có mang tên Chiến dịch Garibaldi, bí mật đưa Eichmann về Israel để đối diện với công lý.
@@ -235,6 +235,43 @@ Sự dịch chuyển trách nhiệm là một cơ chế tự thôi miên giúp k
 Nó biến những hành vi tàn bạo thành một công việc hàng ngày cần phải hoàn thành đúng chỉ tiêu.
 Khi công lý bóc trần chiếc mặt nạ phục tùng, xã hội nhận ra rằng: Không có một hệ thống tàn bạo nào có thể tồn tại nếu không có hàng triệu con người bình thường sẵn sàng nhắm mắt làm ngơ và thừa hành những mệnh lệnh độc ác mỗi ngày.
 Sự đồng lõa quan liêu nguy hiểm gấp bội phần so với sự bạo lực đơn lẻ ngoài đường phố.
+
+
+
+**HOST** *(Bổ sung nền tảng pháp lý quốc tế của trách nhiệm cá nhân)*:
+Để hiểu vì sao luận điệu phục tùng sụp đổ, cần nhìn lại nguyên tắc được củng cố sau Thế chiến thứ hai.
+Luật của Tòa án Quân sự Quốc tế Nuremberg khẳng định việc làm theo mệnh lệnh cấp trên không tự động xóa bỏ trách nhiệm hình sự.
+Nguyên tắc then chốt là con người vẫn phải chịu trách nhiệm khi trên thực tế họ có khả năng lựa chọn đạo đức.
+Một mệnh lệnh hiển nhiên phi pháp không thể biến hành vi tàn ác thành nghĩa vụ chính đáng.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện vụ Eichmann và giới hạn của biện hộ cấp trên)*:
+Tại Jerusalem, Eichmann khai rằng lời thề trung thành và hệ thống cấp bậc buộc hắn phải thi hành nhiệm vụ.
+Tuy nhiên, tòa án nhận thấy hắn không chỉ thụ động vâng lệnh, mà còn chủ động tổ chức, điều phối và thúc đẩy cỗ máy hủy diệt.
+Các tài liệu pháp lý về phiên tòa nhấn mạnh rằng hắn đã vượt xa vai trò của một công chức bị động trong nhiều tình huống.
+Điều này làm sụp đổ bức hình tự vẽ về một chiếc bánh răng không có ý chí.
+Eichmann bị kết án tử hình tại Israel và bị hành quyết năm 1962 sau khi Tòa án Tối cao giữ nguyên phán quyết.
+Bản án không trừng phạt một chiếc bánh răng máy móc; bản án trừng phạt một con người đã lựa chọn phục vụ cái ác trong nhiều năm.
+Đó là ranh giới pháp lý quan trọng giữa áp lực thật và sự đồng lõa tự nguyện.
+
+
+**CHUYÊN GIA TÂM LÝ** *(Giải thích vì sao con người vẫn giữ được khả năng lựa chọn đạo đức)*:
+Tâm lý học không phủ nhận áp lực phục tùng là có thật.
+Thí nghiệm của Milgram cho thấy con người có thể đi rất xa khi một quyền lực hợp pháp liên tục thúc ép họ.
+Nhưng cùng một thí nghiệm cũng cho thấy vẫn có những người dừng lại, phản đối hoặc rời khỏi tình huống.
+Chính sự khác biệt đó chứng minh trách nhiệm cá nhân không biến mất hoàn toàn trước mệnh lệnh.
+Áp lực có thể giải thích hành vi, nhưng không tự động biện minh cho hành vi.
+Khi mệnh lệnh yêu cầu tước đoạt nhân tính của người khác, ngưỡng đạo đức bắt buộc cá nhân phải dừng lại.
+Sự dũng cảm đạo đức không phải lúc nào cũng là hành động anh hùng lớn lao; đôi khi nó chỉ là từ chối bấm nút, từ chối ký lệnh, hoặc từ chối im lặng.
+Nhưng chính những từ chối nhỏ ấy là điểm mà nhân tính vẫn còn tồn tại trong cỗ máy bạo lực.
+
+
+**ĐIỀU TRA VIÊN** *(Bổ sung dữ kiện vụ Calley và ý nghĩa của mệnh lệnh bất hợp pháp)*:
+Trong vụ William Calley, Tòa án Kháng cáo Quân sự Hoa Kỳ xác nhận hắn bị kết tội sát hại có chủ đích hai mươi hai thường dân không chống cự tại Mỹ Lai.
+Bản án ban đầu là tù chung thân, sau đó được giảm xuống hai mươi năm lao động khổ sai và tiếp tục bị giảm trong quá trình xem xét.
+Điểm quan trọng là tòa án quân sự khẳng định một mệnh lệnh giết người không chống cự, nếu tồn tại, vẫn là mệnh lệnh phi pháp.
+Một người lính không được phép dùng kỷ luật quân đội để tắt đi phán đoán đạo đức căn bản.
+Trách nhiệm của cấp trên không xóa trách nhiệm của người trực tiếp thực hiện.
 
 ---
 
