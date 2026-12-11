@@ -43,8 +43,10 @@ def main():
     print(f"Thư mục: {audio_dir}")
     print("=" * 80, flush=True)
 
-    # 1. Load manifest if available
+    # 1. Load manifest if available (VoxCPM2 t32: voxcpm2_manifest.json — bổ sung 10/12/2026)
     man_path = audio_dir / "higgs_manifest.json"
+    if not man_path.exists():
+        man_path = audio_dir / "voxcpm2_manifest.json"
     man = json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else {}
 
     wav_files = sorted(audio_dir.glob("*.wav"))

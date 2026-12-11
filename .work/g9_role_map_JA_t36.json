@@ -1,0 +1,28 @@
+{
+ "_comment": "Bảng gán vai RIÊNG cho Tập 36 — bản TIẾNG NHẬT (Higgs Audio v3). Tách bệch theo §4.4 QUY_TAC_AUDIO_HIGGS.",
+ "_status": "CHOT 08/12/2026. Xem .work/g9_role_map_t36.json (bản VI) để biết lý do G9.",
+ "_paths": "H/D/C nằm trong .work/kaggle_higgs/dataset_voxcpm2_ja/ (H_JA, D_JA, C_JA). Clip W* nằm trong assets/voice_ref_voxcpm2_ja/.",
+ "H": "H_JA.wav",
+ "D": "D_JA.wav",
+ "C": "C_JA.wav",
+ "N1": "W_MALE_YOUNG_unified_s456.wav",
+ "N2": "W5_HIGH_JA.wav",
+ "_f0_do_tren_clip_mau": {
+  "H_JA.wav": "122,4",
+  "D_JA.wav": "87,9",
+  "C_JA.wav": "230,8",
+  "W_MALE_YOUNG_unified_s456.wav": "132,6",
+  "W5_HIGH_JA.wav": "296,3"
+ },
+ "_g9_du_bao_ tren_clip_mau": {
+  "D->N1": "7,10 nc ĐẠT",
+  "N1->C": "9,58 nc ĐẠT",
+  "H->N2": "15,20 nc ĐẠT",
+  "N2->C": "4,33 nc ĐẠT (mỏng nhất trong 3 ngôn ngữ — phải đo lại trên bản đọc)",
+  "N1->N2": "16,40 nc ĐẠT",
+  "H->D": "5,72 nc"
+ },
+ "_ly_do_chon": "N1 = W_MALE_YOUNG_unified_s456 (nam trẻ 132,6 Hz — cùng người với bản EN). N2 = W5_HIGH_JA (296,3 Hz) chứ KHÔNG dùng N2_JA (279,1 Hz) vì N2_JA chỉ cách C_JA 3,30 nc ⇒ TRƯỢT ngưỡng 4,0. W5_HIGH_JA là bản 'jactrl' của cùng người W5_HIGH ⇒ vẫn giữ được nhất quán nhân vật xuyên VI/EN/JA.",
+ "_canh_bao_Lotti": "N2 = Lotti nhưng dùng giọng nữ cao — bắt buộc của G9 với bộ clip JA.",
+ "_emotion_tags": false
+}

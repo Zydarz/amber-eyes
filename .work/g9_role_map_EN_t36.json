@@ -1,0 +1,28 @@
+{
+ "_comment": "Bảng gán vai RIÊNG cho Tập 36 — bản TIẾNG ANH (Higgs Audio v3). Tách bệch theo §4.4 QUY_TAC_AUDIO_HIGGS.",
+ "_status": "CHOT 08/12/2026. Xem .work/g9_role_map_t36.json (bản VI) để biết lý do G9. N1/N2 là hai nhân chứng của hồ sơ Florence; vai H/D/C giữ nguyên giọng series.",
+ "_paths": "H/D/C nằm trong .work/kaggle_higgs/dataset_voxcpm2_en/ (H_EN, D_EN, C_EN). Clip W* nằm trong assets/voice_ref_voxcpm2_en/.",
+ "H": "H_EN.wav",
+ "D": "D_EN.wav",
+ "C": "C_EN.wav",
+ "N1": "W_MALE_YOUNG_unified_s456.wav",
+ "N2": "W5_HIGH_EN.wav",
+ "_f0_do_tren_clip_mau": {
+  "H_EN.wav": "116,5",
+  "D_EN.wav": "93,4",
+  "C_EN.wav": "196,7",
+  "W_MALE_YOUNG_unified_s456.wav": "131,9",
+  "W5_HIGH_EN.wav": "296,3"
+ },
+ "_g9_du_bao_ tren_clip_mau": {
+  "D->N1": "5,92 nc ĐẠT",
+  "N1->C": "6,85 nc ĐẠT",
+  "H->N2": "16,19 nc ĐẠT",
+  "N2->C": "7,09 nc ĐẠT",
+  "N1->N2": "14,02 nc ĐẠT",
+  "H->D": "3,79 nc (cặp CỐ ĐỊNH; trên bản đọc Tập 42/43 = 4,68 nc)"
+ },
+ "_ly_do_chon": "N1 = W_MALE_YOUNG_unified_s456 (nam trẻ 131,9 Hz): clip nam thấp duy nhất trong bộ EN vừa cách D 5,92 nc vừa cách C 6,85 nc. N2 = W5_HIGH_EN (nữ cao 296,3 Hz): cao nhất bộ EN, cách C 7,09 nc.",
+ "_canh_bao_Lotti": "N2 = Lotti nhưng dùng giọng nữ cao — bắt buộc của G9 với bộ clip EN (xem .work/_pick_cast_t36.py).",
+ "_emotion_tags": false
+}

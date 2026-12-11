@@ -246,3 +246,70 @@ flowchart TD
 ## Cổng nhịp nghỉ giữa câu — áp dụng cho MỌI engine (07/11/2026)
 
 Higgs trên Mac chỉ sinh **từng câu**; nhịp chậm rãi của cả tập do `_pause_after` trong file diễn xuất + `build_audio3.py` quyết định. Trước khi trộn chạy `py -3 .work/qc_pause_gate.py --pre`, sau khi trộn chạy `py -3 .work/qc_pause_gate.py` (đặt `AE_EP`, `AE_LANG`). ĐẠT: trung vị nghỉ ≥ 0,60 s · ≤ 25% khoảng nghỉ < 0,40 s. Chi tiết: tiêu chuẩn A4.3b · AGENTS A13.
+
+---
+
+## 9. Ngân sách thời gian sản xuất (đo thật 09/12/2026 — Tập 30, 3 ngôn ngữ)
+
+**Số đo nền để lên kế hoạch — không phải để "đạt":**
+
+| Chỉ số | Giá trị |
+|---|---:|
+| Tốc độ suy luận Higgs v3 (MLX, 4B) | **21,0 s/câu** (trung vị 20,5 s · p90 25,4 s) |
+| Tốc độ thực tế | 0,39× thời gian thực (câu 8,3 s âm thanh / 21 s máy) |
+| Tỷ trọng suy luận trong tổng thời gian | **86,9%** (QC chỉ 13,0%) |
+| Công suất 1 tập 3 ngôn ngữ (240 câu × 3) | ~4,2 h sinh gốc + ~1,4 h QC = **~5,6 h** |
+
+**Quy tắc lên kế hoạch:** mỗi câu sinh thừa tốn đúng 21 s ⇒ **tiết kiệm thời gian chỉ đến từ việc sinh ít câu hơn**, không từ việc làm QC kỹ hơn hay trộn nhanh hơn.
+
+**Bài học cảnh báo — phép đo QC sai tiêu chuẩn đắt hơn nhiều lần so với thiếu phép đo:**
+- Tập 30: cổng `qc_head_gate.py` cờ "đầu câu bị cắt" **177/240 câu (74%) với tiếng Việt** (EN 21% · JA 25%); trong đó **47% số câu bị cờ chỉ lệch 1–2 ký tự** trong chuẩn hoá ⇒ dấu hiệu Whisper Base đọc sai âm đầu, không phải âm thanh bị cắt (đối chiếu Tập 43: VI 117/240 — cùng cơ chế).
+- Vì `run_audio_qc.py` gắn thẳng tiền tố `CỨNG` cho verdict CUT ⇒ mỗi câu bị cờ sai bắt buộc sinh lại (21 s). Hệ quả Tập 30: **867 lượt sinh lại (5,07 h) chỉ đổi được 143 câu (tỷ lệ trúng 17,8%)** — lớn hơn toàn bộ thời gian QC (1,40 h) gấp 3,6 lần.
+- ⇒ **Mọi phép đo bằng Whisper Base trên tiếng Việt phải được coi là có sai số lớn khi dùng để quyết định tự động** (sàn CER ~11% ở Tập 30, ~10% ở Tập 43).
+- ⇒ **Phải tách "cổng đo" khỏi "cổng quyết định"**: mọi cải tiến về độ nhạy của phép đo sẽ tự động biến thành tăng tốc độ sản xuất.
+
+> **Đề xuất đang chờ người dùng duyệt (chưa áp dụng — sửa script dùng chung ⇒ bắt buộc kiểm hồi quy Tập 01 theo L9):**
+> 1. Cổng đầu câu: chỉ tính **offset ≥ 4** là lỗi cứng; offset ≤ 3 ⇒ "nghi vấn" → đưa vào bảng nghe tay.
+> 2. Dùng Whisper `small`/`medium` cho **riêng cổng đầu câu** (`--asr-model`, hiện mặc định `base`) — cổng này chỉ tốn 11 phút cho 3 ngôn ngữ nên nâng cấp rẻ hơn nhiều so với sinh lại.
+> 3. Giới hạn **2 vòng multi-take** cho VI/EN (hiệu quả biên giảm: vòng 3 chỉ nhận 8–15% take).
+> 4. Giữ cách chạy `nohup … & disown` — lệnh nền bị cắt ở mốc 4 giờ đã làm mất 21,9 phút suy luận ở Tập 30.
+> 5. **KHÔNG** batch nhiều câu: `mlx_audio` chỉ có `generate()` một câu/lần gọi ⇒ cần vá thư viện, rủi ro cao.
+
+Báo cáo đầy đủ kèm số đo từng pha: `90_LUU_TRU/BaoCao_TocDo_SanXuat_Tap30_20261209.md`.
+
+---
+
+## 10. Nhạc intro kênh `bgm_music_box.mp3` — lỗi đã phát hiện & ĐÃ SỬA 09/12/2026 (luật A17)
+
+> **Đã áp dụng 09/12/2026 (sau khi người dùng duyệt):** vá `build_audio3.py` + thêm cổng `qc_intro_gate.py` + tự kiểm trong lúc trộn. Tập 30 đã dựng lại cả 3 ngôn ngữ.
+
+**Quy tắc (A4.4 — `TIEU_CHUAN_DUNG_VIDEO.md`):** `bgm_music_box.mp3` trọn **22,41 s**, đặt ở **t = 0** trong master, **thấp hơn lời 4 dB**. Đây là intro nhận diện kênh — **mọi tập** đều phải có (V8).
+
+**Lỗi:** `build_audio3.py` chèn nhạc intro ở dòng 185, nhưng dòng 258 **xoá mất**:
+```python
+silence_id = ED.EP.get("silence_cue")                                   # None cho tập không khai báo
+m109 = next((m for m in markers if m.get("id") == silence_id), None)     # None == None ⇒ KHỚP MARKER "INTRO"
+...
+music[i:j] = floor[i:j]                                                 # ghi đè 0–22,41 s bằng sàn nền
+```
+Marker `INTRO` (`{"type":"INTRO","start":0.0,"end":22.41}`) **không có trường `"id"`** ⇒ khi `silence_id` là `None`, phép so khớp trả True ⇒ **toàn bộ nhạc intro bị xoá**.
+
+**Phạm vi đã đo:** 12 tập không khai báo `silence_cue` (30, 31, 32, 35, 36, 39, 40, 41, 42, 43, 70, JH) — **cả 15 master T30/T36/T41/T42/T43 đều thiếu intro** (hệ số `bgm_music_box` = −92 dB khi phân rã âm thanh). 35 tập có `silence_cue` **không bị lỗi**.
+
+**Bản vá ĐÃ ÁP DỤNG (đã kiểm hồi quy L9 — 35 tập có `silence_cue`: marker được chọn y hệt trước/sau):**
+```python
+silence_id = ED.EP.get("silence_cue")
+m109 = (next((m for m in markers if m.get("id") and m.get("id") == silence_id), None)
+        if silence_id else None)
+```
+
+**CỔNG BẮT BUỘC (luật A17 trong `AGENTS.md`) — `.work/qc_intro_gate.py`:**
+`AE_EP=XX [AE_LANG=..] python3 .work/qc_intro_gate.py` (exit 1 = TRƯỢT ⇒ DỪNG, không bàn giao) — đo trực tiếp trên master: ① hệ số LSQ music_box trong 22,41 s đầu ≥ 0,05 · ② năng lượng do nhạc intro chiếm ≥ 25 % · ③ tương quan nửa sau intro ≥ 0,5 · ④ mức dựng lại ∈ [−35, −12] dBFS · ⑤ nhạc chạy tới ≥ 21,5 s. `build_audio3.py` **tự kiểm trong lúc trộn**: tương quan intro/intro_mb < 0,5 ⇒ DỪNG, không xuất bản.
+
+**Quy tắc áp dụng từ nay:**
+1. **Cổng đo nền đầu file KHÔNG đủ để kết luận "đã có intro".** Phải có cổng riêng kiểm tra **bắt buộc có**: đúng file `bgm_music_box.mp3`, đúng độ dài 22,41 s, đúng mốc 0 s, mức ≈ −4 dB so với giọng. Dải đo sàn nền −52…−38 dBFS chỉ áp dụng **từ 22,41 s trở đi**.
+2. **Mốc đối chiếu phải được kiểm chứng đúng quy tắc trước khi dùng.** Mốc T43 (mất intro) từng được dùng để "xác nhận" Tập 30 đạt ⇒ phép đối chiếu khớp với **cùng một lỗi**.
+3. **Cấu hình tùy chọn (`silence_cue`) không được so khớp bằng `None`.** Luôn kiểm tra `if <biến cấu hình>` trước, và luôn yêu cầu marker có `"id"` thật.
+4. **Sau khi trộn phải có phép đo xác nhận các lớp âm thanh bắt buộc** (theo bảng A4.4) — không suy ra từ phép đo của tập khác.
+
+Chi tiết đầy đủ: `90_LUU_TRU/BaoCao_Loi_Intro_MusicBox_Tap30_20261209.md`.

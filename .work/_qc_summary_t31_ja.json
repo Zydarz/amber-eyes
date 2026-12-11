@@ -1,0 +1,33 @@
+{
+ "episode": "31",
+ "lang": "ja",
+ "sentences": 279,
+ "cer_median": 7.246,
+ "cer_mean": 7.982,
+ "cer_max": 51.163,
+ "cer_trigger_pct": 15.0,
+ "utmos_mean": 2.926,
+ "utmos_min": 1.784,
+ "utmos_max": 3.708,
+ "f0_medians": {
+  "H": 122.8,
+  "D": 85.7,
+  "N1": 180.5,
+  "N2": 285.7
+ },
+ "g9_pairs": {
+  "H-D": 6.22,
+  "D-H": 6.22,
+  "H-N1": 6.67,
+  "N1-H": 6.67,
+  "H-N2": 14.62,
+  "N2-D": 20.84
+ },
+ "g9_ok": true,
+ "timeline_total": 2658.01,
+ "pause_median": 0.85,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "4.7"
+}

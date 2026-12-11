@@ -1,0 +1,25 @@
+{
+ "episode": "36",
+ "lang": "vi",
+ "sentences": 237,
+ "cer_median": 11.348,
+ "cer_mean": 12.077,
+ "cer_max": 86.26,
+ "cer_trigger_pct": 15.0,
+ "utmos_mean": 2.644,
+ "utmos_min": 1.673,
+ "utmos_max": 3.629,
+ "f0_medians": {
+  "H": 119.4,
+  "D": 87.4,
+  "N1": 154.4,
+  "C": 205.1,
+  "N2": 296.3
+ },
+ "timeline_total": 2234.58,
+ "pause_median": 0.85,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.8",
+ "lra": "3.2"
+}

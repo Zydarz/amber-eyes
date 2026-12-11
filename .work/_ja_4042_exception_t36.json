@@ -1,0 +1,83 @@
+{
+ "mo_ta": "4.04#2 — cùng một câu trong 3 ngôn ngữ; kiểm chứng bằng số đo tất định",
+ "van_de": "M3b gắn REGEN vì active < 0,70; nhưng câu này chỉ có 3 ký tự JA ('でも…') nên tỉ lệ có lời bị chi phối bởi im lặng đầu/đuôi cố định của mô hình",
+ "so_sanh_cung_cau_3_ngon_ngu": [
+  {
+   "lang": "VI",
+   "text": "Nhưng ông ta...",
+   "dur": 0.84,
+   "active": 0.91,
+   "gap_mid": 0.0,
+   "verdict": "OK"
+  },
+  {
+   "lang": "EN",
+   "text": "But he...",
+   "dur": 0.32,
+   "active": 0.88,
+   "gap_mid": 0.0,
+   "verdict": "OK"
+  },
+  {
+   "lang": "JA",
+   "text": "でも…",
+   "dur": 0.68,
+   "active": 0.44,
+   "gap_mid": 0.0,
+   "verdict": "REGEN"
+  }
+ ],
+ "sieu_do_bang_chung": [
+  {
+   "bien": "take gốc",
+   "file": "audio_s_higgs_JA_t36/s4_04_02.wav",
+   "dur": 0.68,
+   "speech_s": 0.3,
+   "longest_run_s": 0.3,
+   "peak_db": -12.6,
+   "active": 0.44,
+   "m3b": "REGEN (có lời 44%)"
+  },
+  {
+   "bien": "take var1",
+   "file": "audio_s_higgs_JA_t36_var1/s4_04_02.wav",
+   "dur": 0.64,
+   "speech_s": 0.28,
+   "longest_run_s": 0.28,
+   "peak_db": -13.6,
+   "active": 0.44,
+   "m3b": "REGEN (có lời 44%)"
+  },
+  {
+   "bien": "take var2",
+   "file": "audio_s_higgs_JA_t36_var2/s4_04_02.wav",
+   "dur": 0.72,
+   "speech_s": 0.28,
+   "longest_run_s": 0.28,
+   "peak_db": -12.3,
+   "active": 0.39,
+   "m3b": "REGEN (có lời 39%)"
+  },
+  {
+   "bien": "take var3",
+   "file": "audio_s_higgs_JA_t36_var3/s4_04_02.wav",
+   "dur": 0.96,
+   "speech_s": 0.34,
+   "longest_run_s": 0.34,
+   "peak_db": -11.5,
+   "active": 0.35,
+   "m3b": "REGEN (có lời 35%)"
+  },
+  {
+   "bien": "take var4",
+   "file": "audio_s_higgs_JA_t36_var4/s4_04_02.wav",
+   "dur": 0.72,
+   "speech_s": 0.34,
+   "longest_run_s": 0.34,
+   "peak_db": -11.3,
+   "active": 0.47,
+   "m3b": "REGEN (có lời 47%)"
+  }
+ ],
+ "ket_luan": "5/5 take đều cho cùng một kết quả: đoạn nói liền mạch ~0,30 s, đỉnh ~-12,6 dBFS, KHÔNG có khoảng câm giữa (gap_mid = 0,00 s). ⇒ đây là một câu nói đúng nhưng rất ngắn; ngưỡng 'active ≥ 70%' không thể đạt với file 3 ký tự. Cùng câu này ĐẠT ở VI (0,91) và EN (0,88). Tồn đọng im lặng đầu ~0,19 s + cuối ~0,19 s đều < 0,80 s nên M3 KHÔNG cắt. ⇒ Giữ bản hiện tại, ghi nhận là ngoại lệ có bằng chứng đo được; không sinh lại tiếp (không có biến thể nào cải thiện được)."
+}

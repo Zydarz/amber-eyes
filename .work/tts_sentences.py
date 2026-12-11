@@ -188,7 +188,13 @@ def vi_numbers(text):
     # số thập phân "1.44" / "1,44" (1–2 chữ số sau dấu) → "một phẩy bốn mươi tư" (Tập 05: "một.bốn mươi tư")
     text = re.sub(r"(?<![\d@])(\d+)[.,](\d{1,2})(?!\d)",
                   lambda m: f"{vi_number(int(m.group(1)))} phẩy {vi_number(int(m.group(2)))}", text)
-    text = re.sub(r"(?<!@)\d+(?!@)", lambda m: vi_number(int(m.group(0))), text)
+    # "G4" → "G bốn" (giữ khoảng trắng giữa chữ cái và số).
+    # Trước đây số dính liền chữ ("Gbốn") — Tập 30 "chung cư G4" bị đọc sai.
+    # Bản vá 08/12/2026: khôi phục hành vi đúng dùng khi xuất payload Tập 30 (26/11/2026).
+    text = re.sub(r"(?<!@)(?<=[A-Za-zÀ-ỹ])\d+(?!@)",
+                  lambda m: " " + vi_number(int(m.group(0))), text)
+    text = re.sub(r"(?<!@)(?<![A-Za-zÀ-ỹ])\d+(?!@)",
+                  lambda m: vi_number(int(m.group(0))), text)
     return re.sub(r"@@(\d+)@@", lambda m: tags[int(m.group(1))], text)
 
 

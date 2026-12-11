@@ -182,7 +182,8 @@ def main():
         return x * (v_rms / rms(x)) * db(rel_db)
 
     mb = load(BGM / "bgm_music_box.mp3")
-    place(music, norm_to_voice(mb, -4), 0.0)                                   # intro
+    intro_mb = norm_to_voice(mb, -4)
+    place(music, intro_mb, 0.0)                                            # intro (A4.4)
 
     # ambient floor for the whole episode (V4). The source file has silent
     # stretches (0–0.44 s, 13.5–15 s, 20.2 s–end): loop only its continuous
@@ -251,8 +252,14 @@ def main():
     music += beds
 
     # "nhạc nền dừng đột ngột" (mốc của tập): mute melodic beds, ambient floor stays
+    # LƯU Ý (09/12/2026 — lỗi Tập 30): `silence_id` có thể là None (tập không khai báo
+    # silence_cue). So khớp `m.get("id") == silence_id` khi đó trả True cho marker
+    # "INTRO" (marker này KHÔNG có trường "id") ⇒ dòng ghi đè bên dưới xoá sạch
+    # `bgm_music_box.mp3` ở 0–22,41 s, mất intro kênh (vi phạm A4.4). Chỉ được chọn
+    # marker khi `silence_id` thật sự có giá trị và marker có "id" khớp.
     silence_id = ED.EP.get("silence_cue")
-    m109 = next((m for m in markers if m.get("id") == silence_id), None)
+    m109 = (next((m for m in markers if m.get("id") and m.get("id") == silence_id), None)
+            if silence_id else None)
     if m109 and "start" in m109 and "end" in m109:
         i, j = int(m109["start"] * SR), int(m109["end"] * SR)
         music[i:j] = floor[i:j]
@@ -292,6 +299,24 @@ def main():
 
     # ---------------- 4d. bảng âm thanh STEREO của tập (Tập 02: nền môi trường + tiếng động)
     sfx2 = place_sheet(sheet, items, markers, act_env, v_rms, N) if sheet else None
+
+    # ---------------- 3b. TỰ KIỂM: nhạc intro kênh phải còn trong lớp music (A4.4)
+    # 09/12/2026: lỗi `silence_id = None` ⇒ so khớp `None == None` khớp marker INTRO ⇒
+    # dòng ghi đè `music[i:j] = floor[i:j]` xoá sạch intro ở 12 tập không có silence_cue.
+    # Cổng này chặn ngay tại chỗ, không đợi tới cổng QC sau trộn.
+    _ni = int(INTRO * SR)
+    _n = min(_ni, len(intro_mb))
+    _seg = music[:_n]
+    _den = float(np.sqrt(np.sum(_seg ** 2) * np.sum(intro_mb[:_n] ** 2)))
+    _corr = float(np.sum(_seg * intro_mb[:_n]) / _den) if _den > 0 else 0.0
+    if _corr < 0.5:
+        raise SystemExit(
+            f"LOI A4.4: nhac intro bgm_music_box.mp3 khong con trong master "
+            f"(tuong quan intro/intro_mb = {_corr:.3f} < 0,5). "
+            f"Co the 'nhac nen dung dot ngot' (silence_cue) da ghi de intro 0-{INTRO}s. "
+            f"DUNG, kiem lai build_audio3.py truoc khi xuat ban.")
+    print(f"  [A4.4] nhac intro bgm_music_box: tuong quan { _corr:.3f} · "
+          f"{len(mb)/SR:.2f}s · OK", flush=True)
 
     mix = voice + music + sfx
     if sfx2 is not None:

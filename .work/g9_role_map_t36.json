@@ -1,0 +1,32 @@
+{
+ "_comment": "Bảng gán vai RIÊNG cho Tập 36 (Quái Vật Florence) — Higgs Audio v3. Theo tiền lệ .work/g9_role_map_t29/t30/t31.json.",
+ "_status": "CHOT 08/12/2026. Lý do: Tập 36 là tập DUY NHẤT trong chuỗi có CẢ N1 và N2 đứng liền kề Chuyên gia Tâm lý C (1.07→1.08 và 4.04→4.05) — đúng ca G14 cảnh báo (giống Tập 30). Chuỗi vai Tập 36 (đo từ script_tap36.json): H D N1 C | H D C | H D C | H N2 C D | H C H.",
+ "_do_dieu": "F0 đo bằng autocorrelation (cùng thuật toán estimate_f0() của generate_higgs_prod_t*.py) trên CHÍNH clip giọng mẫu: .work/_f0_scan_refs_t36.py → .work/_f0_refs_scan_t36.json (203 clip, 3 ngôn ngữ). Solver: .work/_pick_cast_t36.py.",
+ "_rang_buoc": "G9/G14: mọi cặp vai NÓI LIỀN NHAU phải cách nhau >= 4.0 nửa cung (kể cả khác giới). Cặp N1↔N2 (không liền kề) cũng giữ >= 4 nc theo G9 gốc.",
+ "_paths": "VI: clip nằm rải rác trong assets/voice_ref_voxcpm2*/ — script tự dò. EN/JA: dataset .work/kaggle_higgs/dataset_voxcpm2_{en,ja}/ (H/D/C) + assets/voice_ref_voxcpm2_{en,ja}/ (clip W*).",
+ "H": "H.wav",
+ "D": "D_NEW_subbass-husky_t02.wav",
+ "C": "C_NEW_alto-brisk_t03.wav",
+ "N1": "M_BARITONE.wav",
+ "N2": "W5_HIGH.wav",
+ "_f0_do_tren_clip_mau": {
+  "H.wav": "108,6",
+  "D_NEW_subbass-husky_t02.wav": "88,6",
+  "C_NEW_alto-brisk_t03.wav": "208,7",
+  "M_BARITONE.wav": "150,9",
+  "W5_HIGH.wav": "292,7"
+ },
+ "_g9_du_bao_ tren_clip_mau": {
+  "_note": "nc = 12*log2(F0_2/F0_1). Ngưỡng 4,0 nc.",
+  "D->N1": "9,22 nc ĐẠT",
+  "N1->C": "5,61 nc ĐẠT",
+  "H->N2": "17,17 nc ĐẠT",
+  "N2->C": "5,87 nc ĐẠT",
+  "N1->N2": "11,46 nc ĐẠT",
+  "H->D": "3,53 nc (cặp CỐ ĐỊNH của series, đo trên clip mẫu; trên bản đọc Tập 42/43 là 5,56/4,68 nc)"
+ },
+ "_ly_do_chon": "N1 = M_BARITONE (nam trầm 150,9 Hz): là clip nam duy nhất trong bộ VI vừa cách C >= 4 nc (5,61) vừa cách D >= 4 nc (9,22) với biên rộng. N2 = W5_HIGH (nữ cao 292,7 Hz): cao nhất trong bộ VI, cách C 5,87 nc và cách H 17,17 nc.",
+ "_canh_bao_Lotti": "Kịch bản 4.04 là Giancarlo Lotti (nam thật) nhưng G9 ép N2 phải là giọng nữ cao: trong bộ clip EN/JA không tồn tại clip nam nào vừa cách H >= 4 nc vừa cách C >= 4 nc (xem _pick_cast_t36.py — N2 chỉ còn lựa chọn họ W5_HIGH). Vai N2 trong Tập 42/43 cũng đã là giọng nữ cao (W5_HIGH / N2_EN / N2_JA) nên nhất quán với series. Đổi N2 sang nam => phải sinh lại riêng 6 câu của element 4.04.",
+ "_emotion_tags": false,
+ "_emotion_tags_note": "G9/M4: KHÔNG dùng thẻ <|emotion:...|>. Chỉ giữ <|prosody:pause|>."
+}

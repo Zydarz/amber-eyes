@@ -98,6 +98,8 @@ def main():
     gates["A13"] = run([VENV_PY, HERE / "qc_pause_gate.py"], "A13 (sau trộn)", env)
     gates["A14"] = run([VENV_PY, HERE / "qc_voice_gap.py"], "A14 (không mất giọng)", env)
     gates["H24"] = run([VENV_PY, HERE / "qc_wave_gate.py"], "H24 (sóng badge)", env)
+    # 6b. A4.4/A17 — nhạc intro kênh BẮT BUỘC có (thêm 09/12/2026)
+    gates["A4.4"] = run([VENV_PY, HERE / "qc_intro_gate.py"], "A4.4 (nhạc intro kênh)", env)
 
     # 7. đo master
     mp3 = ED.OUT_DIR / (ED.MASTER + ".mp3")
@@ -139,7 +141,8 @@ def main():
         "|---|---|",
     ]
     names = {"A13-pre": "A13 (file diễn xuất, trước trộn)", "A13": "A13 (nhịp nghỉ, sau trộn)",
-             "A14": "A14 (không mất giọng)", "H24": "H24 (sóng badge)"}
+             "A14": "A14 (không mất giọng)", "H24": "H24 (sóng badge)",
+             "A4.4": "A4.4 (nhạc intro kênh bgm_music_box)"}
     for k, v in gates.items():
         if k == "build":
             continue

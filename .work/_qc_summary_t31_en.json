@@ -1,0 +1,38 @@
+{
+ "episode": "31",
+ "lang": "en",
+ "sentences": 249,
+ "cer_median": 0.0,
+ "cer_mean": 0.925,
+ "cer_max": 17.544,
+ "cer_trigger_pct": 2.0,
+ "utmos_mean": 3.422,
+ "utmos_min": 2.355,
+ "utmos_max": 4.099,
+ "f0_medians": {
+  "H": 111.1,
+  "D": 82.7,
+  "N1": 181.8,
+  "C": 187.5,
+  "N2": 296.3
+ },
+ "g9_pairs": {
+  "H-D": 5.12,
+  "D-H": 5.12,
+  "H-N1": 8.53,
+  "N1-C": 0.53,
+  "C-H": 9.06,
+  "D-C": 14.17,
+  "H-C": 9.06,
+  "C-D": 14.17,
+  "H-N2": 16.98,
+  "N2-C": 7.92
+ },
+ "g9_ok": false,
+ "timeline_total": 2262.72,
+ "pause_median": 0.85,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "3.9"
+}

@@ -160904,5 +160904,587 @@
   "font": null,
   "dieu_khoan": "Anh sinh boi mo hinh AI cua MiniMax qua mcode-tools; KHONG dung anh tham chieu vi bo nen 16:9 Tap 14 khong con tren dia. Moi dung kinh doanh: tach 1/3 tren va 1/3 duoi de chu phu de + the chu an toan TikTok (x 120-780, y 240-1260).",
   "kiem_tra_thuong_mai": "kich thuoc 1080x1920 dung chuan TikTok; mau noir khop bo nen 16:9 cua Tap 14; noi dung anh do nguoi dung tu QC"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/Tap36_master.mp3",
+  "loai": "master audio tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt · 237 câu · 2234.6s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/Tap36_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt · 237 câu · 2234.6s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/Tap36.srt",
+  "loai": "phụ đề tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/CanNghe_Tap36_higgs.md",
+  "loai": "bảng nghe kiểm tra (CER/MOS từng câu) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/Tap36_EN_master.mp3",
+  "loai": "master audio tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh · 237 câu · 2157.0s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/Tap36_EN_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh · 237 câu · 2157.0s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/Tap36_EN.srt",
+  "loai": "phụ đề tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/CanNghe_Tap36_EN_higgs.md",
+  "loai": "bảng nghe kiểm tra (CER/MOS từng câu) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/Tap36_JA_master.mp3",
+  "loai": "master audio tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật · 237 câu · 2570.6s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/Tap36_JA_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật · 237 câu · 2570.6s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/Tap36_JA.srt",
+  "loai": "phụ đề tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/CanNghe_Tap36_JA_higgs.md",
+  "loai": "bảng nghe kiểm tra (CER/MOS từng câu) tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật",
+  "cong_cu": "sinh tự động từ timeline + kết quả QC",
+  "ngay": "2026-12-08",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bán (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30/xuat_ban/Tap30_master.mp3",
+  "loai": "audio master tiếng Việt (Higgs Audio v3, 240 câu)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b) trên Apple Silicon MLX · giọng mẫu VoxCPM2 · trộn build_audio3.py (voice + BGM, loudnorm 2 lượt −16 LUFS) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30/xuat_ban/Tap30_master.wav",
+  "loai": "audio master tiếng Việt (bản wav 48 kHz stereo)",
+  "cong_cu": "build_audio3.py (bản gốc trước khi nén mp3) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30/xuat_ban/Tap30.srt",
+  "loai": "phụ đề tiếng Việt",
+  "cong_cu": ".work/subtitles.py (sinh từ timeline_s_t30.json đo thật sau khi trộn)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_EN/xuat_ban/Tap30_EN_master.mp3",
+  "loai": "audio master tiếng Anh (Higgs Audio v3, 240 câu)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b) trên Apple Silicon MLX · giọng mẫu VoxCPM2 · trộn build_audio3.py (voice + BGM, loudnorm 2 lượt −16 LUFS) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_EN/xuat_ban/Tap30_EN_master.wav",
+  "loai": "audio master tiếng Anh (bản wav 48 kHz stereo)",
+  "cong_cu": "build_audio3.py (bản gốc trước khi nén mp3) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_EN/xuat_ban/Tap30_EN.srt",
+  "loai": "phụ đề tiếng Anh",
+  "cong_cu": ".work/subtitles.py (sinh từ timeline_s_EN_t30.json đo thật sau khi trộn)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_JA/xuat_ban/Tap30_JA_master.mp3",
+  "loai": "audio master tiếng Nhật (Higgs Audio v3, 240 câu)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b) trên Apple Silicon MLX · giọng mẫu VoxCPM2 · trộn build_audio3.py (voice + BGM, loudnorm 2 lượt −16 LUFS) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_JA/xuat_ban/Tap30_JA_master.wav",
+  "loai": "audio master tiếng Nhật (bản wav 48 kHz stereo)",
+  "cong_cu": "build_audio3.py (bản gốc trước khi nén mp3) · intro kênh bgm_music_box.mp3 0–22,41 s (−4 dB so với giọng, A4.4)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh bgm_music_box + EBU R128 đo trong báo cáo CanNghe · master dựng lại 09/12/2026 sau khi sửa lỗi xoá intro trong build_audio3.py)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_JA/xuat_ban/Tap30_JA.srt",
+  "loai": "phụ đề tiếng Nhật",
+  "cong_cu": ".work/subtitles.py (sinh từ timeline_s_JA_t30.json đo thật sau khi trộn)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Kênh tự tạo",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "assets/voice_ref_voxcpm2_en/W5_HIGH_EN.wav",
+  "loai": "giọng mẫu tham chiếu N2 (nữ trẻ) — bản tiếng Anh, Tập 30",
+  "cong_cu": "VoxCPM2 (openbmb/VoxCPM2) Voice Design, CÙNG prompt W5_HIGH + quét 16 seed · take F0 cao nhất nâng TD-PSOLA về F0 bản VI (289,2 Hz) · .work/generate_female_young_voice.py + .work/pack_n2_female_voice.py",
+  "ngay": "2026-12-09",
+  "prompt": "A young woman in her early twenties, soprano and very high-pitched with a bright bell-like youthful timbre, conversational and slightly breathy, English Standard, neutral and relaxed tone, natural everyday pace",
+  "dieu_khoan": "Apache-2.0 (attribution_required=false) — giọng tự tạo bằng mô tả chữ, KHÔNG dùng audio người thật / giọng tải (VX1)",
+  "kiem_tra_thuong_mai": "đạt (CER Whisper đo trong .work/female_young_voice_report.json)"
+ },
+ {
+  "file": "assets/voice_ref_voxcpm2_ja/W5_HIGH_JA.wav",
+  "loai": "giọng mẫu tham chiếu N2 (nữ trẻ) — bản tiếng Nhật, Tập 30",
+  "cong_cu": "VoxCPM2 (openbmb/VoxCPM2) Voice Design, CÙNG prompt W5_HIGH + quét 16 seed · take F0 cao nhất nâng TD-PSOLA về F0 bản VI (289,2 Hz) · .work/generate_female_young_voice.py + .work/pack_n2_female_voice.py",
+  "ngay": "2026-12-09",
+  "prompt": "A young woman in her early twenties, soprano and very high-pitched with a bright bell-like youthful timbre, conversational and slightly breathy, Japanese Standard, neutral and relaxed tone, natural everyday pace",
+  "dieu_khoan": "Apache-2.0 (attribution_required=false) — giọng tự tạo bằng mô tả chữ, KHÔNG dùng audio người thật / giọng tải (VX1)",
+  "kiem_tra_thuong_mai": "đạt (CER Whisper đo trong .work/female_young_voice_report.json)"
+ },
+ {
+  "file": ".work/g9_role_map_t30.json",
+  "loai": "bảng gán vai riêng Tập 30 bản VI (G14 — N1 nam trẻ, N2 nữ trẻ)",
+  "cong_cu": ".work/set_voice_t30.py (sinh từ .work/g9_role_map.json + BẢNG PHÂN VAI của kịch bản)",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Trỏ tới clip VoxCPM2 đã có dòng provenance trong file này",
+  "kiem_tra_thuong_mai": "đạt (kiểm G14 bằng .work/check_vai_phu_gioi.py --ep 30 --lang vi)"
+ },
+ {
+  "file": ".work/g9_role_map_EN_t30.json",
+  "loai": "bảng gán vai riêng Tập 30 bản EN (G14/G14b)",
+  "cong_cu": ".work/set_voice_t30.py",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Trỏ tới clip VoxCPM2 bản EN (W_MALE_YOUNG_EN / W5_HIGH_EN) đã có dòng provenance",
+  "kiem_tra_thuong_mai": "đạt (kiểm G14 bằng .work/check_vai_phu_gioi.py --ep 30 --lang en)"
+ },
+ {
+  "file": ".work/g9_role_map_JA_t30.json",
+  "loai": "bảng gán vai riêng Tập 30 bản JA (G14/G14b)",
+  "cong_cu": ".work/set_voice_t30.py",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "Trỏ tới clip VoxCPM2 bản JA (W_MALE_YOUNG_JA / W5_HIGH_JA) đã có dòng provenance",
+  "kiem_tra_thuong_mai": "đạt (kiểm G14 bằng .work/check_vai_phu_gioi.py --ep 30 --lang ja)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30/xuat_ban/CanNghe_Tap30_VI_higgs.md",
+  "loai": "bảng nghe kiểm Tập 30 (VI)",
+  "cong_cu": "build_master_t30.py + qc_intro_gate.py",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_EN/xuat_ban/CanNghe_Tap30_EN_higgs.md",
+  "loai": "bảng nghe kiểm Tập 30 (EN)",
+  "cong_cu": "build_master_t30.py + qc_intro_gate.py",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap30_JA/xuat_ban/CanNghe_Tap30_JA_higgs.md",
+  "loai": "bảng nghe kiểm Tập 30 (JA)",
+  "cong_cu": "build_master_t30.py + qc_intro_gate.py",
+  "ngay": "2026-12-09",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31/xuat_ban/Tap31_master.mp3",
+  "loai": "master audio tập 31 — Tiếng Việt · 242 câu · 2249s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · G9 đạt · CER median 9,19 % · UTMOS 2,61)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31/xuat_ban/Tap31_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 31 — Tiếng Việt · 242 câu · 2249s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · G9 đạt · CER median 9,19 % · UTMOS 2,61)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31/xuat_ban/Tap31.srt",
+  "loai": "phụ đề bản tiếng việt Tập 31",
+  "cong_cu": "Tạo bằng .work/subtitles.py từ timeline_s_t31.json dựng bởi .work/generate_higgs_prod_t31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Phụ đề tự sinh từ kịch bản đã khai báo quyền sử dụng trong hồ sơ tập",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31/xuat_ban/CanNghe_Tap31_VI_higgs.md",
+  "loai": "bảng nghe kiểm Tập 31 (VI) — 208 câu (CER > 15 % hoặc MOS < 3,0) · lỗi cứng còn lại 131 (chủ yếu cờ đầu câu) · 2 UNKNOWN",
+  "cong_cu": ".work/run_audio_qc.py + qc_head_gate.py + qc_voice_sentence.py + qc_intro_gate.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_EN/xuat_ban/Tap31_EN_master.mp3",
+  "loai": "master audio tập 31 — Tiếng Anh · 249 câu · 2263s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · CER median 0,00 % · UTMOS 3,42 · hạn chế G9: N1→C 0,53 nc)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_EN/xuat_ban/Tap31_EN_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 31 — Tiếng Anh · 249 câu · 2263s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · CER median 0,00 % · UTMOS 3,42 · hạn chế G9: N1→C 0,53 nc)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_EN/xuat_ban/Tap31_EN.srt",
+  "loai": "phụ đề bản tiếng anh Tập 31",
+  "cong_cu": "Tạo bằng .work/subtitles.py từ timeline_s_EN_t31.json dựng bởi .work/generate_higgs_prod_t31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Phụ đề tự sinh từ kịch bản đã khai báo quyền sử dụng trong hồ sơ tập",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_EN/xuat_ban/CanNghe_Tap31_EN_higgs.md",
+  "loai": "bảng nghe kiểm Tập 31 (EN) — 59 câu (CER > 2 % hoặc MOS < 3,0) · lỗi cứng còn lại 23 · 4 UNKNOWN",
+  "cong_cu": ".work/run_audio_qc.py + qc_head_gate.py + qc_voice_sentence.py + qc_intro_gate.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_JA/xuat_ban/Tap31_JA_master.mp3",
+  "loai": "master audio tập 31 — Tiếng Nhật · 279 câu · 2658,0 s · bản kể lại 29 lượt nói (không có vai chuyên gia C) · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · G9 đạt · CER median 7,25 % · UTMOS 2,93) · hạn chế đã chốt 10/12/2026: 3 câu REGEN M3b (1.02#13, 2.03#21, 5.06#10) được chấp nhận, không sinh lại vòng 4"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_JA/xuat_ban/Tap31_JA_master.wav",
+  "loai": "master audio (WAV 44,1 kHz stereo) tập 31 — Tiếng Nhật · 279 câu · 2658,0 s · Higgs Audio v3 + giọng mẫu VoxCPM2",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX) clone giọng từ clip VoxCPM2; QC bằng faster-whisper (CER) + UTMOSv2 (MOS); trộn bằng .work/build_audio3.py; điều phối bằng .work/run_audio_qc.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/A17/H24 · G9 đạt · CER median 7,25 % · UTMOS 2,93) · hạn chế đã chốt 10/12/2026: 3 câu REGEN M3b (1.02#13, 2.03#21, 5.06#10) được chấp nhận, không sinh lại vòng 4"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_JA/xuat_ban/Tap31_JA.srt",
+  "loai": "phụ đề bản tiếng nhật Tập 31",
+  "cong_cu": "Tạo bằng .work/subtitles.py từ timeline_s_JA_t31.json dựng bởi .work/generate_higgs_prod_t31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Phụ đề tự sinh từ kịch bản đã khai báo quyền sử dụng trong hồ sơ tập",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_JA/xuat_ban/CanNghe_Tap31_JA_higgs.md",
+  "loai": "bảng nghe kiểm Tập 31 (JA) — 180 câu (CER > 15 % hoặc MOS < 3,0) · lỗi cứng còn lại 35 (30 cờ đầu câu + 3 REGEN M3b + 2 UNKNOWN)",
+  "cong_cu": ".work/run_audio_qc.py + qc_head_gate.py + qc_voice_sentence.py + qc_intro_gate.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "giọng mẫu tự tạo bằng VoxCPM2 (Apache-2.0) · BGM tự tổng hợp trong assets/bgm/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (A13/A14/H24 + A4.4 nhạc intro kênh)"
+ },
+ {
+  "file": ".work/acting_tap31.json",
+  "loai": "file diễn xuất & nhịp nghỉ Tập 31 (VI) — 242 câu, 100 % câu có khoảng nghỉ 0,45–0,9 s",
+  "cong_cu": ".work/make_acting_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "A13 (mỗi ngôn ngữ một file riêng) · G3/G4/G5",
+  "kiem_tra_thuong_mai": "đạt (qc_pause_gate.py --pre)"
+ },
+ {
+  "file": ".work/acting_tap31_EN.json",
+  "loai": "file diễn xuất & nhịp nghỉ Tập 31 (EN) — 249 câu, 100 % câu có khoảng nghỉ 0,45–0,9 s",
+  "cong_cu": ".work/make_acting_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "A13 (mỗi ngôn ngữ một file riêng) · G3/G4/G5",
+  "kiem_tra_thuong_mai": "đạt (qc_pause_gate.py --pre)"
+ },
+ {
+  "file": ".work/acting_tap31_JA.json",
+  "loai": "file diễn xuất & nhịp nghỉ Tập 31 (JA) — 279 câu, 100 % câu có khoảng nghỉ 0,45–0,9 s",
+  "cong_cu": ".work/make_acting_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "A13 (mỗi ngôn ngữ một file riêng) · G3/G4/G5",
+  "kiem_tra_thuong_mai": "đạt (qc_pause_gate.py --pre)"
+ },
+ {
+  "file": ".work/sfx_tap31.json",
+  "loai": "bảng âm thanh Tập 31 (VI) — 5 nền theo hồi + 7 tiếng động tại mốc SFX 1.05/2.08/4.04",
+  "cong_cu": ".work/make_sfx_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "SFX tự tổng hợp trong assets/sfx/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (mọi file SFX tồn tại)"
+ },
+ {
+  "file": ".work/sfx_tap31_EN.json",
+  "loai": "bảng âm thanh Tập 31 (EN) — 5 nền theo hồi + 7 tiếng động tại mốc SFX",
+  "cong_cu": ".work/make_sfx_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "SFX tự tổng hợp trong assets/sfx/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (mọi file SFX tồn tại)"
+ },
+ {
+  "file": ".work/sfx_tap31_JA.json",
+  "loai": "bảng âm thanh Tập 31 (JA) — 5 nền theo hồi + 7 tiếng động tại mốc SFX (mã mốc theo kịch bản JA)",
+  "cong_cu": ".work/make_sfx_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "SFX tự tổng hợp trong assets/sfx/ — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (mọi file SFX tồn tại)"
+ },
+ {
+  "file": ".work/g9_role_map_EN_t31.json",
+  "loai": "bảng gán vai riêng Tập 31 bản EN (G14/G14b) — cập nhật 09/12/2026: ghi nhận hạn chế G9, KHÔNG đổi giọng",
+  "cong_cu": ".work/set_voice_t31.py (bảng có sẵn từ 27/11/2026, chỉ ghi chú quyết định)",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu EN: H_EN · D_EN · C_EN · W_MALE_YOUNG_EN (N1) · W5_HIGH_EN (N2) — bộ riêng EN, không trộn với VI",
+  "kiem_tra_thuong_mai": "hạn chế G9 1 cặp N1→C = 0,53 nc (người dùng chốt 09/12/2026: giữ nguyên giọng, ghi hạn chế)"
+ },
+ {
+  "file": ".work/generate_higgs_prod_t31.py",
+  "loai": "script sinh audio Tập 31 (VI/EN/JA) — có --phase gen|asr|pick|utmos|finalize cho bộ điều phối run_audio_qc.py",
+  "cong_cu": ".work/generate_higgs_prod_t31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "M1/M2/M3/M4/M7 · G9 đo trên bản đã sinh",
+  "kiem_tra_thuong_mai": "đạt (242/249/279 câu · 3 ngôn ngữ · 3 vòng multi-take)"
+ },
+ {
+  "file": ".work/make_acting_tap31.py",
+  "loai": "script sinh file diễn xuất Tập 31 cho 3 ngôn ngữ (mã câu khác nhau giữa 3 kịch bản)",
+  "cong_cu": ".work/make_acting_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "A13 · G3/G4/G5",
+  "kiem_tra_thuong_mai": "đạt (0 mã lạ · 100 % câu có nghỉ)"
+ },
+ {
+  "file": ".work/make_sfx_tap31.py",
+  "loai": "script sinh bảng âm thanh Tập 31 cho 3 ngôn ngữ (ánh xạ mốc SFX theo thứ tự)",
+  "cong_cu": ".work/make_sfx_tap31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "A2 · SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt (mọi file SFX tồn tại)"
+ },
+ {
+  "file": "90_LUU_TRU/BaoCao_Audio_Tap31_20261210.md",
+  "loai": "báo cáo sản xuất audio Tập 31 (VI/EN/JA) — số đo QC, hạn chế, quyết định",
+  "cong_cu": ".work/run_audio_qc.py + các cổng QC",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "L6 — ghi lại mọi quyết định trong lượt làm",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "90_LUU_TRU/Quyet_Dinh_Tap31_20261209.md",
+  "loai": "quyết định & bài học lượt sản xuất audio Tập 31",
+  "cong_cu": "ghi tay trong lượt làm",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "L6",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "90_LUU_TRU/Quy_Trinh_San_Xuat_Audio_Tap31_20261210.md",
+  "loai": "tài liệu quy trình sản xuất audio Tập 31 (VI/EN/JA) — 8 bước, thời gian thực tế, phân tích lỗi, 4 đề xuất tối ưu",
+  "cong_cu": "ghi tay trong lượt làm",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "L6 — ghi lại mọi quyết định trong lượt làm",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": ".work/_fix_ja_stage_dirs_t31_20261210.md",
+  "loai": "ghi chú sửa lỗi tách JSON kịch bản JA — bỏ 4 chỉ dẫn sân khấu [Pause] khỏi tập lời đọc, 0 câu thoại bị đổi lời/vai",
+  "cong_cu": ".work/_fix_ja_stage_dirs_t31.py",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "L6 · bản gốc sao lưu .work/_cu/t31_20261210/",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": ".work/g9_role_map_t31.json",
+  "loai": "bảng gán vai riêng Tập 31 bản VI (G14) — H=H.wav · D=D_NEW_subbass-husky_t02.wav · C=C_NEW_alto-brisk_t03.wav · N1=W5_HIGH.wav · N2=M_MID.wav",
+  "cong_cu": "bảng có sẵn từ 27/11/2026",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu VI tự tạo bằng VoxCPM2 (Apache-2.0) — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (G9 đạt toàn bộ 10 cặp vai liền kề)"
+ },
+ {
+  "file": ".work/g9_role_map_JA_t31.json",
+  "loai": "bảng gán vai riêng Tập 31 bản JA (G14) — N1=W_MALE_YOUNG_JA.wav · N2=W5_HIGH_JA.wav",
+  "cong_cu": "bảng có sẵn từ 27/11/2026",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "Giọng mẫu JA tự tạo bằng VoxCPM2 (Apache-2.0) — không dùng tài sản bên thứ ba",
+  "kiem_tra_thuong_mai": "đạt (G9 đạt toàn bộ 6 cặp vai liền kề)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap31_xuat_ban_3_ngon_ngu_20261210.zip",
+  "loai": "gói nén 3 thư mục thành phẩm Tập 31 (VI/EN/JA) — 15 file · 1,23 GiB · giữ cấu trúc Tap31*/xuat_ban/",
+  "cong_cu": "zip -r -X (macOS) từ 02_SAN_XUAT/Ho_So_Toi_Pham/",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "chỉ chứa tài sản đã khai báo quyền sử dụng ở các dòng provenance phía trên",
+  "kiem_tra_thuong_mai": "đạt (unzip -t: No errors detected · 15/15 mục CRC OK)"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap32/xuat_ban/Tap32_master.mp3",
+  "loai": "audio master Tập 32 tiếng Việt — 240 câu · 2121,68 s · −16,29 LUFS · TP −4,74 dBFS",
+  "cong_cu": "VoxCPM2 (openbmb/VoxCPM2, PyTorch MPS fp32) ultimate-cloning từ giọng mẫu VoxCPM2 (assets/voice_ref_voxcpm2* theo g9_role_map.json) + .work/build_audio3.py + nhạc/SFX thư viện kênh",
+  "ngay": "2026-12-10",
+  "prompt": "giọng mẫu: H.wav/D_NEW_subbass-husky_t02/C_NEW_alto-brisk_t03/W5_HIGH/M_MID (xem .work/audio_s_voxcpm2_t32/voxcpm2_manifest.json); seed tiền định sha256(mã câu|vai|mẫu|cfg2.0|variant)",
+  "dieu_khoan": "VoxCPM2 Apache-2.0; giọng mẫu sinh bằng VoxCPM2 Voice Design (không dùng giọng người thật); build_audio3 dùng BGM/SFX đã khai báo",
+  "kiem_tra_thuong_mai": true
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap32_EN/xuat_ban/Tap32_EN_master.mp3",
+  "loai": "audio master Tập 32 tiếng Anh — 240 câu · 1962,02 s · −16,29 LUFS · TP −4,48 dBFS",
+  "cong_cu": "VoxCPM2 (openbmb/VoxCPM2, PyTorch MPS fp32) ultimate-cloning từ giọng mẫu EN (.work/kaggle_higgs/dataset_voxcpm2_en/ theo g9_role_map_EN.json) + .work/build_audio3.py",
+  "ngay": "2026-12-10",
+  "prompt": "giọng mẫu: H_EN/D_EN/C_EN/N1_EN/N2_EN (xem .work/audio_s_voxcpm2_EN_t32/voxcpm2_manifest.json); seed tiền định sha256(mã câu|vai|mẫu|cfg2.0|variant)",
+  "dieu_khoan": "VoxCPM2 Apache-2.0; giọng mẫu VoxCPM2-generated; BGM/SFX đã khai báo",
+  "kiem_tra_thuong_mai": true
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap32_JA/xuat_ban/Tap32_JA_master.mp3",
+  "loai": "audio master Tập 32 tiếng Nhật — 240 câu · 2360,09 s · −16,28 LUFS · TP −4,71 dBFS",
+  "cong_cu": "VoxCPM2 (mlx-community/VoxCPM2-bf16 qua mlx-audio, continuation cloning) từ giọng mẫu JA (.work/kaggle_higgs/dataset_voxcpm2_ja/ theo g9_role_map_JA.json); 5 câu pilot đầu bằng bản MPS + .work/build_audio3.py",
+  "ngay": "2026-12-10",
+  "prompt": "giọng mẫu: H_JA/D_JA/C_JA/N1_JA/N2_JA (xem .work/audio_s_voxcpm2_JA_t32/voxcpm2_manifest.json, engine VoxCPM2-MLX-bf16-continuation); seed tiền định sha256(mã câu|vai|mẫu|cfg2.0|variant)",
+  "dieu_khoan": "VoxCPM2 Apache-2.0 (openbmb và bản chuyển đổi mlx-community); giọng mẫu VoxCPM2-generated; BGM/SFX đã khai báo",
+  "kiem_tra_thuong_mai": true
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap32_xuat_ban_3_ngon_ngu_20261210.zip",
+  "loai": "gói nén 3 thư mục thành phẩm Tập 32 (VI/EN/JA) — 6 file · 140 MB · giữ cấu trúc Tap32*/xuat_ban/ (master VoxCPM2 + srt)",
+  "cong_cu": "zip -r -X (macOS) từ 02_SAN_XUAT/Ho_So_Toi_Pham/",
+  "ngay": "2026-12-10",
+  "prompt": null,
+  "dieu_khoan": "chỉ chứa tài sản đã khai báo quyền sử dụng ở các dòng provenance phía trên",
+  "kiem_tra_thuong_mai": true
  }
 ]
