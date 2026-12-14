@@ -3,18 +3,19 @@
   "gen0",
   "m3b0",
   "asr0",
-  "head0"
+  "head0",
+  "vong1"
  ],
  "m3b": {
   "1.02#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "16661e3d412b7cf0"
+   "sha": "b7f5f8e841615804"
   },
   "1.02#2": {
    "verdict": "OK",
    "why": [],
-   "sha": "c8482398ed4c601f"
+   "sha": "3e6fa991f571b6ac"
   },
   "1.02#3": {
    "verdict": "OK",
@@ -44,12 +45,12 @@
   "1.02#8": {
    "verdict": "OK",
    "why": [],
-   "sha": "51a7461789188db2"
+   "sha": "e6e1eb1c2b1558d7"
   },
   "1.02#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "cab7a49dd4155768"
+   "sha": "c9ed93ce50b4dadb"
   },
   "1.02#10": {
    "verdict": "OK",
@@ -79,7 +80,7 @@
   "1.04#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "8f2d14c8b104429f"
+   "sha": "50a4eb0d8a12ceec"
   },
   "1.04#4": {
    "verdict": "OK",
@@ -149,7 +150,7 @@
   "1.05#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "c56e6fecb7251480"
+   "sha": "053accbdbd4086c5"
   },
   "1.05#10": {
    "verdict": "OK",
@@ -179,7 +180,7 @@
   "1.07#2": {
    "verdict": "OK",
    "why": [],
-   "sha": "844b687e5836327a"
+   "sha": "8850c30a3e6ced06"
   },
   "1.07#3": {
    "verdict": "OK",
@@ -214,7 +215,7 @@
   "1.07#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "47668f56b9d5e2b2"
+   "sha": "8774d219df91c182"
   },
   "1.07#10": {
    "verdict": "OK",
@@ -239,7 +240,7 @@
   "1.07#14": {
    "verdict": "OK",
    "why": [],
-   "sha": "891ef8f0a53b7e0e"
+   "sha": "7066f8141bef6855"
   },
   "1.08#1": {
    "verdict": "OK",
@@ -314,22 +315,22 @@
   "2.04#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "ada075543d7cd7ea"
+   "sha": "0fa24a7369d2b8c0"
   },
   "2.04#2": {
    "verdict": "OK",
    "why": [],
-   "sha": "d76dcbcdc53b2906"
+   "sha": "0f62462168b377a3"
   },
   "2.04#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "fbbd4bb8c7fa340b"
+   "sha": "cba5c2156baf71a0"
   },
   "2.04#4": {
    "verdict": "OK",
    "why": [],
-   "sha": "db1738a7412a6f08"
+   "sha": "21239efba3bd2231"
   },
   "2.04#5": {
    "verdict": "OK",
@@ -359,7 +360,7 @@
   "2.04#10": {
    "verdict": "OK",
    "why": [],
-   "sha": "bb5b676c805abb49"
+   "sha": "cb64763ff01120f4"
   },
   "2.04#11": {
    "verdict": "OK",
@@ -369,7 +370,7 @@
   "2.04#12": {
    "verdict": "OK",
    "why": [],
-   "sha": "d8ec002b8757dcbe"
+   "sha": "aa23015fa75c88b9"
   },
   "2.04#13": {
    "verdict": "OK",
@@ -379,7 +380,7 @@
   "2.04#14": {
    "verdict": "OK",
    "why": [],
-   "sha": "9257fb56ae40b0d4"
+   "sha": "34ab995fa0b29010"
   },
   "2.04#15": {
    "verdict": "OK",
@@ -442,11 +443,9 @@
    "sha": "6931a03edc5d1db9"
   },
   "2.05#7": {
-   "verdict": "REGEN",
-   "why": [
-    "ASR: đuôi 0.9s · khe 0.4s"
-   ],
-   "sha": "fe73f9e2ebe5f5aa"
+   "verdict": "OK",
+   "why": [],
+   "sha": "fc798e6db5e1a4ea"
   },
   "2.05#8": {
    "verdict": "OK",
@@ -466,7 +465,7 @@
   "2.05#11": {
    "verdict": "OK",
    "why": [],
-   "sha": "1d98efef0df21619"
+   "sha": "b0e0701e6c7a9b43"
   },
   "2.05#12": {
    "verdict": "OK",
@@ -501,7 +500,7 @@
   "2.06#4": {
    "verdict": "OK",
    "why": [],
-   "sha": "86aba481f545e098"
+   "sha": "5e2317fe0b4ab3e6"
   },
   "2.06#5": {
    "verdict": "OK",
@@ -516,12 +515,12 @@
   "2.06#7": {
    "verdict": "OK",
    "why": [],
-   "sha": "e7d1a8f2c8e048d1"
+   "sha": "0e8dc53da417040b"
   },
   "2.06#8": {
    "verdict": "OK",
    "why": [],
-   "sha": "5f2c950cd732fb03"
+   "sha": "d1e3c8a346f80acc"
   },
   "2.06#9": {
    "verdict": "OK",
@@ -546,7 +545,7 @@
   "2.06#13": {
    "verdict": "OK",
    "why": [],
-   "sha": "f59b930ee16cfb53"
+   "sha": "2fb4b1eed266416d"
   },
   "2.07#1": {
    "verdict": "OK",
@@ -606,7 +605,7 @@
   "3.02#7": {
    "verdict": "OK",
    "why": [],
-   "sha": "e4efe5315f690a3e"
+   "sha": "f560f54ca4566be5"
   },
   "3.02#8": {
    "verdict": "OK",
@@ -621,7 +620,7 @@
   "3.02#10": {
    "verdict": "OK",
    "why": [],
-   "sha": "39ae0c6343abacf9"
+   "sha": "964d80d79b198c48"
   },
   "3.02#11": {
    "verdict": "OK",
@@ -669,12 +668,9 @@
    "sha": "85deb9fab25c662a"
   },
   "3.04#9": {
-   "verdict": "REGEN",
-   "why": [
-    "câm giữa 24.9s",
-    "có lời 24%"
-   ],
-   "sha": "e0531aec62947f5d"
+   "verdict": "OK",
+   "why": [],
+   "sha": "9852af3329a084dd"
   },
   "3.04#10": {
    "verdict": "OK",
@@ -749,7 +745,7 @@
   "3.06#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "82faf40bbe903eb3"
+   "sha": "73979a058bf4151d"
   },
   "3.06#4": {
    "verdict": "OK",
@@ -847,11 +843,9 @@
    "sha": "d382556e0d645f23"
   },
   "4.02#5": {
-   "verdict": "REGEN",
-   "why": [
-    "ASR: đuôi 0.9s · khe 0.5s"
-   ],
-   "sha": "d23c76efb35d1e7b"
+   "verdict": "OK",
+   "why": [],
+   "sha": "55560a1e3c3c8f73"
   },
   "4.02#6": {
    "verdict": "OK",
@@ -881,7 +875,7 @@
   "4.04#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "be2d528a20bff77f"
+   "sha": "55492e84598ee4fb"
   },
   "4.04#4": {
    "verdict": "OK",
@@ -911,7 +905,7 @@
   "4.04#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "61df5b6c658a966b"
+   "sha": "96353eeb01c45713"
   },
   "4.04#10": {
    "verdict": "OK",
@@ -921,7 +915,7 @@
   "4.04#11": {
    "verdict": "OK",
    "why": [],
-   "sha": "1bd3bf2ee798d1da"
+   "sha": "bc2078141f1d3cf5"
   },
   "4.04#12": {
    "verdict": "OK",
@@ -961,7 +955,7 @@
   "4.07#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "da8a5e4cf13da38f"
+   "sha": "3b18e19c8e2becea"
   },
   "4.07#2": {
    "verdict": "OK",
@@ -1001,7 +995,7 @@
   "4.07#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "ea79c3c70af4d312"
+   "sha": "ac463e90664e3836"
   },
   "4.07#10": {
    "verdict": "OK",
@@ -1011,7 +1005,7 @@
   "4.07#11": {
    "verdict": "OK",
    "why": [],
-   "sha": "522565e8393726c0"
+   "sha": "6b01db00706dd597"
   },
   "4.07#12": {
    "verdict": "OK",
@@ -1021,7 +1015,7 @@
   "4.07#13": {
    "verdict": "OK",
    "why": [],
-   "sha": "c1fd8aaac9ba7f8e"
+   "sha": "3ef60424712f7ac7"
   },
   "4.08#1": {
    "verdict": "OK",
@@ -1056,7 +1050,7 @@
   "5.02#2": {
    "verdict": "OK",
    "why": [],
-   "sha": "aadc393efb7aec35"
+   "sha": "92729e52d73048ba"
   },
   "5.02#3": {
    "verdict": "OK",
@@ -1156,7 +1150,7 @@
   "5.03#10": {
    "verdict": "OK",
    "why": [],
-   "sha": "e39390e399dc5657"
+   "sha": "0dca31c991679a83"
   },
   "5.03#11": {
    "verdict": "OK",
@@ -1181,7 +1175,7 @@
   "5.04#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "03e0d842ab4f9db2"
+   "sha": "6461b54643c3069f"
   },
   "5.04#4": {
    "verdict": "OK",
@@ -1218,7 +1212,7 @@
   "1.02#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Welcome to the Criminal Psychology Analysis Space."
+   "frag": "Welcome to the Criminal Psychology Analysis Space of..."
   },
   "1.02#2": {
    "verdict": "OK",
@@ -1253,12 +1247,12 @@
   "1.02#8": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "It all began in the early 1990s in"
+   "frag": "It all began in the early 1990s in June."
   },
   "1.02#9": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Laorangji was then a 19 year old young woman."
+   "frag": "Lao Rongxi was then a 19 year old young woman."
   },
   "1.02#10": {
    "verdict": "OK",
@@ -1288,7 +1282,7 @@
   "1.04#3": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "The students are doored to teach a loud because she..."
+   "frag": "The students adore teacher Lowe because she"
   },
   "1.04#4": {
    "verdict": "OK",
@@ -1358,7 +1352,7 @@
   "1.05#9": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "In 1995, after Fadzu Yings"
+   "frag": "In 1995, after Fodze Ying's"
   },
   "1.05#10": {
    "verdict": "OK",
@@ -1386,9 +1380,9 @@
    "frag": "Bizarre bond between a well-mannered intellectual team."
   },
   "1.07#2": {
-   "verdict": "CUT",
-   "offset": 8,
-   "frag": "Balaurongji, traditional family life"
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "For Laurongja, traditional family life and"
   },
   "1.07#3": {
    "verdict": "OK",
@@ -1421,9 +1415,9 @@
    "frag": "More importantly, he quickly realized that"
   },
   "1.07#9": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "Was the perfect velvet curtain to lull any..."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "It was the perfect velvet curtain to lull any..."
   },
   "1.07#10": {
    "verdict": "OK",
@@ -1523,22 +1517,22 @@
   "2.04#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "In July 1996 in Nancham."
+   "frag": "In July 1996 in Non-China"
   },
   "2.04#2": {
-   "verdict": "CUT",
-   "offset": 4,
-   "frag": "Laurongi used the alias Chengjia."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Laorongxi used the alias ginger."
   },
   "2.04#3": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "There, Fodzeying emerged, subdue."
+   "frag": "There, Fadziying emerged, subdued him."
   },
   "2.04#4": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Not stopping there, the pair took Mr. Sh-"
+   "frag": "Not stopping there, the pair took Mr. Shung's"
   },
   "2.04#5": {
    "verdict": "OK",
@@ -1568,7 +1562,7 @@
   "2.04#10": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "by the summer of 1998 in Changjong."
+   "frag": "by the summer of 1998 in"
   },
   "2.04#11": {
    "verdict": "CUT",
@@ -1578,7 +1572,7 @@
   "2.04#12": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Throughout that ordeal, Lauronshi State."
+   "frag": "Throughout that ordeal, Laurongi State."
   },
   "2.04#13": {
    "verdict": "OK",
@@ -1588,7 +1582,7 @@
   "2.04#14": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "The peak of their brutality unfolded in July."
+   "frag": "The peak of their brutality unfolded in Jalim."
   },
   "2.04#15": {
    "verdict": "CUT",
@@ -1706,9 +1700,9 @@
    "frag": "Yet taking the life of the carpenter Lu Zhongming,"
   },
   "2.06#4": {
-   "verdict": "CUT",
-   "offset": 2,
-   "frag": "For them, the life of a poor labourer held zero."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "To them, the life of a poor labourer held zero."
   },
   "2.06#5": {
    "verdict": "OK",
@@ -1721,9 +1715,9 @@
    "frag": "Please or agony of fellow human beings awake."
   },
   "2.06#7": {
-   "verdict": "CUT",
-   "offset": 10,
-   "frag": "Fardsy-ing self-sacrifice in the interrogate."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "and fartsy-ing self-sacrifice in the interrog-"
   },
   "2.06#8": {
    "verdict": "OK",
@@ -1751,9 +1745,9 @@
    "frag": "Public safety was placed on red alert for many long."
   },
   "2.06#13": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "Was this very shielding in disguise that prolonged..."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "It was this very shielding and disguise that prolonged..."
   },
   "2.07#1": {
    "verdict": "CUT",
@@ -1813,7 +1807,7 @@
   "3.02#7": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Here, the woman carrying seven lives on her shoulder."
+   "frag": "Here the woman carrying seven lives on her shoulders."
   },
   "3.02#8": {
    "verdict": "OK",
@@ -1828,7 +1822,7 @@
   "3.02#10": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "She definitely erased every trace of her underworld path."
+   "frag": "She deftly erased every trace of her underworld path."
   },
   "3.02#11": {
    "verdict": "OK",
@@ -1876,7 +1870,7 @@
    "frag": "Seeing that graceful bearing and gentle smile."
   },
   "3.04#9": {
-   "verdict": "EXTRA",
+   "verdict": "OK",
    "offset": 0,
    "frag": "Not a single person could ever connect that elegant"
   },
@@ -1951,9 +1945,9 @@
    "frag": "The behavioral psychology terminology of doctor."
   },
   "3.06#3": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "Tis an unconscious surge of euphoria that surface"
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "It is an unconscious surge of euphoria that surface."
   },
   "3.06#4": {
    "verdict": "OK",
@@ -2053,7 +2047,7 @@
   "4.02#5": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "She repeatedly burst into sobs, her voice trem-"
+   "frag": "She repeatedly burst into sobs. Her voice tr-"
   },
   "4.02#6": {
    "verdict": "OK",
@@ -2111,9 +2105,9 @@
    "frag": "Tears streaming down her face at the witness stand."
   },
   "4.04#9": {
-   "verdict": "CUT",
-   "offset": 9,
-   "frag": "It was pathological self-pity, a reaction..."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They were pathological self-pity."
   },
   "4.04#10": {
    "verdict": "OK",
@@ -2121,9 +2115,9 @@
    "frag": "She wept for her own fate wept because"
   },
   "4.04#11": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "Atturning herself into a victim of domestic abuse."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "by turning herself into a victim of domestic abuse."
   },
   "4.04#12": {
    "verdict": "OK",
@@ -2163,7 +2157,7 @@
   "4.07#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Defendant Laurongi claimed she was complete."
+   "frag": "Defendant Lao Rongji claimed she was complete."
   },
   "4.07#2": {
    "verdict": "OK",
@@ -2203,7 +2197,7 @@
   "4.07#9": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Third, the surviving man's surname Lee"
+   "frag": "Third, the surviving man's surname to Liu."
   },
   "4.07#10": {
    "verdict": "OK",
@@ -2213,7 +2207,7 @@
   "4.07#11": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "All of these actions confirm that Lao Rong Xu"
+   "frag": "All of these actions confirm that Lao Rong Ji"
   },
   "4.07#12": {
    "verdict": "OK",
@@ -2223,7 +2217,7 @@
   "4.07#13": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Historical truth cannot be distorted."
+   "frag": "Historical truth cannot be distorted by the..."
   },
   "4.08#1": {
    "verdict": "OK",
@@ -2258,7 +2252,7 @@
   "5.02#2": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "On September 9, 2021, the nuns..."
+   "frag": "On September 9, 2021, the N-"
   },
   "5.02#3": {
    "verdict": "OK",
@@ -2356,9 +2350,9 @@
    "frag": "and a perpetrator blames circumstances in"
   },
   "5.03#10": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "This placed empathy will turn you into a victim or"
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Misplaced empathy will turn you into a victim."
   },
   "5.03#11": {
    "verdict": "OK",
@@ -2383,7 +2377,7 @@
   "5.04#3": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "No matter how masterfully the mask of Ms. Shue Li"
+   "frag": "No matter how masterfully the mask of Ms. Shue Lee"
   },
   "5.04#4": {
    "verdict": "OK",
@@ -2418,10 +2412,10 @@
  },
  "cer": {
   "1.02#1": {
-   "cer": 0.07936507936507936
+   "cer": 0.0
   },
   "1.02#2": {
-   "cer": 0.041666666666666664
+   "cer": 0.03333333333333333
   },
   "1.02#3": {
    "cer": 0.21568627450980393
@@ -2439,10 +2433,10 @@
    "cer": 0.0
   },
   "1.02#8": {
-   "cer": 0.35064935064935066
+   "cer": 0.3116883116883117
   },
   "1.02#9": {
-   "cer": 0.031007751937984496
+   "cer": 0.015503875968992248
   },
   "1.02#10": {
    "cer": 0.0
@@ -2460,7 +2454,7 @@
    "cer": 0.0
   },
   "1.04#3": {
-   "cer": 0.08264462809917356
+   "cer": 0.024793388429752067
   },
   "1.04#4": {
    "cer": 0.0
@@ -2502,7 +2496,7 @@
    "cer": 0.0
   },
   "1.05#9": {
-   "cer": 0.031088082901554404
+   "cer": 0.025906735751295335
   },
   "1.05#10": {
    "cer": 0.0
@@ -2520,7 +2514,7 @@
    "cer": 0.01990049751243781
   },
   "1.07#2": {
-   "cer": 0.014705882352941176
+   "cer": 0.03676470588235294
   },
   "1.07#3": {
    "cer": 0.0
@@ -2541,7 +2535,7 @@
    "cer": 0.019230769230769232
   },
   "1.07#9": {
-   "cer": 0.024193548387096774
+   "cer": 0.04838709677419355
   },
   "1.07#10": {
    "cer": 0.06741573033707865
@@ -2556,7 +2550,7 @@
    "cer": 0.0
   },
   "1.07#14": {
-   "cer": 0.1282051282051282
+   "cer": 0.0
   },
   "1.08#1": {
    "cer": 0.0
@@ -2601,16 +2595,16 @@
    "cer": 0.05732484076433121
   },
   "2.04#1": {
-   "cer": 0.02877697841726619
+   "cer": 0.02158273381294964
   },
   "2.04#2": {
-   "cer": 0.047619047619047616
+   "cer": 0.07142857142857142
   },
   "2.04#3": {
-   "cer": 0.020618556701030927
+   "cer": 0.010309278350515464
   },
   "2.04#4": {
-   "cer": 0.038461538461538464
+   "cer": 0.019230769230769232
   },
   "2.04#5": {
    "cer": 0.0
@@ -2628,19 +2622,19 @@
    "cer": 0.009009009009009009
   },
   "2.04#10": {
-   "cer": 0.037037037037037035
+   "cer": 0.02962962962962963
   },
   "2.04#11": {
    "cer": 0.011764705882352941
   },
   "2.04#12": {
-   "cer": 0.03669724770642202
+   "cer": 0.01834862385321101
   },
   "2.04#13": {
    "cer": 0.0111731843575419
   },
   "2.04#14": {
-   "cer": 0.05319148936170213
+   "cer": 0.0425531914893617
   },
   "2.04#15": {
    "cer": 0.01904761904761905
@@ -2679,7 +2673,7 @@
    "cer": 0.0
   },
   "2.05#7": {
-   "cer": 0.027777777777777776
+   "cer": 0.009259259259259259
   },
   "2.05#8": {
    "cer": 0.05172413793103448
@@ -2691,7 +2685,7 @@
    "cer": 0.0
   },
   "2.05#11": {
-   "cer": 0.04081632653061224
+   "cer": 0.01020408163265306
   },
   "2.05#12": {
    "cer": 0.02631578947368421
@@ -2721,10 +2715,10 @@
    "cer": 0.04310344827586207
   },
   "2.06#7": {
-   "cer": 0.09482758620689655
+   "cer": 0.0603448275862069
   },
   "2.06#8": {
-   "cer": 0.03664921465968586
+   "cer": 0.02617801047120419
   },
   "2.06#9": {
    "cer": 0.0
@@ -2739,7 +2733,7 @@
    "cer": 0.0
   },
   "2.06#13": {
-   "cer": 0.030927835051546393
+   "cer": 0.0
   },
   "2.07#1": {
    "cer": 0.041666666666666664
@@ -2775,7 +2769,7 @@
    "cer": 0.02727272727272727
   },
   "3.02#7": {
-   "cer": 0.0379746835443038
+   "cer": 0.0189873417721519
   },
   "3.02#8": {
    "cer": 0.0
@@ -2784,7 +2778,7 @@
    "cer": 0.0
   },
   "3.02#10": {
-   "cer": 0.04081632653061224
+   "cer": 0.0
   },
   "3.02#11": {
    "cer": 0.05504587155963303
@@ -2814,7 +2808,7 @@
    "cer": 0.0
   },
   "3.04#9": {
-   "cer": 1.010752688172043
+   "cer": 0.0
   },
   "3.04#10": {
    "cer": 0.028735632183908046
@@ -2937,7 +2931,7 @@
    "cer": 0.0
   },
   "4.04#3": {
-   "cer": 0.027586206896551724
+   "cer": 0.013793103448275862
   },
   "4.04#4": {
    "cer": 0.0
@@ -2955,13 +2949,13 @@
    "cer": 0.03305785123966942
   },
   "4.04#9": {
-   "cer": 0.025974025974025976
+   "cer": 0.0
   },
   "4.04#10": {
    "cer": 0.0
   },
   "4.04#11": {
-   "cer": 0.022900763358778626
+   "cer": 0.0
   },
   "4.04#12": {
    "cer": 0.0
@@ -2985,7 +2979,7 @@
    "cer": 0.0
   },
   "4.07#1": {
-   "cer": 0.046153846153846156
+   "cer": 0.03076923076923077
   },
   "4.07#2": {
    "cer": 0.016129032258064516
@@ -3009,19 +3003,19 @@
    "cer": 0.0
   },
   "4.07#9": {
-   "cer": 0.026041666666666668
+   "cer": 0.020833333333333332
   },
   "4.07#10": {
    "cer": 0.0
   },
   "4.07#11": {
-   "cer": 0.025806451612903226
+   "cer": 0.012903225806451613
   },
   "4.07#12": {
    "cer": 0.0
   },
   "4.07#13": {
-   "cer": 0.07042253521126761
+   "cer": 0.0
   },
   "4.08#1": {
    "cer": 0.013986013986013986
@@ -3042,7 +3036,7 @@
    "cer": 0.01834862385321101
   },
   "5.02#2": {
-   "cer": 0.052980132450331126
+   "cer": 0.033112582781456956
   },
   "5.02#3": {
    "cer": 0.0
@@ -3102,7 +3096,7 @@
    "cer": 0.043243243243243246
   },
   "5.03#10": {
-   "cer": 0.03896103896103896
+   "cer": 0.0
   },
   "5.03#11": {
    "cer": 0.0
@@ -3117,7 +3111,7 @@
    "cer": 0.0
   },
   "5.04#3": {
-   "cer": 0.049586776859504134
+   "cer": 0.03305785123966942
   },
   "5.04#4": {
    "cer": 0.0
@@ -3138,6 +3132,14 @@
    "cer": 0.0
   }
  },
- "rounds": [],
+ "rounds": [
+  {
+   "round": 1,
+   "dir": "audio_s_higgs_EN_t39_var1",
+   "asked": 87,
+   "taken": 37,
+   "kept": 50
+  }
+ ],
  "created": "20261214_134021"
 }
