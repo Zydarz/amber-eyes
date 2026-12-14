@@ -46,7 +46,8 @@ Yet only a few hours later, when friends arrived at her home to accompany her to
 Her clothes were impeccably neat, her shoes properly positioned, and her face serene as though she had merely drifted into an afternoon nap.
 The first person to arrive at the scene to certify the death was none other than her dedicated personal physician: Dr. Harold Shipman.
 With a sorrowful expression and an empathetic voice, the doctor announced that Mrs. Grundy had succumbed to a sudden heart attack brought on by old age.
-He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly, and that an invasive autopsy would only inflict unnecessary grief upon the family.
+He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly.
+He advised the family that an invasive autopsy would only inflict unnecessary grief upon the deceased.
 
 **ORDINARY PERSON** *(N1: Angela Woodruff, resolute, sharp, yet trembling with contained anguish)*:
 When the news of my mother's sudden death reached me, I was stunned to the point of utter disbelief.
@@ -285,7 +286,8 @@ In the prisoner's dock, Shipman sat impassive as stone, persistently denying all
 He spent his days scribbling detached notes on legal pads, completely ignoring the tears and agonizing testimony of the victims' families seated in the gallery below.
 However, confronted with an unassailable mountain of forensic toxicology, computer audit logs, and testimonial evidence, all defense arguments crumbled.
 On January 31, 2000, after six days of deliberation, the jury unanimously returned guilty verdicts on all fifteen counts of murder.
-Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff, condemning his crimes as “the most shocking, horrifying betrayal of trust in recorded history.”
+Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff.
+In his historic sentencing remarks, the judge condemned his crimes as “the most shocking, horrifying betrayal of trust in recorded history.”
 
 **[BGM]:** Three authoritative gavel strikes echo, followed by audible sighs of relief and muffled sobs in the courtroom.
 

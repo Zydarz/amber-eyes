@@ -77,7 +77,7 @@
   "kind": "LOI",
   "role": "H",
   "direction": "Deepening the narrative pace",
-  "text": "Mrs. Kathleen Grundy, eighty-one years of age, was a highly respected former Mayoress of Hyde, cherished throughout the community for her philanthropic spirit and boundless vitality. Despite her advanced age, she remained remarkably lucid and energetic, passionately tending her garden and participating in local civic charities. Every morning, neighbors would watch her stroll gracefully along the neighborhood lanes, greeting everyone with a warm and dignified smile. On the morning of June 24, 1998, Mrs. Grundy was laughing and chatting happily with fellow volunteers at the local community center. She had enthusiastically shared her plans to renovate her house and prepare for an upcoming weekend visit with her grandchildren. Yet only a few hours later, when friends arrived at her home to accompany her to an afternoon event, she was found completely motionless in her parlor armchair. Her clothes were impeccably neat, her shoes properly positioned, and her face serene as though she had merely drifted into an afternoon nap. The first person to arrive at the scene to certify the death was none other than her dedicated personal physician: Dr. Harold Shipman. With a sorrowful expression and an empathetic voice, the doctor announced that Mrs. Grundy had succumbed to a sudden heart attack brought on by old age. He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly, and that an invasive autopsy would only inflict unnecessary grief upon the family.",
+  "text": "Mrs. Kathleen Grundy, eighty-one years of age, was a highly respected former Mayoress of Hyde, cherished throughout the community for her philanthropic spirit and boundless vitality. Despite her advanced age, she remained remarkably lucid and energetic, passionately tending her garden and participating in local civic charities. Every morning, neighbors would watch her stroll gracefully along the neighborhood lanes, greeting everyone with a warm and dignified smile. On the morning of June 24, 1998, Mrs. Grundy was laughing and chatting happily with fellow volunteers at the local community center. She had enthusiastically shared her plans to renovate her house and prepare for an upcoming weekend visit with her grandchildren. Yet only a few hours later, when friends arrived at her home to accompany her to an afternoon event, she was found completely motionless in her parlor armchair. Her clothes were impeccably neat, her shoes properly positioned, and her face serene as though she had merely drifted into an afternoon nap. The first person to arrive at the scene to certify the death was none other than her dedicated personal physician: Dr. Harold Shipman. With a sorrowful expression and an empathetic voice, the doctor announced that Mrs. Grundy had succumbed to a sudden heart attack brought on by old age. He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly. He advised the family that an invasive autopsy would only inflict unnecessary grief upon the deceased.",
   "sentences": [
    {
     "id": "1.04#1",
@@ -126,8 +126,13 @@
    },
    {
     "id": "1.04#10",
-    "text": "He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly, and that an invasive autopsy would only inflict unnecessary grief upon the family.",
-    "words": 35
+    "text": "He gently comforted those present, explaining that a peaceful departure in one's sleep was a merciful blessing of fate for the elderly.",
+    "words": 22
+   },
+   {
+    "id": "1.04#11",
+    "text": "He advised the family that an invasive autopsy would only inflict unnecessary grief upon the deceased.",
+    "words": 16
    }
   ]
  },
@@ -1187,7 +1192,7 @@
   "kind": "LOI",
   "role": "D",
   "direction": "Recounting the judicial verdict",
-  "text": "On October 5, 1999, the trial of Harold Shipman formally opened at Preston Crown Court under the presidency of Mr Justice Forbes. The indictment charged Shipman with fifteen individual counts of premeditated murder and one count of executing a fraudulent will. In the prisoner's dock, Shipman sat impassive as stone, persistently denying all allegations and asserting total innocence. He spent his days scribbling detached notes on legal pads, completely ignoring the tears and agonizing testimony of the victims' families seated in the gallery below. However, confronted with an unassailable mountain of forensic toxicology, computer audit logs, and testimonial evidence, all defense arguments crumbled. On January 31, 2000, after six days of deliberation, the jury unanimously returned guilty verdicts on all fifteen counts of murder. Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff, condemning his crimes as “the most shocking, horrifying betrayal of trust in recorded history.",
+  "text": "On October 5, 1999, the trial of Harold Shipman formally opened at Preston Crown Court under the presidency of Mr Justice Forbes. The indictment charged Shipman with fifteen individual counts of premeditated murder and one count of executing a fraudulent will. In the prisoner's dock, Shipman sat impassive as stone, persistently denying all allegations and asserting total innocence. He spent his days scribbling detached notes on legal pads, completely ignoring the tears and agonizing testimony of the victims' families seated in the gallery below. However, confronted with an unassailable mountain of forensic toxicology, computer audit logs, and testimonial evidence, all defense arguments crumbled. On January 31, 2000, after six days of deliberation, the jury unanimously returned guilty verdicts on all fifteen counts of murder. Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff. In his historic sentencing remarks, the judge condemned his crimes as “the most shocking, horrifying betrayal of trust in recorded history.",
   "sentences": [
    {
     "id": "4.07#1",
@@ -1221,8 +1226,13 @@
    },
    {
     "id": "4.07#7",
-    "text": "Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff, condemning his crimes as “the most shocking, horrifying betrayal of trust in recorded history.",
-    "words": 30
+    "text": "Mr Justice Forbes sentenced him to fifteen consecutive terms of life imprisonment with a whole-life tariff.",
+    "words": 16
+   },
+   {
+    "id": "4.07#8",
+    "text": "In his historic sentencing remarks, the judge condemned his crimes as “the most shocking, horrifying betrayal of trust in recorded history.",
+    "words": 21
    }
   ]
  },
