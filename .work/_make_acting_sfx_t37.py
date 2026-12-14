@@ -6,7 +6,7 @@ câu mới (JA lệch chuẩn 1-1) lấy 0,55. SFX: nền môi trường theo h�
 của kịch bản hiện tại (bản cũ là của vụ Shipman trước khi đổi số tập)."""
 import json, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-N_MAP = {"1.05": "N1", "2.03": "N2", "3.05": "N1"}
+N_MAP = {"1.05": "N2", "2.03": "N1", "3.05": "N2"}  # 14/12/2026: map theo kich ban Tap37 (Nguyen Duc Anh) — 1.05/3.05 = nguoi dan Buu Chu (N2), 2.03 = ban than (N1); ban goc dung map cu cua vu Shipman
 OLD_MAN = {"": HERE/"tts_manifest_t37.json", "_EN": HERE/"tts_manifest_EN_t37.json", "_JA": HERE/"tts_manifest_JA_t37.json"}
 AMB = {1: "t2/amb_road_night.wav", 2: "t2/amb_basement.wav", 3: "t2/amb_interrogation.wav",
        4: "t2/amb_courtroom.wav", 5: "t2/amb_office_night.wav"}

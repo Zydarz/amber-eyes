@@ -217,7 +217,7 @@ def build_payload_and_manifest():
     higgs_text() của export_higgs_payload (G1/G7/M4) + vi_numbers cho VI (G11)."""
     import export_higgs_payload as EXP
     script = json.loads((HERE / f"script_tap37{SUF}.json").read_text(encoding="utf-8"))
-    n_map = {"1.05": "N1", "2.03": "N2", "3.05": "N1"}
+    n_map = {"1.05": "N2", "2.03": "N1", "3.05": "N2"}  # 14/12/2026: map theo kich ban Tap37 (Nguyen Duc Anh) — 1.05/3.05 = nguoi dan Buu Chu (N2), 2.03 = ban than (N1); ban goc dung map cu cua vu Shipman
     pa_path = HERE / f"acting_tap37{SUF}.json"
     pa = json.loads(pa_path.read_text(encoding="utf-8")).get("_pause_after", {}) if pa_path.exists() else {}
     items, man = [], []
