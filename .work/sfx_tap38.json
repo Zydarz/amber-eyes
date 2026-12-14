@@ -1,79 +1,36 @@
 {
-  "_doc": "Bảng âm thanh stereo Tập 38 — Natascha Kampusch. Đọc bởi build_audio3.py::place_sheet().",
-  "ambience": [
-    [
-      "1.02#1",
-      "1.11#5",
-      "t2/amb_road_night.wav",
-      -31
-    ],
-    [
-      "2.02#1",
-      "2.11#3",
-      "t2/amb_basement.wav",
-      -31
-    ],
-    [
-      "3.02#1",
-      "3.10#3",
-      "t2/amb_office_night.wav",
-      -32
-    ],
-    [
-      "4.02#1",
-      "4.10#6",
-      "t2/amb_courtroom.wav",
-      -30
-    ],
-    [
-      "5.02#1",
-      "5.05#15",
-      "t2/amb_courtroom.wav",
-      -32
-    ]
+ "_doc": "Bảng âm thanh Tập 38 — Aileen Wuornos (sinh 13/12/2026 từ kịch bản hiện tại).",
+ "ambience": [
+  [
+   "1.02#1",
+   "1.08#11",
+   "t2/amb_road_night.wav",
+   -31
   ],
-  "cues": [
-    [
-      "1.03",
-      "start",
-      0.0,
-      "t2/clock_slow.wav",
-      -14
-    ],
-    [
-      "1.05",
-      "start",
-      0.0,
-      "t2/radio_chirp.wav",
-      -15
-    ],
-    [
-      "1.08",
-      "start",
-      0.0,
-      "t2/paper_turn.wav",
-      -14
-    ],
-    [
-      "2.03",
-      "start",
-      0.0,
-      "t2/door_heavy_metal.wav",
-      -14
-    ],
-    [
-      "3.03",
-      "start",
-      0.0,
-      "t2/phone_ring.wav",
-      -15
-    ],
-    [
-      "4.06",
-      "start",
-      0.0,
-      "t2/gavel_3x.wav",
-      -12
-    ]
+  [
+   "2.02#1",
+   "2.07#6",
+   "t2/amb_ceiling_fan.wav",
+   -31
+  ],
+  [
+   "3.02#1",
+   "3.07#7",
+   "t2/amb_crickets_traffic.wav",
+   -31
+  ],
+  [
+   "4.02#1",
+   "4.07#10",
+   "t2/amb_interrogation.wav",
+   -31
+  ],
+  [
+   "5.02#1",
+   "5.05#8",
+   "t2/amb_office_night.wav",
+   -31
   ]
+ ],
+ "cues": []
 }

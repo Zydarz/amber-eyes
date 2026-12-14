@@ -1,0 +1,3027 @@
+{
+ "done": [
+  "gen0",
+  "m3b0",
+  "asr0",
+  "head0",
+  "vong1",
+  "vong2",
+  "vong3",
+  "a16",
+  "utmos",
+  "finalize"
+ ],
+ "m3b": {
+  "1.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5daff503dfee56db"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "355104208e8a0b49"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4e7a6ee976f5404a"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4c41a2e18abb0936"
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a062805550164e13"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d61ca616d46c3fd3"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f29385b3fc786a55"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "69ba178ee59244aa"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "76e9d480351ecb7b"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d0f9d3893d8af6c4"
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "db8df8fc75552432"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4ac202d6440beab2"
+  },
+  "1.02#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a7e67df6a38ed4a2"
+  },
+  "1.02#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0b55a5dabc367de4"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c7de945a7a123e01"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "58ab7cb162475656"
+  },
+  "1.04#3": {
+   "verdict": "REGEN",
+   "why": [
+    "có lời 69%"
+   ],
+   "sha": "b2444655e3e67527"
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7d2996124c463098"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3a265e261c2eb24e"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "585881c4405c504e"
+  },
+  "1.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a537686cdf5795e5"
+  },
+  "1.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c849f52aca0939bf"
+  },
+  "1.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "17c50a66d7ac9a39"
+  },
+  "1.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "303d2223be099e29"
+  },
+  "1.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "277c3daf1a63c6a5"
+  },
+  "1.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5874458c5ad55dd3"
+  },
+  "1.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "29ebbd108e7eda98"
+  },
+  "1.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3d85c5e286563ed8"
+  },
+  "1.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5de2f11b19e6e651"
+  },
+  "1.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e49c6a9b4fda36b1"
+  },
+  "1.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b9ba49ec69ddfa60"
+  },
+  "1.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c06a69411e4afbe5"
+  },
+  "1.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9a1bb6bab505e21a"
+  },
+  "1.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b4934b75da5885d3"
+  },
+  "1.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b11b8e3ce47c71fa"
+  },
+  "1.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4edcd30989a68a63"
+  },
+  "1.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e68c94b06834b21a"
+  },
+  "1.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8157182431d81ee5"
+  },
+  "1.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d91b4e7d12a91cfe"
+  },
+  "1.06#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "88c2722b923a2ab1"
+  },
+  "1.06#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "76279bf5a488bdf3"
+  },
+  "1.06#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ce71caf3573a120a"
+  },
+  "1.06#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4fe477fbc9512043"
+  },
+  "1.06#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "df9ede1e1953ec8e"
+  },
+  "1.06#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "486889f3afc42da5"
+  },
+  "1.06#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7740c6edece83e70"
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "269f439a73572e12"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e4a8f3eb2ceb2e64"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5277ef4dc0b98f2d"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "12f4dceb69a6d153"
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "58a483cf73baad7f"
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ba02809e780bacd1"
+  },
+  "2.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dcc47dcedbcb9035"
+  },
+  "2.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "09c5fd293aa9978b"
+  },
+  "2.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ae801188185071c1"
+  },
+  "2.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "18818642495aff8a"
+  },
+  "2.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0adebf83c1276dcf"
+  },
+  "2.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6253a305212d37c1"
+  },
+  "2.02#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dd7027b8f9bf9d21"
+  },
+  "2.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f58310dc626173ce"
+  },
+  "2.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "33f56bf621fde2eb"
+  },
+  "2.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8ea9a7dc19cc036c"
+  },
+  "2.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "059f5fa305a0a9e9"
+  },
+  "2.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "29f92f18241505de"
+  },
+  "2.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "146954f7d8151a43"
+  },
+  "2.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "03e66bda22cf8533"
+  },
+  "2.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4526fff5a38dce80"
+  },
+  "2.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5df13abbfab4d9a7"
+  },
+  "2.03#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5aaf52cdf09e9319"
+  },
+  "2.03#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "80491d45a2563bcc"
+  },
+  "2.03#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "04f3c5d1123f2cf0"
+  },
+  "2.03#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6ea7f2a5196e0d1d"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "477492db8d087572"
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d43fa7d105681c0d"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7e7fd85761d13a02"
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "66f1c16322e74993"
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4e715f1b8cfe3137"
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2eaa135fc2762731"
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "906e9702565f18a3"
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8038479b5bc98d2f"
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "14b6f9f368fc2add"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dc7e1d1205ff16e8"
+  },
+  "2.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "08155c3cd41c9c4d"
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9ff07f5add7e7c13"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "59110a05172adfec"
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "154f7c30c2dbeeb6"
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e0d0054dfc0ff76b"
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "892c8c83eb8fc0c8"
+  },
+  "2.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f929db353f6dcc66"
+  },
+  "2.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3d891859e347473a"
+  },
+  "2.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a2d429bffa37260b"
+  },
+  "2.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "95ffd61c821643bc"
+  },
+  "2.05#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "343cb72c3d46a43e"
+  },
+  "2.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "80a0373f0e922ec6"
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "79c416f23fe1f8bd"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "467e6543b94d0e6d"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "87d7426e90357117"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ee7ce20f9b807765"
+  },
+  "3.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "767fabe49f61da30"
+  },
+  "3.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4b250b396c4efe34"
+  },
+  "3.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ae8416805c35e00c"
+  },
+  "3.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "70bafccf87807476"
+  },
+  "3.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0b847b4337fbfc61"
+  },
+  "3.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a5a1a1138e61afce"
+  },
+  "3.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ac37308cc2e1ee2c"
+  },
+  "3.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3ec950b14e2ec183"
+  },
+  "3.02#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "63cac6c272555ad8"
+  },
+  "3.02#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9b91f651cf99c3d5"
+  },
+  "3.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7cfa600c0f9d0189"
+  },
+  "3.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "833ad1b573c6556d"
+  },
+  "3.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d36f4dfd5a276daa"
+  },
+  "3.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4a94d62ac62bf141"
+  },
+  "3.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7e40c1f581c28832"
+  },
+  "3.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5dfa9c182968ac6a"
+  },
+  "3.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b9d840b0828a79b1"
+  },
+  "3.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9ce5bfc0c524e191"
+  },
+  "3.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0361a90fb069a97e"
+  },
+  "3.03#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "768e24e11a66cbff"
+  },
+  "3.03#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a7a1f0a8c5006aaf"
+  },
+  "3.03#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ff849a129e594320"
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fc1055375abc8da3"
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a016411bd97ea130"
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "749cd6adbf7ea62a"
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "679461622abb46b7"
+  },
+  "3.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8922319a97975452"
+  },
+  "3.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9e01b48789d47a84"
+  },
+  "3.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "36088c4974246329"
+  },
+  "3.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b8a9bec7655702f9"
+  },
+  "3.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3884977d9191e544"
+  },
+  "3.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "43491ad384f729d7"
+  },
+  "3.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0dce207023a0a28"
+  },
+  "3.04#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e82acaf80931f879"
+  },
+  "3.04#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f014c43c62ad7ec2"
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a303acd4eb97c3d8"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e6bed33bb2a658de"
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "82509a474b471233"
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fca23f80357e1d79"
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "45c43580b0e034e8"
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5f0f0fac86b12c18"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c2e05946e2a74d20"
+  },
+  "3.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "add8426731b7b1a5"
+  },
+  "3.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "773937cd668f8072"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "290a0d0eca58e6fa"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c953d0463901325a"
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9dfe1247d1565c0d"
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8e00270b2a315291"
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f7eceeb5ff866800"
+  },
+  "4.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0844118cf08f5d80"
+  },
+  "4.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c710f7aa75cacb01"
+  },
+  "4.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "add793d2422aebe1"
+  },
+  "4.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f167708c6778f017"
+  },
+  "4.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "da4a3ee08fb7a78d"
+  },
+  "4.03#4": {
+   "verdict": "REGEN",
+   "why": [
+    "có lời 70%"
+   ],
+   "sha": "68366b91bfd87a5a"
+  },
+  "4.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e37580365fb3e19c"
+  },
+  "4.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3c29d4e1810324d5"
+  },
+  "4.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "695d8d1d0cb76b8c"
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "26f1f9a9a40d55ae"
+  },
+  "4.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ecc54267285733c4"
+  },
+  "4.03#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "69671ef6ff874b88"
+  },
+  "4.03#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "41fe4fb951caef90"
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c3aef8f6b48474a9"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f5f21151c641b68b"
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bca935875d1ab2df"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "808040159b00bfd5"
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9801ed1df3fc491f"
+  },
+  "4.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "920ba38c86224e39"
+  },
+  "4.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e3503f037ddb7c10"
+  },
+  "4.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "689a5f6d34c56013"
+  },
+  "4.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "46ddb11040cea4bd"
+  },
+  "4.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "67e546c2361f64a5"
+  },
+  "4.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9bee2db225d3fc6f"
+  },
+  "4.04#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0614ca0e89a48b6e"
+  },
+  "4.04#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "43308c196452bfa9"
+  },
+  "4.04#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "973f7e17c6984a4e"
+  },
+  "4.04#15": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "565ab6a1515c9879"
+  },
+  "4.04#16": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2265f6d90785af6d"
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "df9096997c552a12"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0aa68d8cf506be87"
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6855fa9226888132"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f08096e7bd053ece"
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "02e4cda0a7113e42"
+  },
+  "4.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5971373e7fe3744b"
+  },
+  "4.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cfb8547c484c0f97"
+  },
+  "4.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8cfa799ee531e0f3"
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "58436159d8cb7a5a"
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4ab58a1e217cacae"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6cae79d85c60c67c"
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e91d97c4346dbdfa"
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "13fe8a3fdbebf67c"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5e2a71d046e45855"
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a97db320db3dd0fe"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2b08e33c06cb031a"
+  },
+  "5.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c750df601686d355"
+  },
+  "5.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6fcdcfe7c4f2a54e"
+  },
+  "5.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e0fe1cceda994ac7"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6979f9f439131e8b"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0e657aaf2001363a"
+  },
+  "5.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "77fc769c8c2dca2b"
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cfc03de05eeba750"
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1661c8a23b24e37c"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "58dbee6e7c87eef2"
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c2d3492f49442b6a"
+  },
+  "5.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "eea6a328600043a4"
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dc299e82a23fa02d"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ced762c4855abbd5"
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "823c4fa00906ac5f"
+  },
+  "5.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "86f46e19c2fb2bf9"
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f6351fa8616f96a8"
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1d47747202743747"
+  },
+  "5.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0ce2ae8a2a30026e"
+  },
+  "5.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0c2023d52121e641"
+  },
+  "5.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a65e8f0102f40aae"
+  },
+  "5.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5fb93555f266a5c6"
+  },
+  "5.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "33ae5e062d359cb4"
+  },
+  "5.04#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ed62428bdd8e8dd2"
+  },
+  "5.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "45cc51eb938b5977"
+  },
+  "5.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5608c381b13fff66"
+  },
+  "5.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d862a6b7ae06e931"
+  },
+  "5.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4d89ed75bce36224"
+  },
+  "5.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "584696fd38a9e1e7"
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2f6c6513e1ddfd82"
+  }
+ },
+ "head": {
+  "1.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi góc tối của sát hội luôn Ấn Chúa."
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hồ sơ vũ án Winh Đức An là một."
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi dẫn tính hiệu cảnh báo đầu tiên văn lên."
+  },
+  "1.02#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cỳ những chín trong sự chủ quan dạc.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.02#5": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Chứ chắn của buộc việc không chỉ dừng lại ở phòng.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Dùng đất 10 chú, thột xã bình minh."
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "người dân nơi đây quen mặt nhau từ tấm bé."
+  },
+  "1.02#8": {
+   "verdict": "CUT",
+   "offset": 7,
+   "frag": "Em muốn nhiều nhà, thầm chí còn không cây thật."
+  },
+  "1.02#9": {
+   "verdict": "CUT",
+   "offset": 14,
+   "frag": "Cũng sử in á kéo dài hành chục năm ấy."
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ai cũng nở rằng hiện hòa bảo luật."
+  },
+  "1.02#11": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Ai nhìn điểm mù ăn nên thông dạ? Chính"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người ta mặc đánh tràn, sử quen thuộc."
+  },
+  "1.02#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nhưng cái áp chưa bao giờ từ chối nãy mầm."
+  },
+  "1.02#14": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Bởi vì là khi xử thích kỳ ai, lại được quân."
+  },
+  "1.04#1": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Chỉnh trường ban đầu bao giờ cũng kể cho chúng ta những cộng.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Tạng sáng ngày 3 tháng 9 năm 2002, không trăm."
+  },
+  "1.04#3": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Tức lượng công an lập tích pôn toá khu bực và...",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.04#4": {
+   "verdict": "CUT",
+   "offset": 9,
+   "frag": "Mắc chúng tôi không phải là một dụng cấp thông thử."
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những mâu thưởng trong lệ khai ban đầu. Sư hộ."
+  },
+  "1.04#6": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ở với hộ sơ này, lực lượng chích năng đá nhận.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.04#7": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "E thú ách là một tên niên mới 21 tối."
+  },
+  "1.04#8": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Đã dành đức nhiều thời gian, để theo dõi thối quen.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.04#9": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Bước chân xâm nhạc trong đêm tối, đều được tính.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.04#10": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Không biết đó lâu đi nào bán người, không dợ nào."
+  },
+  "1.04#11": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Chúng bị kỳ lưỡng này, bắt bỏ hoàn toàn lưỡng."
+  },
+  "1.05#1": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cũng tôi không thể nào ngờ rằng một tay hóa",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.05#2": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Bạn 4 giờ sáng hôm đó, tiếng là",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mọi sinh hạ thương nhật, diễn ra rất bình thường."
+  },
+  "1.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cảm giác hoang mang và sở hãy bao trùm lấy."
+  },
+  "1.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những người hàng sóm trảy sang, chỉ kịp nhìn."
+  },
+  "1.05#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Thông ảy hiểu nổi chuyện gì đang sạch ra."
+  },
+  "1.05#7": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "A sống đạo bàn hoàn thức trắng đêm trong lụng.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.05#8": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Cọi người nhìn nhau trong sử nghe ngày"
+  },
+  "1.06#1": {
+   "verdict": "CUT",
+   "offset": 7,
+   "frag": "Cỳ gốc độ tâm lý học hành vì không có tội ác."
+  },
+  "1.06#2": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Tăng sau mỗi hành vì bậu phát luôn là một quá trình tích.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#3": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Tôi bị tổng thương áo tưởng quyền lực và thất.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#4": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Vụ án này đối tượng quyến đức ăn bước vào mức.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#5": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Với vấn những nhân cách có su hướng ai kỳ, tình ủ.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#6": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Vào đó, người yêu bị biến thành một món càng sạch.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#7": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Cảm đại hỏi sự phục tùng việc nối kiểm soát tự.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi người thiếu nữ nhận ra sự ngục nhạc và chủ động."
+  },
+  "1.06#9": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Nhiệm tổng thương ái kỷ xuất hiện chính tài.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#10": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Từ từ chối ấy không được hiểu như một sự chấm nhất tin.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#11": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "để ai kỳ không chấp nhận sự thực trăng mình bị phết.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#12": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Đối tượng đạt đến ngưỡng chiều đừng tới hạn, một...",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "1.06#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "và sự tự trối kinh quyết của cô bạn gái chính là dọc."
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 trong những đạt điểm nỗi bận nhất của nguyễn đứt."
+  },
+  "2.02#2": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Mắt người thân, giả bản bè cùng trang nữ."
+  },
+  "2.02#3": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Hẳn hiểu trái nhanh dị sát hội kỳ phẩm.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nhưng Ấn sâu bên trong chiếc mặt nãy..."
+  },
+  "2.02#5": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Tên chế chiên ngang tâm trí cho phép đối tượng.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.02#6": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Chủ tối ngày 1-2 tháng 9-52.000",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "tại một quán nhau quen thuộc ở phường Hô Này."
+  },
+  "2.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những lý trưởng nỗi tiếp nhau nâng lên đặc xuống."
+  },
+  "2.02#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhận mên rửa cây nọng từng chúc 1."
+  },
+  "2.02#10": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Em bắt đầu khóc lúc đập bản đập ghê."
+  },
+  "2.02#11": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Lời quán hưởng, dần biến chất thành những...",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.02#12": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Rồi, những lời bê giọa sát nhân lạnh.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.02#13": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Cũng tổng khai tuyên bố sẽ tìm đến tận nhà.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#1": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cô chứng là người ngồi cạnh đức ăn trong xuất bùi chiều hôm ấy.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lúc ngàn á sây, nó gục đầu xuống bàn khóc."
+  },
+  "2.03#3": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "À nói, nếu nó không có được tỉnh yêu này thì không.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#4": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Ở thậm chí còn tuyên bố sẽ tìm đến tận nhà để kết thúc.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lúc đó cả nhóm chúng tôi đều nghĩ rằng nó chỉ xây xì."
+  },
+  "2.03#6": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cũng tồi vô vài nó, quyền nhủ rằng gái guu trình.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#7": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Họng 10 giờ đêm, nó năng nặt đoại trở đi có việc giữ.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#8": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ong người bạn trong nhóm đã trở nó tới gần khu vực áp buổi.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người bạn ấy can ngăn quyết liệt, lôi nó lên xe."
+  },
+  "2.03#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đến gần nửa đêm, thấy nó có vẻ mọi quán mắm xuống."
+  },
+  "2.03#11": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Tôi đã nghĩ mình làm tròn chất nhiệm của một người bạn.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#12": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ấn như đêm hò mấy tôi quyết liệt hơn, nếu như tôi dữ nó...",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.03#13": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Cô ơn hệ này sẽ theo chúng tôi xuất cả cuộc đời.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#1": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Từ chiếc sĩ nghệ nhau, cũng người bạn phản Ấn chính xác.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#2": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Tì ở trong một nhóm người thân thiết, mỗi cá nhân biện.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2 cũng nghĩ rằng lời can ngang của người bên cạnh dạng."
+  },
+  "2.04#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Em vào đó là hiện tượng bình thường hoá các lời đây.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#5": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Tì ta thường mặc biển rượu nói chứ người không nói.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#6": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "để những đối với một nhân cách ai kỳ bị tổng thương nhiên.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#7": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Nên rủ làm tên lịch vùng vỏ nào trước trắng."
+  },
+  "2.04#8": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cứ tượng nhìn nhận bản gái cụ không phải như một con người.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#9": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Đối tượng mất quyền kiến soát thực tế, tâm trí hạng.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự can ngăn hơi hợp của nhóm bạn, dù xuất phận."
+  },
+  "2.04#11": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Hỏi chỉ canh nhanh ở phần ngọn bằng lời nói, mà...",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#1": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Quả quả tình ra sọc lịch sử dịch quý, bắt.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sau khi người bản quay CW, WINDED"
+  },
+  "2.05#3": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Hẳn chuẩn bị hùng ký là một con giao sách bên.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#4": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Hẳn còn pủ sẵn trong người các công củ hỗ trợ.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#5": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Quán 2 giờ sáng, hắn một mình điều kiễn xe mấy."
+  },
+  "2.05#6": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Quán đường dài trong biềm khuyên thân vấn, hoàn phẩm.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#7": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Giấu đêm và không ký lần léo, lễ đáp."
+  },
+  "2.05#8": {
+   "verdict": "CUT",
+   "offset": 9,
+   "frag": "Nhìn đối với Nguyễn Đức Anh, phương vòng quay bán."
+  },
+  "2.05#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hắn bên khu bực nhà bản ghê cụ, bầu khoán bụng."
+  },
+  "2.05#10": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Cái những hành bì này, chính mình hán hoàn toàn tìm.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "2.05#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "nó là hành vi của một kết sân mồi có kết hoạch."
+  },
+  "3.02#1": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Đạn sáng ngày 4.3.9.52.000"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bón đen của Nguyễn Đức Anh lặng lẽ tiếng."
+  },
+  "3.02#3": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Cẳng kèo lên máy nhà, tiếp cận khu vực dữ.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, tính động là trong đêm khuê."
+  },
+  "3.02#5": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ấc sáng Anh đêm, người ca bàn hoàn phát.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Dù kẻ thủ áp lớn tiếng đe doạ."
+  },
+  "3.02#7": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Xong những phúc Rayway tìm cách phá cửa bất thật.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.02#8": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Hẳn đứng trong cơn trên máy nhà, hơi thử."
+  },
+  "3.02#9": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Đãi thầy điểm này, một ná trẻ đâm"
+  },
+  "3.02#10": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "với 1 kẻ cùng xác mang nhân cắt ái kỷ.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.02#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nó bị nến lại như một chút lo sống."
+  },
+  "3.02#12": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Để vì quay đầu tư bỏ, nằm in giản thật."
+  },
+  "3.02#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Và can nhà sát vất của gia đình Anh Nguyễn Vít."
+  },
+  "3.02#14": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 tháng cửt tay may giải gió kinh hoàng nhất."
+  },
+  "3.03#1": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Này, có niềm cốt lỗi cần phải giải má trong hồi này.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi con người trải qua một sự ức chế tục đồ,"
+  },
+  "3.03#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Tối với nguyễn đức ăn việc bị chẳng đứng ngoài kánh."
+  },
+  "3.03#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cảm cảm thấy mình bị từ chối, bị thách thức và...",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.03#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Tôi ái kỳ không thể chịu đừng được cảm giác thức bài."
+  },
+  "3.03#6": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Ấn tràn thái kết động cực hàng, danh dưới đạo đức của..."
+  },
+  "3.03#7": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "CẢng không thể quay về tây trắng vì sự trở về đủ.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.03#8": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Cảm cần phải tạo ra một sự kiện đảm máu, một."
+  },
+  "3.03#9": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Từ chế mức nhân hóa, khiến hắn không còn nhìn nhận nhận.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.03#10": {
+   "verdict": "CUT",
+   "offset": 13,
+   "frag": "Mắc hẳng lúc đó, gia đình bên cạnh chỉ là 1."
+  },
+  "3.03#11": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Hồi chí đơn thuần là những vật thể thay thế, những...",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.03#12": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Pháp y tâm thần việc tấn công nạn nhân vực.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "không vào được nhà bản gái cố, đối tượng muink đứa."
+  },
+  "3.04#2": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Mẹn theo máy tùm xanh nhà anh huyến biết quang."
+  },
+  "3.04#3": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cứt này là khoán gần 4 giờ sáng, anh quán...",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.04#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Từ bước ra khỏi phòng vũ, anh quan bàn hoàn.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.04#5": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Từ kịp các tiến hỏi, anh đã bị đối tượng lâu.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.04#6": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Chủ bị đối tượng đầm tới 31 nhắc dầu."
+  },
+  "3.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự dũng cảm phi thường của người cha đã làm trẩm bụng."
+  },
+  "3.04#8": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Quang đảm may mắn trốn thoát được trang ngoại đường, đích."
+  },
+  "3.04#9": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Nhưng cái thủ át lần lụng, quay trở ngược vào.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.04#10": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Đấy đây, người bơ trẻ là chỉ hầu thịm ai."
+  },
+  "3.04#11": {
+   "verdict": "CUT",
+   "offset": 7,
+   "frag": "Tương cộng đổ mù quán của kẻ thủ s. Đết."
+  },
+  "3.04#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sau khi kìa ảnh, đối tượng không hề bỏ chạy."
+  },
+  "3.04#13": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Tất lượng công an để phương phối hợp cùng quần chúng nhân dân.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.05#1": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Ấn là một buổi sáng tan thương mà người dân ốc.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Anh quang là một người thở hyên lạnh chấp"
+  },
+  "3.05#3": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Ở ăn, chị Mai là người phụ nữ đảm đảm.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Họ hành tuần không quen bí, không có bất"
+  },
+  "3.05#5": {
+   "verdict": "CUT",
+   "offset": 7,
+   "frag": "A xa một gia đình đang em ấm hạnh phúc đến."
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi nhìn thấy người cha được cáng ra xe cấp cấp."
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người mẹ gia của Anh Quang, ngã quỷ bất."
+  },
+  "3.05#8": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Của ác của hắn không chỉ cướp đi 3 mạnh.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "3.05#9": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Tối đầu đứng ấy sẽ mải máy lavis.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.02#1": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Còn số 8 lần ngắc quá chắc đôi tay."
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cơn xây đủ giả cơn đêm rũo đoạn bảo luật."
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Cối tượng bị áp giải về trú sở cơm."
+  },
+  "4.02#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "ống bức tượng cách âm của phòng thẩm vấn.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đây không chỉ là cuộc đốt trăng để lập."
+  },
+  "4.02#6": {
+   "verdict": "CUT",
+   "offset": 7,
+   "frag": "Dù lượng đặt ra một câu hỏi dây dức,"
+  },
+  "4.02#7": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Tìu những trọc nước mắt lăng dài trên mắt kể.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.03#1": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Những giờ đầu tiên tại cơ quan điều tra."
+  },
+  "4.03#2": {
+   "verdict": "CUT",
+   "offset": 10,
+   "frag": "Đông, hẳn cố tình đưa ra những lời khác của"
+  },
+  "4.03#3": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Các tiềm cách giảm nhẹ đông cơ phạm tội, bằng t...",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.03#4": {
+   "verdict": "CUT",
+   "offset": 9,
+   "frag": "Chào đằng, mình bị ăn quan tính công trước."
+  },
+  "4.03#5": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Nhìn, trước hệ thống chứng cứ bệnh chắc."
+  },
+  "4.03#6": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Tôi áp dùng chính thuật thẩm bướng đánh thẳng bầu nhận thức."
+  },
+  "4.03#7": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Câu hỏi lưu rích bắp trần sự chuẩn bị hùng kìa.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi bức ảnh hình trường của ba mẹ con buô tối."
+  },
+  "4.03#9": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "ứng ào mạng và bình thẳng giá tạo biến mức khoảng."
+  },
+  "4.03#10": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Ấn cuộc đậu xuống bàn, 2 bay rung lên vận bận."
+  },
+  "4.03#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lời kênh nhìn tối trình trọc từng trị tích quay cùng."
+  },
+  "4.04#1": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Hồi lớn nhất mà chúng ta cần giải mái dưới góc đủ.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Khi tiếp trấn đồng nhất trong phiên toa ngày 16 tháng"
+  },
+  "4.04#3": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cây khẳng định đân thách này đã bất trần toàn bộ sự thật.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Công tâm lý học tội phạm sự hối hưởng được chiên lòng.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#5": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Với vấn quyển Đức Anh, khi đối diện với cá chết của...",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#6": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Mắt của hắn trong phòng hỏi cùng và sau này.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "đó là sự hoẳng loạn tục cung của một bản nhả ai kia."
+  },
+  "4.04#8": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Ăn khóc bị thương xót cho chính số phận của bản thân.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#9": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Cần chứng rõ tràng nhất cho bản chất tự thương hại này.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#10": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cảnh năng sinh tồn ếp kỳ của cái tôi ấy kỷ luôn tìm.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#11": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Tự lạy hoàn toàn sự ơn hưởng của giống bản nhộ."
+  },
+  "4.04#12": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cỏm bản dân vật vì sự bàn quan và bước hình.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#13": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Ở từ hỏi bản thân hàng vàng lưng răng, tại sao?",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#14": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Cô bàn gái trẻ tuổi phải gánh chiều hồi chứng tội lỗi.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.04#15": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự dành vặt của người sống xác có thể dẫn đến trọng."
+  },
+  "4.04#16": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Ở mới là những nỗi đau lưng tâm chân thực và có s...",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.05#1": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "để mùng xó tháng 10 năm 2.0 trong",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.05#2": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ấn phòng sử án cho kính người thân dự.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.05#3": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Cước dàn môn ngừa, bị cáo nguyễn Đức Anh."
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người chả ý, mỗi đó, giới đời mắt dô."
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi được nói lời sau cùng, bị cao cất giọng."
+  },
+  "4.05#6": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Khi cáo nói rằng mình do cùng hối hưởng.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "4.05#7": {
+   "verdict": "CUT",
+   "offset": 10,
+   "frag": "Những giọc nước mắt mụng mạng trước công."
+  },
+  "4.05#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự thà thử là điều không thể có được."
+  },
+  "5.02#1": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Cơ mì án cân thẳng trua qua, vì thẳng."
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hành vi của bị cáo nguyễn Đức Anh được sát."
+  },
+  "5.02#3": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Cô ấy ác của bị cao đã cướp đi sinh.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#4": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Đi cao không còn khả năng kể tạo.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#5": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "và ăn tình phạc mỉnh được ăn mực ăn.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#6": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "ủng hợp hình phạc chung cho cá 2 tội dân",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#7": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Cũng bố gỗ của công lý lỏ xuống mặt bàn."
+  },
+  "5.02#8": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Bạn án nghiêm khách ấy, nhận được sự đồng thủng.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#9": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Cái nhân, công lý trần phạt dụng nghiên minh."
+  },
+  "5.02#10": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Tả người đã mất đi không thể nào lấy lại được.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.02#11": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Yêu cốt lỗi mà Amber I's muốn gửi.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.03#1": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Cứ gốc đồ nghiệp vụ điều tra, chúng tôi nhận thấy...",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự nong mức trong kỳ năng sống kết hợp với lôi."
+  },
+  "5.03#3": {
+   "verdict": "CUT",
+   "offset": 9,
+   "frag": "Chưa bánh trế ngộ nhân trần, việc đế giò."
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chúng tôi quyên cáo các gia đình và nhà trường."
+  },
+  "5.03#5": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Thì phát hiện thành tiêu niên có biểu hình cùng yêu.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.03#6": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Bầu giờ cô đó là chuyện trẻ con cả nhau, rồi."
+  },
+  "5.03#7": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Ất kênh thịt kịp thời từ gia đình và thông báo."
+  },
+  "5.03#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự càng thiệp sớm từ pháp lượng. Sẽ ngăn."
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Từ thảm án, quyển đức an, các chuyên gia tâm lý học."
+  },
+  "5.04#2": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Nhưng nhất, nhận diện sớm răn giới dưới tình yêu lần."
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 tình yêu chân chính luôn đi kèm với sự tôm trọng tự."
+  },
+  "5.04#4": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Ấn một người có su hướng kiểm soát mọi mỗi quan hệ.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#5": {
+   "verdict": "CUT",
+   "offset": 12,
+   "frag": "Chuyện ảnh toàn đời hỏi bản phải chia sẻ ngay với giang."
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thứ 2, thịt đối không bao giờ bình thường hóa nhận."
+  },
+  "5.04#7": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Từ nói trong cơn xây chính là sự mộc lỗi trân tủy nhất.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#8": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Cỳnh người bạn, người thân khi nghe thấy người khác đường.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#9": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Trử im lặng hay ca ngăn hơi hợp của bản bè có...",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#10": {
+   "verdict": "UNKNOWN",
+   "offset": 2,
+   "frag": "Cứ ba, người dân tại các phụng quê in bình.",
+   "note_giam_sat_0123": "CUT off=2 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#11": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Nhiệm cửa đóng thêm cây không chỉ bảo vệ tai sản.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.04#12": {
+   "verdict": "UNKNOWN",
+   "offset": 3,
+   "frag": "Tức lấp đặt hệ thống chút khóa an toàn, gia cú.",
+   "note_giam_sat_0123": "CUT off=3 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.05#1": {
+   "verdict": "UNKNOWN",
+   "offset": 5,
+   "frag": "Hãy đập hồi xa cho tâm lý đời phạm khép lại.",
+   "note_giam_sat_0123": "CUT off=5 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.05#2": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Ất có thể nguy tràn dưới muôn vạn kip mặt.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.05#3": {
+   "verdict": "UNKNOWN",
+   "offset": 4,
+   "frag": "Hẳn phúc gia đình, gia sự bình yên cuối.",
+   "note_giam_sat_0123": "CUT off=4 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Xinh thử lời chi buồn sau sắp nhất, đến ăn."
+  },
+  "5.05#5": {
+   "verdict": "UNKNOWN",
+   "offset": 6,
+   "frag": "Mừng quý vị khán giả đã luôn đồng hành.",
+   "note_giam_sat_0123": "CUT off=6 -> UNKNOWN (canh bao gia Whisper VI, T30 §9); can nghe tay"
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Xinh kính khao tạm bị, gia hẹn gặp lại quý."
+  }
+ },
+ "cer": {
+  "1.02#1": {
+   "cer": 0.05172413793103448
+  },
+  "1.02#2": {
+   "cer": 0.03937007874015748
+  },
+  "1.02#3": {
+   "cer": 0.06976744186046512
+  },
+  "1.02#4": {
+   "cer": 0.12213740458015267
+  },
+  "1.02#5": {
+   "cer": 0.09722222222222222
+  },
+  "1.02#6": {
+   "cer": 0.11403508771929824
+  },
+  "1.02#7": {
+   "cer": 0.1308411214953271
+  },
+  "1.02#8": {
+   "cer": 0.1650485436893204
+  },
+  "1.02#9": {
+   "cer": 0.176056338028169
+  },
+  "1.02#10": {
+   "cer": 0.15315315315315314
+  },
+  "1.02#11": {
+   "cer": 0.1743119266055046
+  },
+  "1.02#12": {
+   "cer": 0.057971014492753624
+  },
+  "1.02#13": {
+   "cer": 0.07142857142857142
+  },
+  "1.02#14": {
+   "cer": 0.22772277227722773
+  },
+  "1.04#1": {
+   "cer": 0.07627118644067797
+  },
+  "1.04#2": {
+   "cer": 0.1678832116788321
+  },
+  "1.04#3": {
+   "cer": 0.08333333333333333
+  },
+  "1.04#4": {
+   "cer": 0.17164179104477612
+  },
+  "1.04#5": {
+   "cer": 0.087248322147651
+  },
+  "1.04#6": {
+   "cer": 0.11627906976744186
+  },
+  "1.04#7": {
+   "cer": 0.23529411764705882
+  },
+  "1.04#8": {
+   "cer": 0.06481481481481481
+  },
+  "1.04#9": {
+   "cer": 0.03529411764705882
+  },
+  "1.04#10": {
+   "cer": 0.2265625
+  },
+  "1.04#11": {
+   "cer": 0.11538461538461539
+  },
+  "1.05#1": {
+   "cer": 0.12121212121212122
+  },
+  "1.05#2": {
+   "cer": 0.11764705882352941
+  },
+  "1.05#3": {
+   "cer": 0.06315789473684211
+  },
+  "1.05#4": {
+   "cer": 0.0782608695652174
+  },
+  "1.05#5": {
+   "cer": 0.08403361344537816
+  },
+  "1.05#6": {
+   "cer": 0.13846153846153847
+  },
+  "1.05#7": {
+   "cer": 0.06315789473684211
+  },
+  "1.05#8": {
+   "cer": 0.053763440860215055
+  },
+  "1.06#1": {
+   "cer": 0.11
+  },
+  "1.06#2": {
+   "cer": 0.058333333333333334
+  },
+  "1.06#3": {
+   "cer": 0.12598425196850394
+  },
+  "1.06#4": {
+   "cer": 0.11428571428571428
+  },
+  "1.06#5": {
+   "cer": 0.09174311926605505
+  },
+  "1.06#6": {
+   "cer": 0.056451612903225805
+  },
+  "1.06#7": {
+   "cer": 0.11926605504587157
+  },
+  "1.06#8": {
+   "cer": 0.05813953488372093
+  },
+  "1.06#9": {
+   "cer": 0.1
+  },
+  "1.06#10": {
+   "cer": 0.06299212598425197
+  },
+  "1.06#11": {
+   "cer": 0.102803738317757
+  },
+  "1.06#12": {
+   "cer": 0.0859375
+  },
+  "1.06#13": {
+   "cer": 0.1981981981981982
+  },
+  "2.02#1": {
+   "cer": 0.11382113821138211
+  },
+  "2.02#2": {
+   "cer": 0.2125984251968504
+  },
+  "2.02#3": {
+   "cer": 0.12631578947368421
+  },
+  "2.02#4": {
+   "cer": 0.14423076923076922
+  },
+  "2.02#5": {
+   "cer": 0.12318840579710146
+  },
+  "2.02#6": {
+   "cer": 0.0949367088607595
+  },
+  "2.02#7": {
+   "cer": 0.08602150537634409
+  },
+  "2.02#8": {
+   "cer": 0.14285714285714285
+  },
+  "2.02#9": {
+   "cer": 0.1111111111111111
+  },
+  "2.02#10": {
+   "cer": 0.16379310344827586
+  },
+  "2.02#11": {
+   "cer": 0.12857142857142856
+  },
+  "2.02#12": {
+   "cer": 0.10377358490566038
+  },
+  "2.02#13": {
+   "cer": 0.10869565217391304
+  },
+  "2.03#1": {
+   "cer": 0.104
+  },
+  "2.03#2": {
+   "cer": 0.1349206349206349
+  },
+  "2.03#3": {
+   "cer": 0.09574468085106383
+  },
+  "2.03#4": {
+   "cer": 0.07692307692307693
+  },
+  "2.03#5": {
+   "cer": 0.07142857142857142
+  },
+  "2.03#6": {
+   "cer": 0.12389380530973451
+  },
+  "2.03#7": {
+   "cer": 0.0898876404494382
+  },
+  "2.03#8": {
+   "cer": 0.08759124087591241
+  },
+  "2.03#9": {
+   "cer": 0.12195121951219512
+  },
+  "2.03#10": {
+   "cer": 0.07894736842105263
+  },
+  "2.03#11": {
+   "cer": 0.09448818897637795
+  },
+  "2.03#12": {
+   "cer": 0.07878787878787878
+  },
+  "2.03#13": {
+   "cer": 0.1
+  },
+  "2.04#1": {
+   "cer": 0.07236842105263158
+  },
+  "2.04#2": {
+   "cer": 0.051470588235294115
+  },
+  "2.04#3": {
+   "cer": 0.07526881720430108
+  },
+  "2.04#4": {
+   "cer": 0.1125
+  },
+  "2.04#5": {
+   "cer": 0.12605042016806722
+  },
+  "2.04#6": {
+   "cer": 0.1375
+  },
+  "2.04#7": {
+   "cer": 0.16071428571428573
+  },
+  "2.04#8": {
+   "cer": 0.12280701754385964
+  },
+  "2.04#9": {
+   "cer": 0.047619047619047616
+  },
+  "2.04#10": {
+   "cer": 0.0949367088607595
+  },
+  "2.04#11": {
+   "cer": 0.07086614173228346
+  },
+  "2.05#1": {
+   "cer": 0.1079136690647482
+  },
+  "2.05#2": {
+   "cer": 0.096
+  },
+  "2.05#3": {
+   "cer": 0.08490566037735849
+  },
+  "2.05#4": {
+   "cer": 0.14285714285714285
+  },
+  "2.05#5": {
+   "cer": 0.18181818181818182
+  },
+  "2.05#6": {
+   "cer": 0.0967741935483871
+  },
+  "2.05#7": {
+   "cer": 0.19
+  },
+  "2.05#8": {
+   "cer": 0.12380952380952381
+  },
+  "2.05#9": {
+   "cer": 0.15966386554621848
+  },
+  "2.05#10": {
+   "cer": 0.13970588235294118
+  },
+  "2.05#11": {
+   "cer": 0.11458333333333333
+  },
+  "3.02#1": {
+   "cer": 0.21897810218978103
+  },
+  "3.02#2": {
+   "cer": 0.008849557522123894
+  },
+  "3.02#3": {
+   "cer": 0.11475409836065574
+  },
+  "3.02#4": {
+   "cer": 0.05434782608695652
+  },
+  "3.02#5": {
+   "cer": 0.14705882352941177
+  },
+  "3.02#6": {
+   "cer": 0.07017543859649122
+  },
+  "3.02#7": {
+   "cer": 0.11875
+  },
+  "3.02#8": {
+   "cer": 0.20238095238095238
+  },
+  "3.02#9": {
+   "cer": 0.12149532710280374
+  },
+  "3.02#10": {
+   "cer": 0.1366906474820144
+  },
+  "3.02#11": {
+   "cer": 0.08695652173913043
+  },
+  "3.02#12": {
+   "cer": 0.22727272727272727
+  },
+  "3.02#13": {
+   "cer": 0.1485148514851485
+  },
+  "3.02#14": {
+   "cer": 0.14285714285714285
+  },
+  "3.03#1": {
+   "cer": 0.1171875
+  },
+  "3.03#2": {
+   "cer": 0.10614525139664804
+  },
+  "3.03#3": {
+   "cer": 0.14393939393939395
+  },
+  "3.03#4": {
+   "cer": 0.039603960396039604
+  },
+  "3.03#5": {
+   "cer": 0.17391304347826086
+  },
+  "3.03#6": {
+   "cer": 0.1875
+  },
+  "3.03#7": {
+   "cer": 0.07317073170731707
+  },
+  "3.03#8": {
+   "cer": 0.6962962962962963
+  },
+  "3.03#9": {
+   "cer": 0.05714285714285714
+  },
+  "3.03#10": {
+   "cer": 0.18627450980392157
+  },
+  "3.03#11": {
+   "cer": 0.06329113924050633
+  },
+  "3.03#12": {
+   "cer": 0.14096916299559473
+  },
+  "3.04#1": {
+   "cer": 0.12962962962962962
+  },
+  "3.04#2": {
+   "cer": 0.21296296296296297
+  },
+  "3.04#3": {
+   "cer": 0.1322314049586777
+  },
+  "3.04#4": {
+   "cer": 0.1388888888888889
+  },
+  "3.04#5": {
+   "cer": 0.11818181818181818
+  },
+  "3.04#6": {
+   "cer": 0.164021164021164
+  },
+  "3.04#7": {
+   "cer": 0.10526315789473684
+  },
+  "3.04#8": {
+   "cer": 0.16901408450704225
+  },
+  "3.04#9": {
+   "cer": 0.14655172413793102
+  },
+  "3.04#10": {
+   "cer": 0.16666666666666666
+  },
+  "3.04#11": {
+   "cer": 0.2545454545454545
+  },
+  "3.04#12": {
+   "cer": 0.08333333333333333
+  },
+  "3.04#13": {
+   "cer": 0.09467455621301775
+  },
+  "3.05#1": {
+   "cer": 0.12087912087912088
+  },
+  "3.05#2": {
+   "cer": 0.11538461538461539
+  },
+  "3.05#3": {
+   "cer": 0.1308411214953271
+  },
+  "3.05#4": {
+   "cer": 0.10204081632653061
+  },
+  "3.05#5": {
+   "cer": 0.08411214953271028
+  },
+  "3.05#6": {
+   "cer": 0.06493506493506493
+  },
+  "3.05#7": {
+   "cer": 0.11403508771929824
+  },
+  "3.05#8": {
+   "cer": 0.08633093525179857
+  },
+  "3.05#9": {
+   "cer": 0.12871287128712872
+  },
+  "4.02#1": {
+   "cer": 0.23655913978494625
+  },
+  "4.02#2": {
+   "cer": 0.22033898305084745
+  },
+  "4.02#3": {
+   "cer": 0.043859649122807015
+  },
+  "4.02#4": {
+   "cer": 0.08196721311475409
+  },
+  "4.02#5": {
+   "cer": 0.03597122302158273
+  },
+  "4.02#6": {
+   "cer": 0.17142857142857143
+  },
+  "4.02#7": {
+   "cer": 0.1346153846153846
+  },
+  "4.03#1": {
+   "cer": 0.19834710743801653
+  },
+  "4.03#2": {
+   "cer": 0.1651376146788991
+  },
+  "4.03#3": {
+   "cer": 0.06299212598425197
+  },
+  "4.03#4": {
+   "cer": 0.1625
+  },
+  "4.03#5": {
+   "cer": 0.11510791366906475
+  },
+  "4.03#6": {
+   "cer": 0.21359223300970873
+  },
+  "4.03#7": {
+   "cer": 0.13986013986013987
+  },
+  "4.03#8": {
+   "cer": 0.06140350877192982
+  },
+  "4.03#9": {
+   "cer": 0.1565217391304348
+  },
+  "4.03#10": {
+   "cer": 0.18947368421052632
+  },
+  "4.03#11": {
+   "cer": 0.13978494623655913
+  },
+  "4.04#1": {
+   "cer": 0.11403508771929824
+  },
+  "4.04#2": {
+   "cer": 0.17803030303030304
+  },
+  "4.04#3": {
+   "cer": 0.10317460317460317
+  },
+  "4.04#4": {
+   "cer": 0.10294117647058823
+  },
+  "4.04#5": {
+   "cer": 0.05806451612903226
+  },
+  "4.04#6": {
+   "cer": 0.0945945945945946
+  },
+  "4.04#7": {
+   "cer": 0.07042253521126761
+  },
+  "4.04#8": {
+   "cer": 0.12857142857142856
+  },
+  "4.04#9": {
+   "cer": 0.0650887573964497
+  },
+  "4.04#10": {
+   "cer": 0.11392405063291139
+  },
+  "4.04#11": {
+   "cer": 0.8
+  },
+  "4.04#12": {
+   "cer": 0.1346153846153846
+  },
+  "4.04#13": {
+   "cer": 0.07894736842105263
+  },
+  "4.04#14": {
+   "cer": 0.07534246575342465
+  },
+  "4.04#15": {
+   "cer": 0.13559322033898305
+  },
+  "4.04#16": {
+   "cer": 0.10679611650485436
+  },
+  "4.05#1": {
+   "cer": 0.12987012987012986
+  },
+  "4.05#2": {
+   "cer": 0.12195121951219512
+  },
+  "4.05#3": {
+   "cer": 0.16455696202531644
+  },
+  "4.05#4": {
+   "cer": 0.08536585365853659
+  },
+  "4.05#5": {
+   "cer": 0.1223021582733813
+  },
+  "4.05#6": {
+   "cer": 0.128
+  },
+  "4.05#7": {
+   "cer": 0.11971830985915492
+  },
+  "4.05#8": {
+   "cer": 0.0782608695652174
+  },
+  "5.02#1": {
+   "cer": 0.1774193548387097
+  },
+  "5.02#2": {
+   "cer": 0.036585365853658534
+  },
+  "5.02#3": {
+   "cer": 0.11612903225806452
+  },
+  "5.02#4": {
+   "cer": 0.13953488372093023
+  },
+  "5.02#5": {
+   "cer": 0.1048951048951049
+  },
+  "5.02#6": {
+   "cer": 0.07526881720430108
+  },
+  "5.02#7": {
+   "cer": 0.15178571428571427
+  },
+  "5.02#8": {
+   "cer": 0.045454545454545456
+  },
+  "5.02#9": {
+   "cer": 0.15315315315315314
+  },
+  "5.02#10": {
+   "cer": 0.10344827586206896
+  },
+  "5.02#11": {
+   "cer": 0.05755395683453238
+  },
+  "5.03#1": {
+   "cer": 0.1317365269461078
+  },
+  "5.03#2": {
+   "cer": 0.09615384615384616
+  },
+  "5.03#3": {
+   "cer": 0.10526315789473684
+  },
+  "5.03#4": {
+   "cer": 0.02459016393442623
+  },
+  "5.03#5": {
+   "cer": 0.11688311688311688
+  },
+  "5.03#6": {
+   "cer": 0.28125
+  },
+  "5.03#7": {
+   "cer": 0.03296703296703297
+  },
+  "5.03#8": {
+   "cer": 0.07446808510638298
+  },
+  "5.04#1": {
+   "cer": 0.09016393442622951
+  },
+  "5.04#2": {
+   "cer": 0.19767441860465115
+  },
+  "5.04#3": {
+   "cer": 0.042105263157894736
+  },
+  "5.04#4": {
+   "cer": 0.09606986899563319
+  },
+  "5.04#5": {
+   "cer": 0.0755813953488372
+  },
+  "5.04#6": {
+   "cer": 0.1417910447761194
+  },
+  "5.04#7": {
+   "cer": 0.09090909090909091
+  },
+  "5.04#8": {
+   "cer": 0.06220095693779904
+  },
+  "5.04#9": {
+   "cer": 0.09565217391304348
+  },
+  "5.04#10": {
+   "cer": 0.06293706293706294
+  },
+  "5.04#11": {
+   "cer": 0.0738255033557047
+  },
+  "5.04#12": {
+   "cer": 0.1
+  },
+  "5.05#1": {
+   "cer": 0.06134969325153374
+  },
+  "5.05#2": {
+   "cer": 0.14935064935064934
+  },
+  "5.05#3": {
+   "cer": 0.07874015748031496
+  },
+  "5.05#4": {
+   "cer": 0.13815789473684212
+  },
+  "5.05#5": {
+   "cer": 0.11666666666666667
+  },
+  "5.05#6": {
+   "cer": 0.10526315789473684
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "dir": "audio_s_higgs_t37_var2",
+   "asked": 78,
+   "taken": 14,
+   "kept": 64
+  },
+  {
+   "round": 2,
+   "dir": "audio_s_higgs_t37_var3",
+   "asked": 68,
+   "taken": 8,
+   "kept": 60
+  },
+  {
+   "round": 3,
+   "dir": "audio_s_higgs_t37_var4",
+   "asked": 61,
+   "taken": 5,
+   "kept": 56
+  }
+ ],
+ "created": "20261211_235213"
+}

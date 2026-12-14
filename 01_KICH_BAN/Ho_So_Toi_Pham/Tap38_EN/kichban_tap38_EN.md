@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 33: Aileen Wuornos — The Spiral of Defensive Violence & The Tragedy of Betrayed Attachment |
+| **Episode Title** | Episode 38: Aileen Wuornos — The Spiral of Defensive Violence & The Tragedy of Betrayed Attachment |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical context, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 28 – 32 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |
@@ -193,6 +193,7 @@ Aileen dreaded abandonment and loss of intimacy far more than imprisonment or mo
 To an individual plagued by borderline instability, seeing their idealized attachment figure suffer is equivalent to psychic annihilation.
 She urgently packed Tyria's belongings, purchasing a bus ticket to send her partner into hiding with family in Pennsylvania.
 This act demonstrated Wuornos's willingness to absorb total jeopardy to insulate the woman she loved.
+She remained in Florida alone, drifting through cheap bars in a state of utter confusion.
 Yet, that physical separation tore an irreparable rift within their symbiotic bond.
 Removed from Aileen's immediate presence and physical influence, Tyria Moore's psychological defenses swiftly buckled under mounting pressure from law enforcement.
 Physical distance dissolved the trauma bond, laying bare raw self-preservation and cold fear of a life sentence.
@@ -249,7 +250,8 @@ In Tyria Moore, one observes an absence of authentic moral remorse toward the so
 Her posture represented pure "Outcome Remorse," or defensive regret.
 She regretted becoming entangled in criminal liability; she regretted failing to exit before the net closed.
 When confronted with the immediate forfeiture of her own freedom, codependency evaporated, replaced by visceral self-preservation.
-Tyria weaponized the unconditional devotion Aileen harbored for her, playing the helpless damsel to trigger Wuornos's protective reflex.
+Tyria weaponized the unconditional devotion Aileen harbored for her.
+She played the helpless damsel to trigger Wuornos's protective reflex.
 For Aileen Wuornos, Tyria's tears struck her Achilles' heel: her chivalric compulsion to shield her partner from suffering.
 During that wiretapped exchange, Wuornos uttered words forensic profilers will never forget: ‘Don't worry Ty, I won't let you go to prison. If I have to confess to everything to save you, I will.’
 It was the complete capitulation of a fractured psyche before an orchestrated emotional trap.

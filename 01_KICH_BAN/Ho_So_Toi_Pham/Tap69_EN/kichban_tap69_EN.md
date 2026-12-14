@@ -12,7 +12,7 @@
 
 | :--- | :--- |
 
-| **Episode Title** | Episode 30: The Mask of the Model Husband & Family Annihilation Syndrome (The Chris Watts Case) |
+| **Episode Title** | Episode 69: The Mask of the Model Husband & Family Annihilation Syndrome (The Chris Watts Case) |
 
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – **Host** drives the central spine, connecting archival facts, pacing emotional momentum, and cuing specialized angles (Investigator, Psychologist, Ordinary Person) at key dramatic junctures aligned with the 10 Psychological Indicators. |
 

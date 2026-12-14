@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 40: The Patrice Alègre Case — The Shadow of Toulouse & France’s Behavioral Profiling Revolution |
+| **Episode Title** | Episode 57: The Patrice Alègre Case — The Shadow of Toulouse & France’s Behavioral Profiling Revolution |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical facts, modulating emotional rhythm, and inviting expert perspectives (Investigator, Criminal Psychologist, Ordinary Person) at precise dramatic turning points based on the 10 Psychological Indicators. |
 | **Projected Duration** | 28 – 32 minutes (5 narrative acts + suspenseful audio pauses) |
 | **Suggested BGM** | Oppressive Dark Ambient, Somber Solo Cello, Minimalist Piano combined with chilling electronic drone, agonized courtroom violin, and dignified Warm Piano resolution. Levels: -26dB under narration, rising to -14dB at scene transitions. |

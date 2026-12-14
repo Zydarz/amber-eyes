@@ -8,7 +8,7 @@
 
 | Item | Standard Audio Setup (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 45: The Moses Sithole File — The Post-Apartheid Recruitment Trap & The Pioneer Female Profiler (The ABC Murders) |
+| **Episode Title** | Episode 63: The Moses Sithole File — The Post-Apartheid Recruitment Trap & The Pioneer Female Profiler (The ABC Murders) |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** holds the narrative backbone, connects historical data, coordinates emotional tempo, and invites expert perspectives (Investigator, Criminal Psychologist, Ordinary Person) into key dramatic turning points. |
 | **Estimated Duration** | 28 – 32 minutes (5 acts + audio transition silences) |
 | **Suggested BGM** | Oppressive Dark Ambient, Somber Solo Cello, Minimalist Piano combined with ominous electronic Drone, Gripping courtroom Violin, and Warm Noble Piano for conclusion. Volume: -26dB under narration, rising to -14dB at scene transitions. |

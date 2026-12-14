@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 53: THE TSUTOMU MIYAZAKI CASE — THE 5,763-VIDEOTAPE ROOM & JAPAN'S MORAL PANIC
+# DETAILED SCRIPT EPISODE 42: THE TSUTOMU MIYAZAKI CASE — THE 5,763-VIDEOTAPE ROOM & JAPAN'S MORAL PANIC
 * **Topic:** The serial abduction and murder of four young girls in Saitama and Tokyo (1988–1989); perpetrator Tsutomu Miyazaki, the room containing 5,763 videotapes, and the taunting letters signed "Yuko Imada".
 * **Psychological Themes:** Congenital physical deformity shame; Fatal loss of emotional anchor after grandfather's death; Dissociative omnipotence and retreat into virtual reality; Stark psychological contrast regarding remorse mechanisms between the perpetrator's psychopathic detachment and his father's suicidal atonement (Sekentei shame culture).
 * **Estimated Runtime:** 30 – 34 minutes

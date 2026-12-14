@@ -162,3 +162,38 @@
 > 第08話の完全版はYouTube **Amber Eyes** にて（リンクはプロフィールへ）。
 > *（AI音声・イラストを使用しています）*
 > `#AmberEyes #オウム真理教 #犯罪心理学 #事件ファイル #実話`
+
+---
+
+## 9. Sản xuất audio 14/12/2026 — VoxCPM2 trên Kaggle GPU (3 ngôn ngữ)
+
+*Ghi lại theo L6 (quyết định + bài học).*
+
+| Mục | Nội dung |
+|---|---|
+| Nguồn kịch bản | `KE_HOACH_CLIP_TAP08*.md` **bản 2 (01/12/2026)** — 50 câu/clip × 5 clip |
+| Đặc tả audio | `SPEC_AUDIO_CLIP_TAP08.json` **đã dựng lại 14/12/2026** từ MD bản 2 (bản cũ 53 câu + TK5 trỏ nền 16:9 `t8_redflag1..4` không tồn tại → bỏ) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), clone trực tiếp, mode `ultimate` (prompt_wav + prompt_text), 2 × Tesla T4, tối đa 3 take/câu |
+| Kernel | `chiduong2026/amber-eyes-voxcpm-tk08-full` · dataset `chiduong2026/amber-eyes-voxcpm-tk08` |
+| Giọng mẫu | VI `H/D/C_TK08` + `N2_TK08` (M_BARITONE) · EN `*_EN_TK08` (N2 = W_MALE_YOUNG_EN) · JA `*_JA_TK08` (N2 = W_MALE_YOUNG_JA) |
+| QC | CER Whisper large-v3 (ngưỡng 12 %) trong kernel · F0 bằng **YIN chuẩn của kênh** (`.work/voxcpm_yin_f0.py`) trên bản đọc · G9/G14 · master loudnorm 2 lượt I=−16, TP ≤ −1,5 dBFS · câm > 0,3 s = 0 |
+| Kết quả | 50 câu/ngôn ngữ · 0 FAIL · 6 FLAG · **15/15 master ĐẠT mọi cổng** |
+| Ghi công | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · ghi trong `provenance.json` |
+
+### Bài học (quan trọng cho AI sau)
+
+1. **Đừng dùng AC (tự tương quan) để kết luận G9 trên giọng nam trầm.** AC nhảy quãng tám (đọc 264/312 Hz thay vì ~90 Hz) → tưởng EN sai hẳn. Chỉ chốt số bằng **YIN chuẩn của kênh** (`.work/voxcpm_yin_f0.py`). Kết luận đúng: EN vai D = 90,8 Hz, D↔C = 13,28 nc ✅.
+2. **Dataset Kaggle tạo mới trong ngày có thể không được mount** vào `/kaggle/input` ở lần chạy đầu → kernel chết ngay với `find() → None` (0 audio). Sửa: **nhúng payload thẳng vào script** + tìm giọng mẫu **3 tầng** (dataset riêng → dataset voice-ref cũ → clip nhúng trong script) + in `/kaggle/input` để chẩn đoán.
+3. **Kaggle từ chối script > ~13,9 MB** (400 Bad Request) — không thể nhúng 12 clip WAV thô; phải rút gọn/zlib trước.
+4. Hàng đợi GPU của tài khoản này có thể **4 giờ 15 phút**; nên đẩy **nhiều kernel song song khác slug** (không hủy vị trí của kernel đang xếp) và luôn có sẵn phương án dự phòng.
+
+### Vai → giọng mẫu (F0 YIN: mẫu → bản đọc)
+
+| Vai | Giọng mẫu | F0 mẫu | F0 đọc | G9 với vai kề |
+|---|---|---:|---:|---|
+| H | `125.6` | 125.6 Hz | 127.7 Hz | C-H=10.77, D-H=5.55, H-N2=7.28 |
+| D | `88.9` | 88.9 Hz | 92.7 Hz | C-D=16.32, D-H=5.55, D-N2=12.83 |
+| C | `234.6` | 234.6 Hz | 237.9 Hz | C-D=16.32, C-H=10.77, C-N2=3.49 |
+| N2 | `187.3` | 187.3 Hz | 194.5 Hz | C-N2=3.49, D-N2=12.83, H-N2=7.28 |
+
+**Master:** 5/5 clip đạt mọi cổng. Báo cáo: `02_SAN_XUAT/TIKTOK/BAO_CAO_AUDIO_TK08_3NN.md` · Cần nghe: `CanNghe_TK08_JA.md`.

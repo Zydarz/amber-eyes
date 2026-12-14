@@ -1,4 +1,4 @@
-# PRODUCTION PLAN EPISODE 33 (KO)
+# PRODUCTION PLAN EPISODE 38 (KO)
 
 Case: Aileen Wuornos
 Standard: Amber Eyes 4-Language Pipeline

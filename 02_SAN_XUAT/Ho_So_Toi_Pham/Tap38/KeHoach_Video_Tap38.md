@@ -1,4 +1,4 @@
-# HỒ SƠ SẢN XUẤT TẬP 38 · "NATASCHA KAMPUSCH" (PHẦN B)
+# HỒ SƠ SẢN XUẤT TẬP 38 · "AILEEN WUORNOS" (PHẦN B)
 
 **Tiêu chuẩn áp dụng:** `00_TIEU_CHUAN/TIEU_CHUAN_DUNG_VIDEO.md` (Phần A).
 **Kịch bản gốc:** `01_KICH_BAN/Ho_So_Toi_Pham/Tap38/kichban_tap38_19112026.md`
@@ -8,9 +8,9 @@
 
 | Mục | Giá trị |
 |---|---|
-| **Tên tập** | Tập 38: Hồ Sơ Natascha Kampusch — 3.096 Ngày Dưới Lòng Đất & Ý Chí Sinh Tồn Đánh Bại Thao Túng |
-| **Đề tài** | Bé gái 10 tuổi Natascha Kampusch bị bắt cóc ở Vienna ngày 02/03/1998, giam giữ 3.096 ngày dưới hầm ngầm (1989–1990 trong bản mẫu cũ là sai — đã sửa 13/12/2026 theo kịch bản thật) |
-| **Trọng tâm tâm lý (K10)** | Sang chấn gắn bó tuổi thơ, chiến lược sinh tồn kép, sụp đổ ảo tưởng toàn năng của kẻ giam giữ. |
+| **Tên tập** | Tập 38: Hồ Sơ Aileen Wuornos — Vòng Xoáy Bạo Lực Phòng Vệ & Bi Kịch Gắn Kết Bị Phản Bội |
+| **Đề tài** | Nữ sát nhân hàng loạt hạ sát 7 người đàn ông dọc các tuyến quốc lộ Florida (1989-1990) |
+| **Trọng tâm tâm lý (K10)** | Rối loạn nhân cách ranh giới (BPD), Sang chấn gắn bó thời thơ ấu, Cơ chế phân tách (Splitting), Tâm lý học về sự phản bội và cơ chế hối hận của đồng phạm (Tyria Moore). |
 | **Thời lượng dự kiến** | 24:00 – 27:00 (~1.500 giây) |
 | **Giọng đọc phân bổ** | Host (Cú) · Điều tra viên (Sói) · Chuyên gia tâm lý (Cáo) · Người trong cuộc (N) |
 | **Quy tắc kiểm duyệt** | 100% YouTube Safe theo Tiêu chuẩn V9 (Không mô tả bạo lực ghê rợn, tập trung tâm lý học và hành vi). |
@@ -29,11 +29,16 @@
 - [x] Kịch bản Tiếng Anh (01_KICH_BAN/Ho_So_Toi_Pham/Tap38_EN/)
 - [x] Kịch bản Tiếng Nhật (01_KICH_BAN/Ho_So_Toi_Pham/Tap38_JA/)
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap38_KO/)
-- [x] Tách câu (`parse_kichban.py`) — VI/EN/JA 240 câu (13/12/2026)
-- [x] Diễn xuất & sinh audio TTS — VI + EN + JA xong 13/12/2026 (Higgs Mac, 240 câu/ngôn ngữ)
-- [x] QC âm thanh, nhịp nghỉ, LUFS — VI/EN/JA đều đạt 4 cổng sau trộn (`qc_pause_gate`, `qc_voice_gap`, `qc_intro_gate`, `qc_wave_gate`); xem `BaoCao_QC_Audio_Higgs_Tap38.md`
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
+- [x] Tách câu (`parse_kichban.py`) — 14/12/2026: VI 218 · EN 216 · JA 232 câu (23 LOI/ngôn ngữ; số câu EN/JA lệch VI ở một số phần tử — xem mục B4)
+- [x] Diễn xuất + SFX (`_make_acting_sfx_t38.py`) — acting/sfx VI/EN/JA 14/12/2026
+- [ ] Sinh audio TTS — **CHỜ sinh lại** (audio cũ là của vụ án Kampusch, đã dời vào `.work/_cu/t38_kampusch_old_20261214/`)
+- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — chạy lại sau khi sinh audio mới
+- [ ] Bảng shot hình ảnh: `map_shot_anh.py --shots 38` (H28; `bg_jobs_tap38.json` 188 job · `qc_bg_mapping.py 38` ĐẠT 14/12/2026)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
 
-> ⚠️ **14/12/2026 — LỖI NHẦM TẬP 33/38, DỪNG RENDER:** Tập 33 = Kampusch (đã xong); Tập 38 vụ thật = Aileen Wuornos. `script_tap38*.json` và audio Higgs 13/12 hiện tại là bản sao kịch bản Kampusch của Tập 33 (240 câu), trong khi `.md` (218 câu) + 188 ảnh là Wuornos (đúng vụ 38). Chi tiết + đường làm tiếp: `BaoCao_Loi_NhamTap33_38_20261214.md`. Người dùng chốt: ghi nhận, chưa sinh lại audio/render.
+## B4. Ghi chú đổi vụ án (14/12/2026)
+
+- Người dùng chốt Tập 38 = **Aileen Wuornos**. Bản sản xuất cũ của Tập 38 là vụ án **Natascha Kampusch** (thực chất là kịch bản Tập 33) — đã dời toàn bộ vào `.work/_cu/t38_kampusch_old_20261214/`.
+- Số câu: **VI 218 · EN 218 · JA 218** (khớp 1:1 theo mã câu từng phần tử). Ngày 14/12/2026 đã chỉnh bản EN (thêm 1 câu ở 3.05, tách 1 câu ở 4.06) và bản JA (thêm 1 câu ở 3.05, gộp 14 chỗ ở 2.05, 3.04, 4.02, 4.04, 4.06, 4.07, 5.02, 5.04, 5.05) để khớp VI; bản gốc trước khi sửa ở `scratchpad/bak_dich/*.pre_parity`.
+- Vai N: 1.07 = N1 (người thân nạn nhân), 2.06 = N2 (Tyria Moore), 4.05 = N2, 5.03 = N1. Bảng gán giọng `g9_role_map_{EN,JA}_t38.json` **giữ nguyên clip cũ** (N1 = W_MALE_YOUNG, N2 = W6_LOW) theo quyết định người dùng 14/12/2026; chỉ cần đo lại G9 sau khi sinh audio.

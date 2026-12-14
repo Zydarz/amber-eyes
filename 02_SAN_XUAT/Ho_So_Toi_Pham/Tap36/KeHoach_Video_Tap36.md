@@ -29,9 +29,9 @@
 - [x] Kịch bản Tiếng Anh (01_KICH_BAN/Ho_So_Toi_Pham/Tap36_EN/)
 - [x] Kịch bản Tiếng Nhật (01_KICH_BAN/Ho_So_Toi_Pham/Tap36_JA/)
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap36_KO/) — chưa có master audio KO, chưa render KO
-- [x] Tách câu (`parse_kichban.py`) — 237 câu × VN/EN/JA
-- [x] Diễn xuất & sinh audio TTS (`tts_sentences.py`) — master Higgs VN/EN/JA đã có sẵn trong `xuat_ban/`
-- [x] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — xem B4 (12/12/2026)
+- [x] Tách câu (`parse_kichban.py`) — 237 câu/ngôn ngữ (VN/EN/JA), đối chiếu lại 12/12/2026 khớp 100 % kịch bản Florence (không lẫn Kinkel)
+- [x] Diễn xuất & sinh audio TTS (Higgs Mac) — bộ câu 08/12/2026; 12/12/2026 sinh thêm 30 take sửa đầu câu EN/JA (variant 11–12, qua `qc_head_gate` + M3b); master Higgs VN/EN/JA có trong `xuat_ban/`
+- [x] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — master VI/EN/JA dựng lại 12/12/2026 (có intro kênh A17); cổng sau trộn A13/T20 · A14 · A17 · H24 ĐẠT cả 3 ngôn ngữ; còn mở: câu đầu-câu còn cờ EN 21 · JA 25 · VI 105 (medium) chờ nghe tay — xem `90_LUU_TRU/BaoCao_Audio_Tap36_20261212.md`; xem B4 (12/12/2026)
 - [x] Bảng shot hình ảnh — đường H28: `map_shot_anh.py --shots 36` (158 shot gồm thẻ kết/ngôn ngữ), KHÔNG dùng `parse_shots.py`
 - [x] Render video hoàn thiện (`build_video3.py`) — VN/EN/JA (xem B4)
 - [x] Đóng gói xuất bản (`package.py --mux`) — VN/EN/JA; mô tả EN/JA sinh bằng `.work/_t36_make_desc_enja.py`

@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 39: The Joanna Dennehy Dossier — The Peterborough Serial Killer & Addiction to Pure Violence |
+| **Episode Title** | Episode 50: The Joanna Dennehy Dossier — The Peterborough Serial Killer & Addiction to Pure Violence |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical data, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 28 – 32 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Bleak and Chilling Dark Ambient, Somber and Tense Cello, Minimalist Suspenseful Electronic Drone, Piercing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |

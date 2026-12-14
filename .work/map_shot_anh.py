@@ -169,7 +169,7 @@ def main():
         for r in rows:
             ok = "✅" if (ROOT / "assets/bg" / f"{r['name']}.png").exists() else "⏳"
             L.append(f"| {r['id']} | {r['act']} | `{r['span']}` | {r['n']} | {r['est']} | `{r['name']}` | {ok}{' ⚠' if r['name'] in KNOWN else ''} | {r['desc'].replace('|','/')}{(' — ⚠ ' + KNOWN[r['name']]) if r['name'] in KNOWN else ''} |")
-        (d / f"Bang_Shot_Anh_Tap{n:02d}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
+        open(d / f"Bang_Shot_Anh_Tap{n:02d}.md", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
         json.dump([{k: r[k] for k in ("id", "act", "name", "codes", "est")} for r in rows], open(WORK / f"shot_map_tap{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         mx = max(r["est"] for r in rows)
         print(f"Tập {n:02d}: {len(rows)} shot · {have} có file · tổng ~{tot/60:.1f} ph · max {mx:.0f} s · >15s: {sum(r['est']>15 for r in rows)} · LỖI {len(crit)} (lặp ảnh {nrep}) · >30s {sum('H22' in i for i in longs)}")

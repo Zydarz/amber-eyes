@@ -165,18 +165,17 @@
   "name": "t62_a1_17_resident_witness_window_playing_toys",
   "codes": [
    "1.07#7",
-   "1.07#8",
-   "1.07#9"
+   "1.08#1"
   ],
-  "est": 24.4
+  "est": 17.8
  },
  {
   "id": "1-018",
   "act": 1,
   "name": "t62_a1_18_chanting_incense_seventh_floor",
   "codes": [
-   "1.07#10",
-   "1.07#11"
+   "1.08#2",
+   "1.08#3"
   ],
   "est": 17.8
  },
@@ -185,8 +184,8 @@
   "act": 1,
   "name": "t62_a1_19_statues_curtains_police_cordon",
   "codes": [
-   "1.07#12",
-   "1.07#13"
+   "1.08#4",
+   "1.08#5"
   ],
   "est": 19.2
  },
@@ -195,8 +194,8 @@
   "act": 1,
   "name": "t62_a1_20_psychology_inner_maze_pressure",
   "codes": [
-   "1.08#1",
-   "1.08#2"
+   "1.09#1",
+   "1.09#2"
   ],
   "est": 17.6
  },
@@ -205,8 +204,8 @@
   "act": 1,
   "name": "t62_a1_21_wounded_ego_breaking_point",
   "codes": [
-   "1.08#3",
-   "1.08#4"
+   "1.09#3",
+   "1.09#4"
   ],
   "est": 17.3
  },
@@ -215,8 +214,8 @@
   "act": 1,
   "name": "t62_a1_22_micro_cult_living_room",
   "codes": [
-   "1.08#5",
-   "1.08#6"
+   "1.09#5",
+   "1.09#6"
   ],
   "est": 16.5
  },
@@ -225,7 +224,7 @@
   "act": 1,
   "name": "t62_a1_23_twisted_religion_key_door",
   "codes": [
-   "1.08#7"
+   "1.09#7"
   ],
   "est": 10.2
  },
@@ -234,7 +233,7 @@
   "act": 1,
   "name": "t62_a1_27_halo_effect_polite_neighbor",
   "codes": [
-   "1.08#8"
+   "1.09#8"
   ],
   "est": 10.2
  },
@@ -243,42 +242,58 @@
   "act": 1,
   "name": "t62_a1_25_travel_bag_lift_landing",
   "codes": [
-   "1.08#9",
-   "1.08#10"
+   "1.09#9"
   ],
-  "est": 19.8
+  "est": 10.2
  },
  {
   "id": "1-026",
   "act": 1,
-  "name": "t62_a1_28_folk_ritual_rationalization",
+  "name": "t62_a1_30_day_night_double_facade",
   "codes": [
-   "1.08#11"
+   "1.09#10"
   ],
-  "est": 8.8
+  "est": 9.6
  },
  {
   "id": "1-027",
   "act": 1,
-  "name": "t62_a1_29_converging_clues_map_pin",
+  "name": "t62_a1_28_folk_ritual_rationalization",
   "codes": [
-   "1.08#12"
+   "1.09#11"
   ],
-  "est": 8.5
+  "est": 8.8
  },
  {
   "id": "1-028",
   "act": 1,
-  "name": "t62_a1_24_silence_before_arrest_block12",
+  "name": "t62_a1_29_converging_clues_map_pin",
   "codes": [
-   "1.09#1",
-   "1.09#2",
-   "1.09#3"
+   "1.09#12"
   ],
-  "est": 24.4
+  "est": 8.5
  },
  {
-  "id": "2-029",
+  "id": "1-029",
+  "act": 1,
+  "name": "t62_a1_31_keyhole_smoking_door_seventh_floor",
+  "codes": [
+   "1.10#1"
+  ],
+  "est": 7.1
+ },
+ {
+  "id": "1-030",
+  "act": 1,
+  "name": "t62_a1_24_silence_before_arrest_block12",
+  "codes": [
+   "1.10#2",
+   "1.10#3"
+  ],
+  "est": 17.3
+ },
+ {
+  "id": "2-031",
   "act": 2,
   "name": "t62_a2_01_telegraph_operator_polite_office",
   "codes": [
@@ -288,7 +303,7 @@
   "est": 15.6
  },
  {
-  "id": "2-030",
+  "id": "2-032",
   "act": 2,
   "name": "t62_a2_02_self_styled_medium_home_shrine",
   "codes": [
@@ -298,7 +313,7 @@
   "est": 18.7
  },
  {
-  "id": "2-031",
+  "id": "2-033",
   "act": 2,
   "name": "t62_a2_03_weakness_marriage_hypnosis_pendant",
   "codes": [
@@ -308,7 +323,7 @@
   "est": 16.5
  },
  {
-  "id": "2-032",
+  "id": "2-034",
   "act": 2,
   "name": "t62_a2_04_fortune_tools_cracked_mirror",
   "codes": [
@@ -318,7 +333,7 @@
   "est": 18.1
  },
  {
-  "id": "2-033",
+  "id": "2-035",
   "act": 2,
   "name": "t62_a2_05_greenhouse_cult_isolation_room",
   "codes": [
@@ -328,7 +343,7 @@
   "est": 20.1
  },
  {
-  "id": "2-034",
+  "id": "2-036",
   "act": 2,
   "name": "t62_a2_06_gaslighting_whisper_dark_room",
   "codes": [
@@ -338,7 +353,7 @@
   "est": 17.8
  },
  {
-  "id": "2-035",
+  "id": "2-037",
   "act": 2,
   "name": "t62_a2_07_two_women_brainwashed_altar",
   "codes": [
@@ -348,7 +363,7 @@
   "est": 20.9
  },
  {
-  "id": "2-036",
+  "id": "2-038",
   "act": 2,
   "name": "t62_a2_08_abandoned_family_belongings",
   "codes": [
@@ -358,7 +373,7 @@
   "est": 19.2
  },
  {
-  "id": "2-037",
+  "id": "2-039",
   "act": 2,
   "name": "t62_a2_09_extreme_dependence_merging_shadows",
   "codes": [
@@ -368,7 +383,7 @@
   "est": 20.6
  },
  {
-  "id": "2-038",
+  "id": "2-040",
   "act": 2,
   "name": "t62_a2_10_stripped_conscience_divine_excuse",
   "codes": [
@@ -378,7 +393,7 @@
   "est": 19.8
  },
  {
-  "id": "2-039",
+  "id": "2-041",
   "act": 2,
   "name": "t62_a2_11_woman_courage_police_statement",
   "codes": [
@@ -388,7 +403,7 @@
   "est": 19.0
  },
  {
-  "id": "2-040",
+  "id": "2-042",
   "act": 2,
   "name": "t62_a2_12_investigation_opens_detective_office",
   "codes": [
@@ -398,7 +413,7 @@
   "est": 19.2
  },
  {
-  "id": "2-041",
+  "id": "2-043",
   "act": 2,
   "name": "t62_a2_13_cracked_shrine_chair_prison_bars",
   "codes": [
@@ -408,7 +423,7 @@
   "est": 18.1
  },
  {
-  "id": "2-042",
+  "id": "2-044",
   "act": 2,
   "name": "t62_a2_14_revenge_brooding_alone",
   "codes": [
@@ -418,7 +433,7 @@
   "est": 19.5
  },
  {
-  "id": "2-043",
+  "id": "2-045",
   "act": 2,
   "name": "t62_a2_15_sacrifice_demand_red_altar",
   "codes": [
@@ -428,7 +443,7 @@
   "est": 17.3
  },
  {
-  "id": "2-044",
+  "id": "2-046",
   "act": 2,
   "name": "t62_a2_16_two_women_leave_block_school_sweets",
   "codes": [
@@ -438,7 +453,7 @@
   "est": 19.2
  },
  {
-  "id": "2-045",
+  "id": "2-047",
   "act": 2,
   "name": "t62_a2_17_trusting_follow_seventh_floor_door",
   "codes": [
@@ -448,7 +463,7 @@
   "est": 18.1
  },
  {
-  "id": "2-046",
+  "id": "2-048",
   "act": 2,
   "name": "t62_a2_18_captivity_room_second_lure",
   "codes": [
@@ -458,7 +473,7 @@
   "est": 18.7
  },
  {
-  "id": "2-047",
+  "id": "2-049",
   "act": 2,
   "name": "t62_a2_19_bedroom_altar_smoke_cleanup",
   "codes": [
@@ -467,7 +482,7 @@
   "est": 8.0
  },
  {
-  "id": "2-048",
+  "id": "2-050",
   "act": 2,
   "name": "t62_a2_20_night_bundle_carried_planning",
   "codes": [
@@ -476,7 +491,7 @@
   "est": 9.9
  },
  {
-  "id": "2-049",
+  "id": "2-051",
   "act": 2,
   "name": "t62_a2_21_phone_booth_candle_circle",
   "codes": [
@@ -485,7 +500,7 @@
   "est": 9.3
  },
  {
-  "id": "2-050",
+  "id": "2-052",
   "act": 2,
   "name": "t62_a2_22_self_justification_idol_hands",
   "codes": [
@@ -494,7 +509,7 @@
   "est": 9.1
  },
  {
-  "id": "2-051",
+  "id": "2-053",
   "act": 2,
   "name": "t62_a2_23_supernatural_shield_red_glow",
   "codes": [
@@ -503,7 +518,7 @@
   "est": 9.1
  },
  {
-  "id": "2-052",
+  "id": "2-054",
   "act": 2,
   "name": "t62_a2_24_absolute_obedience_behind_leader",
   "codes": [
@@ -512,7 +527,7 @@
   "est": 8.8
  },
  {
-  "id": "2-053",
+  "id": "2-055",
   "act": 2,
   "name": "t62_a2_25_sacred_duty_household_lantern",
   "codes": [
@@ -521,7 +536,7 @@
   "est": 9.6
  },
  {
-  "id": "2-054",
+  "id": "2-056",
   "act": 2,
   "name": "t62_a2_26_normal_life_wet_market",
   "codes": [
@@ -530,7 +545,7 @@
   "est": 9.9
  },
  {
-  "id": "2-055",
+  "id": "2-057",
   "act": 2,
   "name": "t62_a2_27_ritual_mask_on_dark_altar",
   "codes": [
@@ -539,7 +554,7 @@
   "est": 9.9
  },
  {
-  "id": "2-056",
+  "id": "2-058",
   "act": 2,
   "name": "t62_a2_28_forensic_lab_mask_cracking",
   "codes": [
@@ -548,7 +563,7 @@
   "est": 9.6
  },
  {
-  "id": "2-057",
+  "id": "2-059",
   "act": 2,
   "name": "t62_a2_29_two_slippers_net_of_lights",
   "codes": [
@@ -557,7 +572,7 @@
   "est": 9.9
  },
  {
-  "id": "2-058",
+  "id": "2-060",
   "act": 2,
   "name": "t62_a2_30_material_clues_corridor_trail",
   "codes": [
@@ -566,7 +581,7 @@
   "est": 10.4
  },
  {
-  "id": "2-059",
+  "id": "2-061",
   "act": 2,
   "name": "t62_a2_31_manipulated_loyalty_pawns",
   "codes": [
@@ -575,7 +590,7 @@
   "est": 9.1
  },
  {
-  "id": "2-060",
+  "id": "2-062",
   "act": 2,
   "name": "t62_a2_32_financial_emotional_exploitation",
   "codes": [
@@ -584,7 +599,7 @@
   "est": 8.8
  },
  {
-  "id": "2-061",
+  "id": "2-063",
   "act": 2,
   "name": "t62_a2_33_trigger_point_police_summons",
   "codes": [
@@ -593,7 +608,7 @@
   "est": 6.8
  },
  {
-  "id": "2-062",
+  "id": "2-064",
   "act": 2,
   "name": "t62_a2_34_escalating_delusion_storm",
   "codes": [
@@ -602,7 +617,7 @@
   "est": 6.6
  },
  {
-  "id": "2-063",
+  "id": "2-065",
   "act": 2,
   "name": "t62_a2_35_final_moral_boundary_shattered",
   "codes": [
@@ -611,7 +626,7 @@
   "est": 7.7
  },
  {
-  "id": "3-064",
+  "id": "3-066",
   "act": 3,
   "name": "t62_a3_01_coercion_control_two_women",
   "codes": [
@@ -621,7 +636,7 @@
   "est": 20.1
  },
  {
-  "id": "3-065",
+  "id": "3-067",
   "act": 3,
   "name": "t62_a3_02_curse_threat_charms_burning",
   "codes": [
@@ -631,7 +646,7 @@
   "est": 19.5
  },
  {
-  "id": "3-066",
+  "id": "3-068",
   "act": 3,
   "name": "t62_a3_03_fear_of_death_puppets",
   "codes": [
@@ -641,7 +656,7 @@
   "est": 17.0
  },
  {
-  "id": "3-067",
+  "id": "3-069",
   "act": 3,
   "name": "t62_a3_04_obedience_bedroom_empty_cradle",
   "codes": [
@@ -651,7 +666,7 @@
   "est": 20.1
  },
  {
-  "id": "3-068",
+  "id": "3-070",
   "act": 3,
   "name": "t62_a3_05_notebooks_then_staircase_morning",
   "codes": [
@@ -661,7 +676,7 @@
   "est": 17.6
  },
  {
-  "id": "3-069",
+  "id": "3-071",
   "act": 3,
   "name": "t62_a3_06_commuters_foot_of_block_trail",
   "codes": [
@@ -671,7 +686,7 @@
   "est": 19.8
  },
  {
-  "id": "3-070",
+  "id": "3-072",
   "act": 3,
   "name": "t62_a3_07_luminol_glow_door_114",
   "codes": [
@@ -681,7 +696,7 @@
   "est": 18.4
  },
  {
-  "id": "3-071",
+  "id": "3-073",
   "act": 3,
   "name": "t62_a3_08_household_registry_psychoanalysis",
   "codes": [
@@ -691,7 +706,7 @@
   "est": 17.6
  },
  {
-  "id": "3-072",
+  "id": "3-074",
   "act": 3,
   "name": "t62_a3_09_host_carrier_dissolving_egos",
   "codes": [
@@ -701,7 +716,7 @@
   "est": 18.4
  },
  {
-  "id": "3-073",
+  "id": "3-075",
   "act": 3,
   "name": "t62_a3_10_moral_blur_iron_cage",
   "codes": [
@@ -711,7 +726,7 @@
   "est": 18.4
  },
  {
-  "id": "3-074",
+  "id": "3-076",
   "act": 3,
   "name": "t62_a3_11_cannot_deny_leader_bowed",
   "codes": [
@@ -721,7 +736,7 @@
   "est": 19.0
  },
  {
-  "id": "3-075",
+  "id": "3-077",
   "act": 3,
   "name": "t62_a3_12_destructive_sect_dais_convoy",
   "codes": [
@@ -731,7 +746,7 @@
   "est": 20.1
  },
  {
-  "id": "3-076",
+  "id": "3-078",
   "act": 3,
   "name": "t62_a3_13_onlookers_whispers_street_corner",
   "codes": [
@@ -741,7 +756,7 @@
   "est": 19.2
  },
  {
-  "id": "3-077",
+  "id": "3-079",
   "act": 3,
   "name": "t62_a3_14_public_demand_justice_crowd",
   "codes": [
@@ -751,7 +766,7 @@
   "est": 18.7
  },
  {
-  "id": "3-078",
+  "id": "3-080",
   "act": 3,
   "name": "t62_a3_15_divine_mask_falling_playground",
   "codes": [
@@ -761,67 +776,37 @@
   "est": 16.2
  },
  {
-  "id": "3-079",
-  "act": 3,
-  "name": "t62_a3_16_witness_window_floodlit_raid",
-  "codes": [
-   "3.06#7",
-   "3.06#8",
-   "3.06#9"
-  ],
-  "est": 22.5
- },
- {
-  "id": "3-080",
-  "act": 3,
-  "name": "t62_a3_17_door_forced_open_three_figures",
-  "codes": [
-   "3.06#10",
-   "3.06#11"
-  ],
-  "est": 18.7
- },
- {
   "id": "3-081",
   "act": 3,
-  "name": "t62_a3_18_tearful_witness_investigation_table",
+  "name": "t62_a3_25_empty_playground_shuttered_doors_dusk",
   "codes": [
-   "3.06#12",
-   "3.06#13"
+   "3.06#7"
   ],
-  "est": 18.4
+  "est": 8.0
  },
  {
   "id": "3-082",
   "act": 3,
-  "name": "t62_a3_19_search_warrant_dawn_flat_114",
+  "name": "t62_a3_16_witness_window_floodlit_raid",
   "codes": [
    "3.07#1"
   ],
-  "est": 9.3
+  "est": 8.8
  },
  {
   "id": "3-083",
   "act": 3,
-  "name": "t62_a3_20_evidence_seizure_notebooks_cleaners",
+  "name": "t62_a3_17_door_forced_open_three_figures",
   "codes": [
-   "3.07#2"
+   "3.07#2",
+   "3.07#3"
   ],
-  "est": 11.0
+  "est": 18.7
  },
  {
   "id": "3-084",
   "act": 3,
-  "name": "t62_a3_21_bathroom_laundry_cracked_mask",
-  "codes": [
-   "3.07#3"
-  ],
-  "est": 9.6
- },
- {
-  "id": "3-085",
-  "act": 3,
-  "name": "t62_a3_22_handcuffed_escort_interrogation",
+  "name": "t62_a3_18_tearful_witness_investigation_table",
   "codes": [
    "3.07#4",
    "3.07#5"
@@ -829,27 +814,64 @@
   "est": 18.4
  },
  {
+  "id": "3-085",
+  "act": 3,
+  "name": "t62_a3_19_search_warrant_dawn_flat_114",
+  "codes": [
+   "3.08#1"
+  ],
+  "est": 9.3
+ },
+ {
   "id": "3-086",
   "act": 3,
-  "name": "t62_a3_23_feigned_insanity_court_dock",
+  "name": "t62_a3_20_evidence_seizure_notebooks_cleaners",
   "codes": [
-   "3.07#6",
-   "3.07#7"
+   "3.08#2"
   ],
-  "est": 18.7
+  "est": 11.0
  },
  {
   "id": "3-087",
   "act": 3,
+  "name": "t62_a3_21_bathroom_laundry_cracked_mask",
+  "codes": [
+   "3.08#3",
+   "3.08#4"
+  ],
+  "est": 19.0
+ },
+ {
+  "id": "3-088",
+  "act": 3,
+  "name": "t62_a3_22_handcuffed_escort_interrogation",
+  "codes": [
+   "3.08#5",
+   "3.08#6"
+  ],
+  "est": 18.7
+ },
+ {
+  "id": "3-089",
+  "act": 3,
+  "name": "t62_a3_23_feigned_insanity_court_dock",
+  "codes": [
+   "3.08#7"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "3-090",
+  "act": 3,
   "name": "t62_a3_24_ritual_room_after_search",
   "codes": [
-   "3.08#1",
-   "3.08#2"
+   "3.09#1",
+   "3.09#2"
   ],
   "est": 15.6
  },
  {
-  "id": "4-088",
+  "id": "4-091",
   "act": 4,
   "name": "t62_a4_01_high_court_defence_counsel",
   "codes": [
@@ -858,7 +880,7 @@
   "est": 8.8
  },
  {
-  "id": "4-089",
+  "id": "4-092",
   "act": 4,
   "name": "t62_a4_17_forty_one_day_trial_courtroom",
   "codes": [
@@ -867,7 +889,7 @@
   "est": 11.6
  },
  {
-  "id": "4-090",
+  "id": "4-093",
   "act": 4,
   "name": "t62_a4_02_claim_spirits_death_penalty_scales",
   "codes": [
@@ -878,7 +900,7 @@
   "est": 29.4
  },
  {
-  "id": "4-091",
+  "id": "4-094",
   "act": 4,
   "name": "t62_a4_03_psychiatry_experts_debate_prayer",
   "codes": [
@@ -887,7 +909,7 @@
   "est": 8.5
  },
  {
-  "id": "4-092",
+  "id": "4-095",
   "act": 4,
   "name": "t62_a4_18_witness_stand_block12_truth",
   "codes": [
@@ -897,254 +919,285 @@
   "est": 16.7
  },
  {
-  "id": "4-093",
+  "id": "4-096",
   "act": 4,
   "name": "t62_a4_04_remorse_candle_cell",
   "codes": [
-   "4.02#9",
-   "4.02#10"
+   "4.03#1"
   ],
-  "est": 17.0
- },
- {
-  "id": "4-094",
-  "act": 4,
-  "name": "t62_a4_05_years_of_nightmare_kneeling",
-  "codes": [
-   "4.02#11",
-   "4.02#12"
-  ],
-  "est": 19.2
- },
- {
-  "id": "4-095",
-  "act": 4,
-  "name": "t62_a4_06_nuns_visit_moonlit_cell",
-  "codes": [
-   "4.02#13",
-   "4.02#14"
-  ],
-  "est": 18.7
- },
- {
-  "id": "4-096",
-  "act": 4,
-  "name": "t62_a4_07_plea_for_sentence_kneeling_court",
-  "codes": [
-   "4.02#15"
-  ],
-  "est": 11.3
+  "est": 9.6
  },
  {
   "id": "4-097",
   "act": 4,
-  "name": "t62_a4_08_prosecutor_psychiatrist_meeting",
+  "name": "t62_a4_05_years_of_nightmare_kneeling",
   "codes": [
-   "4.03#1",
-   "4.03#2"
-  ],
-  "est": 20.6
- },
- {
-  "id": "4-098",
-  "act": 4,
-  "name": "t62_a4_09_assessment_room_report",
-  "codes": [
-   "4.03#3",
-   "4.03#4"
-  ],
-  "est": 17.8
- },
- {
-  "id": "4-099",
-  "act": 4,
-  "name": "t62_a4_10_cunning_smile_scribbled_amulets",
-  "codes": [
-   "4.03#5"
-  ],
-  "est": 9.9
- },
- {
-  "id": "4-100",
-  "act": 4,
-  "name": "t62_a4_11_methodical_cleanup_night_bath",
-  "codes": [
-   "4.03#6"
-  ],
-  "est": 9.9
- },
- {
-  "id": "4-101",
-  "act": 4,
-  "name": "t62_a4_12_consistent_concealment_thread_eeg",
-  "codes": [
-   "4.03#7"
-  ],
-  "est": 10.2
- },
- {
-  "id": "4-102",
-  "act": 4,
-  "name": "t62_a4_13_fake_madness_mask_two_doors",
-  "codes": [
-   "4.03#8",
-   "4.03#9"
-  ],
-  "est": 17.6
- },
- {
-  "id": "4-103",
-  "act": 4,
-  "name": "t62_a4_14_no_remorse_narcissist_cell",
-  "codes": [
-   "4.04#1",
-   "4.04#2"
+   "4.03#2",
+   "4.03#3"
   ],
   "est": 19.2
  },
  {
-  "id": "4-104",
+  "id": "4-098",
   "act": 4,
-  "name": "t62_a4_15_persecution_delusion_dais",
+  "name": "t62_a4_06_nuns_visit_moonlit_cell",
   "codes": [
-   "4.04#3"
+   "4.03#4"
   ],
-  "est": 10.4
+  "est": 11.0
  },
  {
-  "id": "4-105",
+  "id": "4-099",
   "act": 4,
-  "name": "t62_a4_16_refuses_clemency_corridor",
+  "name": "t62_a4_30_sleepless_night_bunk_small_sandals",
   "codes": [
+   "4.03#5"
+  ],
+  "est": 7.7
+ },
+ {
+  "id": "4-100",
+  "act": 4,
+  "name": "t62_a4_07_plea_for_sentence_kneeling_court",
+  "codes": [
+   "4.03#6"
+  ],
+  "est": 11.3
+ },
+ {
+  "id": "4-101",
+  "act": 4,
+  "name": "t62_a4_08_prosecutor_psychiatrist_meeting",
+  "codes": [
+   "4.04#1",
+   "4.04#2"
+  ],
+  "est": 20.6
+ },
+ {
+  "id": "4-102",
+  "act": 4,
+  "name": "t62_a4_09_assessment_room_report",
+  "codes": [
+   "4.04#3",
    "4.04#4"
   ],
-  "est": 11.8
+  "est": 17.8
  },
  {
-  "id": "4-106",
+  "id": "4-103",
   "act": 4,
-  "name": "t62_a4_19_contemptuous_gaze_no_remorse",
+  "name": "t62_a4_10_cunning_smile_scribbled_amulets",
   "codes": [
    "4.04#5"
   ],
-  "est": 9.1
+  "est": 9.9
  },
  {
-  "id": "4-107",
+  "id": "4-104",
   "act": 4,
-  "name": "t62_a4_17_two_women_moral_transformation",
+  "name": "t62_a4_11_methodical_cleanup_night_bath",
   "codes": [
    "4.04#6"
   ],
   "est": 9.9
  },
  {
-  "id": "4-108",
+  "id": "4-105",
   "act": 4,
-  "name": "t62_a4_18_prison_chapel_priest_guidance",
+  "name": "t62_a4_12_consistent_concealment_thread_eeg",
   "codes": [
    "4.04#7"
   ],
-  "est": 10.7
+  "est": 10.2
+ },
+ {
+  "id": "4-106",
+  "act": 4,
+  "name": "t62_a4_13_fake_madness_mask_two_doors",
+  "codes": [
+   "4.04#8",
+   "4.04#9"
+  ],
+  "est": 17.6
+ },
+ {
+  "id": "4-107",
+  "act": 4,
+  "name": "t62_a4_28_two_paths_repentance_corridor",
+  "codes": [
+   "4.05#1"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-108",
+  "act": 4,
+  "name": "t62_a4_14_no_remorse_narcissist_cell",
+  "codes": [
+   "4.05#2"
+  ],
+  "est": 9.6
  },
  {
   "id": "4-109",
   "act": 4,
-  "name": "t62_a4_19_tears_in_court_gallery",
+  "name": "t62_a4_15_persecution_delusion_dais",
   "codes": [
-   "4.04#8"
-  ],
-  "est": 11.0
- },
- {
-  "id": "4-110",
-  "act": 4,
-  "name": "t62_a4_20_prison_bars_cut_toxic_bond",
-  "codes": [
-   "4.04#9",
-   "4.04#10"
-  ],
-  "est": 22.0
- },
- {
-  "id": "4-111",
-  "act": 4,
-  "name": "t62_a4_27_late_awakening_two_cells_contrast",
-  "codes": [
-   "4.04#11",
-   "4.04#12"
-  ],
-  "est": 19.5
- },
- {
-  "id": "4-112",
-  "act": 4,
-  "name": "t62_a4_20_death_sentence_verdict_1983",
-  "codes": [
-   "4.05#1"
+   "4.05#3"
   ],
   "est": 10.4
  },
  {
-  "id": "4-113",
+  "id": "4-110",
   "act": 4,
-  "name": "t62_a4_21_privy_council_london_appeal",
+  "name": "t62_a4_16_refuses_clemency_corridor",
   "codes": [
-   "4.05#2"
+   "4.05#4"
   ],
-  "est": 12.1
+  "est": 11.8
  },
  {
-  "id": "4-114",
+  "id": "4-111",
   "act": 4,
-  "name": "t62_a4_22_changi_prison_dawn_bereaved_room",
+  "name": "t62_a4_19_contemptuous_gaze_no_remorse",
   "codes": [
-   "4.05#3"
+   "4.05#5"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "4-112",
+  "act": 4,
+  "name": "t62_a4_17_two_women_moral_transformation",
+  "codes": [
+   "4.05#6"
   ],
   "est": 9.9
  },
  {
+  "id": "4-113",
+  "act": 4,
+  "name": "t62_a4_18_prison_chapel_priest_guidance",
+  "codes": [
+   "4.05#7"
+  ],
+  "est": 10.7
+ },
+ {
+  "id": "4-114",
+  "act": 4,
+  "name": "t62_a4_19_tears_in_court_gallery",
+  "codes": [
+   "4.05#8"
+  ],
+  "est": 11.0
+ },
+ {
   "id": "4-115",
   "act": 4,
-  "name": "t62_a4_23_parents_photograph_estate_scars",
+  "name": "t62_a4_29_isolation_sealed_room_chair_shadow",
   "codes": [
-   "4.05#4",
-   "4.05#5"
+   "4.05#9"
   ],
-  "est": 19.0
+  "est": 10.2
  },
  {
   "id": "4-116",
   "act": 4,
-  "name": "t62_a4_24_ruined_shrine_modern_city",
+  "name": "t62_a4_20_prison_bars_cut_toxic_bond",
   "codes": [
-   "4.05#6",
-   "4.05#7",
-   "4.05#8"
+   "4.05#10"
   ],
-  "est": 27.7
+  "est": 11.8
  },
  {
   "id": "4-117",
   "act": 4,
-  "name": "t62_a4_25_abandoned_flat_library_night",
+  "name": "t62_a4_27_late_awakening_two_cells_contrast",
   "codes": [
-   "4.05#9"
+   "4.05#11",
+   "4.05#12"
   ],
-  "est": 8.5
+  "est": 19.5
  },
  {
   "id": "4-118",
   "act": 4,
-  "name": "t62_a4_26_survival_principles_family_table",
+  "name": "t62_a4_20_death_sentence_verdict_1983",
   "codes": [
-   "4.05#10",
-   "4.05#11"
+   "4.06#1"
   ],
-  "est": 18.1
+  "est": 10.4
  },
  {
-  "id": "5-119",
+  "id": "4-119",
+  "act": 4,
+  "name": "t62_a4_21_privy_council_london_appeal",
+  "codes": [
+   "4.06#2"
+  ],
+  "est": 12.1
+ },
+ {
+  "id": "4-120",
+  "act": 4,
+  "name": "t62_a4_22_changi_prison_dawn_bereaved_room",
+  "codes": [
+   "4.06#3",
+   "4.06#4"
+  ],
+  "est": 19.2
+ },
+ {
+  "id": "4-121",
+  "act": 4,
+  "name": "t62_a4_23_parents_photograph_estate_scars",
+  "codes": [
+   "4.06#5"
+  ],
+  "est": 9.6
+ },
+ {
+  "id": "4-122",
+  "act": 4,
+  "name": "t62_a4_24_ruined_shrine_modern_city",
+  "codes": [
+   "4.06#6",
+   "4.06#7"
+  ],
+  "est": 19.8
+ },
+ {
+  "id": "4-123",
+  "act": 4,
+  "name": "t62_a4_31_modern_towers_night_lesson_remains",
+  "codes": [
+   "4.06#8"
+  ],
+  "est": 8.0
+ },
+ {
+  "id": "4-124",
+  "act": 4,
+  "name": "t62_a4_25_abandoned_flat_library_night",
+  "codes": [
+   "4.06#9",
+   "4.06#10"
+  ],
+  "est": 16.7
+ },
+ {
+  "id": "4-125",
+  "act": 4,
+  "name": "t62_a4_26_survival_principles_family_table",
+  "codes": [
+   "4.06#11"
+  ],
+  "est": 9.9
+ },
+ {
+  "id": "5-126",
   "act": 5,
   "name": "t62_a5_01_supreme_court_landmark_interior",
   "codes": [
@@ -1154,7 +1207,7 @@
   "est": 20.1
  },
  {
-  "id": "5-120",
+  "id": "5-127",
   "act": 5,
   "name": "t62_a5_02_two_judges_reject_insanity",
   "codes": [
@@ -1164,7 +1217,7 @@
   "est": 22.6
  },
  {
-  "id": "5-121",
+  "id": "5-128",
   "act": 5,
   "name": "t62_a5_03_cold_blooded_plan_coins_candle",
   "codes": [
@@ -1174,7 +1227,7 @@
   "est": 19.8
  },
  {
-  "id": "5-122",
+  "id": "5-129",
   "act": 5,
   "name": "t62_a5_04_greed_not_gods_dusty_statue",
   "codes": [
@@ -1184,7 +1237,7 @@
   "est": 18.7
  },
  {
-  "id": "5-123",
+  "id": "5-130",
   "act": 5,
   "name": "t62_a5_05_steel_door_changi_morning",
   "codes": [
@@ -1194,7 +1247,7 @@
   "est": 18.1
  },
  {
-  "id": "5-124",
+  "id": "5-131",
   "act": 5,
   "name": "t62_a5_06_gavel_closes_chapter_candles",
   "codes": [
@@ -1204,7 +1257,7 @@
   "est": 19.0
  },
  {
-  "id": "5-125",
+  "id": "5-132",
   "act": 5,
   "name": "t62_a5_07_open_gate_family_comforted",
   "codes": [
@@ -1214,7 +1267,7 @@
   "est": 20.6
  },
  {
-  "id": "5-126",
+  "id": "5-133",
   "act": 5,
   "name": "t62_a5_08_lady_justice_forensic_microscope",
   "codes": [
@@ -1224,7 +1277,7 @@
   "est": 19.2
  },
  {
-  "id": "5-127",
+  "id": "5-134",
   "act": 5,
   "name": "t62_a5_09_fingerprint_glass_experts_handshake",
   "codes": [
@@ -1234,7 +1287,7 @@
   "est": 18.7
  },
  {
-  "id": "5-128",
+  "id": "5-135",
   "act": 5,
   "name": "t62_a5_10_stair_flashlight_vigilant_resident",
   "codes": [
@@ -1244,7 +1297,7 @@
   "est": 19.2
  },
  {
-  "id": "5-129",
+  "id": "5-136",
   "act": 5,
   "name": "t62_a5_11_briefing_room_neighbour_knock",
   "codes": [
@@ -1254,7 +1307,7 @@
   "est": 22.0
  },
  {
-  "id": "5-130",
+  "id": "5-137",
   "act": 5,
   "name": "t62_a5_12_golden_halo_community_circle",
   "codes": [
@@ -1263,7 +1316,7 @@
   "est": 12.7
  },
  {
-  "id": "5-131",
+  "id": "5-138",
   "act": 5,
   "name": "t62_a5_13_dawn_chases_shadows_pillars",
   "codes": [
@@ -1272,7 +1325,7 @@
   "est": 9.9
  },
  {
-  "id": "5-132",
+  "id": "5-139",
   "act": 5,
   "name": "t62_a5_14_rule_one_covered_altar",
   "codes": [
@@ -1281,7 +1334,7 @@
   "est": 9.9
  },
  {
-  "id": "5-133",
+  "id": "5-140",
   "act": 5,
   "name": "t62_a5_15_red_candle_warning_shape",
   "codes": [
@@ -1290,7 +1343,7 @@
   "est": 11.3
  },
  {
-  "id": "5-134",
+  "id": "5-141",
   "act": 5,
   "name": "t62_a5_16_relative_isolated_in_doorway",
   "codes": [
@@ -1299,7 +1352,7 @@
   "est": 10.7
  },
  {
-  "id": "5-135",
+  "id": "5-142",
   "act": 5,
   "name": "t62_a5_17_social_isolation_sealed_room",
   "codes": [
@@ -1308,7 +1361,7 @@
   "est": 11.0
  },
  {
-  "id": "5-136",
+  "id": "5-143",
   "act": 5,
   "name": "t62_a5_18_parent_holding_child_crossing",
   "codes": [
@@ -1317,7 +1370,7 @@
   "est": 11.0
  },
  {
-  "id": "5-137",
+  "id": "5-144",
   "act": 5,
   "name": "t62_a5_19_estate_playground_watching_parents",
   "codes": [
@@ -1326,7 +1379,7 @@
   "est": 10.7
  },
  {
-  "id": "5-138",
+  "id": "5-145",
   "act": 5,
   "name": "t62_a5_20_lamp_book_home_evening",
   "codes": [
@@ -1335,7 +1388,7 @@
   "est": 8.2
  },
  {
-  "id": "5-139",
+  "id": "5-146",
   "act": 5,
   "name": "t62_a5_21_amber_dossier_glow",
   "codes": [
@@ -1344,7 +1397,7 @@
   "est": 11.3
  },
  {
-  "id": "5-140",
+  "id": "5-147",
   "act": 5,
   "name": "t62_a5_22_lighthouse_beam_sea_night",
   "codes": [
@@ -1353,7 +1406,7 @@
   "est": 9.6
  },
  {
-  "id": "5-141",
+  "id": "5-148",
   "act": 5,
   "name": "t62_a5_23_singapore_towers_golden_hour_today",
   "codes": [
@@ -1362,7 +1415,7 @@
   "est": 10.4
  },
  {
-  "id": "5-142",
+  "id": "5-149",
   "act": 5,
   "name": "t62_a5_24_warm_house_balcony_conversation",
   "codes": [
@@ -1371,7 +1424,7 @@
   "est": 10.2
  },
  {
-  "id": "5-143",
+  "id": "5-150",
   "act": 5,
   "name": "t62_a5_25_studio_thank_you_audience",
   "codes": [
@@ -1380,7 +1433,7 @@
   "est": 8.2
  },
  {
-  "id": "5-144",
+  "id": "5-151",
   "act": 5,
   "name": "t62_a5_26_see_you_next_time_amber_eyes",
   "codes": [
@@ -1389,7 +1442,7 @@
   "est": 9.3
  },
  {
-  "id": "5-145",
+  "id": "5-152",
   "act": 5,
   "name": "t62_a5_17_teach_children_lure_awareness",
   "codes": [
@@ -1398,7 +1451,7 @@
   "est": 9.6
  },
  {
-  "id": "5-146",
+  "id": "5-153",
   "act": 5,
   "name": "t62_a5_18_community_vigilance_open_eyes",
   "codes": [
@@ -1407,7 +1460,7 @@
   "est": 8.8
  },
  {
-  "id": "5-147",
+  "id": "5-154",
   "act": 5,
   "name": "t62_a5_19_break_apathy_behind_closed_doors",
   "codes": [
@@ -1416,7 +1469,7 @@
   "est": 5.7
  },
  {
-  "id": "5-148",
+  "id": "5-155",
   "act": 5,
   "name": "t62_a5_20_amber_eyes_subscribe_outro",
   "codes": [

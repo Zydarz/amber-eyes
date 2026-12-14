@@ -1,4 +1,4 @@
-# CRIMINAL PSYCHOLOGY AUDIO / PODCAST SCRIPT: EPISODE 42
+# CRIMINAL PSYCHOLOGY AUDIO / PODCAST SCRIPT: EPISODE 46
 **Theme:** The 10 Psychological Indicators & Coercive Control, The Mechanics of Remorse & The White March – The Marc Dutroux Case and The Marcinelle House of Horror.
 **Edition:** Standard A2c/K10 — Criminal Psychological Ecology & Safety Rule V9 (November 2026).
 
@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 42: The Marcinelle House of Horror — Coercive Control, The Mechanics of Remorse & The White March (The Marc Dutroux Case) |
+| **Episode Title** | Episode 46: The Marcinelle House of Horror — Coercive Control, The Mechanics of Remorse & The White March (The Marc Dutroux Case) |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical data, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 28 – 32 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |
