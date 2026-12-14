@@ -56,7 +56,7 @@ He knew thoroughly that rural constabularies lacked centralized fingerprint repo
 An investigation opened in one town remained completely blind to identical missing-person reports in a neighboring valley just miles away.
 This profound institutional inertia and information breakdown served as an impenetrable shield shielding his sinister trajectory.
 
-**CIVILIAN** *(N1: Indigenous Mother from Otavalo, voice trembling with suppressed grief and raw emotion)*:
+**ORDINARY PERSON** *(N1: Indigenous Mother from Otavalo, voice trembling with suppressed grief and raw emotion)*:
 That morning, my little daughter happily carried her basket of freshly baked corn cakes to our usual corner of the market.
 She was wearing the traditional blue woven skirt that I had finished making for her just before the new year festival.
 She told me to keep weaving peacefully, promising she would bring home the coins by midday to buy flour and embroidery thread.
@@ -77,6 +77,7 @@ Children are rarely taught personal boundary defense mechanisms against manipula
 The perpetrator systematically exploited this compliance reflex by adopting the benign facade of a respectable traveler offering treats or seeking directions.
 The second mechanism is systemic class and racial bias, operating as collective moral disengagement across institutional authorities.
 When a child from an impoverished, marginalized minority vanishes, law enforcement frequently succumbs to the fundamental attribution bias.
+They impose the prejudice that poor families lead dissolute lives and fail to supervise their children.
 They rationalize disappearances as voluntary economic flight rather than recognizing the urgent red flags of predatory abduction.
 This institutional indifference inadvertently paved an open highway across the mountains for a mobile serial predator to expand his reign of terror.
 The collective silence of broader society essentially functioned as a silent, passive accomplice to catastrophic harm.
@@ -91,7 +92,7 @@ The collective silence of broader society essentially functioned as a silent, pa
 To comprehend the pathological architecture of a serial perpetrator, we are compelled to examine the earliest foundations laid in ashes.
 Pedro Alonso López was born in 1948 in Tolima, Colombia, at the violent dawn of the catastrophic civil conflict known as La Violencia.
 That was an era of unprecedented devastation, where political purges and terror tore apart communities from city streets to rural hamlets.
-Hundreds of thousands perished in savage violence, and pervasive cruelty became the atmosphere children inhaled simply to survive.
+Hundreds of thousands perished in savage purges between rival political factions. Humanity was trampled daily, and hatred became the very air that children of that era inhaled as they grew up.
 López's mother was an impoverished sex worker struggling to sustain thirteen children amidst extreme deprivation and destitution.
 Within such a desperate, overcrowded household, gentle maternal nurturing and emotional safety were entirely nonexistent.
 Brutal physical violence and unyielding corporal punishment served as the mother's sole mechanism of family discipline.
@@ -101,6 +102,7 @@ The physical lacerations inflicted in early childhood quickly hardened into a pr
 From the perspective of developmental psychology, the first eight years of López's life represented the total collapse of basic attachment security.
 John Bowlby's attachment theory demonstrates that a child requires a reliable, protective maternal haven to cultivate healthy empathy and identity.
 In this case, the mother was herself the primary source of terror, unpredictable violence, and severe physical abuse.
+The child received not even minimal love or protection from his own flesh-and-blood mother.
 The fatal developmental fracture occurred at the age of eight, when López engaged in inappropriate sexual experimentation with his younger sister.
 Instead of providing corrective psychological guidance, the mother ruthlessly cast the eight-year-old child out of the family home.
 She forced him onto a bus bound for the capital city of Bogotá and abandoned him entirely alone on the city streets.
@@ -144,6 +146,7 @@ He invariably transported his victims to barren, uninhabited terrains—remote r
 He restrained his victims with idiosyncratic rope knots and deprived them of air slowly to maintain prolonged dominance.
 He fixated on witnessing the dawning terror in his victim's eyes precisely as the first light broke over the Andean peaks.
 He later boasted that watching the sunrise reflected in the fading eyes of his prey gave him godlike omnipotence.
+This morbid pleasure of power compensated for the helplessness of his tormented childhood.
 This pathological signature was the emotional payoff driving his behavior across Colombia, Peru, and Ecuador without deviation.
 
 ---
@@ -243,7 +246,7 @@ Consequently, he was psychologically compelled to cling to the myth of the unrep
 
 **[SFX]:** Raging clamor of an outraged crowd echoing outside the provincial courthouse of Ambato.
 
-**CIVILIAN** *(N2: Ambato market vendor who participated in the capture, voice heavy with indignation and collective guilt)*:
+**ORDINARY PERSON** *(N2: Ambato market vendor who participated in the capture, voice heavy with indignation and collective guilt)*:
 That afternoon when we cornered him at the edge of the market stalls, he looked at us with insolent eyes as though he had done nothing wrong.
 That cold, dead stare sent shivers down my spine for months after that chaotic day.
 Yet when dozens of graves were unearthed along the riverbanks, our entire town collapsed into profound grief and agonizing self-reflection.
