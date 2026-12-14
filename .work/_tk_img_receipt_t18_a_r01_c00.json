@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472734298870062",
+   "file_name": "tk18_empty_swing_and_family_house_shadow.jpg"
+  },
+  {
+   "node_id": "472734770180337",
+   "file_name": "tk18_fbi_taskforce_map_multistate_flight.jpg"
+  },
+  {
+   "node_id": "472736359035139",
+   "file_name": "tk18_rexburg_townhome_empty_lock_police_door.jpg"
+  },
+  {
+   "node_id": "472735568556137",
+   "file_name": "tk18_salem_rural_farm_gate_distant_ominous.jpg"
+  }
+ ],
+ "failed_items": []
+}

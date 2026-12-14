@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472724955341012",
+   "file_name": "tk17_hospital_warm_meal_healing_bed.jpg"
+  },
+  {
+   "node_id": "472725364150600",
+   "file_name": "tk17_child_dignity_open_park_swing.jpg"
+  },
+  {
+   "node_id": "472725122019528",
+   "file_name": "tk17_two_year_escape_plan_secret_corner.jpg"
+  },
+  {
+   "node_id": "472724419358973",
+   "file_name": "tk17_clandestine_wifi_glow_wardrobe.jpg"
+  }
+ ],
+ "failed_items": []
+}

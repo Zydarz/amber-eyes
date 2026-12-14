@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471951538737457",
+   "file_name": "tk15_jodi_arias_a3_06_gascan.jpg"
+  },
+  {
+   "node_id": "471951859298536",
+   "file_name": "tk15_jodi_arias_a3_07_bpd.jpg"
+  },
+  {
+   "node_id": "471952510447875",
+   "file_name": "tk15_jodi_arias_a3_08_abandonment.jpg"
+  },
+  {
+   "node_id": "471951378252141",
+   "file_name": "tk15_b67_borderline_splitting_black_w.jpg"
+  }
+ ],
+ "failed_items": []
+}

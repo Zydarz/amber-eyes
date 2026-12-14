@@ -1,0 +1,349 @@
+{
+ "01": {
+  "wave_norm": 0.12,
+  "script": "D:\\TEST\\Gax\\amber-eyes\\.work\\script_tap01_new_vn.json",
+  "script_ja": "D:\\TEST\\Gax\\amber-eyes\\.work\\script_tap01_new_ja.json",
+  "script_ko": "D:\\TEST\\Gax\\amber-eyes\\.work\\script_tap01_new_ko.json",
+  "dir": "Tap01",
+  "plan": "KeHoach_Video_Tap01.md",
+  "master": "Tap01_master",
+  "srt": "Tap01.srt",
+  "intro": "intro_kenh.mov",
+  "tts_fix": {
+   "1.03#1": "June fourteenth, twenty fifteen."
+  },
+  "n_element": {
+   "1.07": "N1",
+   "4.03": "N2"
+  },
+  "acting": "None",
+  "sfx_sheet": "None",
+  "act1_cue": "1.12",
+  "silence_cue": "1.09",
+  "click_cues": "('1.06', '1.12')",
+  "bed": {
+   "1": "bgm_cello_sad.mp3",
+   "2": [
+    "bgm_piano_minimal.mp3",
+    "bgm_piano_minimal_v2.mp3"
+   ],
+   "3": "bgm_ambient_deep.mp3",
+   "4": "bgm_violin_heart.mp3",
+   "5": "bgm_piano_warm.mp3"
+  },
+  "sfx_cues": [
+   [
+    "police_siren_distant.wav",
+    "1.02",
+    -2.8,
+    -3
+   ],
+   [
+    "door_knock.wav",
+    "1.02",
+    -0.9,
+    -2
+   ],
+   [
+    "radio_chatter.wav",
+    "1.10",
+    -3.0,
+    -6
+   ],
+   [
+    "heart_beep.wav",
+    "2.01",
+    -5.03,
+    -18
+   ],
+   [
+    "paper_rustle.wav",
+    "2.03",
+    -1.0,
+    -8
+   ],
+   [
+    "lock_door.wav",
+    "2.08",
+    -1.1,
+    -2
+   ],
+   [
+    "heartbeat_slow.wav",
+    "4.01",
+    -4.97,
+    -18
+   ],
+   [
+    "chains.wav",
+    "4.06",
+    -2.5,
+    -5
+   ],
+   [
+    "keyboard_night.wav",
+    "4.14",
+    -2.2,
+    -12
+   ],
+   [
+    "gavel.wav",
+    "5.01",
+    -1.1,
+    1
+   ],
+   [
+    "folder_close.wav",
+    "5.13",
+    -0.47,
+    -8
+   ]
+  ],
+  "mux_af": "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+  "combo": {},
+  "inset": {},
+  "bg2": {},
+  "flag_hold_shots": "()",
+  "text_scrim": [
+   "1-02",
+   "1-18",
+   "1-19",
+   "1-25",
+   "1-27",
+   "1-36",
+   "1-40",
+   "2-01",
+   "2-02",
+   "2-06",
+   "2-07",
+   "2-12",
+   "2-18",
+   "2-24",
+   "2-25",
+   "2-27",
+   "2-28",
+   "2-29",
+   "2-30",
+   "2-32",
+   "2-36",
+   "2-38",
+   "3-04",
+   "3-05",
+   "3-06",
+   "3-07",
+   "3-09",
+   "3-11",
+   "3-20",
+   "3-21",
+   "3-26",
+   "3-33",
+   "3-35",
+   "4-08",
+   "4-10",
+   "4-11",
+   "4-13",
+   "4-14",
+   "4-15",
+   "4-19",
+   "4-22",
+   "4-23",
+   "4-25",
+   "4-29",
+   "4-34",
+   "4-37",
+   "5-01",
+   "5-03",
+   "5-04",
+   "5-08",
+   "5-18",
+   "5-19",
+   "5-20",
+   "5-23",
+   "5-25",
+   "5-29",
+   "5-31"
+  ],
+  "route_pins": {
+   "1-29": [
+    "SPRINGFIELD, MISSOURI",
+    "WISCONSIN"
+   ]
+  },
+  "thumb": "('ĐỘC DƯỢC', 'NHÂN DANH TÌNH MẸ')",
+  "title": "Tập 01: Độc Dược Nhân Danh Tình Mẹ | Tâm lý học tội phạm: Gypsy Rose Blanchard (FDIA & 10 Chỉ Dấu Tâm Lý)",
+  "act_titles": {
+   "1": "Hồi 1 · Khoảnh khắc đứt gãy niềm tin & Điểm mù xã hội",
+   "2": "Hồi 2 · Hiện trường & Quỹ đạo leo thang của vực thẳm y tế",
+   "3": "Hồi 3 · Giải phẫu tâm lý — Bên trong bộ não kẻ mắc FDIA",
+   "4": "Hồi 4 · Góc nhìn nạn nhân — Tại sao Gypsy không đứng dậy?",
+   "5": "Hồi 5 · Phán quyết pháp y, bản án tâm lý & Cảnh báo đỏ sinh tồn"
+  },
+  "hashtags": "#TrueCrime #CriminalPsychology #MunchausenSyndrome #GypsyRoseBlanchard #FDIA #ForensicPsychology #Documentary #AmberEyes #TamLyToiPham #PhamVan #HoiTo",
+  "summary": "('1.13#3', '3.02#6')",
+  "need": [
+   "1.03#1",
+   "2.04#3",
+   "2.04#15",
+   "2.07#4",
+   "3.04#11",
+   "4.07#1",
+   "4.10#1",
+   "5.04#1",
+   "5.05#7"
+  ],
+  "case": "Blanchard",
+  "n1": "('NGƯỜI DÂN SPRINGFIELD', 'Hàng xóm nhiều năm', 'NGƯỜI DÂN')",
+  "n2": "('KHÁN GIẢ', 'Theo dõi vụ án', 'KHÁN GIẢ')",
+  "cast": {
+   "H": [
+    "audiobook_male_1",
+    0.9
+   ],
+   "D": [
+    "male-qn-qingse",
+    0.95
+   ],
+   "C": [
+    "audiobook_female_1",
+    0.92
+   ]
+  },
+  "cast_ko": true
+ },
+ "26": {
+  "script": "D:\\TEST\\Gax\\amber-eyes\\.work\\script_tap26.json",
+  "dir": "Tap26",
+  "plan": "KeHoach_Video_Tap26.md",
+  "master": "Tap26_master",
+  "srt": "Tap26.srt",
+  "n_element": {
+   "1.07": "N1",
+   "4.09": "N2"
+  },
+  "acting": "D:\\TEST\\Gax\\amber-eyes\\.work\\acting_tap26.json",
+  "sfx_sheet": "D:\\TEST\\Gax\\amber-eyes\\.work\\sfx_tap26.json",
+  "intro": "intro_kenh.mov",
+  "mux_af": "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+  "act1_cue": "1.06#1",
+  "silence_cue": "1.06",
+  "click_cues": "('1.03', '4.05')",
+  "bed": {
+   "1": "bgm_cello_sad.mp3",
+   "2": "bgm_ambient_deep.mp3",
+   "3": "bgm_piano_minimal.mp3",
+   "4": "bgm_violin_heart.mp3",
+   "5": "bgm_piano_warm.mp3"
+  },
+  "sfx_cues": [],
+  "combo": {},
+  "inset": {},
+  "bg2": {},
+  "flag_hold_shots": "()",
+  "route_pins": {},
+  "thumb": "('NỮ HỘ SINH', 'KOTOBUKI')",
+  "thumb_bg": "t26_a1_03_ominous_shadow_over_maternity_ward",
+  "title": "Nữ Hộ Sinh Kotobuki & Tội Ác Dưới Lớp Vỏ Bọc Từ Thiện — Sự Suy Đồi Đạo Đức & Bi Kịch Hậu Chiến (Hồ Sơ Miyuki Ishikawa)",
+  "act_titles": {
+   "1": "Hồi 1 · Đêm đông Tokyo 1948 & Chiếc xe kéo bí ẩn trên phố vắng",
+   "2": "Hồi 2 · Đế chế Kotobuki & Đường dây trục lợi từ nỗi tuyệt vọng",
+   "3": "Hồi 3 · Giải mã tâm lý: Sự suy đồi đạo đức & Cơ chế tự biện minh hậu chiến",
+   "4": "Hồi 4 · Bản án trước vành móng ngựa & Bước ngoặt thể chế hậu chiến",
+   "5": "Hồi 5 · Bài học cảnh tỉnh & 4 cảnh báo đỏ bảo vệ trẻ em trước các cơ sở trục lợi"
+  },
+  "summary": "('1.02#1', '3.02#1')",
+  "need": [],
+  "case": "Ishikawa",
+  "n1": "('CẢNH SÁT TUẦN TRA', 'Đồn Cảnh sát Waseda năm 1948', 'TUẦN TRA')",
+  "n2": "('NGƯỜI MẸ NẠN NHÂN', 'Nạn nhân Nhà hộ sinh Kotobuki', 'NGƯỜI MẸ')",
+  "cast": "None"
+ },
+ "37": {
+  "script": "D:\\TEST\\Gax\\amber-eyes\\.work\\script_tap37.json",
+  "dir": "Tap37",
+  "plan": "KeHoach_Video_Tap37.md",
+  "master": "Tap37_master",
+  "srt": "Tap37.srt",
+  "n_element": {
+   "1.05": "N2",
+   "2.03": "N1",
+   "3.05": "N2"
+  },
+  "acting": "D:\\TEST\\Gax\\amber-eyes\\.work\\acting_tap37.json",
+  "sfx_sheet": "D:\\TEST\\Gax\\amber-eyes\\.work\\sfx_tap37.json",
+  "act1_cue": "1.02#1",
+  "silence_cue": "1.06",
+  "click_cues": "('1.03', '3.04')",
+  "bed": {
+   "1": "bgm_cello_sad.mp3",
+   "2": "bgm_ambient_deep.mp3",
+   "3": "bgm_piano_minimal.mp3",
+   "4": "bgm_violin_heart.mp3",
+   "5": "bgm_piano_warm.mp3"
+  },
+  "sfx_cues": [],
+  "combo": {},
+  "inset": {},
+  "bg2": {},
+  "flag_hold_shots": "()",
+  "route_pins": {},
+  "thumb": "('CƠN CUỒNG NỘ CHUYỂN HƯỚNG', 'NGUYỄN ĐỨC ANH')",
+  "title": "Hồ Sơ Nguyễn Đức Anh — Tâm Lý Học Cuồng Yêu Hóa Sát Nhân, Cơn Cuồng Nộ Chuyển Hướng & Hành Vi Tàn Sát Overkill",
+  "act_titles": {
+   "1": "Hồi 1 · Khởi nguồn cơn ác mộng, điểm mù thôn dã và tiếng chuông báo động bị phớt lờ",
+   "2": "Hồi 2 · Vỏ bọc ngụy trang, cuộc nhậu đêm và sự bàng quan chết người",
+   "3": "Hồi 3 · Cánh cửa khóa chặt, cơn cuồng nộ chuyển hướng và hành vi tàn sát overkill",
+   "4": "Hồi 4 · Cuộc đấu trí trong phòng thẩm vấn, nước mắt tại tòa và cơ chế của sự hối hận",
+   "5": "Hồi 5 · Bản án tử hình và 3 bài học cảnh báo đỏ sinh tồn cho cộng đồng"
+  },
+  "summary": "('1.02#1', '3.02#1')",
+  "need": [],
+  "case": "NguyenDucAnh",
+  "n1": "('BẠN THÂN', 'Bạn thân của Nguyễn Đức Anh', 'BẠN THÂN')",
+  "n2": "('NGƯỜI DÂN BÙI CHU', 'Người dân ấp Bùi Chu', 'NGƯỜI DÂN')",
+  "roles_en": {
+   "H": [
+    "HOST",
+    "Your Narrator"
+   ],
+   "D": [
+    "INVESTIGATOR",
+    "Dong Nai Case File"
+   ],
+   "C": [
+    "PSYCHOLOGIST",
+    "Criminal Psychology"
+   ],
+   "N1": [
+    "CLOSE FRIEND",
+    "Friend of the Offender"
+   ],
+   "N2": [
+    "BUI CHU RESIDENT",
+    "Local Witness"
+   ]
+  },
+  "roles_ja": {
+   "H": [
+    "ホスト",
+    "ナレーター"
+   ],
+   "D": [
+    "捜査官",
+    "ドンナイ事件記録"
+   ],
+   "C": [
+    "心理学者",
+    "犯罪心理学"
+   ],
+   "N1": [
+    "親友",
+    "加害者の友人"
+   ],
+   "N2": [
+    "ブイチュー村の住民",
+    "地元の目撃者"
+   ]
+  },
+  "cast": "None"
+ }
+}

@@ -30,11 +30,17 @@
 
 - [x] Kịch bản Tiếng Việt (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32/kichban_tap32_22112026.md`) — 240 câu, 0 lỗi chính tả/dấu câu
 - [x] Tách câu kịch bản chuẩn hóa (`.work/script_tap32.json`)
-- [ ] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_EN/`)
-- [ ] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_JA/`)
-- [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_KO/`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
-- [ ] Render video hoàn thiện (`build_video3.py`)
-- [ ] Đóng gói xuất bản (`package.py --mux`)
+- [x] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_EN/`) — 240 câu
+- [x] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_JA/`) — 240 câu
+- [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap32_KO/`) — chưa làm
+- [x] Diễn xuất & sinh audio TTS (`tts_sentences.py`) — master mp3 12/12/2026 (VI/EN/JA)
+- [~] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — **A13 TRƯỢT** (nhịp nghỉ); người dùng đã chốt dựng với audio master hiện có
+- [x] Bảng shot hình ảnh (`map_shot_anh.py --shots 32` + `Bang_Shot_Anh_Tap32.md`) — 144 shot / 143 nền · cổng H28 + H27 + H22 ĐẠT
+- [x] Render video hoàn thiện (`build_video3.py --workers`) — 11/12/2026
+- [x] Đóng gói xuất bản (`package.py --mux`) — 3 file master mp4 (VI/EN/JA)
+- [x] Phụ đề `.srt` (VI 617 cue · EN 577 · JA 518)
+- [x] Mô tả YouTube + mốc chương (`_make_desc_t32_v2.py`) — mốc chương đo lại theo timeline mới
+
+> **Lưu ý 11/12/2026:** audio master 12/12 **không khớp** timeline cũ 30/11 (VI +28,5 s · EN +9,0 s ·
+> JA −64,5 s) ⇒ đã dựng lại timeline bằng **ASR cửa sổ ngắn** (H30) rồi dựng lại toàn bộ hình (H14).
+> Chi tiết: `BaoCao_Render_Tap32_20261211.md`.

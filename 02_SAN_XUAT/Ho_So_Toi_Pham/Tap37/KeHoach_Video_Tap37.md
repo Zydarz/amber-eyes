@@ -34,8 +34,17 @@
 - [x] Kịch bản Tiếng Anh 234 câu thoại (`01_KICH_BAN/Ho_So_Toi_Pham/Tap37_EN/kichban_tap37_EN.md`)
 - [x] Kịch bản Tiếng Nhật 223 câu thoại (`01_KICH_BAN/Ho_So_Toi_Pham/Tap37_JA/kichban_tap37_JA.md`)
 - [x] Tách kịch bản sản xuất (`parse_kichban.py` $\rightarrow$ `.work/script_tap37_new_vn.json`, `en.json`, `ja.json`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
-- [ ] Render video hoàn thiện (`build_video3.py`)
-- [ ] Đóng gói xuất bản (`package.py --mux`)
+- [x] Diễn xuất & sinh audio TTS — Higgs trên Mac (221 VI / 234 EN / 223 JA câu native); master chốt ở `xuat_ban/` cả 3 ngôn ngữ. JA được người dùng chấp nhận 12/12/2026 (`Tap37_JA/GhiNhan_ChapNhanAudio_JA_20261212.md`)
+- [x] QC âm thanh, nhịp nghỉ, LUFS — đo trên master cuối 12/12/2026: −16,0 LUFS · TP −1,5 dB · 0 khoảng câm >0,3 s; cổng intro ĐẠT cả 3; sóng ĐẠT 15/15 vai; nhịp nghỉ trung vị 0,85 s · 0% <0,4 s; không mất giọng (kiểm thay thế trên timeline native)
+- [x] Bảng shot hình ảnh — H28: `map_shot_anh.py --shots 37` cả 3 ngôn ngữ (166 shot gồm thẻ kết), cổng `--check 37` ĐẠT (165 shot · 0 lỗi · đủ 165 ảnh)
+- [x] Render video hoàn thiện (`build_video3.py --workers 6`) — VI/EN/JA xong 12/12/2026; `picture.mp4` khớp timeline ±0,03 s
+- [x] Đóng gói xuất bản (`package.py --mux`) — mp4 + thumbnail + mô tả + nguồn (khung chờ điền) cả 3 ngôn ngữ ở `xuat_ban/`
+
+## B4. Ghi chú dựng hình 12/12/2026
+
+- **Timeline dựng lại từ `.srt` gốc** (`.work/rebuild_timeline_t37.py`): timeline VI/EN trên đĩa lệch master 114–192 s, JA thiếu file. Cue đầu của mỗi câu trong `.srt` khớp mốc CanNghe tuyệt đối (190/190 VI · 65/65 EN · 118/118 JA, lệch 0,000 s). EN/JA căn nối về 221 mã VN (EN tách ở “Mr./Mrs.”; JA tách/gộp 3 câu) cho `map_shot_anh --shots`; bản native lưu ở `.work/timeline_native_t37*.json`. Do đó `qc_pause_gate` trên timeline chuẩn hoá báo lệch số câu EN/JA (221≠234/223) — chỉ số nhịp nghỉ vẫn ĐẠT (trung vị 0,85 s).
+- **Intro:** EN trước đây dùng intro tiếng Việt, JA thiếu file `intro_kenh_JA_t37.mov` (22 s đầu đen). Đã sinh intro JA bằng `make_intro.py` (ghi provenance), thêm khóa `intro` EN vào `edition.py`, dựng lại part 0 của EN và JA (`rerender_part.py 0`). Tiêu đề đỏ nhỏ trên thẻ intro JA bị tofu ở mọi tập JA — lỗi sẵn có của `make_intro.py`, thuộc phần chữ chốt không sửa.
+- **6 nền còn lỗi, giữ nguyên theo quyết định người dùng 12/12/2026** (đã hỏi phương án sinh lại/vá cục bộ): `t37_a2_10…` (biển “EATERY”), `t37_a2_12…` (biển số “LUVE LIYS”), `t37_a3_25…` (chữ trên xe “NAGE/97F/FS8”), `t37_a4_19…` (chữ mặt tiền “CUUOUTH”) — trái H26; `t37_a4_07…` (vệt chữ mờ trên giấy) và `t37_a2_19…` (mặt lộ nét, lệch brief silhouette) là lỗi nhẹ.
+- **Thumbnail VI** tách 3 dòng (bản cũ tràn khung ở font 86). **Mux dùng limiter −4 dBFS + `latency=1`** (`mux_af` trong edition): TP trên mp4 cuối VI −3,50 · EN −3,67 · JA −3,66 dBTP; LUFS −16,07/−16,10/−16,06.
+- **Mô tả YouTube VI/EN/JA viết lại (14/12/2026):** theo khuôn Tập 27/Tập 35 — tiêu đề | Amber eyes · 2 đoạn mở · **10 chỉ dấu §A2c** (đối chiếu đúng bảng K10 trong `NghienCuu_TamLy_BoSung_KichBan_Tap37.md`) · mốc chương · lưu ý (V9) · nguồn có link · ghi công Higgs · hashtag. Generator: `.work/_make_desc_t37.py` (`--check` = chỉ kiểm, không ghi). **Số đo thật trên file:** VI **4.989** · EN **4.978** · JA **2.663** ký tự (trần YouTube 5.000). Mốc chương lấy từ timeline native đã căn lại theo `.srt` (12/12/2026), khớp mp4: VI 1813,03 s · EN 1847,90 s · JA 2007,10 s. Nguồn đã kiểm HTTP 200 (14/12/2026): Nhân Dân · VnExpress · Bảo vệ pháp luật · Wikipedia (vi). Bản mô tả cũ sao lưu `.work/_cu/t37_desc_20261214/`. Khối nguồn ghi vào `nguon_mo_ta*.txt` để `package.py` không làm mất link.
+- **Chờ người dùng: điền link nguồn vào `nguon_tham_khao*.md`, nghe duyệt toàn tập VI/EN, cân nhắc sửa 6 nền lỗi trước khi đăng.

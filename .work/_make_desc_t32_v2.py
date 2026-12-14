@@ -50,10 +50,10 @@ Amber eyes không khai thác yếu tố giật gân, mà tiếp cận hồ sơ n
 ⏱ MỐC CHƯƠNG
 00:00 Intro
 00:23 Hồi 1 · Tướng cướp thế kỷ & màn thách thức tư pháp Khải Đức
-08:52 Hồi 2 · Đòn cân não với gia tộc hào môn bậc nhất
-16:12 Hồi 3 · Vòng xoáy bạc bệnh lý & phi vụ tống tiền thứ hai
-23:05 Hồi 4 · Chuyên án 9810 & cú ngã tại đại lục
-28:57 Hồi 5 · Phán quyết đầu cầu Quảng Châu & bài học về giới hạn an toàn
+09:02 Hồi 2 · Đòn cân não với gia tộc hào môn bậc nhất
+16:29 Hồi 3 · Vòng xoáy bạc bệnh lý & phi vụ tống tiền thứ hai
+23:35 Hồi 4 · Chuyên án 9810 & cú ngã tại đại lục
+29:28 Hồi 5 · Phán quyết đầu cầu Quảng Châu & bài học về giới hạn an toàn
 
 ⚠️ LƯU Ý
 • Không phù hợp cho trẻ em; mang tính giáo dục, phân tích dưới góc nhìn tâm lý học tội phạm và không thay thế tư vấn y khoa, tâm lý hay pháp lý.
@@ -95,10 +95,10 @@ Amber eyes does not sensationalize; it dissects this dossier through behavioral 
 ⏱ CHAPTERS
 00:00 Intro
 00:23 Act 1 · The Century's Master Robber & the Judicial Defiance at Kai Tak
-08:27 Act 2 · A Psychological Standoff with Asia's Wealthiest Dynasty
-15:34 Act 3 · The Pathological Gambling Spiral & the Second Extortion Plot
+08:24 Act 2 · A Psychological Standoff with Asia's Wealthiest Dynasty
+15:31 Act 3 · The Pathological Gambling Spiral & the Second Extortion Plot
 22:02 Act 4 · Operation 9810 & the Downfall on the Mainland
-27:24 Act 5 · The Guangzhou Verdict & Lessons on Security Boundaries
+27:30 Act 5 · The Guangzhou Verdict & Lessons on Security Boundaries
 
 ⚠️ DISCLAIMER
 • Not suitable for children; intended for educational and criminal psychology analysis, not a substitute for medical, psychological, or legal advice.
@@ -140,10 +140,10 @@ Amber eyesは扇情的な演出に頼らず、「10の心理・行動指標エ�
 ⏱ チャプター
 00:00 オープニング
 00:23 第1幕 · 世紀の強盗王と啓徳空港の司法への挑戦
-10:21 第2幕 · 香港最高峰の財閥一族との神経戦
-19:06 第3幕 · 病的ギャンブルの渦と第二の恐喝事件
-27:14 第4幕 · 「9810」特命捜査と本土での転落
-33:48 第5幕 · 広州での審判と安全の限界に関する教訓
+09:58 第2幕 · 香港最高峰の財閥一族との神経戦
+18:32 第3幕 · 病的ギャンブルの渦と第二の恐喝事件
+26:31 第4幕 · 「9810」特命捜査と本土での転落
+32:56 第5幕 · 広州での審判と安全の限界に関する教訓
 
 ⚠️ ご視聴にあたっての注意事項
 • 本動画はお子様向けではありません。教育目的および犯罪心理学の観点からの分析・解説コンテンツであり、医学的、心理学的、または法的なアドバイスに代わるものではありません。

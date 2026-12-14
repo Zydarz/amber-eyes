@@ -1,0 +1,19 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 2/2 succeeded",
+ "total_requested": 2,
+ "total_success": 2,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472735568556115",
+   "file_name": "tk18_kauai_beach_wedding_dusk_shadows.jpg"
+  },
+  {
+   "node_id": "472734508069246",
+   "file_name": "tk18_missing_children_flyers_wet_pole.jpg"
+  }
+ ],
+ "failed_items": []
+}

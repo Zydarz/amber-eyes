@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472701808885855",
+   "file_name": "tk17_house_of_horrors_dark_hallway.jpg"
+  },
+  {
+   "node_id": "472702013239504",
+   "file_name": "tk17_stunted_adult_victims_tragedy.jpg"
+  },
+  {
+   "node_id": "472702205247744",
+   "file_name": "tk17_dark_house_twelve_siblings_void.jpg"
+  },
+  {
+   "node_id": "472701796651290",
+   "file_name": "tk17_amber_eyes_closing_dossier_turpin.jpg"
+  }
+ ],
+ "failed_items": []
+}

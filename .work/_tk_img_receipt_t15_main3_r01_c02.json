@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471951378252149",
+   "file_name": "tk15_trauma_bonding_push_pull_tangle.jpg"
+  },
+  {
+   "node_id": "471951859298546",
+   "file_name": "tk15_b41_jodi_arias_a2_11_abandonment.jpg"
+  },
+  {
+   "node_id": "471952280113426",
+   "file_name": "tk15_b26_darryl_brewer_garage_gas_can.jpg"
+  },
+  {
+   "node_id": "471952636649540",
+   "file_name": "tk15_b17_interstate_highway_gas_stop_.jpg"
+  }
+ ],
+ "failed_items": []
+}

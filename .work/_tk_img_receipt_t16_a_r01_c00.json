@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472158776000886",
+   "file_name": "tk16_a1_c01_breeze_knoll_victorian_facade.jpg"
+  },
+  {
+   "node_id": "472158698484073",
+   "file_name": "tk16_westfield_residential_avenue_spring.jpg"
+  },
+  {
+   "node_id": "472158268281084",
+   "file_name": "tk16_a1_c07_snow_covered_porch_unread_mail.jpg"
+  },
+  {
+   "node_id": "472159186882646",
+   "file_name": "tk16_a1_c08_police_flashlight_entering_window.jpg"
+  }
+ ],
+ "failed_items": []
+}

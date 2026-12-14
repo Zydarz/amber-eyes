@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472725753151750",
+   "file_name": "tk17_forgiveness_as_liberation_concept.jpg"
+  },
+  {
+   "node_id": "472725183713573",
+   "file_name": "tk17_community_vigilance_neighborhood_dawn.jpg"
+  },
+  {
+   "node_id": "472725122019544",
+   "file_name": "tk17_broadcast_interview_studio_hope.jpg"
+  }
+ ],
+ "failed_items": []
+}

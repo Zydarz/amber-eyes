@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472736740237505",
+   "file_name": "tk18_b1_chalk_timeline_blackboard_dark.jpg"
+  },
+  {
+   "node_id": "472735148986749",
+   "file_name": "tk18_amber_eyes_closing_dossier_vallow.jpg"
+  },
+  {
+   "node_id": "472735568556157",
+   "file_name": "tk18_fbi_convoy_freemont_farmhouse_dawn.jpg"
+  },
+  {
+   "node_id": "472736740237507",
+   "file_name": "tk18_pet_cemetery_excavation_trench.jpg"
+  }
+ ],
+ "failed_items": []
+}

@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472700865081716",
+   "file_name": "tk17_inverted_day_night_clock_blinds.jpg"
+  },
+  {
+   "node_id": "472702203322453",
+   "file_name": "tk17_escalation_ropes_to_iron_chains.jpg"
+  },
+  {
+   "node_id": "472701796651307",
+   "file_name": "tk17_dehumanization_living_props_shelf.jpg"
+  },
+  {
+   "node_id": "472702847557825",
+   "file_name": "tk17_coercive_control_matrix_diagram.jpg"
+  }
+ ],
+ "failed_items": []
+}

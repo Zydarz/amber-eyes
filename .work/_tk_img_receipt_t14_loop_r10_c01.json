@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471740976709989",
+   "file_name": "tk14_b4_bank_of_tv_news_cameras_tripods.jpg"
+  },
+  {
+   "node_id": "471740652146977",
+   "file_name": "tk14_stolen_key_unlocked_door.jpg"
+  },
+  {
+   "node_id": "471740376715578",
+   "file_name": "tk14_b4_oak_witness_box_empty_microphone.jpg"
+  },
+  {
+   "node_id": "471741286424837",
+   "file_name": "tk14_daughter_kim_witness_stand.jpg"
+  }
+ ],
+ "failed_items": []
+}

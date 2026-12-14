@@ -1,0 +1,11 @@
+{
+ "_comment": "Bang gan vai RIENG Tap 37 (Nguyen Duc Anh) — sao tu g9_role_map_JA.json, chi doi N1.",
+ "_t37_2026-12-11": "Nguoi dung chot 11/12/2026: N1 = ban than hung thu, NAM TRE => W_MALE_YOUNG (bo giong phu dong nhat 3 ngon ngu, chot 26/11/2026). N2 = nguoi dan ap Bui Chu, giu nhu bang chung. Engine: VoxCPM2 tren Kaggle.",
+ "_emotion_tags": false,
+ "H": "H_JA.wav",
+ "D": "D_JA.wav",
+ "C": "C_JA.wav",
+ "N1": "W_MALE_YOUNG_JA.wav",
+ "N2": "W_MALE_YOUNG_JA.wav",
+ "_t37_N2_2026-12-11": "Nguoi dung chot 11/12/2026: N2 (nguoi dan ap Bui Chu) ban EN/JA doi sang GIONG NAM cho khop ban VI (M_MID nam). Kho EN/JA chi co 1 giong nam phu = W_MALE_YOUNG ⇒ N1 va N2 cung giong (khong bao gio noi lien nhau: N1 chi o 2.03, N2 o 1.05/3.05). Ly do: pilot Hoi 1 G9 C–N2 (N2 nu) EN 3,29 · JA 3,58 nc < 4. Phai do lai G9 C–N2 tren ban full."
+}

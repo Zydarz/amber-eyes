@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472725183713563",
+   "file_name": "tk17_imminent_relocation_cardboard_threat.jpg"
+  },
+  {
+   "node_id": "472725147316312",
+   "file_name": "tk17_deactivated_cellphone_clutched_hand.jpg"
+  },
+  {
+   "node_id": "472724955341021",
+   "file_name": "tk17_evidence_photos_polaroid_clutch.jpg"
+  },
+  {
+   "node_id": "472725141692752",
+   "file_name": "tk17_gift_of_fear_protective_instinct.jpg"
+  }
+ ],
+ "failed_items": []
+}

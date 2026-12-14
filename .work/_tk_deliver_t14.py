@@ -153,6 +153,9 @@ def main():
     L.append("")
     L.append("## Danh sách %d nền theo clip" % len(PAIRS))
     L.append("")
+    L.append("Ký hiệu: ✅ = ảnh đã có trong thư mục này · ⏳ = chưa sinh (đang chờ allowance MiniMax). "
+             "Đây là trạng thái *tồn tại file*, KHÔNG phải kết luận đạt/không đạt về nội dung ảnh.")
+    L.append("")
     for clip, rows in clips.items():
         names_c = []
         for sid, b in rows:
@@ -163,7 +166,8 @@ def main():
         L.append("")
         for nm in names_c:
             shots = sorted({s for c, s in use[nm] if c == clip})
-            L.append("- `%s`  ← %s" % (nm, ", ".join(shots)))
+            ok = os.path.exists(os.path.join(OUT, nm + ".png"))
+            L.append("- %s `%s`  ← %s" % ("✅" if ok else "⏳", nm, ", ".join(shots)))
         L.append("")
     L.append("## Đối chiếu nguồn")
     L.append("")

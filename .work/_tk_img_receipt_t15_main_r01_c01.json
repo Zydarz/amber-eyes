@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471827296334104",
+   "file_name": "tk15_jodi_arias_a2_07_desert.jpg"
+  },
+  {
+   "node_id": "471827010871404",
+   "file_name": "tk15_b54_jodi_arias_a5_08_arizona.jpg"
+  },
+  {
+   "node_id": "471827055567073",
+   "file_name": "tk15_interstate_highway_gas_stop_midnight.jpg"
+  },
+  {
+   "node_id": "471827354071308",
+   "file_name": "tk15_darryl_brewer_garage_gas_cans.jpg"
+  }
+ ],
+ "failed_items": []
+}

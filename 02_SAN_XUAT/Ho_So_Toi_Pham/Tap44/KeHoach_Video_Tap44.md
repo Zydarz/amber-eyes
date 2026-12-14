@@ -39,3 +39,35 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+---
+
+## Dựng video 11/12/2026 (VI/EN/JA)
+
+- **Audio:** 3 master mp3 vốn nằm nhầm ở `Tap36*/xuat_ban/` (từ trước lần đổi số 08/12). ASR xác nhận đây là nội dung Kinkel ⇒ đã chuyển sang `Tap44*/xuat_ban/Tap44*_master.mp3`. Intro music box đã được vá (A11 #207); bản gốc lưu ở `.work/_cu/intro_fix_t35_t36_20261211/` (tên file cũ Tap36*).
+- **Shots:** `map_shot_anh.py --check 44` ĐẠT (231 shot, 0 lỗi) ⇒ `--shots 44 --lang vi|en|ja --endcard t44_a5_34_closed_dossier_amber_light_in_darkness_final` (232 shot) + chữ thẻ kết `.work/_patch_endcard_t44.py`. Thẻ kết mượn ảnh của shot cuối 5-231 (giống Tập 35).
+- **H24:** chưa có stems thật ⇒ dùng `make_pseudo_stems.py` ⇒ ĐẠT cả 3 ngôn ngữ (chạm trần ≤ 2,9 %, độ lệch chuẩn ≥ 0,25, p95 0,90).
+- **Ảnh tĩnh:** 696/696 ảnh, 0 lỗi. Soi mẫu 16 shot VI thấy **chữ AI vẽ trên nền (H26)**: `3-099` (bảng tên xe buýt "SENCH"), `5-198` ("CONFIME COUNTY COURT"), `5-214` ("SCHOL BUS", biển số "3B 187"); bóng đèn ở thẻ kết có hình giống "$". **Người dùng chọn dựng luôn, chưa sinh lại ảnh.** Mới soi 16/232 shot.
+- **Dựng:** `.work/_render_t44.py` (4 lô × 4 worker, ~75 phút/ngôn ngữ) ⇒ ghép tiếng bằng `.work/_mux_t44.py` (giải mã mp3 → wav rồi gọi `package.mux()`, không sinh lại mô tả/thumbnail) ⇒ kiểm bằng `.work/_verify_t44.py`.
+
+| | Thời lượng mp4 / timeline | Lỗi giải mã | LUFS | TP |
+|---|---|---|---|---|
+| VI | 1946,03 / 1946,04 s | 0 | −16,6 | −4,7 dBFS |
+| EN | 1790,20 / 1790,20 s | 0 | −16,6 | −4,7 dBFS |
+| JA | 2114,00 / 2114,03 s | 0 | −16,6 | −4,7 dBFS |
+
+Đã kiểm thẻ kết (VI), logo góc dưới-phải, sóng giọng đổi hình qua 3 khung liên tiếp (`_qc_frames/` trong từng thư mục `xuat_ban`). **Chưa làm:** thumbnail, mô tả, phụ đề `.srt` (bước 10), sinh lại các nền có chữ AI.
+
+## Mô tả YouTube 11/12/2026 (viết tay, theo khung Tập 31)
+
+- File: `Tap44/xuat_ban/mo_ta.txt` (+ `Tap44/mo_ta.txt`) · `Tap44_EN/xuat_ban/description.txt` (+ `mo_ta.txt`, `description_EN.txt`) · `Tap44_JA/xuat_ban/description.txt` (+ `mo_ta.txt`, `description_JA.txt`). Bản cũ (mốc chương sai, EN/JA ghi "CASE FILE 36") lưu ở `.work/_cu/t44_desc_20261211_160826/`.
+- Độ dài: VI 4.059 · EN 4.298 · JA 1.875 ký tự (≤ 5.000). Mốc chương lấy từ câu đầu mỗi hồi trong `timeline_s*_t44.json`, lệch ≤ 0,39 s.
+- Dữ kiện chỉ lấy từ kịch bản đã duyệt; bệnh lý nêu theo giám định tại toà (K5).
+- **Nguồn (bổ sung cùng ngày, đã đối chiếu bằng tìm kiếm web):** PBS Frontline "The Killer at Thurston High" (2000) + trang phiên toà · PBS NewsHour tuyên án 10/11/1999 (thẩm phán Jack Mattison, 111 năm 8 tháng) · HuffPost 6/2021 (phỏng vấn đầu tiên, "tremendous shame and guilt", 38 tuổi) · OPB về Kinkel v. Persson (2018). Lưu ở `nguon_mo_ta.txt` / `nguon_mo_ta_EN.txt` / `nguon_mo_ta_JA.txt` (T13). Chi tiết HuffPost 2021 đã được khôi phục vì có nguồn. Độ dài sau khi thêm nguồn: **VI 4.887 · EN 4.895 · JA 2.494** ký tự.
+- ⚠ **T10: `package.py` sẽ GHI ĐÈ các file này** nếu chạy lại không có `nguon_mo_ta*.txt` — muốn sinh lại phải sao lưu trước.
+
+## Thumbnail 11/12/2026
+
+- Thêm chữ EN/JA vào khoá `thumb` của `EPISODES['44']` (`edition.py`, sao lưu `.work/_cu/edition_py_t44thumb_*`): EN "THE VOICES WITHIN / KIP KINKEL 1998" · JA "心の中の声 / キップ・キンケル 1998". Hồi quy Tập 01 giữ nguyên.
+- Sinh bằng `package.thumbnail()` riêng (không chạy cả `package.py` ⇒ mô tả không bị ghi đè): `Tap44*/xuat_ban/thumbnail.png` (1280×720) · nền `t44_a1_26_motionless_silhouette_end_of_smoky_corridor_long_coat`.
+- ⚠ Nền có **chữ AI trên các tấm bảng hai bên hành lang** (kiểu "COLLECTION CAS…"); chữ VI dài, chạm sát avatar Sói/Cáo. Chưa xử lý — chờ người dùng chọn nền khác hoặc sinh lại.

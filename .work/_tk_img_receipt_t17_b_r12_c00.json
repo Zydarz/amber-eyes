@@ -1,0 +1,23 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 3/3 succeeded",
+ "total_requested": 3,
+ "total_success": 3,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472729323581810",
+   "file_name": "tk17_infantilization_concept_baby_crib_shadow.jpg"
+  },
+  {
+   "node_id": "472730459603212",
+   "file_name": "tk17_folie_a_deux_entwined_shadows.jpg"
+  },
+  {
+   "node_id": "472729726783711",
+   "file_name": "tk17_compartmentalization_two_drawers_void.jpg"
+  }
+ ],
+ "failed_items": []
+}

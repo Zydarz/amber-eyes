@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471827361743163",
+   "file_name": "tk15_jodi_arias_a1_07_interrogation.jpg"
+  },
+  {
+   "node_id": "471827488510175",
+   "file_name": "tk15_jodi_arias_a1_09_arizona.jpg"
+  },
+  {
+   "node_id": "471827281621363",
+   "file_name": "tk15_jodi_arias_a1_11_camera.jpg"
+  },
+  {
+   "node_id": "471827808813120",
+   "file_name": "tk15_cancun_plane_tickets_unopened_mail.jpg"
+  }
+ ],
+ "failed_items": []
+}

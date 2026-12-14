@@ -1,0 +1,27 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 4/4 succeeded",
+ "total_requested": 4,
+ "total_success": 4,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "472158810824811",
+   "file_name": "tk16_a1_c09_freezing_corridor_silent_mansion.jpg"
+  },
+  {
+   "node_id": "472159749509184",
+   "file_name": "tk16_a1_c10_ballroom_sleeping_bags_tiffany_skylight.jpg"
+  },
+  {
+   "node_id": "472159739334728",
+   "file_name": "tk16_breeze_knoll_grand_ballroom_empty.jpg"
+  },
+  {
+   "node_id": "472159186882652",
+   "file_name": "tk16_a1_c12_chevrolet_impala_abandoned_airport.jpg"
+  }
+ ],
+ "failed_items": []
+}

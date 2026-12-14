@@ -190,7 +190,8 @@ def have_count():
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    batch = int(sys.argv[1]) if len(sys.argv) > 1 else 4
+    batch_max = int(sys.argv[1]) if len(sys.argv) > 1 else 4
+    batch = batch_max
     wait = int(sys.argv[2]) if len(sys.argv) > 2 else 600
     total = len(PAIRS)
     round_no = 0
@@ -225,9 +226,10 @@ def main():
             for it in fail[:6]:
                 print("    FAIL %s" % str(it.get("error_msg", it))[:250], flush=True)
             download(items)
-            # neu batch thoi -> thu lai batch lon hon (dung het credit)
-            if fail and batch < 10:
-                batch = min(10, batch + 1)
+            # allowance da mo lai -> khoi phuc batch toi da (dung het credit dot)
+            if batch < batch_max and not fail:
+                batch = batch_max
+                print("   allowance ok -> khoi phuc batch %d" % batch, flush=True)
             i += batch
             time.sleep(2)
 
