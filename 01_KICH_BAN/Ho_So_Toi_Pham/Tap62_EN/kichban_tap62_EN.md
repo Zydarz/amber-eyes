@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 55: THE ADRIAN LIM FILE — THE TOA PAYOH MEDIUM & MICRO-CULT DYNAMICS IN AN HDB FLAT
+# DETAILED SCRIPT EPISODE 62: THE ADRIAN LIM FILE — THE TOA PAYOH MEDIUM & MICRO-CULT DYNAMICS IN AN HDB FLAT
 * **Topic:** The ritual child murders in Toa Payoh, Singapore, 1981; a self-styled medium manipulates two women to commit horrifying domestic atrocities.
 * **Psychological Themes:** Micro-Cult Dynamics; Psychological manipulation through fear and supernatural dread (Gaslighting & Brainwashing); Shared psychotic disorder (Folie à Trois); The true nature of repentance and the final smile on the scaffold.
 * **Estimated Runtime:** 28 – 32 minutes

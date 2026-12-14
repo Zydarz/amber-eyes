@@ -1,4 +1,4 @@
-# PRODUCTION PLAN EPISODE 33 (EN)
+# PRODUCTION PLAN EPISODE 38 (EN)
 
 Case: Aileen Wuornos
 Standard: Amber Eyes 4-Language Pipeline

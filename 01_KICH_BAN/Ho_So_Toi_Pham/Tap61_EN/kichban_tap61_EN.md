@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 44: THE PHANTOM OF HEILBRONN — THE INVISIBLE KILLER & THE LESSON OF FORENSIC CONTAMINATION
+# DETAILED SCRIPT EPISODE 61: THE PHANTOM OF HEILBRONN — THE INVISIBLE KILLER & THE LESSON OF FORENSIC CONTAMINATION
 
 * **Topic:** The sixteen-year international manhunt for an elusive female phantom whose DNA linked forty crime scenes across Germany, Austria, and France (1993–2009).
 * **Psychological Themes:** Confirmation Bias in criminal investigations, Tunnel Vision, Uncritical Technological Deference, Sunk Cost Fallacy, and the Psychology of Institutional Remorse.

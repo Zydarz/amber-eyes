@@ -8,7 +8,7 @@
 
 | Item | Standard Configuration (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 46: Case File Rosemary Ndlovu — THE GREED OF A POLICE SERGEANT & BLOOD-STAINED INSURANCE CONTRACTS |
+| **Episode Title** | Episode 53: Case File Rosemary Ndlovu — THE GREED OF A POLICE SERGEANT & BLOOD-STAINED INSURANCE CONTRACTS |
 | **Format** | Narrator-led Investigative Documentary – The **Host** leads the central narrative spine, orchestrating emotion and seamlessly introducing professional perspectives (Investigator, Psychologist, Ordinary Person) at key dramatic junctures. |
 | **Estimated Runtime** | 28 – 32 minutes (5 acts + atmospheric transitions) |
 | **Recommended BGM** | Oppressive Dark Ambient, slow heartbeat pulses, sorrowful solo cello, chilling minimalist piano over ominous sub-bass drones, concluding with warm philosophical piano. Levels: -26dB under speech, rising to -14dB at scene transitions. |

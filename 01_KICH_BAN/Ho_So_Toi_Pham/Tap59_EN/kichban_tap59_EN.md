@@ -1,5 +1,5 @@
 # CRIMINAL PSYCHOLOGY AUDIO / PODCAST SCRIPT
-**EPISODE 49:** THE PEDRO LÓPEZ DOSSIER — THE FRACTURES OF LA VIOLENCIA & BORDER MANIPULATION
+**EPISODE 59:** THE PEDRO LÓPEZ DOSSIER — THE FRACTURES OF LA VIOLENCIA & BORDER MANIPULATION
 **THEME:** 10 Psychological Indicators Ecosystem, Malignant Narcissism, Compensatory Omnipotence Fantasy, Indigenous Societal Blindspots, and the Paradox of Remorse.
 **STANDARD:** Amber Eyes A2c / K10 Standard & YouTube Safe Guidelines (Rule V9).
 
@@ -9,7 +9,7 @@
 
 | Item | Specification |
 | :--- | :--- |
-| **Episode Title** | Episode 49: The Pedro Alonso López Dossier — The Fractures of La Violencia & The Monster of the Andes |
+| **Episode Title** | Episode 59: The Pedro Alonso López Dossier — The Fractures of La Violencia & The Monster of the Andes |
 | **Format** | Investigative Criminal Psychology Documentary (Narrator-led Documentary). Host anchors the core narrative, historical context, and behavioral synthesis (~46%), Investigator details forensic geography, signature vs MO, and undercover sting (~25%), Psychologist decodes trauma etiology, absence of moral remorse, and victimology (~22%), Witnesses provide raw authentic human impact (~7%). |
 | **Target Duration** | 26:00 – 28:00 (~1,600 seconds) |
 | **Cast Configuration** | - **Host (Owl):** Deep, warm, authoritative, reflective.<br>- **Investigator (Wolf):** Cold, analytical, experienced, resolute.<br>- **Psychologist (Fox):** Insightful, calm, scholarly, objective.<br>- **Civilians (Sheep / Cat):** N1 (Otavalo Indigenous Mother - Act 1), N2 (Ambato Market Merchant - Act 4). |

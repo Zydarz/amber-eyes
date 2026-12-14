@@ -7,7 +7,7 @@
 
 | Item | Standard Configuration (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Ep. 57: CHARLES SOBHRAJ – The Serpent of the Hippie Trail & Master of Parasitic Charm |
+| **Episode Title** | Ep. 49: CHARLES SOBHRAJ – The Serpent of the Hippie Trail & Master of Parasitic Charm |
 | **Format** | Narrator-led Investigative Documentary – The **Host** leads the central narrative spine, orchestrating emotional tension and introducing professional angles (Investigator, Psychologist, Ordinary Person) at key turning points. |
 | **Estimated Duration** | 24 – 27 minutes (5 acts + atmospheric audio transitions) |
 | **Suggested BGM** | Dark Ambient, somber Solo Cello, chilling Minimalist Piano, and suffocating Sub-bass drone. |

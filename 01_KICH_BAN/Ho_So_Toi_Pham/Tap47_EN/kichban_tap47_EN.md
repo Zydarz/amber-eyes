@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 54: THE XINZHUANG CEMENT TOMB FILE — ACCUMULATED DOMESTIC HATRED & THE BEDROOM GRAVE
+# DETAILED SCRIPT EPISODE 47: THE XINZHUANG CEMENT TOMB FILE — ACCUMULATED DOMESTIC HATRED & THE BEDROOM GRAVE
 * **Topic:** Inherited apartment dispute in New Taipei City, Taiwan, 2018; sister-in-law murders sister-in-law and encases her body in a concrete tomb inside the bedroom.
 * **Psychological Themes:** Explosion of passive-aggressive hostility after 15 years of chronic suppression; Psychological denial via the cement tomb; Passive bystander husband syndrome; The true nature of courtroom remorse.
 * **Estimated Runtime:** 28 – 32 minutes

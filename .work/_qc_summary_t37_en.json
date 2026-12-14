@@ -1,0 +1,25 @@
+{
+ "episode": "37",
+ "lang": "en",
+ "sentences": 234,
+ "cer_median": 0.0,
+ "cer_mean": 1.162,
+ "cer_max": 13.675,
+ "cer_trigger_pct": 2.0,
+ "utmos_mean": 3.366,
+ "utmos_min": 1.676,
+ "utmos_max": 4.075,
+ "f0_medians": {
+  "H": 114.7,
+  "D": 102.1,
+  "N1": 129.7,
+  "C": 196.7,
+  "N2": 296.3
+ },
+ "timeline_total": 1847.91,
+ "pause_median": 0.85,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "3.7"
+}

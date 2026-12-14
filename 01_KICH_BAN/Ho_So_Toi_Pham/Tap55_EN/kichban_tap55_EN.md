@@ -8,7 +8,7 @@
 
 | Item | Standard Configuration (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 43: The Vampire of Dusseldorf — Weimar Era & Foundations of Criminal Psychoanalysis (The Peter Kurten Case) |
+| **Episode Title** | Episode 55: The Vampire of Dusseldorf — Weimar Era & Foundations of Criminal Psychoanalysis (The Peter Kurten Case) |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the central narrative spine, connecting Weimar historical context, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 26 – 30 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |

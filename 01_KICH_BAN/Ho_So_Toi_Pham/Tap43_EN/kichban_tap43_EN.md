@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 48: The Patricide of São Paulo — Tears of Deceit & The Mask of Remorse (The Suzane von Richthofen Case) |
+| **Episode Title** | Episode 43: The Patricide of São Paulo — Tears of Deceit & The Mask of Remorse (The Suzane von Richthofen Case) |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical data, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 28 – 32 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |

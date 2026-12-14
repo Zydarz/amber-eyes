@@ -161486,5 +161486,71 @@
   "prompt": null,
   "dieu_khoan": "chỉ chứa tài sản đã khai báo quyền sử dụng ở các dòng provenance phía trên",
   "kiem_tra_thuong_mai": true
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/Tap36_master.mp3",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt · 237 câu · 2234.6s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36/xuat_ban/Tap36_master.wav",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Việt · 237 câu · 2234.6s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/Tap36_EN_master.mp3",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh · 237 câu · 2158.3s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_EN/xuat_ban/Tap36_EN_master.wav",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Anh · 237 câu · 2158.3s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/Tap36_JA_master.mp3",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật · 237 câu · 2569.6s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap36_JA/xuat_ban/Tap36_JA_master.wav",
+  "loai": "master audio Tập 36 — Quái Vật Florence (Ý, 1968–1985) · Tiếng Nhật · 237 câu · 2569.6s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · dựng lại 12/12/2026: thêm take sửa đầu câu EN/JA (variant 11-12, chỉ nhận take qua qc_head_gate + M3b), trộn bằng build_audio3.py có nhạc intro kênh (A17), cổng sau trộn pause/voice_gap/intro/wave ĐẠT",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-12",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
  }
 ]

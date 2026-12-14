@@ -7,7 +7,7 @@
 
 | Item | Standard Configuration (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Ep. 56: MONA FANDEY – The Enigmatic Gallows Smile & Dark Political Sorcery |
+| **Episode Title** | Ep. 66: MONA FANDEY – The Enigmatic Gallows Smile & Dark Political Sorcery |
 | **Format** | Narrator-led Investigative Documentary – The **Host** leads the central narrative spine, orchestrating emotional tension and introducing professional angles (Investigator, Psychologist, Ordinary Person) at key turning points. |
 | **Estimated Duration** | 24 – 27 minutes (5 acts + atmospheric audio transitions) |
 | **Suggested BGM** | Dark Ambient, somber Solo Cello, chilling Minimalist Piano, and suffocating Sub-bass drone. |

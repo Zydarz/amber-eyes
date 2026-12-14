@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 50: THE GARANHUNS TRIO DOSSIER — POPULATION PURIFICATION DELUSION & FAMILY CULT TRAGEDY
+# DETAILED SCRIPT EPISODE 56: THE GARANHUNS TRIO DOSSIER — POPULATION PURIFICATION DELUSION & FAMILY CULT TRAGEDY
 
 * **Topic:** A small-scale purification cult of three individuals in Brazil manipulating and murdering vulnerable victims.
 * **Psychological Focus:** Shared Psychotic Disorder (Folie à Trois), Sectarian Salvation Delusions, Internal Power Manipulation, and Deconstructing the Co-conspirator's Remorse Mechanism.

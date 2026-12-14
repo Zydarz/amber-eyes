@@ -1,4 +1,4 @@
-# DETAILED SCRIPT EPISODE 51: THE JUANA BARRAZA CASE — THE LUCHA LIBRE WRESTLER & VENGEANCE AGAINST THE MOTHER
+# DETAILED SCRIPT EPISODE 65: THE JUANA BARRAZA CASE — THE LUCHA LIBRE WRESTLER & VENGEANCE AGAINST THE MOTHER
 
 * **Subject:** Female Lucha Libre wrestler in Mexico City impersonating social healthcare workers to murder dozens of elderly women living alone.
 * **Psychological Core:** Psychological Projection of hatred toward an abusive, alcoholic mother onto elderly women; Dissociation and Narcissistic Collapse; The accomplice's profit-driven mindset and the mechanics of remorse.

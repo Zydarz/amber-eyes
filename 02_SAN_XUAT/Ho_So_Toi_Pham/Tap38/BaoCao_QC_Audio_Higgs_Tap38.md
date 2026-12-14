@@ -1,45 +1,7 @@
-# BÁO CÁO QC AUDIO HIGGS V3 — TẬP 38 (VI / EN / JA)
+# BÁO CÁO QC AUDIO HIGGS V3 — TẬP 38 (Aileen Wuornos)
 
-Kiểm định độc lập bằng **Whisper Base (CER)** và **UTMOSv2 (MOS, device='cpu')**.
+**Trạng thái (14/12/2026): CHƯA CÓ AUDIO HỢP LỆ — chờ sinh lại.**
 
-| Ngôn ngữ | Số câu | CER trung bình | Câu CER > 2% | UTMOS trung bình | UTMOS min | UTMOS max |
-|---|---:|---:|---:|---:|---:|---:|
-| **VI** | 240 | 16.34% | 236 | 2.588 | 1.450 | 3.546 |
-| **EN** | 240 | 70.80% | 240 | 2.992 | 2.032 | 3.548 |
-| **JA** | 240 | 23.05% | 238 | 2.983 | 1.948 | 3.916 |
+Bản báo cáo trước (13/12/2026) đo audio của vụ án **Natascha Kampusch** (kịch bản Tập 33 bị nạp nhầm vào Tập 38). Người dùng chốt Tập 38 = **Aileen Wuornos**; toàn bộ audio, timeline, manifest, stems, SRT của bản Kampusch đã dời vào `.work/_cu/t38_kampusch_old_20261214/` (không xoá).
 
-## VI — Top câu CER > 2% (236/240)
-- `1.10#5` (D): 68.35%
-- `3.04#1` (H): 57.02%
-- `3.05#7` (D): 47.62%
-- `4.07#1` (H): 42.47%
-- `1.04#1` (H): 42.11%
-- `3.05#1` (D): 41.91%
-- `3.02#2` (H): 39.72%
-- `4.05#1` (N2): 37.5%
-- `3.04#2` (H): 34.91%
-- `4.03#7` (D): 33.91%
-
-## EN — Top câu CER > 2% (240/240)
-- `5.02#6` (H): 115.75%
-- `1.10#5` (D): 107.19%
-- `1.10#7` (D): 104.2%
-- `2.06#5` (C): 100.0%
-- `2.08#6` (D): 100.0%
-- `4.09#3` (C): 100.0%
-- `5.03#1` (C): 98.51%
-- `1.10#6` (D): 97.84%
-- `4.09#9` (C): 97.27%
-- `2.06#4` (C): 96.83%
-
-## JA — Top câu CER > 2% (238/240)
-- `1.04#1` (H): 50.0%
-- `4.04#3` (H): 50.0%
-- `5.03#1` (C): 50.0%
-- `3.06#3` (H): 48.08%
-- `2.02#1` (H): 45.83%
-- `1.09#3` (H): 45.65%
-- `1.06#4` (H): 44.9%
-- `3.06#1` (H): 43.75%
-- `3.09#6` (C): 43.4%
-- `3.08#1` (H): 42.22%
+Cần làm khi sinh lại: `generate_higgs_prod_t38.py` (VI/EN/JA) → `qc_pause_gate` · `qc_voice_sentence` · `qc_voice_gap` · `qc_head_gate --tail` · `qc_intro_gate` · `qc_wave_gate` (A13/A14/A17/H24). Số câu mới: **VI 218 · EN 216 · JA 232**. Vai N: 1.07 N1 · 2.06 N2 · 4.05 N2 · 5.03 N1 (xem `KeHoach_Video_Tap38.md` mục B4).

@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 32: Ted Bundy — The Trap of Compassion & The Illusion of Absolute Control |
+| **Episode Title** | Episode 40: Ted Bundy — The Trap of Compassion & The Illusion of Absolute Control |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting historical data, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 28 – 32 minutes (5 narrative acts + dramatic audio transitions) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Violin, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |
@@ -288,7 +288,8 @@ He wept not for the vibrant young women whose futures he brutally stole.
 He wept solely for himself—mourning the brilliant, grandiose self-concept that was about to be obliterated upon the electric chair.
 His piecemeal disclosures of unsolved homicide sites were offered strictly as bargaining chips in an attempt to trade information for temporary stays of execution.
 He treated human remains as commercial assets to barter for another week of biological existence, calculating and transactional to the very end.
-When he realized death was biologically inevitable, he immediately defaulted to “Externalization”, blaming violent pornography for corrupting his nature.
+When he realized death was biologically inevitable, he immediately defaulted to “Externalization”.
+He blamed violent pornography for corrupting his nature.
 He sat before Dr. James Dobson’s camera, portraying himself as a tragic victim corrupted by societal decadence.
 He sought to pose as a tragic martyr of societal malaise until his final moments, attempting to salvage the tattered remnants of his narcissistic persona.
 It was the ultimate intellectualized rationalization of a psyche incapable of moral accountability.

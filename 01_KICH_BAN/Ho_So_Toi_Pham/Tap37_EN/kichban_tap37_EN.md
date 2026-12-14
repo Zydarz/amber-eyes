@@ -8,7 +8,7 @@
 
 | Category | Standard Setup for Audio Episode (Host-Driven Documentary) |
 | :--- | :--- |
-| **Episode Title** | Episode 35: The Nguyen Duc Anh Dossier — When Obsessive Love Turns Lethal, Displaced Aggression & The Anatomy of Overkill |
+| **Episode Title** | Episode 37: The Nguyen Duc Anh Dossier — When Obsessive Love Turns Lethal, Displaced Aggression & The Anatomy of Overkill |
 | **Format** | Investigative Documentary Podcast (Narrator-led Documentary) – The **Host** maintains the narrative backbone, connecting legal findings, regulating emotional pacing, and bringing in specialized perspectives (Investigator, Forensic Psychologist, Ordinary Person) at precise dramatic beats according to the 10 Psychological Indicators. |
 | **Estimated Total Duration** | 30 – 34 minutes (~221 dialogue sentences) |
 | **Suggested Background Music (BGM)** | Suffocating Dark Ambient, Somber Solo Cello, Minimalist Piano blended with chilling Electronic Drone, Harrowing Courtroom Tension, and Warm Piano for solemn reflection. Volume: -26dB under narration, rising to -14dB at scene transitions. |
@@ -183,7 +183,8 @@ It was nearly four o'clock in the morning when Mr. Quang heard anomalous rustlin
 Emerging from his bedroom, Mr. Quang was confronted by an armed stranger wielding a lethal weapon in the dim light.
 Before he could speak, the intruder lunged forward, launching a savage and relentless physical assault.
 Despite sustaining thirty-one deep knife wounds resulting in catastrophic bodily injury evaluated at seventy-six percent disability, the brave father fought back valiantly, shouting loudly to alert his wife and children to escape.
-That father's extraordinary bravery stalled the attacker's advance for several critical seconds, allowing Mr. Quang to escape into the street to cry for help.
+That father's extraordinary bravery stalled the attacker's advance for several critical seconds.
+Mr. Quang was able to escape into the street to cry for help.
 Yet the cold-blooded assailant turned back inside, locked the exterior gate, and stormed directly into the rear bedroom.
 Inside, the young mother, Mrs. Ho Thi Mai, and her two innocent children—an eleven-year-old child and a one-year-old infant—were utterly defenseless.
 The perpetrator's blind fury extinguished the lives of the mother and her two children with unthinkable barbarity.
@@ -242,7 +243,7 @@ The clearest proof of this self-pitying nature was his filing of a formal appeal
 The selfish survival instinct of the narcissistic ego constantly seeks to evade death, clinging desperately to self-preservation despite having annihilated others.
 In stark contrast, the remorse experienced by his drinking companions and his former girlfriend represents true Moral Injury.
 His friends are tormented by the agonizing realization that their casual bystander complacency inadvertently facilitated an atrocity.
-They endlessly interrogate themselves: Why did we not restrain him? Why did we not notify the authorities?
+They endlessly interrogate themselves: Why did we not restrain him, and why did we not notify the authorities?
 Meanwhile, the teenage girl must bear the crushing burden of Survivor's Guilt, haunted by the irrational belief that an innocent family died in her place.
 Survivor's guilt can induce severe chronic depression and post-traumatic stress disorder spanning years.
 Those are the genuine, devastating moral wounds that continue to bleed long after the legal gavel has fallen.
