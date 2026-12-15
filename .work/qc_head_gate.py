@@ -47,6 +47,11 @@ CUT_OFFSET = 2          # ký tự đã chuẩn hoá bị mất ở đầu ⇒ C
 MIN_BLOCK = {"vi": 3, "en": 3, "ja": 2}
 MIN_TAIL = {"vi": 6, "en": 6, "ja": 4}
 LEAD_STRIP = " .…·-–—\"“”「"
+# 15/12/2026 (người dùng chốt): VI KHÔNG đo CUT đầu câu bằng Whisper. Whisper base chép sai chữ đầu tiếng Việt
+# (A15) ⇒ CUT giả ~75 % câu (T30–T40: 157–183 câu/tập), 3 vòng sinh lại ~3 giờ/tập mà vẫn còn 110–131 "lỗi";
+# nghe 15 file T40 (kể cả nhóm bị chấm tệ nhất) đều đủ chữ. VI vẫn giữ M3b (có tiếng/câm), CER, đuôi EXTRA.
+# Báo cáo: 90_LUU_TRU/BaoCao_ThuNghiem_CongDau_CTC_VI_20261215.md
+SKIP_HEAD_LANGS = {"vi"}
 
 
 def load_mod(lang):
@@ -187,12 +192,16 @@ def main():
                 r.update(verdict="CUT", why="thiếu file", offset=None)
                 rows.append(r)
                 continue
-            crop = Path(tmp) / f"{sid}.wav"
-            crop_head(p, crop)
-            frag = asr_text(model, crop, a.lang)
-            off = head_offset(mod, a.lang, it.get("text", ""), frag)
-            verdict = "UNKNOWN" if off is None else ("CUT" if off >= CUT_OFFSET else "OK")
-            r.update(verdict=verdict, offset=off, frag=frag[:120], ref=it.get("text", "")[:120])
+            if a.lang in SKIP_HEAD_LANGS:
+                off, frag, verdict = None, "", "OK"
+                r.update(verdict=verdict, head="SKIP", ref=it.get("text", "")[:120])
+            else:
+                crop = Path(tmp) / f"{sid}.wav"
+                crop_head(p, crop)
+                frag = asr_text(model, crop, a.lang)
+                off = head_offset(mod, a.lang, it.get("text", ""), frag)
+                verdict = "UNKNOWN" if off is None else ("CUT" if off >= CUT_OFFSET else "OK")
+                r.update(verdict=verdict, offset=off, frag=frag[:120], ref=it.get("text", "")[:120])
             if a.tail:
                 hyp = cached.get(sid) or asr_text(model, p, a.lang)
                 ex = tail_extra(mod, a.lang, it.get("text", ""), hyp)
@@ -206,6 +215,7 @@ def main():
     cnt = {v: sum(r["verdict"] == v for r in rows) for v in ("OK", "UNKNOWN", "CUT", "EXTRA")}
     bad = [r["id"] for r in rows if r["verdict"] in ("CUT", "EXTRA")]
     out = {"dir": str(d), "lang": a.lang, "crop_sec": CROP_SEC, "cut_offset": CUT_OFFSET,
+           "head_check": "SKIP" if a.lang in SKIP_HEAD_LANGS else "whisper",
            "tail": a.tail, "counts": cnt, "items": rows}
     (d / "qc_head_gate.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     (d / "regen_head_ids.txt").write_text("\n".join(bad) + ("\n" if bad else ""), encoding="utf-8")
