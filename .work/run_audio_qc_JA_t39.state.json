@@ -1,0 +1,3215 @@
+{
+ "done": [
+  "gen0",
+  "m3b0",
+  "asr0",
+  "head0",
+  "vong1",
+  "vong2",
+  "vong3",
+  "a16",
+  "utmos"
+ ],
+ "m3b": {
+  "1.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0027c30a2019a38b"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b995fc64299d2ac5"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c3f8579f9d834d26"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d0424f926c301e2a"
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "29cdc2309c801310"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "06e8a8a7f6b23365"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "33d1bdb97bef7311"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "585402353286b9fc"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bfd4305a1bbf9f5f"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fc85aa002b47d48a"
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aec4e3157493fdd7"
+  },
+  "1.02#12": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 9.2s / dự kiến 5.3s"
+   ],
+   "sha": "7376a1650395caa6"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d6cbc9ca07539875"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5793a4a71f808ce6"
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9568b27c645af064"
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e720453e0ccf1f69"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ae5a46fd5ccc317f"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9c3465c464821ff2"
+  },
+  "1.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a99665d97a4c652b"
+  },
+  "1.04#8": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 10.3s / dự kiến 7.1s"
+   ],
+   "sha": "e93fedc582a31a4f"
+  },
+  "1.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "523756351b3abf5b"
+  },
+  "1.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5dc7a711bdfdcefa"
+  },
+  "1.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "acd21eda3a29f484"
+  },
+  "1.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "65e229baa05bfeec"
+  },
+  "1.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e7580835b770e1b6"
+  },
+  "1.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ba13424556fc7703"
+  },
+  "1.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8ea6e05223e8e63c"
+  },
+  "1.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e9b5aa1846914624"
+  },
+  "1.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2efcf74e970165fa"
+  },
+  "1.05#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "391946a4eaffd6d2"
+  },
+  "1.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bdfa5218fd63d1c5"
+  },
+  "1.05#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "62b5f75218c35f09"
+  },
+  "1.05#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6ba773a14422f656"
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5b2e071c67d23824"
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aad561cebf46b9dc"
+  },
+  "1.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fba92f521c784d2a"
+  },
+  "1.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6800708ea996edfd"
+  },
+  "1.07#5": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 9.5s / dự kiến 6.5s"
+   ],
+   "sha": "3b1f7c5ebb136db5"
+  },
+  "1.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a684acfb346267b0"
+  },
+  "1.07#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e235f6a62e7db355"
+  },
+  "1.07#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "74931261f20720cb"
+  },
+  "1.07#9": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 9.6s / dự kiến 6.5s"
+   ],
+   "sha": "3eae5c2e4d049d40"
+  },
+  "1.07#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a8d913c76382feb4"
+  },
+  "1.07#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9989bcb6bc607e64"
+  },
+  "1.07#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cc7386fb5f6d864f"
+  },
+  "1.07#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b335491b3ecc9ab5"
+  },
+  "1.07#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9436d6f1fecf670d"
+  },
+  "1.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3305086cbb3ce227"
+  },
+  "1.08#2": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 8.5s / dự kiến 5.3s"
+   ],
+   "sha": "7e732e6e497defcc"
+  },
+  "1.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "58cee29980e9f089"
+  },
+  "1.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "699f996e95aea571"
+  },
+  "1.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "29109dab9a9560f7"
+  },
+  "1.08#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9ce0d55b47db4170"
+  },
+  "2.02#1": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 9.8s / dự kiến 5.3s"
+   ],
+   "sha": "95ae053906aa2e8b"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e696fa4471977c99"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "943b6d3fa041453d"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3dc54111c6ae83d6"
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "46b6dcb8956634b6"
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8be279d3219b4861"
+  },
+  "2.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "325c39dd4091d67d"
+  },
+  "2.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0d4f7ae5e6f5a73"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "169f16c117bed1c8"
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f68796bd01c069e9"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9816c47cf2d51632"
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1e941b3003a409c0"
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3f63892621018813"
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2dc075faf3a78b7e"
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aa06f058e40b4f8d"
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b9327bd88822a8e1"
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8f388495e6875c32"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "571f48d2bdf13a6a"
+  },
+  "2.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5f29b841117ecd84"
+  },
+  "2.04#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c778d966150bd5c8"
+  },
+  "2.04#13": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 14.3s / dự kiến 10.8s"
+   ],
+   "sha": "3ae38cfb6f64741d"
+  },
+  "2.04#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "27b91c1d8e018154"
+  },
+  "2.04#15": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "59f3f7ba891562fe"
+  },
+  "2.04#16": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "80d85c5bb576379b"
+  },
+  "2.04#17": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d145acf231d72529"
+  },
+  "2.04#18": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a2c3f389a2b99dca"
+  },
+  "2.04#19": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 10.8s / dự kiến 5.4s"
+   ],
+   "sha": "792e3947ffb1e713"
+  },
+  "2.04#20": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "10cf5a2358c01754"
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9b07a385bcf9f662"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aab6b1a4ed15f9df"
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a07f6cb62c7499ba"
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "03356afbd83ca488"
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3fd32d31bdeadae6"
+  },
+  "2.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c8d2e0f749098cd3"
+  },
+  "2.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6b3986e71f07359e"
+  },
+  "2.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "035e2a772485ff12"
+  },
+  "2.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9160d731aa852640"
+  },
+  "2.05#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9e73f1d8a5b79b01"
+  },
+  "2.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cd5fad04823f8dc7"
+  },
+  "2.05#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5e256e6edef72a77"
+  },
+  "2.05#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "544bbaf3370c4d68"
+  },
+  "2.05#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6a57860f2e71e967"
+  },
+  "2.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0ad4e476c81fca38"
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "829e534dd4190e81"
+  },
+  "2.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "44eb985c5e98805e"
+  },
+  "2.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "54e459015472cdd5"
+  },
+  "2.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c22a00f88b077d60"
+  },
+  "2.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f67fac3d1d1521e5"
+  },
+  "2.06#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2e0b2a9e2898cc82"
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3a5c4fabbbcedaa1"
+  },
+  "2.06#9": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 7.1s / dự kiến 3.2s"
+   ],
+   "sha": "c13b47a291f1e30c"
+  },
+  "2.06#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f4916deb772bfb0e"
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d2436096de2ba9e0"
+  },
+  "2.06#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7e3bc6af1539bdae"
+  },
+  "2.06#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "86e0e4ab81973c64"
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "49397cdc4aeaddbe"
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7cd6d01b83b3a145"
+  },
+  "2.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6f080396de6c20a8"
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a53e2c4b3d00e845"
+  },
+  "2.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1a3f707baa2950f1"
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "716f948e509fed09"
+  },
+  "3.02#2": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 10.3s / dự kiến 5.3s"
+   ],
+   "sha": "671fdeea10b7a407"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9e93b8a1c955b5e3"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6bdc6811bf149334"
+  },
+  "3.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c7801a05de1d78c7"
+  },
+  "3.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e11583a77082d47b"
+  },
+  "3.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7f80f7100277888f"
+  },
+  "3.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "61ab152dc0ec8a4b"
+  },
+  "3.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "861f20f93a7e3856"
+  },
+  "3.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "05434079deeaed39"
+  },
+  "3.02#11": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 7.0s / dự kiến 2.7s"
+   ],
+   "sha": "63ac4d69b6c81753"
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "729d1b5e47d2363b"
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c834640e933389bb"
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ef6aec0a1dce610a"
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5d313c6adbab0d2c"
+  },
+  "3.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8b9b7c35dce5cf85"
+  },
+  "3.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "00dccde540376205"
+  },
+  "3.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8067cdd02142f3a0"
+  },
+  "3.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ec6f061183252307"
+  },
+  "3.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6d26640850339cd7"
+  },
+  "3.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4d20fa2f4c778c47"
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a1d14e9402ad206d"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bbc3627cb9a050b7"
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3d15a5379cc47b0c"
+  },
+  "3.05#4": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 13.7s / dự kiến 10.6s"
+   ],
+   "sha": "4239bfa5d6c0569e"
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e8046d743a9b01ba"
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e6df2cf6c5960696"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "06ac52abc0d53f08"
+  },
+  "3.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "81e32bcc35a0281b"
+  },
+  "3.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "84d5597fd906741a"
+  },
+  "3.05#10": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 8.4s / dự kiến 5.3s"
+   ],
+   "sha": "da4e80c7f2e02405"
+  },
+  "3.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a3b75512350a4f42"
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "65f7bc121e27d9ea"
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "470a80e7cc52618f"
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a4e56743722d34c8"
+  },
+  "3.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "00cff0e42d0fa02f"
+  },
+  "3.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "88f93c6d8046680d"
+  },
+  "3.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9c35dd163d1a5f12"
+  },
+  "3.06#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4f7a8ed27f01481d"
+  },
+  "3.06#8": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 15.0s / dự kiến 9.7s"
+   ],
+   "sha": "2a3669fb733c9907"
+  },
+  "3.06#9": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 13.3s / dự kiến 9.7s"
+   ],
+   "sha": "939b7f22785a1f81"
+  },
+  "3.06#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "862fd0eeb7209da8"
+  },
+  "3.06#11": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 6.3s / dự kiến 3.2s"
+   ],
+   "sha": "7b51e6170eb9894e"
+  },
+  "3.06#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7341c78c5231179a"
+  },
+  "3.06#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "588598b654dd2779"
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c25f30544cd78503"
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "678a9dd18a7e212b"
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e1c90e03be7d6b19"
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3b07ed6fef655883"
+  },
+  "3.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "33ab4934318ae855"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e38c7586c31e2fb2"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6b29683a2c0c543c"
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0994c9523ad593ca"
+  },
+  "4.02#4": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 12.3s / dự kiến 8.0s"
+   ],
+   "sha": "716c7b38bf197cff"
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d616f70318a301e7"
+  },
+  "4.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7cf0c92a13d29a04"
+  },
+  "4.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "948af88e1ccdf3fa"
+  },
+  "4.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "82e399607194d017"
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d6a03276cf1d9da3"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2f988f4b9544b8cf"
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "69632010afbd6ffa"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2a24ba6ce1a4922c"
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "841c20965836afab"
+  },
+  "4.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dcd50671b1c6a43c"
+  },
+  "4.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8fcff1907483d608"
+  },
+  "4.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aa874cef2a3ad793"
+  },
+  "4.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "86c32486921a7cd0"
+  },
+  "4.04#10": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 10.1s / dự kiến 6.5s"
+   ],
+   "sha": "d954d20fccb0f941"
+  },
+  "4.04#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9a4e782d41770282"
+  },
+  "4.04#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ec2122f73ef26eb0"
+  },
+  "4.04#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e6184f96e4ab718a"
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3da2cf0ce23c2eca"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b9a80cc5c63ca141"
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b9999ce66f1d1917"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "673a2f5732db95a0"
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ad2c4b247fa15d97"
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5f228bab71395f0c"
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "08471a1604705f99"
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a9a91dd776d2beb5"
+  },
+  "4.07#4": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 12.3s / dự kiến 8.1s"
+   ],
+   "sha": "ecc521f8325ba076"
+  },
+  "4.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fe064048e0ebf2b8"
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6879cbee0ea71fef"
+  },
+  "4.07#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dfe2b8791d07e041"
+  },
+  "4.07#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "be573d99d15d5d29"
+  },
+  "4.07#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9f183d3f9a51a673"
+  },
+  "4.07#10": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 11.9s / dự kiến 8.1s"
+   ],
+   "sha": "cda30d48ac6d5236"
+  },
+  "4.07#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "02d32a16d306eeb8"
+  },
+  "4.07#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5a8d1bd2c5f988b3"
+  },
+  "4.07#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d79dc307c5a08948"
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "117fccf501e8e2a2"
+  },
+  "4.08#2": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 5.0s / dự kiến 2.7s"
+   ],
+   "sha": "b51309c9758136e9"
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4f010383acfc8be7"
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "122e778b6b52f477"
+  },
+  "4.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ec82dcb40b1687a2"
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dd2c09a7020f5a84"
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b301fcb4efa8bdd8"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "19ad6643b2a6465a"
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8ff46b2c2ea0a142"
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "148a63241842693f"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "19387095b665b1c3"
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3d4929d6af244352"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c30710d81d663629"
+  },
+  "5.02#9": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 13.4s / dự kiến 8.0s"
+   ],
+   "sha": "baf36d16abe519f6"
+  },
+  "5.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a43b40b487ac6995"
+  },
+  "5.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9addd1e564dc1b64"
+  },
+  "5.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9ca697515f26fbce"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "75bd6fc3153390ce"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4b60c5438c258f37"
+  },
+  "5.03#3": {
+   "verdict": "REGEN",
+   "why": [
+    "có lời 68%"
+   ],
+   "sha": "26e4af032db12930"
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "71c9cf52cf7b2860"
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "01cab61ac5c6f63f"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "68a7c1a60fb6c412"
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3ae3b575380b5fc9"
+  },
+  "5.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "11bf41236df4c388"
+  },
+  "5.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7eb62f116c092187"
+  },
+  "5.03#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6d80f0e64e8dbb30"
+  },
+  "5.03#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "64ae12b42de82a83"
+  },
+  "5.03#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "891aa9af4afeea83"
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1fc62325e435053b"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5ade22197b63c05e"
+  },
+  "5.04#3": {
+   "verdict": "TRIMMED",
+   "why": [
+    "câm đầu 0.7s · đuôi 0.0s"
+   ],
+   "sha": "c35fc035f4ab5593"
+  },
+  "5.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ad69dc0b277749d7"
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "00c69154f5c68452"
+  },
+  "5.04#6": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 9.2s / dự kiến 5.3s"
+   ],
+   "sha": "1dfc905b2704b101"
+  },
+  "5.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "78fbb93069985ef3"
+  },
+  "5.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f1b3c78bc1408838"
+  },
+  "5.04#9": {
+   "verdict": "REGEN",
+   "why": [
+    "có lời 69%"
+   ],
+   "sha": "d7e210aeefe831d6"
+  }
+ },
+ "head": {
+  "1.02#1": {
+   "verdict": "CUT",
+   "offset": 9,
+   "frag": "アンバーアイズの犯罪心理学分析の"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "本日は現代市においてもっともっと"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これは単なる1990年代行"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この記録の背後には 人格のだらく"
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この事件は冷革な殺人犯に対する"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "一人とは連続殺人反と聞くと"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、この一連の秘訳を専用したの"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "全ては1990年代初"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "当時のナオロンジーは19歳、タンス"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "名門の支判学校を卒業した彼女は"
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "家族や同僚、そして保護者たちのメニューは"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女が闇へと天落する前の本来"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "当時、小学校でのラオロンジーは、もう"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は、愛強のある笑顔と住んだ声を持ち"
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "生徒たちも一文字一文字を優しく"
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "当時家庭の事情で大理事業を頼まれても"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "職員職者の誰もが彼女はやだてせ"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "あれほど共用のある女性が目の前の影"
+  },
+  "1.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女が突然退職し、地元の有名な"
+  },
+  "1.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "私たちはてっきり若い先生が悪いよとく"
+  },
+  "1.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、小学校教師の真っ白なブラウス"
+  },
+  "1.05#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "まずかな教師の給料と毎日同じ"
+  },
+  "1.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1993年、ユージンの"
+  },
+  "1.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "当時のファズウィンは彼女よりちょうど10"
+  },
+  "1.05#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは、合統や防庫の前回で何年も"
+  },
+  "1.05#6": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "あていのあと、その新しい男は"
+  },
+  "1.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "見せかけの花やかさ、反抗的で"
+  },
+  "1.05#8": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "その上は男が雪のように金を使う様子"
+  },
+  "1.05#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1995年、ファズウインガス"
+  },
+  "1.05#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これこそが社会動作からのか"
+  },
+  "1.05#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "家族は何度も引き止め、まっとな道に"
+  },
+  "1.05#12": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "のじわ自由という現象の呼び声に"
+  },
+  "1.05#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この優害な陰力のメカニズムを"
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "切りつただしい散敵な女性教師と"
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "アオロンジーにとって 伝統的なカッ"
+  },
+  "1.07#3": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は、洗剤的な事故愛性パ"
+  },
+  "1.07#4": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "はずういんは、払いる社会のルール"
+  },
+  "1.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼の存大なタイドは彼女の中"
+  },
+  "1.07#6": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は彼の中に苦労して働き、"
+  },
+  "1.07#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "一方、ファズウインの側から見れば"
+  },
+  "1.07#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "さらに重要なのは彼がラ..."
+  },
+  "1.07#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それは、アライルエモノの警戒心を"
+  },
+  "1.07#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "精神医学において、これは。"
+  },
+  "1.07#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この動命において、はずうんは"
+  },
+  "1.07#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2人は輝のエゴが相手の残"
+  },
+  "1.07#13": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は後に水から視聴したよう"
+  },
+  "1.07#14": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "最初の打きょうは、またたくまにじは"
+  },
+  "1.08#1": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "野年の誕生日パーティーでの運命的な出会いが"
+  },
+  "1.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "正反対の画面をかぶった2人"
+  },
+  "1.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1人は残人差と無防差を持ち、ためら"
+  },
+  "1.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "もう一人はリボートタクミナ話術"
+  },
+  "1.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2人が足を踏み入れた大都市に夜"
+  },
+  "1.08#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "そして最初の絵物たちは自分たちが"
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1996年から"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼らの手口は完璧で生きのあった方"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "新しい年に到着するたび ラオロン"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "甘い微妻と優しい声、そして上"
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "安全な信頼を勝ち取った後、彼女は"
+  },
+  "2.02#6": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "補儀の準備から、場所の選定"
+  },
+  "2.02#7": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれらは、外見の魅力を、エモノのボ…"
+  },
+  "2.02#8": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "男性、運賞、上手"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1996年しかつ"
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "アオロンジーは、チェンジアという規模を"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "ここで、ファズウインが現れ"
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それだけでは明日らず、二人は"
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "そして、被害者の自宅で"
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "二人は家の中を熟まなくぶっそく"
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1997年JR月"
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2人の被害者は何時間にも渡"
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "元気には予禁通常、金工カード"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1998年の夏"
+  },
+  "2.04#11": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Azu-inは、きょうきで踊して"
+  },
+  "2.04#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "その間ずっと ラオロンジーは"
+  },
+  "2.04#13": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "台湾なことに、リュウシの積まが"
+  },
+  "2.04#14": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "アンギャクサが超点に足したのは"
+  },
+  "2.04#15": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "青ロンジーは、シェンリン中という気持ちです。"
+  },
+  "2.04#16": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "総項路の尺屋に印象さそういこう"
+  },
+  "2.04#17": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "因子が、二人の本気度を疑う態度"
+  },
+  "2.04#18": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは市場へ行ってルジョンミンというま"
+  },
+  "2.04#19": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この冷刻な講義は被害者の成績"
+  },
+  "2.04#20": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この二人の残客さは、あらゆると"
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1999年7月23日"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "因子のつまは極めて冷静に振る前"
+  },
+  "2.05#3": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "まずいんだ金を受け取るために、二人"
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "発揮をさとった殺人器は、県中を"
+  },
+  "2.05#5": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "博中の生き詰まる十劇戦の末へ、ケ"
+  },
+  "2.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "現場からは、グイオ検査を一応と立つ。"
+  },
+  "2.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、病院や工事所での取り調べに"
+  },
+  "2.05#8": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは、イエジエンションという規模をなのり"
+  },
+  "2.05#9": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは1時間の経過な、愛人にとって"
+  },
+  "2.05#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼は長半社の招待と本当の戦"
+  },
+  "2.05#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "映察がようやく総航路の尺合を発見した"
+  },
+  "2.05#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "部屋は洗されても、抜けの体あり。"
+  },
+  "2.05#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "総作間の花先で行われた 彼女の"
+  },
+  "2.05#14": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "当時の壁絵絞詞全体が、二人の販売"
+  },
+  "2.06#1": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "カッピーでの事件において私たち"
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "別のおりを使い、人実を取ってみ"
+  },
+  "2.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、大区のル、ジョンミンシのイン"
+  },
+  "2.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼らにとって、まずしい労働者の犬"
+  },
+  "2.06#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これは最高パス的特性を持つに"
+  },
+  "2.06#6": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "おほうのコンガン役通の声は"
+  },
+  "2.06#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "そして取りしらベースでファズ"
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それは水からが作り上げた犯罪"
+  },
+  "2.06#9": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは水からが最高支配者として"
+  },
+  "2.06#10": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Azuinのちんぼくはラオロンジン"
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "お食者の心理を抱えたまま、と。"
+  },
+  "2.06#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "社会の安全は長年に渡り"
+  },
+  "2.06#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "このみがってなかばいだてと技想こそが"
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "ファズウィンの体貨は当時最もき"
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、共犯者であるなおロンジ"
+  },
+  "2.07#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "作地の住民たちは、女殺人機が"
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "正規を待たぐ大追跡激が、ここに"
+  },
+  "2.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "全国に特別診明で配信が回されましたが"
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1999年12月発"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あれは、愛人に関する全ての秘密を破壁。"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それから20年間、ラオロン"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は南部の多くの小を渡り歩き"
+  },
+  "3.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "化粧品の販売員、飲食店の"
+  },
+  "3.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2016年彼女は復見症の"
+  },
+  "3.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この街で、7人の命を背負った女"
+  },
+  "3.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "夕がなき不尽という画面のうだで、可能性。"
+  },
+  "3.02#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "社会的地域のある人々と混じわり"
+  },
+  "3.02#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は過去の裏社会の婚姿をたくみに消し"
+  },
+  "3.02#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "アモイのバーやショッピングモールで"
+  },
+  "3.04#1": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "チュレンコの近くにある場、深愛では"
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女はとても大やかで話声も小さく"
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "他のホステストを逆を取り合うようなことは決しています。"
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "来点する客の彼女の説道あるフルマイニー"
+  },
+  "3.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "その後、彼女が恋人の経営するしょ"
+  },
+  "3.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は小型県を買い、時間があれば"
+  },
+  "3.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女がSNSに投稿する写真は、いっ"
+  },
+  "3.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "あの夕がな立ち振る毎と優しい笑顔を見れ"
+  },
+  "3.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "あの上品な女性と過去の生産なさん"
+  },
+  "3.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "ニュースでタイフォが放じられるまでショッピングも"
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "20年間の登場生活も、カラクル"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2019年末、中国コアンブラ"
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2019年11月27日"
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "来月が顔の輪郭を帰、彼女子"
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "11月28日の午後、 師復の"
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "本秒で呼びかけられた瞬間、女は"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は冷静に技増に分散を停止し"
+  },
+  "3.05#8": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "昨日、緊急のDNA官提結果"
+  },
+  "3.05#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、メディアのカメラの前で、パトカ…"
+  },
+  "3.05#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "そのようなほぼへみは、またたくまにしゃく。"
+  },
+  "3.05#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "ここには5万砂と同時に、熟練の先、"
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "メディアのカメラの前で見せた ラオ"
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "オールエクマン 破壊せの行動 心理学のよう"
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これは嘘をついている人間が自分"
+  },
+  "3.06#4": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は20年間の答防をたぐ"
+  },
+  "3.06#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "さらに重要なのはその保保エミが"
+  },
+  "3.06#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "シェリーというなで生きた20年間"
+  },
+  "3.06#7": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は芸術を愛しペットを買う"
+  },
+  "3.06#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この自己財民のメカニズムは"
+  },
+  "3.06#9": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "開放された瞬間、いつわりの世界"
+  },
+  "3.06#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これは取り返しのつかない背木にちょ"
+  },
+  "3.06#11": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は過去の積みの大将を払う"
+  },
+  "3.06#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "このメカニズムによって彼女はサイフ"
+  },
+  "3.06#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それは、罪の認識と、ざっ"
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかしそのかすかなほぼえみは"
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "なぜなら、技術という舞台の証明の裏"
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "本当の対決はメディアの写真の中では"
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "正義は、いかなる公表な時間化席の"
+  },
+  "3.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "歴史的な法定での心理線が"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2020年12月、南小市中"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "この裁判は犯罪の希望の大きさだけです。"
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "何百万人もの人々がインターネットの"
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "サイバンカンとカメラの前で4"
+  },
+  "4.02#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "この女は、耐えず激しく泣き着り、声"
+  },
+  "4.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女はたくみなビジレークを持ちいて"
+  },
+  "4.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "さらには、無せびなきながら、被害者い"
+  },
+  "4.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "飛行機が放置で持ちいた被害者ブルス"
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "方程におけるラオロンジーの戦術は"
+  },
+  "4.04#2": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は責任を完全にまぬがれ"
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "第1に、責任の日々であり"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あいにに、被害の湧いしょうかであり"
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あいさんに、りたしぎの予想を入れあり"
+  },
+  "4.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "第4に、着者被害者として"
+  },
+  "4.04#7": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女はいと的に自分をうらしゃく"
+  },
+  "4.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "商現台で流された涙は、うばっ"
+  },
+  "4.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それは病的な自己連輪であり"
+  },
+  "4.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は自分自身の運命を投げき"
+  },
+  "4.04#11": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "当てない暴力の被害者を予想うことで"
+  },
+  "4.04#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかしこの規模は操作機"
+  },
+  "4.04#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それは正義を確認するために針"
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし、法定は真実と動かぬしょう"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "安処詩人民検察員の検察官と"
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "全ての疎問が、ラオロン疎の疎子弁護"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "検察側のロンリの一つ一つが、キベ"
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "事件記録に残された指定使用のない"
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "帰国人ラオロンジは、ファズウインに"
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しかし過去の操作資料は"
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "はいいちに、男性、運輸。"
+  },
+  "4.07#4": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "右やかなショッピングモールやバスターミナル"
+  },
+  "4.07#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "あの女は奪った金を 愛人と山分け"
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あいにに、ガッピで被害者を関係する。"
+  },
+  "4.07#7": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "数人が、ガッピーで退保された後"
+  },
+  "4.07#8": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "人実を見ごろしにした講義は"
+  },
+  "4.07#9": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あいさんに 上手で奇跡的に性感"
+  },
+  "4.07#10": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "押性されただけの被害者がこれほど"
+  },
+  "4.07#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "これらすべての行動はラオロンジ"
+  },
+  "4.07#12": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "調整されたという現実は"
+  },
+  "4.07#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "歴史の真実は遅すぎた演技"
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "徹底の証拠と正観した勝人による直接"
+  },
+  "4.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "涙は法的な分所や"
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "スミを伸ばれようとするあらゆる角策は"
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "被害者の画面は剥がれ落ち、冷凍な…"
+  },
+  "4.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "正義の新潘の時がついに訪れます"
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "総作期間と検察員の許にない証拠体"
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2021年9月9日"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "案決ではまた政治的権利の収集"
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "彼女は形に交済し、交済の方"
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2022年11月30日"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "変革活慎重な神災を減って"
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "2023年12月18日の"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "しっこをに先立ち彼女は最後の"
+  },
+  "5.02#9": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "だっぴで、一連の事件が発揮していく"
+  },
+  "5.02#10": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "スミの内被害者移動の苦しみを"
+  },
+  "5.02#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "その反欠は、いかなる技術の画面も。"
+  },
+  "5.02#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "人間の命を掲示するものに対して"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "ラオロンジーとファズウインの事件は巻く音"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "安在心理学の文石へこし"
+  },
+  "5.03#3": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "あいちに、大人関係における。"
+  },
+  "5.03#4": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "ユーガナ外見 高い強用"
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "視覚的な魅力によってあなた"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あいにに、ご楽施設などでの急げ。"
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あじょうなほど熱心に近づき、あん"
+  },
+  "5.03#8": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "はい、さんに、優害な人間関係によ"
+  },
+  "5.03#9": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "あがいしゃが自分の利益心外公"
+  },
+  "5.03#10": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "召喚も行く場所はやまればあなたを"
+  },
+  "5.03#11": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "読間の声に耳を傾け、個人"
+  },
+  "5.03#12": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "衛生者と自己切りつこそが、あらゆう"
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "天望海外措にしてもらさず"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "例え20年30年あるいは"
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "キフジンシェリーの画面がどれほどっ"
+  },
+  "5.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "あくは、この世から一時的に逃れること"
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "スミのない7人の被害者、取り分けまず"
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "資判正規にわたり、正義を求め、"
+  },
+  "5.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "本日のアンバーアイズ特別ファイルにおつ"
+  },
+  "5.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "ご自身と大切な人々を守るため"
+  },
+  "5.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "それではまた次回のファイルでお会い"
+  }
+ },
+ "cer": {
+  "1.02#1": {
+   "cer": 0.2727272727272727
+  },
+  "1.02#2": {
+   "cer": 0.12857142857142856
+  },
+  "1.02#3": {
+   "cer": 0.015151515151515152
+  },
+  "1.02#4": {
+   "cer": 0.03636363636363636
+  },
+  "1.02#5": {
+   "cer": 0.14285714285714285
+  },
+  "1.02#6": {
+   "cer": 0.12962962962962962
+  },
+  "1.02#7": {
+   "cer": 0.04838709677419355
+  },
+  "1.02#8": {
+   "cer": 0.1276595744680851
+  },
+  "1.02#9": {
+   "cer": 0.04225352112676056
+  },
+  "1.02#10": {
+   "cer": 0.0
+  },
+  "1.02#11": {
+   "cer": 0.039473684210526314
+  },
+  "1.02#12": {
+   "cer": 0.0641025641025641
+  },
+  "1.04#1": {
+   "cer": 0.06172839506172839
+  },
+  "1.04#2": {
+   "cer": 0.1
+  },
+  "1.04#3": {
+   "cer": 0.020833333333333332
+  },
+  "1.04#4": {
+   "cer": 0.08620689655172414
+  },
+  "1.04#5": {
+   "cer": 0.08955223880597014
+  },
+  "1.04#6": {
+   "cer": 0.0
+  },
+  "1.04#7": {
+   "cer": 0.1044776119402985
+  },
+  "1.04#8": {
+   "cer": 0.021052631578947368
+  },
+  "1.05#1": {
+   "cer": 0.03076923076923077
+  },
+  "1.05#2": {
+   "cer": 0.05
+  },
+  "1.05#3": {
+   "cer": 0.037037037037037035
+  },
+  "1.05#4": {
+   "cer": 0.16216216216216217
+  },
+  "1.05#5": {
+   "cer": 0.14285714285714285
+  },
+  "1.05#6": {
+   "cer": 0.21311475409836064
+  },
+  "1.05#7": {
+   "cer": 0.0
+  },
+  "1.05#8": {
+   "cer": 0.10344827586206896
+  },
+  "1.05#9": {
+   "cer": 0.05084745762711865
+  },
+  "1.05#10": {
+   "cer": 0.0
+  },
+  "1.05#11": {
+   "cer": 0.06521739130434782
+  },
+  "1.05#12": {
+   "cer": 0.140625
+  },
+  "1.05#13": {
+   "cer": 0.15517241379310345
+  },
+  "1.07#1": {
+   "cer": 0.04504504504504504
+  },
+  "1.07#2": {
+   "cer": 0.1038961038961039
+  },
+  "1.07#3": {
+   "cer": 0.11494252873563218
+  },
+  "1.07#4": {
+   "cer": 0.13114754098360656
+  },
+  "1.07#5": {
+   "cer": 0.10144927536231885
+  },
+  "1.07#6": {
+   "cer": 0.13953488372093023
+  },
+  "1.07#7": {
+   "cer": 0.012048192771084338
+  },
+  "1.07#8": {
+   "cer": 0.01639344262295082
+  },
+  "1.07#9": {
+   "cer": 0.039473684210526314
+  },
+  "1.07#10": {
+   "cer": 0.03389830508474576
+  },
+  "1.07#11": {
+   "cer": 0.12745098039215685
+  },
+  "1.07#12": {
+   "cer": 0.16393442622950818
+  },
+  "1.07#13": {
+   "cer": 0.11594202898550725
+  },
+  "1.07#14": {
+   "cer": 0.0392156862745098
+  },
+  "1.08#1": {
+   "cer": 0.014492753623188406
+  },
+  "1.08#2": {
+   "cer": 0.046875
+  },
+  "1.08#3": {
+   "cer": 0.1
+  },
+  "1.08#4": {
+   "cer": 0.09090909090909091
+  },
+  "1.08#5": {
+   "cer": 0.09375
+  },
+  "1.08#6": {
+   "cer": 0.03773584905660377
+  },
+  "2.02#1": {
+   "cer": 0.013333333333333334
+  },
+  "2.02#2": {
+   "cer": 0.0
+  },
+  "2.02#3": {
+   "cer": 0.10810810810810811
+  },
+  "2.02#4": {
+   "cer": 0.19117647058823528
+  },
+  "2.02#5": {
+   "cer": 0.125
+  },
+  "2.02#6": {
+   "cer": 0.13043478260869565
+  },
+  "2.02#7": {
+   "cer": 0.10416666666666667
+  },
+  "2.02#8": {
+   "cer": 0.15584415584415584
+  },
+  "2.04#1": {
+   "cer": 0.08641975308641975
+  },
+  "2.04#2": {
+   "cer": 0.07352941176470588
+  },
+  "2.04#3": {
+   "cer": 0.07017543859649122
+  },
+  "2.04#4": {
+   "cer": 0.11538461538461539
+  },
+  "2.04#5": {
+   "cer": 0.017857142857142856
+  },
+  "2.04#6": {
+   "cer": 0.18666666666666668
+  },
+  "2.04#7": {
+   "cer": 0.13924050632911392
+  },
+  "2.04#8": {
+   "cer": 0.0
+  },
+  "2.04#9": {
+   "cer": 0.14705882352941177
+  },
+  "2.04#10": {
+   "cer": 0.09523809523809523
+  },
+  "2.04#11": {
+   "cer": 0.10909090909090909
+  },
+  "2.04#12": {
+   "cer": 0.0
+  },
+  "2.04#13": {
+   "cer": 0.125
+  },
+  "2.04#14": {
+   "cer": 0.11320754716981132
+  },
+  "2.04#15": {
+   "cer": 0.12903225806451613
+  },
+  "2.04#16": {
+   "cer": 0.10989010989010989
+  },
+  "2.04#17": {
+   "cer": 0.015384615384615385
+  },
+  "2.04#18": {
+   "cer": 0.09411764705882353
+  },
+  "2.04#19": {
+   "cer": 0.13580246913580246
+  },
+  "2.04#20": {
+   "cer": 0.06666666666666667
+  },
+  "2.05#1": {
+   "cer": 0.09302325581395349
+  },
+  "2.05#2": {
+   "cer": 0.13333333333333333
+  },
+  "2.05#3": {
+   "cer": 0.14492753623188406
+  },
+  "2.05#4": {
+   "cer": 0.09523809523809523
+  },
+  "2.05#5": {
+   "cer": 0.17567567567567569
+  },
+  "2.05#6": {
+   "cer": 0.325
+  },
+  "2.05#7": {
+   "cer": 0.06
+  },
+  "2.05#8": {
+   "cer": 0.17647058823529413
+  },
+  "2.05#9": {
+   "cer": 0.03508771929824561
+  },
+  "2.05#10": {
+   "cer": 0.1320754716981132
+  },
+  "2.05#11": {
+   "cer": 0.06666666666666667
+  },
+  "2.05#12": {
+   "cer": 0.11290322580645161
+  },
+  "2.05#13": {
+   "cer": 0.08450704225352113
+  },
+  "2.05#14": {
+   "cer": 0.2222222222222222
+  },
+  "2.06#1": {
+   "cer": 0.09259259259259259
+  },
+  "2.06#2": {
+   "cer": 0.08860759493670886
+  },
+  "2.06#3": {
+   "cer": 0.018518518518518517
+  },
+  "2.06#4": {
+   "cer": 0.08235294117647059
+  },
+  "2.06#5": {
+   "cer": 0.06060606060606061
+  },
+  "2.06#6": {
+   "cer": 0.11475409836065574
+  },
+  "2.06#7": {
+   "cer": 0.10606060606060606
+  },
+  "2.06#8": {
+   "cer": 0.02040816326530612
+  },
+  "2.06#9": {
+   "cer": 0.1111111111111111
+  },
+  "2.06#10": {
+   "cer": 0.07792207792207792
+  },
+  "2.06#11": {
+   "cer": 0.03125
+  },
+  "2.06#12": {
+   "cer": 0.0
+  },
+  "2.06#13": {
+   "cer": 0.1702127659574468
+  },
+  "2.07#1": {
+   "cer": 0.1794871794871795
+  },
+  "2.07#2": {
+   "cer": 0.06153846153846154
+  },
+  "2.07#3": {
+   "cer": 0.109375
+  },
+  "2.07#4": {
+   "cer": 0.0
+  },
+  "2.07#5": {
+   "cer": 0.13793103448275862
+  },
+  "3.02#1": {
+   "cer": 0.1527777777777778
+  },
+  "3.02#2": {
+   "cer": 0.0989010989010989
+  },
+  "3.02#3": {
+   "cer": 0.07547169811320754
+  },
+  "3.02#4": {
+   "cer": 0.09333333333333334
+  },
+  "3.02#5": {
+   "cer": 0.05
+  },
+  "3.02#6": {
+   "cer": 0.08955223880597014
+  },
+  "3.02#7": {
+   "cer": 0.012987012987012988
+  },
+  "3.02#8": {
+   "cer": 0.11666666666666667
+  },
+  "3.02#9": {
+   "cer": 0.01694915254237288
+  },
+  "3.02#10": {
+   "cer": 0.07547169811320754
+  },
+  "3.02#11": {
+   "cer": 0.08620689655172414
+  },
+  "3.04#1": {
+   "cer": 0.14084507042253522
+  },
+  "3.04#2": {
+   "cer": 0.12307692307692308
+  },
+  "3.04#3": {
+   "cer": 0.018867924528301886
+  },
+  "3.04#4": {
+   "cer": 0.043478260869565216
+  },
+  "3.04#5": {
+   "cer": 0.012345679012345678
+  },
+  "3.04#6": {
+   "cer": 0.1320754716981132
+  },
+  "3.04#7": {
+   "cer": 0.01818181818181818
+  },
+  "3.04#8": {
+   "cer": 0.0410958904109589
+  },
+  "3.04#9": {
+   "cer": 0.0
+  },
+  "3.04#10": {
+   "cer": 0.1368421052631579
+  },
+  "3.05#1": {
+   "cer": 0.08888888888888889
+  },
+  "3.05#2": {
+   "cer": 0.18840579710144928
+  },
+  "3.05#3": {
+   "cer": 0.056179775280898875
+  },
+  "3.05#4": {
+   "cer": 0.08653846153846154
+  },
+  "3.05#5": {
+   "cer": 0.08163265306122448
+  },
+  "3.05#6": {
+   "cer": 0.10204081632653061
+  },
+  "3.05#7": {
+   "cer": 0.125
+  },
+  "3.05#8": {
+   "cer": 0.047619047619047616
+  },
+  "3.05#9": {
+   "cer": 0.027777777777777776
+  },
+  "3.05#10": {
+   "cer": 0.14925373134328357
+  },
+  "3.05#11": {
+   "cer": 0.14583333333333334
+  },
+  "3.06#1": {
+   "cer": 0.028169014084507043
+  },
+  "3.06#2": {
+   "cer": 0.19117647058823528
+  },
+  "3.06#3": {
+   "cer": 0.0297029702970297
+  },
+  "3.06#4": {
+   "cer": 0.24390243902439024
+  },
+  "3.06#5": {
+   "cer": 0.1
+  },
+  "3.06#6": {
+   "cer": 0.08433734939759036
+  },
+  "3.06#7": {
+   "cer": 0.16455696202531644
+  },
+  "3.06#8": {
+   "cer": 0.1
+  },
+  "3.06#9": {
+   "cer": 0.06
+  },
+  "3.06#10": {
+   "cer": 0.057971014492753624
+  },
+  "3.06#11": {
+   "cer": 0.0851063829787234
+  },
+  "3.06#12": {
+   "cer": 0.05660377358490566
+  },
+  "3.06#13": {
+   "cer": 0.13157894736842105
+  },
+  "3.07#1": {
+   "cer": 0.037037037037037035
+  },
+  "3.07#2": {
+   "cer": 0.05
+  },
+  "3.07#3": {
+   "cer": 0.038461538461538464
+  },
+  "3.07#4": {
+   "cer": 0.1388888888888889
+  },
+  "3.07#5": {
+   "cer": 0.0
+  },
+  "4.02#1": {
+   "cer": 0.14925373134328357
+  },
+  "4.02#2": {
+   "cer": 0.08045977011494253
+  },
+  "4.02#3": {
+   "cer": 0.08333333333333333
+  },
+  "4.02#4": {
+   "cer": 0.061224489795918366
+  },
+  "4.02#5": {
+   "cer": 0.16494845360824742
+  },
+  "4.02#6": {
+   "cer": 0.0
+  },
+  "4.02#7": {
+   "cer": 0.10714285714285714
+  },
+  "4.02#8": {
+   "cer": 0.08
+  },
+  "4.04#1": {
+   "cer": 0.07894736842105263
+  },
+  "4.04#2": {
+   "cer": 0.16981132075471697
+  },
+  "4.04#3": {
+   "cer": 0.07142857142857142
+  },
+  "4.04#4": {
+   "cer": 0.07368421052631578
+  },
+  "4.04#5": {
+   "cer": 0.12359550561797752
+  },
+  "4.04#6": {
+   "cer": 0.06493506493506493
+  },
+  "4.04#7": {
+   "cer": 0.2
+  },
+  "4.04#8": {
+   "cer": 0.04838709677419355
+  },
+  "4.04#9": {
+   "cer": 0.07792207792207792
+  },
+  "4.04#10": {
+   "cer": 0.05263157894736842
+  },
+  "4.04#11": {
+   "cer": 0.07462686567164178
+  },
+  "4.04#12": {
+   "cer": 0.0392156862745098
+  },
+  "4.04#13": {
+   "cer": 0.07142857142857142
+  },
+  "4.05#1": {
+   "cer": 0.0
+  },
+  "4.05#2": {
+   "cer": 0.1232876712328767
+  },
+  "4.05#3": {
+   "cer": 0.06666666666666667
+  },
+  "4.05#4": {
+   "cer": 0.14583333333333334
+  },
+  "4.05#5": {
+   "cer": 0.07272727272727272
+  },
+  "4.07#1": {
+   "cer": 0.08823529411764706
+  },
+  "4.07#2": {
+   "cer": 0.0
+  },
+  "4.07#3": {
+   "cer": 0.12871287128712872
+  },
+  "4.07#4": {
+   "cer": 0.10526315789473684
+  },
+  "4.07#5": {
+   "cer": 0.10638297872340426
+  },
+  "4.07#6": {
+   "cer": 0.16393442622950818
+  },
+  "4.07#7": {
+   "cer": 0.17647058823529413
+  },
+  "4.07#8": {
+   "cer": 0.1875
+  },
+  "4.07#9": {
+   "cer": 0.058333333333333334
+  },
+  "4.07#10": {
+   "cer": 0.09574468085106383
+  },
+  "4.07#11": {
+   "cer": 0.0
+  },
+  "4.07#12": {
+   "cer": 0.2641509433962264
+  },
+  "4.07#13": {
+   "cer": 0.08571428571428572
+  },
+  "4.08#1": {
+   "cer": 0.19444444444444445
+  },
+  "4.08#2": {
+   "cer": 0.11428571428571428
+  },
+  "4.08#3": {
+   "cer": 0.14634146341463414
+  },
+  "4.08#4": {
+   "cer": 0.11627906976744186
+  },
+  "4.08#5": {
+   "cer": 0.13636363636363635
+  },
+  "5.02#1": {
+   "cer": 0.125
+  },
+  "5.02#2": {
+   "cer": 0.12658227848101267
+  },
+  "5.02#3": {
+   "cer": 0.125
+  },
+  "5.02#4": {
+   "cer": 0.24444444444444444
+  },
+  "5.02#5": {
+   "cer": 0.11842105263157894
+  },
+  "5.02#6": {
+   "cer": 0.23529411764705882
+  },
+  "5.02#7": {
+   "cer": 0.030303030303030304
+  },
+  "5.02#8": {
+   "cer": 0.08333333333333333
+  },
+  "5.02#9": {
+   "cer": 0.11458333333333333
+  },
+  "5.02#10": {
+   "cer": 0.12
+  },
+  "5.02#11": {
+   "cer": 0.14814814814814814
+  },
+  "5.02#12": {
+   "cer": 0.13333333333333333
+  },
+  "5.03#1": {
+   "cer": 0.03571428571428571
+  },
+  "5.03#2": {
+   "cer": 0.016666666666666666
+  },
+  "5.03#3": {
+   "cer": 0.14634146341463414
+  },
+  "5.03#4": {
+   "cer": 0.07692307692307693
+  },
+  "5.03#5": {
+   "cer": 0.06521739130434782
+  },
+  "5.03#6": {
+   "cer": 0.0425531914893617
+  },
+  "5.03#7": {
+   "cer": 0.10989010989010989
+  },
+  "5.03#8": {
+   "cer": 0.07272727272727272
+  },
+  "5.03#9": {
+   "cer": 0.06315789473684211
+  },
+  "5.03#10": {
+   "cer": 0.05660377358490566
+  },
+  "5.03#11": {
+   "cer": 0.04054054054054054
+  },
+  "5.03#12": {
+   "cer": 0.12
+  },
+  "5.04#1": {
+   "cer": 0.125
+  },
+  "5.04#2": {
+   "cer": 0.03571428571428571
+  },
+  "5.04#3": {
+   "cer": 0.014285714285714285
+  },
+  "5.04#4": {
+   "cer": 0.12307692307692308
+  },
+  "5.04#5": {
+   "cer": 0.19444444444444445
+  },
+  "5.04#6": {
+   "cer": 0.07246376811594203
+  },
+  "5.04#7": {
+   "cer": 0.23404255319148937
+  },
+  "5.04#8": {
+   "cer": 0.0
+  },
+  "5.04#9": {
+   "cer": 0.0
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "dir": "audio_s_higgs_JA_t39_var1",
+   "asked": 99,
+   "taken": 37,
+   "kept": 62
+  },
+  {
+   "round": 2,
+   "dir": "audio_s_higgs_JA_t39_var2",
+   "asked": 72,
+   "taken": 22,
+   "kept": 50
+  },
+  {
+   "round": 3,
+   "dir": "audio_s_higgs_JA_t39_var3",
+   "asked": 55,
+   "taken": 6,
+   "kept": 49
+  }
+ ],
+ "created": "20261214_164506"
+}

@@ -31,8 +31,10 @@
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap38_KO/)
 - [x] Tách câu (`parse_kichban.py`) — 14/12/2026: VI 218 · EN 216 · JA 232 câu (23 LOI/ngôn ngữ; số câu EN/JA lệch VI ở một số phần tử — xem mục B4)
 - [x] Diễn xuất + SFX (`_make_acting_sfx_t38.py`) — acting/sfx VI/EN/JA 14/12/2026
-- [ ] Sinh audio TTS — **CHỜ sinh lại** (audio cũ là của vụ án Kampusch, đã dời vào `.work/_cu/t38_kampusch_old_20261214/`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — chạy lại sau khi sinh audio mới
+- [x] Sinh audio TTS — **ĐÃ SINH XONG 14–15/12/2026** (VI→EN→JA, `run_audio_qc.py --ep 38 --fresh`, 21:03 14/12 → 07:29 15/12; log `.work/logs/run_t38_audio_all.log`). Bản Kampusch cũ: người dùng chốt **XOÁ hẳn** 14/12/2026 (gồm `.work/_cu/t38_kampusch_old_20261214/` 6,5 GB + 3 payload 240 câu Vienna + raw `out_higgs_prod*_t38` + CER/regen cũ) để tránh nhầm; payload mới dựng lại từ `script_tap38*.json` (218 câu/ngôn ngữ, 0 câu Kampusch). Master đã dựng ở cả 3 thư mục `xuat_ban/` (VI 1898,0 s · EN 1733,4 s · JA 1944,2 s)
+- [x] QC âm thanh sau trộn (15/12/2026): `qc_pause_gate` **ĐẠT** 3 ngôn ngữ (trung vị nghỉ 1,00 s · 0% < 0,4 s · lệch timeline 0,00 s) · `qc_voice_gap` (A14) **ĐẠT** (0 mất giọng, 0 câm trong câu) · `qc_intro_gate` (A17) **ĐẠT** cả 3 (LSQ 0,82 · tương quan 0,999) · `qc_wave_gate` (H24) **ĐẠT** mọi vai
+- [x] **Lỗi cứng còn lại — NGƯỜI DÙNG CHỐT CHẤP NHẬN BẢN HIỆN TẠI (15/12/2026)** (chi tiết `.work/logs/run_audio_qc_*_t38_ketqua.md`): VI cứng 110 (đầu câu CUT, offset ≥ 4: 70 câu; CER trung vị 10,72% là cận trên Whisper VI — A15; UTMOS 2,59 < 3,0) · EN cứng 15 (offset ≥ 4: 3 câu; CER trung vị 0,00%) · JA cứng 30 (offset ≥ 4: 13 câu) · G9 cặp liền kề trượt: VI C–N1 2,63 nc · EN C–N1 2,05 nc + C–N2 0,54 nc · JA C–N2 2,43 nc (giữ clip N1/N2 cũ theo chốt 14/12). Rủi ro đã nêu rõ cho người dùng: một số đầu câu có thể bị cắt thật nghe rõ; G9 các cặp trên chưa đạt ≥ 4 nửa cung. Được phép chuyển bước hình ảnh trên audio này
+- [x] Âm lượng master (đo 15/12/2026): VI **−16,27 LUFS · TP −1,76 dBFS** · EN **−16,26 · −1,75** · JA **−16,26 · −1,76** — đều trong −16 ± 1 LUFS, đỉnh ≤ −1,5 dBFS
 - [ ] Bảng shot hình ảnh: `map_shot_anh.py --shots 38` (H28; `bg_jobs_tap38.json` 188 job · `qc_bg_mapping.py 38` ĐẠT 14/12/2026)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)

@@ -4,7 +4,12 @@
   "m3b0",
   "asr0",
   "head0",
-  "vong1"
+  "vong1",
+  "vong2",
+  "vong3",
+  "a16",
+  "utmos",
+  "finalize"
  ],
  "m3b": {
   "1.02#1": {
@@ -70,7 +75,7 @@
   "1.04#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "341cd3194145c8a2"
+   "sha": "913fbbfa300d90e5"
   },
   "1.04#2": {
    "verdict": "OK",
@@ -180,7 +185,7 @@
   "1.07#2": {
    "verdict": "OK",
    "why": [],
-   "sha": "8850c30a3e6ced06"
+   "sha": "a684df6eea2e9deb"
   },
   "1.07#3": {
    "verdict": "OK",
@@ -205,7 +210,7 @@
   "1.07#7": {
    "verdict": "OK",
    "why": [],
-   "sha": "dff93e797bc783fa"
+   "sha": "8110b4eb57c1f106"
   },
   "1.07#8": {
    "verdict": "OK",
@@ -215,17 +220,17 @@
   "1.07#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "8774d219df91c182"
+   "sha": "92e21e67d7b9d259"
   },
   "1.07#10": {
    "verdict": "OK",
    "why": [],
-   "sha": "4b490530fe8f5341"
+   "sha": "6b39633d370718cb"
   },
   "1.07#11": {
    "verdict": "OK",
    "why": [],
-   "sha": "cae743f3ae1d27ae"
+   "sha": "4cecdc1611b512af"
   },
   "1.07#12": {
    "verdict": "OK",
@@ -285,7 +290,7 @@
   "2.02#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "08c0c6a916ae21c7"
+   "sha": "d816508dffab3f39"
   },
   "2.02#4": {
    "verdict": "OK",
@@ -310,7 +315,7 @@
   "2.02#8": {
    "verdict": "OK",
    "why": [],
-   "sha": "4668770268859bc8"
+   "sha": "ab0b510de2bb1315"
   },
   "2.04#1": {
    "verdict": "OK",
@@ -360,12 +365,12 @@
   "2.04#10": {
    "verdict": "OK",
    "why": [],
-   "sha": "cb64763ff01120f4"
+   "sha": "960d8a01d51f9bc4"
   },
   "2.04#11": {
    "verdict": "OK",
    "why": [],
-   "sha": "da5447121c850006"
+   "sha": "f04675645d6f079a"
   },
   "2.04#12": {
    "verdict": "OK",
@@ -385,7 +390,7 @@
   "2.04#15": {
    "verdict": "OK",
    "why": [],
-   "sha": "0546fd434b7ae77c"
+   "sha": "7f4892e6f5831b30"
   },
   "2.04#16": {
    "verdict": "OK",
@@ -415,7 +420,7 @@
   "2.05#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "50936bfab998f98e"
+   "sha": "38dcab51b55bd10b"
   },
   "2.05#2": {
    "verdict": "OK",
@@ -425,7 +430,7 @@
   "2.05#3": {
    "verdict": "OK",
    "why": [],
-   "sha": "92ed647cefa749b4"
+   "sha": "32e0e7a8d0e63d27"
   },
   "2.05#4": {
    "verdict": "OK",
@@ -450,7 +455,7 @@
   "2.05#8": {
    "verdict": "OK",
    "why": [],
-   "sha": "2913f2b89aadf338"
+   "sha": "0cbff0fb76f4e11c"
   },
   "2.05#9": {
    "verdict": "OK",
@@ -485,7 +490,7 @@
   "2.06#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "8872d83d1bb2d98d"
+   "sha": "7ded80d86667ac4f"
   },
   "2.06#2": {
    "verdict": "OK",
@@ -590,7 +595,7 @@
   "3.02#4": {
    "verdict": "OK",
    "why": [],
-   "sha": "8dad80bc5135cdf1"
+   "sha": "5044acd9d2c6b101"
   },
   "3.02#5": {
    "verdict": "OK",
@@ -630,7 +635,7 @@
   "3.04#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "0e27f595d566e21a"
+   "sha": "1e322b1ded03ed54"
   },
   "3.04#2": {
    "verdict": "OK",
@@ -700,7 +705,7 @@
   "3.05#5": {
    "verdict": "OK",
    "why": [],
-   "sha": "3890637e05a675a5"
+   "sha": "72368e499cd57967"
   },
   "3.05#6": {
    "verdict": "OK",
@@ -825,7 +830,7 @@
   "4.02#1": {
    "verdict": "OK",
    "why": [],
-   "sha": "fabf89ee0346033a"
+   "sha": "9543d4b9d7c5368b"
   },
   "4.02#2": {
    "verdict": "OK",
@@ -925,7 +930,7 @@
   "4.04#13": {
    "verdict": "OK",
    "why": [],
-   "sha": "9b60222351a9af35"
+   "sha": "a628503eb5532f50"
   },
   "4.05#1": {
    "verdict": "OK",
@@ -995,7 +1000,7 @@
   "4.07#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "ac463e90664e3836"
+   "sha": "39d65a5a1e31e717"
   },
   "4.07#10": {
    "verdict": "OK",
@@ -1065,7 +1070,7 @@
   "5.02#5": {
    "verdict": "OK",
    "why": [],
-   "sha": "eacec949b617fe20"
+   "sha": "43ae35f5af69b817"
   },
   "5.02#6": {
    "verdict": "OK",
@@ -1145,7 +1150,7 @@
   "5.03#9": {
    "verdict": "OK",
    "why": [],
-   "sha": "390a0d40357ab8d3"
+   "sha": "8289a1b02e658e45"
   },
   "5.03#10": {
    "verdict": "OK",
@@ -1185,7 +1190,7 @@
   "5.04#5": {
    "verdict": "OK",
    "why": [],
-   "sha": "370d4a3d80a9e4a8"
+   "sha": "1d2c9d81c6ec8ee7"
   },
   "5.04#6": {
    "verdict": "OK",
@@ -1272,7 +1277,7 @@
   "1.04#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Back then at the elementary school, Laorong"
+   "frag": "Back then at the elementary school Lao Rom..."
   },
   "1.04#2": {
    "verdict": "OK",
@@ -1382,7 +1387,7 @@
   "1.07#2": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "For Laurongja, traditional family life and"
+   "frag": "For Lao Rongji, traditional family life and"
   },
   "1.07#3": {
    "verdict": "OK",
@@ -1407,7 +1412,7 @@
   "1.07#7": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Conversely, for Fadze Ying, conquering a"
+   "frag": "Conversely, for Fadzeeing, conquering a"
   },
   "1.07#8": {
    "verdict": "OK",
@@ -1425,9 +1430,9 @@
    "frag": "In psychiatry, this marks the onset of..."
   },
   "1.07#11": {
-   "verdict": "CUT",
-   "offset": 10,
-   "frag": "Nisoliance, Fadzeeying played the aggress-"
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In this alliance, Fadzeying played the aggr-"
   },
   "1.07#12": {
    "verdict": "OK",
@@ -1487,7 +1492,7 @@
   "2.02#3": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Upon arriving in each new city, Lao Rungi"
+   "frag": "Upon arriving in each new city, Laorongji"
   },
   "2.02#4": {
    "verdict": "OK",
@@ -1512,7 +1517,7 @@
   "2.02#8": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Let us hear the investigator reconstruct the sequence of a..."
+   "frag": "Let us hear the investigator reconstruct the sequence of"
   },
   "2.04#1": {
    "verdict": "OK",
@@ -1562,12 +1567,12 @@
   "2.04#10": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "by the summer of 1998 in"
+   "frag": "by the summer of 1998 in Changjong."
   },
   "2.04#11": {
-   "verdict": "CUT",
-   "offset": 6,
-   "frag": "Far Zing threatened him with a weapon. Tied him."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Fa Zying threatened him with a weapon."
   },
   "2.04#12": {
    "verdict": "OK",
@@ -1585,9 +1590,9 @@
    "frag": "The peak of their brutality unfolded in Jalim."
   },
   "2.04#15": {
-   "verdict": "CUT",
-   "offset": 4,
-   "frag": "Laurongi used the alias Shen Ling."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lao Rongji used the alias Shen Ling."
   },
   "2.04#16": {
    "verdict": "OK",
@@ -1617,7 +1622,7 @@
   "2.05#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "On the morning of July 23, 1999"
+   "frag": "On the morning of July 23rd, 1999"
   },
   "2.05#2": {
    "verdict": "OK",
@@ -1627,7 +1632,7 @@
   "2.05#3": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "When fazeying return to the house to collect the ransom."
+   "frag": "When Fazeying returned to the house to collect the rent."
   },
   "2.05#4": {
    "verdict": "OK",
@@ -1652,7 +1657,7 @@
   "2.05#8": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "He gave a false name, Ye Jian Sheng."
+   "frag": "He gave a false name, Ye Jian Sheng, and..."
   },
   "2.05#9": {
    "verdict": "OK",
@@ -1687,7 +1692,7 @@
   "2.06#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "In the half-a case, we see a crystal clear disk."
+   "frag": "In the herfay case, we see a crystal clear dust."
   },
   "2.06#2": {
    "verdict": "CUT",
@@ -1902,7 +1907,7 @@
   "3.05#5": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "On the afternoon of November 28, plane closed."
+   "frag": "On the afternoon of November 28, plain"
   },
   "3.05#6": {
    "verdict": "OK",
@@ -2027,7 +2032,7 @@
   "4.02#1": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "In December 2020, the Nanchang Intermy-"
+   "frag": "In December 2020, the Nanchang Interm..."
   },
   "4.02#2": {
    "verdict": "OK",
@@ -2125,9 +2130,9 @@
    "frag": "Yet this sophistry could not conceal the cold blood."
   },
   "4.04#13": {
-   "verdict": "CUT",
-   "offset": 3,
-   "frag": "was merely a psychological smoke screen erected."
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "It was merely a psychological smoke screen, irre."
   },
   "4.05#1": {
    "verdict": "OK",
@@ -2197,7 +2202,7 @@
   "4.07#9": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "Third, the surviving man's surname to Liu."
+   "frag": "Third, the surviving man, surnamed Liu."
   },
   "4.07#10": {
    "verdict": "OK",
@@ -2267,7 +2272,7 @@
   "5.02#5": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "On November 30th, 2022, the..."
+   "frag": "On November 30th, 2022."
   },
   "5.02#6": {
    "verdict": "OK",
@@ -2345,9 +2350,9 @@
    "frag": "Third, recognize and thoroughly reject."
   },
   "5.03#9": {
-   "verdict": "CUT",
-   "offset": 4,
-   "frag": "and a perpetrator blames circumstances in"
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When a perpetrator blames circumstances, it..."
   },
   "5.03#10": {
    "verdict": "OK",
@@ -2387,7 +2392,7 @@
   "5.04#5": {
    "verdict": "OK",
    "offset": 0,
-   "frag": "We bow our heads in memory of the seven innocents."
+   "frag": "We bow our heads in memory of the seven innocent souls."
   },
   "5.04#6": {
    "verdict": "OK",
@@ -2448,7 +2453,7 @@
    "cer": 0.029069767441860465
   },
   "1.04#1": {
-   "cer": 0.029069767441860465
+   "cer": 0.011627906976744186
   },
   "1.04#2": {
    "cer": 0.0
@@ -2514,7 +2519,7 @@
    "cer": 0.01990049751243781
   },
   "1.07#2": {
-   "cer": 0.03676470588235294
+   "cer": 0.014705882352941176
   },
   "1.07#3": {
    "cer": 0.0
@@ -2529,19 +2534,19 @@
    "cer": 0.0
   },
   "1.07#7": {
-   "cer": 0.021739130434782608
+   "cer": 0.014492753623188406
   },
   "1.07#8": {
    "cer": 0.019230769230769232
   },
   "1.07#9": {
-   "cer": 0.04838709677419355
+   "cer": 0.024193548387096774
   },
   "1.07#10": {
-   "cer": 0.06741573033707865
+   "cer": 0.056179775280898875
   },
   "1.07#11": {
-   "cer": 0.07344632768361582
+   "cer": 0.03389830508474576
   },
   "1.07#12": {
    "cer": 0.0
@@ -2577,7 +2582,7 @@
    "cer": 0.0
   },
   "2.02#3": {
-   "cer": 0.023076923076923078
+   "cer": 0.015384615384615385
   },
   "2.02#4": {
    "cer": 0.008403361344537815
@@ -2592,7 +2597,7 @@
    "cer": 0.0
   },
   "2.02#8": {
-   "cer": 0.05732484076433121
+   "cer": 0.03184713375796178
   },
   "2.04#1": {
    "cer": 0.02158273381294964
@@ -2622,7 +2627,7 @@
    "cer": 0.009009009009009009
   },
   "2.04#10": {
-   "cer": 0.02962962962962963
+   "cer": 0.022222222222222223
   },
   "2.04#11": {
    "cer": 0.011764705882352941
@@ -2655,13 +2660,13 @@
    "cer": 0.0
   },
   "2.05#1": {
-   "cer": 0.04225352112676056
+   "cer": 0.035211267605633804
   },
   "2.05#2": {
    "cer": 0.007518796992481203
   },
   "2.05#3": {
-   "cer": 0.025423728813559324
+   "cer": 0.01694915254237288
   },
   "2.05#4": {
    "cer": 0.0
@@ -2676,7 +2681,7 @@
    "cer": 0.009259259259259259
   },
   "2.05#8": {
-   "cer": 0.05172413793103448
+   "cer": 0.02586206896551724
   },
   "2.05#9": {
    "cer": 0.0
@@ -2697,7 +2702,7 @@
    "cer": 0.012048192771084338
   },
   "2.06#1": {
-   "cer": 0.04040404040404041
+   "cer": 0.030303030303030304
   },
   "2.06#2": {
    "cer": 0.08391608391608392
@@ -2760,7 +2765,7 @@
    "cer": 0.022222222222222223
   },
   "3.02#4": {
-   "cer": 0.024096385542168676
+   "cer": 0.006024096385542169
   },
   "3.02#5": {
    "cer": 0.0
@@ -2784,7 +2789,7 @@
    "cer": 0.05504587155963303
   },
   "3.04#1": {
-   "cer": 0.08270676691729323
+   "cer": 0.03759398496240601
   },
   "3.04#2": {
    "cer": 0.0
@@ -2826,7 +2831,7 @@
    "cer": 0.041025641025641026
   },
   "3.05#5": {
-   "cer": 0.08737864077669903
+   "cer": 0.06796116504854369
   },
   "3.05#6": {
    "cer": 0.037037037037037035
@@ -2901,7 +2906,7 @@
    "cer": 0.0
   },
   "4.02#1": {
-   "cer": 0.04201680672268908
+   "cer": 0.025210084033613446
   },
   "4.02#2": {
    "cer": 0.0
@@ -2961,7 +2966,7 @@
    "cer": 0.0
   },
   "4.04#13": {
-   "cer": 0.06060606060606061
+   "cer": 0.015151515151515152
   },
   "4.05#1": {
    "cer": 0.0
@@ -3003,7 +3008,7 @@
    "cer": 0.0
   },
   "4.07#9": {
-   "cer": 0.020833333333333332
+   "cer": 0.015625
   },
   "4.07#10": {
    "cer": 0.0
@@ -3045,7 +3050,7 @@
    "cer": 0.0
   },
   "5.02#5": {
-   "cer": 0.030303030303030304
+   "cer": 0.015151515151515152
   },
   "5.02#6": {
    "cer": 0.0
@@ -3093,7 +3098,7 @@
    "cer": 0.0
   },
   "5.03#9": {
-   "cer": 0.043243243243243246
+   "cer": 0.021621621621621623
   },
   "5.03#10": {
    "cer": 0.0
@@ -3117,7 +3122,7 @@
    "cer": 0.0
   },
   "5.04#5": {
-   "cer": 0.024
+   "cer": 0.008
   },
   "5.04#6": {
    "cer": 0.0
@@ -3138,6 +3143,20 @@
    "dir": "audio_s_higgs_EN_t39_var1",
    "asked": 87,
    "taken": 37,
+   "kept": 50
+  },
+  {
+   "round": 2,
+   "dir": "audio_s_higgs_EN_t39_var2",
+   "asked": 67,
+   "taken": 15,
+   "kept": 52
+  },
+  {
+   "round": 3,
+   "dir": "audio_s_higgs_EN_t39_var3",
+   "asked": 60,
+   "taken": 10,
    "kept": 50
   }
  ],

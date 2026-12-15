@@ -27,12 +27,12 @@
 
 - [x] Kịch bản Tiếng Việt (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39/kichban_tap39_22112026.md`) — Đã duyệt chính tả & 240 câu chuẩn
 - [x] Phụ lục A Bảng câu thoại (`02_SAN_XUAT/Ho_So_Toi_Pham/Tap39/PhuLucA_BangCau_Tap39.md`) — 240/240 câu
-- [ ] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39_EN/`)
-- [ ] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39_JA/`)
+- [x] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39_EN/`) — 240 câu, parity 1-1 với VN
+- [x] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39_JA/`) — 240 câu (gộp 1 câu tách đôi ở `3.05`)
 - [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap39_KO/`)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
+- [x] Tách câu (`parse_kichban.py`) — 240/240/240 câu VI/EN/JA (13/12/2026)
+- [x] Diễn xuất & sinh audio TTS (Higgs v3 Mac) — master VI 2083,6 s · EN 1903,9 s · JA 2257,7 s, −16,2 LUFS, TP −1,7 dBFS; cổng nhịp nghỉ A13 + intro A17 + mất giọng A14 ĐẠT cả 3 ngôn ngữ
+- [x] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`) — còn tồn: đầu câu CUT VI 135 · EN 15 · JA 32 câu (danh sách trong `logs/run_audio_qc_*_t39_ketqua.md` + thư mục tập `CanNghe_*_higgs.md`), chờ người dùng nghe duyệt/sinh lại
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
