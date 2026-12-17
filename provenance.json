@@ -162742,5 +162742,49 @@
   "font": null,
   "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
   "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap41_EN/xuat_ban/Tap41_EN_master.mp3",
+  "loai": "master audio Tập 41 — Bác sĩ Harold Shipman (Thiên thần tử thần) · Tiếng Anh · 227 câu · 2077.0s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2 dataset_voxcpm2_en) · sinh lại 16/12/2026 từ kịch bản 227 câu khớp 1:1 VI/EN/JA (commit 1bed76aa): gen v0 + 3 vòng multi-take (run_audio_qc) + 2 vòng bổ sung đầu câu (var6/var7, chỉ nhận take qua qc_head_gate + M3b); trộn build_audio3.py có nhạc intro kênh (A17) · cổng sau trộn pause/wave/voice-gap/intro ĐẠT · M3b cuối 225 OK/2 NGHE/0 REGEN · CER median 0,00% mean 0,54% · MOS TB 3,37 · còn 11 câu qc_head_gate (Whisper base) cờ CUT đầu câu — chờ người nghe quyết (đã kiểm Whisper medium: 3/11 thực ra đủ từ đầu)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-16",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap41_EN/xuat_ban/Tap41_EN_master.wav",
+  "loai": "master audio Tập 41 — Bác sĩ Harold Shipman (Thiên thần tử thần) · Tiếng Anh · 227 câu · 2077.0s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2 dataset_voxcpm2_en) · sinh lại 16/12/2026 từ kịch bản 227 câu khớp 1:1 VI/EN/JA (commit 1bed76aa): gen v0 + 3 vòng multi-take (run_audio_qc) + 2 vòng bổ sung đầu câu (var6/var7, chỉ nhận take qua qc_head_gate + M3b); trộn build_audio3.py có nhạc intro kênh (A17) · cổng sau trộn pause/wave/voice-gap/intro ĐẠT · M3b cuối 225 OK/2 NGHE/0 REGEN · CER median 0,00% mean 0,54% · MOS TB 3,37 · còn 11 câu qc_head_gate (Whisper base) cờ CUT đầu câu — chờ người nghe quyết (đã kiểm Whisper medium: 3/11 thực ra đủ từ đầu)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-16",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap41/xuat_ban/Tap41_master.mp3",
+  "loai": "master audio Tập 41 — Bác sĩ Harold Shipman (Thiên thần tử thần) · Tiếng Việt · 227 câu · 2052.1s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · sinh lại 16/12/2026 bằng run_audio_qc (gen v0 + 3 vòng multi-take, verbal 0 lỗi cứng); trộn build_audio3.py có nhạc intro kênh (A17) · cổng sau trộn pause/wave/voice-gap/intro ĐẠT · M3b cuối ĐẠT · CER median 10,98% là cận trên Whisper VI base (A15), 28 câu >15% đưa vào danh sách nghe · MOS TB 2,63 (đặc tính hệ thống VI)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-16",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap41/xuat_ban/Tap41_master.wav",
+  "loai": "master audio Tập 41 — Bác sĩ Harold Shipman (Thiên thần tử thần) · Tiếng Việt · 227 câu · 2052.1s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2) · sinh lại 16/12/2026 bằng run_audio_qc (gen v0 + 3 vòng multi-take, verbal 0 lỗi cứng); trộn build_audio3.py có nhạc intro kênh (A17) · cổng sau trộn pause/wave/voice-gap/intro ĐẠT · M3b cuối ĐẠT · CER median 10,98% là cận trên Whisper VI base (A15), 28 câu >15% đưa vào danh sách nghe · MOS TB 2,63 (đặc tính hệ thống VI)",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-16",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
  }
 ]

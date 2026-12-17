@@ -74,3 +74,52 @@ Master JA **đã dựng lại** sau khi đổi `3.07#4` sang take 3 (2526,24 →
 1. **Nghe** 3 file `CanNghe_*` (53 / 50 / 32 câu) — ưu tiên: EN `5.06#4`, `5.06#5`; JA `2.02#1`; VI 20 câu MOS < 2,2.
 2. Nghe lướt 3 master để duyệt giọng (3 vai tách bạch, G10).
 3. Quyết định có cần sinh lại các câu VI CER > 15 % (34 câu) hay chấp nhận (CER VI là cận trên — A15).
+
+---
+
+## 7. Cập nhật 16/12/2026 — sinh lại EN từ kịch bản 227 câu mới nhất
+
+Bối cảnh: kịch bản EN/JA đã khớp 1:1 với VI = 227 câu (commit `1bed76aa`, 14/12), còn file audio cũ không còn trên đĩa. EN được sinh lại toàn bộ bằng `run_audio_qc.py --ep 41 --lang en` với generator mới `.work/generate_higgs_prod_t41.py` (mẫu Tập 43, `--phase`), payload dựng lại bằng `export_higgs_payload.py` (227 câu, khớp từng chữ `display` với `script_tap41_EN.json`, 0 thẻ emotion).
+
+Số đo trên master cuối (`Tap41_EN_master.mp3`, 2077,0 s · 48 MiB):
+
+| Cổng | Kết quả |
+|---|---|
+| CER (Whisper base) | trung vị 0,00 % · trung bình 0,54 % · max 9,09 % |
+| UTMOSv2 (CPU) | TB 3,37 (min 1,86 · max 4,18) |
+| M3b bộ cuối (`qc_voice_sentence --fix --asr`) | **225 OK · 2 NGHE · 0 REGEN** (NGHE: `5.06#4`, `5.06#5` đọc dài hơn ước lượng) |
+| `qc_pause_gate` (A13) | trung vị nghỉ 0,65 s · 0/222 < 0,4 s · timeline khớp mp3 lệch 0,00 s — ĐẠT |
+| `qc_wave_gate` (H24) | ĐẠT cả 5 vai (chạm trần 1,8–2,7 %) |
+| `qc_voice_gap` (A14) | mất giọng > 3,5 s: 0 · câm trong câu > 1,0 s: 0 — ĐẠT |
+| `qc_intro_gate` (A17) | ĐẠT — hệ số LSQ music_box 0,8585, tương quan 0,999, mức −15,8 dBFS |
+| Loudness | −16,3 LUFS · true peak −4,7 dBFS · LRA 3,3 LU |
+| F0 trung vị theo vai | D 85,9 · H 112,7 · N1 165,5 · C 190,9 · N2 240,0 Hz (cặp liền kề đều ≥ 4 nửa cung) |
+
+Số vòng sinh lại: v0 (227) → vòng 1: 57 câu (nhận 28) → vòng 2: 34 (nhận 6) → vòng 3: 30 (nhận 7) → vòng bổ sung var6: 15 (nhận 4, gồm `1.05#5` sửa lỗi đuôi M3b) → var7: 12 (nhận 1). Bản gốc trước khi đổi take lưu ở `.work/audio_s_higgs_EN_t41/_truoc_doi_take/`; bản sao lưu trước lượt này ở `.work/_cu/t41en_pre_regen_20261216/`.
+
+**Còn lại cần người nghe quyết (không tự tuyên bố sạch):** `qc_head_gate` (Whisper base, cổng chính thức) còn cờ CUT đầu câu 11/227 câu, 0 EXTRA: `1.05#5` (off 3) · `1.05#10` (off 11) · `2.03#7` (off 4) · `2.07#2` (off 5) · `2.07#3` (off 4) · `3.03#11` (off 2) · `3.03#12` (off 2) · `5.03#1` (off 2) · `5.03#4` (off 3) · `5.03#6` (off 3) · `5.06#3` (off 2). Đã kiểm thêm bằng Whisper **medium**: 3 câu (`1.05#10`, `2.07#2`, `5.06#3`) thực ra đọc đủ từ đầu (lỗi ASR của base); 8 câu còn lại vẫn bị cờ ở cả hai model và lặp lại qua 3 variant khác nhau, dù dạng sóng cho thấy tiếng bắt đầu ngay từ đầu file. Cần nghe 8 câu này (`1.05#5`, `2.03#7`, `2.07#3`, `3.03#11`, `3.03#12`, `5.03#1`, `5.03#4`, `5.03#6`) để quyết: chấp nhận (từ đầu bị nuốt nhẹ) hay sinh lại bằng cách khác.
+
+Việc người dùng phải làm (EN): nghe 8 câu trên + lướt master duyệt giọng; câu CER > 2 % còn lại nằm trong `CanNghe_Tap41_EN_higgs.md`.
+
+---
+
+## 8. Cập nhật 16/12/2026 — sinh lại VI từ kịch bản 227 câu
+
+Quy trình như EN (generator mới, payload dựng lại 227 câu khớp `script_tap41.json` từng chữ). Verdict `run_audio_qc`: **ĐẠT — 0 lỗi cứng, 0 UNKNOWN đầu câu**. Số đo master cuối (`Tap41_master.mp3`, 2052,1 s · 47 MiB):
+
+| Cổng | Kết quả |
+|---|---|
+| CER (Whisper base) | trung vị 10,98 % · trung bình 10,96 % — **cận trên** (A15; sàn Whisper VI base), 28 câu > 15 % vào danh sách nghe |
+| UTMOSv2 | TB 2,63 (min 1,78) — đặc tính hệ thống VI (mọi tập VI trước: 2,56–2,65), không dùng mốc ≥ 3,0 cho VI |
+| M3b bộ cuối (A16 trong luồng) | ĐẠT (mã thoát 0) |
+| Đầu câu `qc_head_gate --tail` | v0: OK 227/227 · 0 CUT · 0 EXTRA |
+| `qc_pause_gate` (A13) | trung vị 0,75 s · 0/222 < 0,4 s · timeline khớp mp3 lệch 0,00 s — ĐẠT |
+| `qc_wave_gate` (H24) | ĐẠT cả 5 vai (chạm trần 1,3–2,8 %) |
+| `qc_voice_gap` (A14) | 0 · 0 — ĐẠT |
+| `qc_intro_gate` (A17) | ĐẠT — LSQ 0,8509, tương quan 0,999, mức −15,9 dBFS |
+| Loudness | −16,3 LUFS · TP −4,7 dBFS · LRA 3,0 LU |
+| F0 theo vai | D 87,0 · H 119,4 · N1 181,8 · C 206,9 · N2 284,0 Hz — mọi cặp vai liền kề trong kịch bản ≥ 4 nửa cung |
+
+Vòng sinh lại: v0 → vòng 1: 65 câu (8 lỗi cứng M3b, nhận 39 — sửa hết 8 lỗi cứng) → vòng 2: 50 (nhận 23) → vòng 3: 37 (nhận 18). Bản gốc trước đổi take: `.work/audio_s_higgs_t41/_truoc_doi_take/`; sao lưu trước lượt: `.work/_cu/t41vi_pre_regen_20261216/`.
+
+Việc người dùng phải làm (VI): nghe 28 câu CER > 15 % trong `CanNghe_Tap41_higgs.md` (CER VI là cận trên, ưu tiên nghe các câu CER cao nhất như `3.06#4` 31,0 %), lướt master duyệt giọng.

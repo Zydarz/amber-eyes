@@ -3,23 +3,23 @@
  "lang": "en",
  "sentences": 211,
  "cer_median": 0.0,
- "cer_mean": 0.699,
- "cer_max": 5.833,
+ "cer_mean": 0.949,
+ "cer_max": 61.224,
  "cer_trigger_pct": 2.0,
- "utmos_mean": 3.416,
- "utmos_min": 2.136,
- "utmos_max": 4.178,
+ "utmos_mean": 3.409,
+ "utmos_min": 2.048,
+ "utmos_max": 4.255,
  "f0_medians": {
   "H": 111.6,
-  "D": 83.1,
+  "D": 81.9,
   "N2": 235.3,
   "C": 184.6,
-  "N1": 163.3
+  "N1": 163.8
  },
- "timeline_total": 1691.54,
+ "timeline_total": 1686.74,
  "pause_median": 0.65,
  "pause_short_pct": 0.0,
  "lufs": "-16.2",
- "true_peak": "-1.6",
+ "true_peak": "-1.7",
  "lra": "3.3"
 }
