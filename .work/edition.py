@@ -20,7 +20,7 @@ EN = LANG == "en"
 KO = LANG == "ko"
 JA = LANG == "ja"
 EPN = os.environ.get("AE_EP", "01").strip().zfill(2)
-SPECIAL_EPS = ("JH",)   # tập đặc biệt NGOÀI chuỗi số (Tin nóng Jensen Huang, 05/12/2026): hậu tố _tJH, thư mục riêng
+SPECIAL_EPS = ("JH", "JL")   # tập đặc biệt NGOÀI chuỗi số (Tin nóng Jensen Huang 05/12/2026, Jacky Liang 18/12/2026): hậu tố _tJH/_tJL, thư mục riêng
 # Giữ cả hai vế của merge 08/12/2026: nhánh chính đã sản xuất tới Tập 44 (EN/JA có master)
 # nên giới hạn 01..99; nhánh phụ thêm tập đặc biệt "JH" (AE_EP=JH).
 if (EN or KO or JA) and not (EPN in SPECIAL_EPS or (EPN.isdigit() and 1 <= int(EPN) <= 99)):
@@ -2887,6 +2887,49 @@ EPISODES = {
         "thumb": ("JENSEN HUANG", "THREE BOXES") if EN else ("ジェンセン・フアン", "三つの箱") if JA else ("JENSEN HUANG", "BA CHIẾC HỘP"),
         "thumb_bg": "jh_a1_01_server_hall_night",
         "roles_vi": {"H": ("HOST", "Người dẫn chuyện"), "D": ("ĐIỀU TRA VIÊN", "Tin nóng Jensen Huang"),
+                     "C": ("CHUYÊN GIA TÂM LÝ", "Tâm lý hành vi"),
+                     "N1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội"), "N2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội")},
+        "roles_en": {"H": ("HOST", "Your narrator"), "D": ("INVESTIGATOR", "Breaking-news file"),
+                     "C": ("PSYCHOLOGIST", "Behavioral psychology"),
+                     "N1": ("VIEWER 1", "Social media comment"), "N2": ("VIEWER 2", "Social media comment")},
+        "roles_ja": {"H": ("ホスト", "ストーリーテラー"), "D": ("捜査官", "ニュース記録"), "C": ("心理学者", "行動心理学"),
+                     "N1": ("視聴者1", "SNSのコメント"), "N2": ("視聴者2", "SNSのコメント")},
+        "n1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "n2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội", "NGƯỜI DÂN"),
+        "summary": ("1.01#1", "3.01#1"),
+        "need": [],
+        "cast": None,
+    },
+
+    # ------------------------------------------------------------------ TẬP ĐẶC BIỆT "JL" — Tin nóng Jacky Liang (18/12/2026)
+    # Người dùng chốt mã JL 18/12/2026. Theo mẫu JH: AE_EP=JL, hậu tố .work _tJL, thư mục riêng.
+    # Kịch bản: 01_KICH_BAN/BayTamLyVaHanhVi/TinNong_JieCaiLiang/kichban_JieCaiLiang_NHAP.md (v1 duyệt 18/12/2026).
+    # Câu: .work/jl_shots.py --script -> script_tJL.json · ảnh: .work/jl_bg_plan.py -> bg_jobs_jl.json.
+    # CHƯA có audio/acting/sfx/bed: khai khi tới bước 3–6 (dừng hỏi người dùng trước khi sinh giọng, L4).
+    "JL": {
+        "special": True,
+        "base": "BayTamLyVaHanhVi/TinNong_JieCaiLiang",
+        "script": WORK / ("script_tJL_EN.json" if EN else "script_tJL_JA.json" if JA else "script_tJL.json"),
+        "dir": "TinNong_JieCaiLiang_EN" if EN else ("TinNong_JieCaiLiang_JA" if JA else "TinNong_JieCaiLiang"),
+        "plan": "KeHoach_Video_JL.md",
+        "master": "JackyLiang_EN_master" if EN else ("JackyLiang_JA_master" if JA else "JackyLiang_master"),
+        "srt": "JackyLiang_EN.srt" if EN else ("JackyLiang_JA.srt" if JA else "JackyLiang.srt"),
+        "intro": "intro_kenh_EN.mov" if EN else ("intro_kenh_JA_t29.mov" if JA else "intro_kenh.mov"),
+        "mux_af": "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+        "n_element": {},
+        "acting": None,
+        "sfx_sheet": None,
+        "bed": {},
+        "sfx_cues": [],
+        "click_cues": [],
+        "combo": {}, "inset": {}, "bg2": {},
+        "flag_hold_shots": (),
+        "route_pins": {},
+        "title": "Chuyến tàu cuối của người đầu bếp — Chưa đầy một phút và ba số phận pháp lý (Tin nóng: tâm lý hành vi)",
+        "case": "Jacky Liang",
+        "thumb": ("THE LAST TRAIN", "JACKY LIANG") if EN else (("最終電車", "ジャッキー・リャン") if JA else ("CHUYẾN TÀU CUỐI", "JACKY LIANG")),
+        "thumb_bg": "jl_a1_03_empty_train_car_night",
+        "roles_vi": {"H": ("HOST", "Người dẫn chuyện"), "D": ("ĐIỀU TRA VIÊN", "Tin nóng Jacky Liang"),
                      "C": ("CHUYÊN GIA TÂM LÝ", "Tâm lý hành vi"),
                      "N1": ("NGƯỜI DÂN 1", "Bình luận mạng xã hội"), "N2": ("NGƯỜI DÂN 2", "Bình luận mạng xã hội")},
         "roles_en": {"H": ("HOST", "Your narrator"), "D": ("INVESTIGATOR", "Breaking-news file"),

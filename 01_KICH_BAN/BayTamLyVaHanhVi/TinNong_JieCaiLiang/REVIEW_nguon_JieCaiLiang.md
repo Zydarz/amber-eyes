@@ -316,9 +316,35 @@ Vụ này có ít nhất **sáu bên** với sáu logic tâm lý khác nhau — 
 - **Tang lễ:** dự kiến **18/12** tại New York; con trai, anh em ông sang dự (luật sư gia đình, qua The Standard).
 - **GoFundMe:** >11 triệu USD (Gray TV, 11/12). ⚠ The Standard có tiêu đề "vượt 46 triệu" — có thể là quy đổi tiền tệ (HKD?) ⇒ **không dùng** khi chưa rõ.
 
+## 9e. CẬP NHẬT 18/12/2026
+- **Cậu 17 tuổi (14/12):** nhận "không có tội" (qua luật sư) với bản cáo trạng **13 tội danh** (giết người cấp độ hai, ngộ sát cấp độ một, giết người bất thành, hành hung — theo DA qua AP/WPDE). Thẩm phán **Craig Walker** quyết định **giữ vụ ở toà người lớn**, bác đề nghị chuyển về Toà gia đình; AP dẫn thẩm phán nêu bằng chứng ông Liang chịu "**10 cú đánh nặng**". Phiên kế tiếp: **08/02/2027**. Nơi giam: NewsNation ghi cơ sở vị thành niên, WPDE ghi "không được bảo lãnh" — ⚠ chưa khớp. (CBS NY, NBC News, ABC7, Fox News, NewsNation)
+- **Cô gái 15 tuổi:** phiên 12/12 thẩm phán **chưa thả**, sẽ xét lại nếu có giám sát giờ giới nghiêm ở Connecticut (AP qua WFSB, Al Jazeera). Luật sư cô: **Robert Marinelli**; cô đã bị giữ 8 ngày tính tới 12/12. Fox News (live) có tiêu đề "sẽ được thả" — **chưa có bài xác nhận ngày thả** ⇒ chưa dùng.
+- **Ngày tháng:** AP/WFSB ghi phiên "từ chối thả" là **12/12**, mục 9d ghi phiên 11/12 — có thể cùng phiên đăng muộn; dùng "cuối tuần trước 14/12" nếu chưa rõ.
+- **Tang lễ hôm nay 18/12:** Wan Shou Funeral Home, 1275 65th Street, Borough Park (Brooklyn); viếng công khai từ 8h, phát biểu ~11h, gia đình đóng nắp quan 12h–12h30, an táng **Moravian Cemetery (Staten Island)** ~13h. Gia đình xin không mặc màu hồng/sặc sỡ, **không băng rôn chính trị, cấm chụp ảnh/quay phim**. Thị trưởng Mamdani và Thống đốc Hochul dự kiến dự. (CBS NY, PIX11, ABC7, NPR)
+- **Hệ quả biên tập:** gia đình cấm quay/chụp tang lễ ⇒ **không dùng hình tang lễ** dù tìm được.
+
+## 9f. QUYẾT ĐỊNH NGƯỜI DÙNG 18/12/2026
+- Dựng theo hướng **tin nóng – phân tích hành vi trung lập** (không áp K10).
+- **Không nêu tên** ba nghi phạm (và cha mẹ họ).
+- Bản nháp v1: `kichban_JieCaiLiang_NHAP.md` (190 dòng thoại, ~3.300 từ, 5 hồi + kết).
+- **18/12/2026: người dùng duyệt v1** kèm 5 điểm: đổi tiêu đề sang "Chưa đầy một phút"; dùng "Lương Kiệt Tài"; lời trích chuyển gián tiếp; cập nhật tình trạng cô gái 15 tuổi/cậu 13 tuổi trước khi thu giọng; ngoại lệ K6 (không gọi bị cáo vị thành niên là "hắn").
+
+- **18/12/2026: mã tập `JL`** (người dùng chốt). Đã thêm `EPISODES["JL"]` + `SPECIAL_EPS` trong `.work/edition.py` (sao lưu `.work/_cu/edition_truoc_JL_20261218/`); kiểm import JL/JH/01/30 × vi/en/ja: hậu tố, thư mục, script đúng.
+- Tách câu: `.work/jl_shots.py --script` ⇒ `.work/script_tJL.json` **190 câu** (H 30 · D 59 · C 84 · N1 8 · N2 9), ước 1.007 s ≈ 16,8 phút lời (chưa tính intro/nghỉ).
+- Bảng shot + ảnh: `.work/jl_bg_plan.py` ⇒ `bg_jobs_jl.json` + `Bang_Shot_Anh_JieCaiLiang.md`: **101 shot · 65 nền (64 + thẻ kết) · 1,58 shot/nền · 0 vi phạm H22 · 64/64 prompt khác nhau**. Shot 44 (2,67 s) và 84 (2,39 s) < 3 s theo ước lượng — kiểm lại trên timeline thật (đã cộng khoảng nghỉ đổi vai 0,7 s).
+
 ## 10. VIỆC CẦN LÀM TIẾP (đề xuất)
 1. Đọc bản gốc **NY Post** (phỏng vấn mẹ cô gái) và **WSJ** (mốc 16 giây / 15 giây) — hai chi tiết đang chỉ dẫn gián tiếp.
 2. Đọc bản gốc **NYT 09/12** (tranh luận trong cộng đồng gốc Á) và **Time 08/12** — hai bài có giá trị cho phần "phản ứng xã hội".
 3. Kiểm lại ngày toà 14/12 hay 17/12 của cậu 17 tuổi.
 4. Theo dõi kết quả phiên Toà gia đình **hôm nay 10/12**.
 5. User chốt: dựng theo hệ "hồ sơ tội phạm" hay "tin nóng – phân tích hành vi trung lập" như tập Jensen Huang; và có nêu tên nghi phạm 17 tuổi hay không.
+
+## 9g. Ảnh nền + bản EN/JA (18/12/2026)
+
+- Người dùng chốt: làm đủ **VI + EN + JA**; sinh ảnh bằng **Cloudflare Workers AI FLUX.1 schnell** (`.work/gen_images_cloudflare_flux_jl.py`, đọc `bg_jobs_jl.json`, dùng `flux_client.py` + `.cloudflare_accounts`).
+- **65/65 ảnh** `assets/bg/jl_*.png` (2112×1188), 65 dòng `provenance.json` (bản lưu trước: `.work/_cu/provenance_truoc_JL_20261218.json`).
+- Soi mắt 100 % (montage `.work/_tJL/`): vòng 1 trượt **20/65** (chữ AI: bếp, tạp dề, mũ, đồng hồ, phố người Hoa, toà án, cửa, lịch, vali, tàu · hình trẻ em: 3 ảnh · **thòng lọng** ở ảnh "kéo dây" · thánh giá · lộ mặt 2 ảnh). Đổi prompt (gỡ vật dễ sinh chữ: lịch, đồng hồ, biển hiệu, sách mở; đổi ẩn dụ: lịch→lá rơi, đồng hồ→đồng hồ cát, kéo dây→bánh lái, bóng nhỏ→cột thấp, ô che bóng nhỏ→ô nằm trên đá) ⇒ vòng 2 trượt 4, vòng 3 trượt 2, vòng 4 **0 lỗi**. Ảnh cũ: `.work/_cu/bg_old_20261218/jl_replaced/`; plan cũ: `.work/_cu/jl_bg_v1_20261218/`.
+- `jl_bg_plan.py` sau sửa: 101 shot · 65 nền · 0 vi phạm H22 · 64/64 prompt khác nhau · ĐẠT.
+- **Bản dịch:** `.work/jl_translate_en.py` → `script_tJL_EN.json` (190 câu, 2.629 từ, ~18,3 phút ước) · `.work/jl_translate_ja.py` → `script_tJL_JA.json` (190 câu, 6.707 ký tự, ~16,3 phút ước). Cùng mã câu với VI. Tên: EN "Liang Jiecai / Jacky", JA "リャン・ジエツァイ". `edition.py` JL: `script` chọn theo ngôn ngữ (hồi quy JH/01/30 × vi/en/ja: không đổi).
+- Chưa làm: thu giọng (chờ chọn engine), cập nhật tình trạng cô gái 15 tuổi / cậu 13 tuổi trước khi thu.
