@@ -98,3 +98,41 @@
 | `TK6.01#6` | H | neutral | 0 | 0 s | `t14_toxic_ties_severed_chain`, `` | 復讐は、心理的操作によって負わされた傷を決して癒やしてはくれません。 |
 | `TK6.01#7` | H | neutral | 0 | 0 s | `t14_b5_stone_bench_blooming_cliff_garden`, `` | ベティ・ブロデリックの事件は警告しています。憎しみのために、自分の自我と心の平穏を決して売り渡してはならないと。 |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t14_b1_san_diego_coastal_fog_morning`, `` | Amber Eyes第14話。完全版ファイルはプロフィールのリンクから。 |
+
+---
+
+## 4. 音声制作 18/12/2026 — Kaggle GPU 上の VoxCPM2（3 言語）
+
+| 項目 | 内容 |
+|---|---|
+| 台本 | `KE_HOACH_CLIP_TAP14*.md` + `SPEC_AUDIO_CLIP_TAP14.json`（6 クリップ · 50 文） |
+| エンジン | **VoxCPM2**（`openbmb/VoxCPM2`）、mode `ultimate`、2 × Tesla T4、1 文 3 take、kernel 内 CER QC |
+| Kernel / データセット | `amber-eyes-voxcpm-tk14-full` + `amber-eyes-voxcpm-tk14-g14`（追加工：FLAG 本当 4 文、1 文 8 take） / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| 音声サンプル | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| 結果 | 50 文/言語 · 0 FAIL · 7 FLAG · **マスター 6/6 合格** |
+| ライセンス | VoxCPM2 Apache-2.0 · 音声サンプルは VoxCPM2 Voice Design（Apache-2.0） · `provenance.json` に記録済み |
+
+### 教訓（次の AI 向け）
+
+1. **Tập 14 の脇役 2 名**：N2（Kim Broderick — 長女）は `TK4.01#6`・`TK5.01#3`、N1（La Jolla の親友）は `TK5.01#4`。TK5 では 3 文が連続する：H → N2 → N1 → D ⇒ **N2–N1** の組も G14 の対象（N2–D / N2–C だけではない）。
+2. **音声サンプルは Tập 14 のキャスト準拠**（`.work/generate_higgs_prod_t14{vi,en,ja}.py`）：VI N1 `W6_LOW.wav`・N2 `W5_HIGH.wav`；EN `N1_EN.wav` / `N2_EN.wav`；JA `N1_JA.wav` / `N2_JA.wav`；H/D/C は TK08 セット。
+3. **数字は語で読む**：VI は `vi_numbers`（1983 → “một nghìn chín trăm tám mươi ba”、5/11/1989 → “năm tháng mười một năm một nghìn chín trăm tám mươi chín”）、JA は `ja_numbers`；EN は台本が最初から語で書いてある。
+4. **Tập 14 の BGM 5 曲はすべて `assets/bgm` に存在**（`bgm_cello_sad`、`bgm_ambient_deep`、`bgm_piano_minimal`、`bgm_violin_heart`、`bgm_piano_warm`）⇒ 代替ファイル不要。
+5. **エンジン**：Kaggle GPU 上の VoxCPM2（`amber-eyes-voxcpm-tk14-full`、1 文 3 take、th 0.12）。Tập 08〜13 と同じ。Mac の Higgs Audio v3 は不使用。
+6. **G14 は第 1 回で合格** — 脇役の再生成は不要：TK5 の連続は H→N2→N1→D で、JA は N2–N1 = 6.38 nc（≥ 4）、N2–D = 20.61 nc、N1–D = 14.24 nc。4 nc 未満の組（JA C–N1 = 1.71）は**どのクリップでも隣接しない**ため、判定ゲート（G14）は合格。独自修正はしない（L4）。
+7. **第 2 回は FLAG 本当 4 文のみ生成**（kernel `amber-eyes-voxcpm-tk14-g14`、1 文 8 take、seed 54000 + …）：VI `TK1.01#8` を take v1 に差替（CER 13.04 % → **8.70 %**）、JA `TK5.01#1` を take v5 に差替（13.95 % → **11.63 %**）。EN `TK4.01#5`（12.5 %）と JA `TK5.01#5`（23.3 %）は**ゲートを通る take が無く**、原文のまま試聴リストへ。
+8. **JA 6 文の「Amber Eyes 第十四話…」は ASR アーティファクト**（読み違いではない）：Whisper JA が “アンブライズ／アンベライズ／アンバライズ”＋“第14話” と書くため CER 原文 29 %、正規化後は 0〜3.6 %。再生成でも直らず、`CanNghe_TK14_JA.md` に分けて 1 回確認を 요청。
+9. **45 秒ゲート**：`EN TK6` = 44.82 秒（音声は atempo 0.930 まで＝`KE_HOACH_KAGGLE_VOXCPM2.md` §7c の安全上限まで延長済み）⇒ **ユーザー決定（2026/12/18）：そのまま保持**、追加処理しない（Tập 13 と同じ前例）。残り 17/18 マスターは全ゲート合格。
+10. **差替前のバックアップ（L5）**：差替 2 文の原文は `.work/_cu/tk14_g14_ban_goc/{vi,ja}/`、第 1 回の 18 マスターは `.work/_cu/tk14_master_vong1/{vi,en,ja}/`（36 ファイル）。
+
+### 役割 → 音声サンプル（読み上げの F0 YIN）
+
+| 役割 | F0 | 他役割との G9 |
+|---|---:|---|
+| H | 131.0 Hz | C-H=9.35, D-H=6.6, H-N1=7.64, H-N2=14.02 |
+| D | 89.5 Hz | C-D=15.94, D-H=6.6, D-N1=14.24, D-N2=20.61 |
+| C | 224.8 Hz | C-D=15.94, C-H=9.35, C-N1=1.71, C-N2=4.67 |
+| N1 | 203.7 Hz | C-N1=1.71, D-N1=14.24, H-N1=7.64, N1-N2=6.38 |
+| N2 | 294.4 Hz | C-N2=4.67, D-N2=20.61, H-N2=14.02, N1-N2=6.38 |
+
+**マスター:** 6/6 合格。要試聴: `CanNghe_TK14_JA.md`。

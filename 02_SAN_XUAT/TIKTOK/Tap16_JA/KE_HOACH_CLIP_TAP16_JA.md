@@ -99,3 +99,39 @@
 | `TK6.01#6` | H | neutral | 0 | 0 s | `t16_a5_c01_sentencing_five_life_terms`, `` | 裁判所はジョン・リストに対し、仮釈放なしの5つの連続終身刑を言い渡しました。 |
 | `TK6.01#7` | C | neutral | 0 | 0 s | `t16_a5_c03_trenton_prison_cemetery_tombstone`, `` | 2008年に獄中で死亡するまで、彼は一度たりとも後悔を見せることなく、支配欲に憑かれた心の底知れぬ冷酷さを晒し続けました。 |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t16_amber_eyes_closing_dossier_list`, `` | Amber Eyes 第16話。完全版ファイルはプロフィールのリンクから。 |
+
+---
+
+## 4. 音声制作 18/12/2026 — Kaggle GPU 上の VoxCPM2（3 言語）
+
+| 項目 | 内容 |
+|---|---|
+| 台本 | `KE_HOACH_CLIP_TAP16*.md` + `SPEC_AUDIO_CLIP_TAP16.json` (6 clip · 51 câu) |
+| エンジン | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / データセット | `amber-eyes-voxcpm-tk16-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| 音声サンプル | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| 結果 | 51 câu/ngôn ngữ · 0 FAIL · 6 FLAG (thật 2) · **6/6 master đạt** |
+| ライセンス | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### 教訓（次の AI 向け）
+
+**エンジン**：Kaggle GPU 上の VoxCPM2（`amber-eyes-voxcpm-tk16-full`、1 文最大 3 take、CER 閾値 12 %、2 × Tesla T4）— TK08〜14 と同じエンジン。
+**音声サンプル**：H/D/C は TK08 セット（VI `H/D/C_TK08`・EN `*_EN_TK08`・JA `*_JA_TK08`）、脇役は Higgs セット（`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`）。
+**数字は語で読む**：VI は `vi_numbers`、JA は `ja_numbers`、EN は `en_read_text`（年は年の言い方：2019 →「twenty nineteen」、2020 →「twenty twenty」、月内の日は序数：「June ninth」）。
+**文 ID は VI/EN/JA で 100 % 一致**（GPU を消費する前に検証）— H23 の必須条件。
+**L9 回帰チェック**：共通スクリプト修正後も、TK15/TK16 の payload は公開済みの `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` と **100 % 一致**。
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 3.18, C-N2 = 2.45) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**4 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK16_JA.md` để nghe xác nhận 1 lần.
+**F0 trung vị theo vai**: H 130.1 Hz · D 88.1 Hz · C 238.0 Hz · N1 198.1 Hz · N2 274.2 Hz.
+
+### 役割 → 音声サンプル（読み上げの F0 YIN）
+
+| 役割 | F0 | 他役割との G9 |
+|---|---:|---|
+| H | 130.1 Hz | C-H=10.46, D-H=6.75, H-N1=7.28, H-N2=12.91 |
+| D | 88.1 Hz | C-D=17.2, D-H=6.75, D-N1=14.03, D-N2=19.66 |
+| C | 238.0 Hz | C-D=17.2, C-H=10.46, C-N1=3.18, C-N2=2.45 |
+| N1 | 198.1 Hz | C-N1=3.18, D-N1=14.03, H-N1=7.28, N1-N2=5.63 |
+| N2 | 274.2 Hz | C-N2=2.45, D-N2=19.66, H-N2=12.91, N1-N2=5.63 |
+
+**マスター:** 6/6 合格。要試聴: `CanNghe_TK16_JA.md`。

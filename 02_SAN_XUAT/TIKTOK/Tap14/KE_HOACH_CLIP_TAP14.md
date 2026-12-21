@@ -185,3 +185,62 @@
 | 7 | V9 — không từ cấm bạo lực / tình dục nhạy cảm | ✅ 0 lỗi từ cấm |
 | 8 | Nguồn 16:9 của các nền dùng trong clip có tiền tố `t14_*` | ✅ 100% khớp bộ nền Tập 14 |
 | 9 | K2 — dữ kiện & trích dẫn chuẩn xác từ kịch bản gốc | ✅ 100% đối chiếu `KeHoach_Video_Tap14.md` |
+
+---
+
+## 4. Sản xuất audio 18/12/2026 — VoxCPM2 trên Kaggle GPU (3 ngôn ngữ)
+
+| Mục | Nội dung |
+|---|---|
+| Kịch bản | `KE_HOACH_CLIP_TAP14*.md` + `SPEC_AUDIO_CLIP_TAP14.json` (6 clip · 50 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk14-full` + `amber-eyes-voxcpm-tk14-g14` (vòng 2: 4 câu FLAG thật, 8 take/câu) / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Giọng mẫu | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Kết quả | 50 câu/ngôn ngữ · 0 FAIL · 0 FLAG · **6/6 master đạt** |
+| Ghi công | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Bài học (cho AI sau)
+
+1. **Hai vai phụ Tap 14**: N2 (Kim Broderick — con gái lớn) ở `TK4.01#6`, `TK5.01#3`; N1 (bạn thân ở La Jolla) ở `TK5.01#4`. Trong TK5 ba câu đứng liền: H → N2 → N1 → D ⇒ cặp **N2–N1** cũng phải đo G14, không chỉ N2–D/N2–C.
+2. **Giọng mẫu theo cast Tập 14** (`.work/generate_higgs_prod_t14{vi,en,ja}.py`): VI N1 `W6_LOW.wav` · N2 `W5_HIGH.wav`; EN `N1_EN.wav` / `N2_EN.wav`; JA `N1_JA.wav` / `N2_JA.wav`; H/D/C bộ TK08.
+3. **Số đọc bằng chữ**: VI qua `vi_numbers` (1983 → “một nghìn chín trăm tám mươi ba”; 5/11/1989 → “năm tháng mười một năm một nghìn chín trăm tám mươi chín”), JA qua `ja_numbers`; EN kịch bản viết chữ sẵn.
+4. **5 file BGM của Tập 14 đều có sẵn** trong `assets/bgm` (`bgm_cello_sad`, `bgm_ambient_deep`, `bgm_piano_minimal`, `bgm_violin_heart`, `bgm_piano_warm`) ⇒ không cần file dự phòng.
+5. **Engine**: VoxCPM2 trên Kaggle GPU (`amber-eyes-voxcpm-tk14-full`, 3 take/câu, th 0,12), y như TK08–TK13; không dùng Higgs Audio v3 (Mac).
+6. **G14 đạt ngay vòng 1** — không phải sinh lại vai phụ: cặp liền nhau trong TK5 là H→N2→N1→D, đo được VI N2–N1 = 8,27 nc (≥ 4), N2–D = 20,85 nc, N1–D = 12,58 nc. Các cặp dưới 4 nc (VI C–N1 = 2,78) **không đứng liền nhau trong clip nào** ⇒ cổng quyết định (G14) vẫn đạt, không tự sửa (L4).
+7. **Vòng 2 chỉ sinh cho 4 câu FLAG thật** (kernel `amber-eyes-voxcpm-tk14-g14`, 8 take/câu, seed 54000 + …): VI `TK1.01#8` vá take v1 (CER 13,04 % → **8,70 %**), JA `TK5.01#1` vá take v5 (13,95 % → **11,63 %**); EN `TK4.01#5` (12,5 %) và JA `TK5.01#5` (23,3 %) **không có take nào đạt cổng** nên giữ bản gốc, chuyển sang danh sách nghe.
+8. **6 câu JA “Amber Eyes 第十四話…” là artifact ASR, không phải lỗi đọc**: Whisper JA ghi “アンブライズ／アンベライズ／アンバライズ” + “第14話” thay cho “Amber Eyes第十四話” ⇒ CER gốc 29 % nhưng CER sau chuẩn hoá 0–3,6 %. Không sinh lại được; tách riêng trong `CanNghe_TK14_JA.md` để nghe xác nhận 1 lần.
+9. **Cổng 45 s**: `EN TK6` = 44,82 s (đã kéo giãn giọng tới atempo 0,930 — trần an toàn theo `KE_HOACH_KAGGLE_VOXCPM2.md` §7c) ⇒ **người dùng đã chốt 18/12/2026: GIỮ NGUYÊN**, không xử lý thêm (cùng tiền lệ Tập 13). 17/18 master còn lại đạt cổng đầy đủ.
+10. **Sao lưu trước khi vá (L5)**: bản gốc 2 câu đã vá ở `.work/_cu/tk14_g14_ban_goc/{vi,ja}/`, 18 master vòng 1 ở `.work/_cu/tk14_master_vong1/{vi,en,ja}/` (36 file).
+
+### Vai → giọng mẫu (F0 YIN trên bản đọc)
+
+| Vai | F0 đọc | G9 với vai khác |
+|---|---:|---|
+| H | 122.9 Hz | C-H=9.59, D-H=5.76, H-N1=6.82, H-N2=15.09 |
+| D | 88.1 Hz | C-D=15.36, D-H=5.76, D-N1=12.58, D-N2=20.85 |
+| C | 213.9 Hz | C-D=15.36, C-H=9.59, C-N1=2.78, C-N2=5.49 |
+| N1 | 182.2 Hz | C-N1=2.78, D-N1=12.58, H-N1=6.82, N1-N2=8.27 |
+| N2 | 293.8 Hz | C-N2=5.49, D-N2=20.85, H-N2=15.09, N1-N2=8.27 |
+
+**Master:** 6/6 clip đạt mỗi ngôn ngữ. Cần nghe: `CanNghe_TK14_VI.md`.
+
+<!-- DUNG-VIDEO-TIKTOK -->
+## 10. Dựng video TikTok — 2026-12-18
+
+| Mục | Nội dung |
+|---|---|
+| Sản phẩm | **18 file** `02_SAN_XUAT/TIKTOK/Tap14[_EN|_JA]/TK{1..6}_video.mp4` — 1080×1920, 30 fps, H.264 + AAC |
+| Hình | nền dọc 9:16 `assets/bg/tk14_*.png` (dùng chung 3 ngôn ngữ) · chuyển động still/push/pull/pan theo SPEC |
+| Chữ trên hình | **không có** (H26) — chỉ logo kênh 96 px tại (684, 60) (H29) |
+| Mốc thời gian | `master_timeline.json` → mốc **bắt đầu tiếng thật** đo RMS 20 ms ngưỡng −35 dB trên chính master mp3 |
+| Cổng QC | 14 cổng T1–T14 + H29 + H26 + H10 → **FAIL 0/18** |
+| Thời lượng | 44.8–67.4 s/clip · I -16.1…-15.9 LUFS · TP -1.5…-3.1 dBFS |
+| Script dùng chung | `.work/tk_video/build_tk_video.py --ep XX` (L8) · QC `.work/tk_video/qc_tk_video.py --ep XX` |
+| Báo cáo | `BAO_CAO_QC_VIDEO_TAP14_20261218.md` |
+
+### Bài học (cho AI sau)
+
+1. **Không cần sinh ảnh mới**: bộ nền `assets/bg/tk14_*.png` đã đủ 100 % nền mà SPEC dùng — audit (`t14_*` → `tk14_*`) khớp 0 thiếu / 0 thừa ⇒ **không gọi MiniMax image-gen**.
+2. **SPEC T13–T16 dùng khoá `code` + `cam`**, khác T12 (`id` + `motion`) ⇒ script dùng chung phải đọc cả hai biến thể, không được viết cứng cho một tập (L8).
+3. **`master_timeline.json` nằm 2 chỗ**: T13/T14 ở `.work/kaggle_voxcpm/tkXX/`, T15/T16 ở `.work/kaggle_voxcpm/tk/epXX/` (pipeline dùng chung mới) ⇒ phải thử cả hai đường dẫn.
+4. **Mốc cắt cảnh = bắt đầu tiếng thật**, không phải `start` của câu: WAV VoxCPM2 có khoảng lặng đầu 0–1,3 s ⇒ dùng `start` sẽ lệch hình–tiếng ~1 s ở mọi câu.

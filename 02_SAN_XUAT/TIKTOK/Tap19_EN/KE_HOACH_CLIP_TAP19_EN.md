@@ -74,3 +74,40 @@
   - `TK6.01#6` (H): The perpetrator's social existence effectively ended the moment the handcuffs locked.
   - `TK6.01#7` (H): Justice was served, yet protecting the community demands vigilance toward every warning sign.
   - `TK6.01#8` (H): Episode nineteen of Amber Eyes. See the full dossier at the link in bio.
+
+---
+
+## 4. Audio production 19/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP19*.md` + `SPEC_AUDIO_CLIP_TAP19.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk19-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Result | 51 câu/ngôn ngữ · 0 FAIL · 1 FLAG (thật 0) · **6/6 master đạt** |
+| License | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Lessons (for the next AI)
+
+**Engine**: VoxCPM2 on Kaggle GPU (`amber-eyes-voxcpm-tk19-full`, up to 3 takes/line, CER threshold 12 %, 2 × Tesla T4) — same engine as TK08–TK14.
+**Voice samples**: the TK08 set for H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); side roles from the Higgs set (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Numbers spelled out**: VI via `vi_numbers`, JA via `ja_numbers`, EN via `en_read_text` (years read as years: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; days in a month as ordinals: “June ninth”) — shared helper `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Line codes match 100 %** across VI/EN/JA (checked before spending GPU time) — required by H23.
+**L9 regression**: after editing the shared scripts, the TK15/TK16 payloads still match the published `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` **100 %**.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N2 = 2.53) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**1 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK19_EN.md` để nghe xác nhận 1 lần.
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_courtroom_tension.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_forensic_analysis.mp3` → `bgm_ambient_deep.mp3` · `bgm_interrogation_drone.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 117.4 Hz · D 86.9 Hz · C 201.8 Hz · N2 233.5 Hz · N1 156.4 Hz.
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 117.4 Hz | C-H=9.38, D-H=5.21, H-N1=4.97, H-N2=11.9 |
+| D | 86.9 Hz | C-D=14.59, D-H=5.21, D-N1=10.17, D-N2=17.11 |
+| C | 201.8 Hz | C-D=14.59, C-H=9.38, C-N1=4.41, C-N2=2.53 |
+| N1 | 156.4 Hz | C-N1=4.41, D-N1=10.17, H-N1=4.97, N1-N2=6.94 |
+| N2 | 233.5 Hz | C-N2=2.53, D-N2=17.11, H-N2=11.9, N1-N2=6.94 |
+
+**Master:** 6/6 clips pass. Listen: `CanNghe_TK19_EN.md`.

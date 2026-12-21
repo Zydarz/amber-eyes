@@ -2636,6 +2636,8 @@ EPISODES = {
         "summary": ("1.02#1", "3.02#1"),
         "need": [],
         "cast": None,
+        "thumb_bg": "t41_a1_05_white_coat_silhouette_in_halo_blindspot",
+        "thumb": ["215 VICTIMS", "DOCTOR DEATH", "HAROLD SHIPMAN"] if EN else (["215人の犠牲者", "死の医師", "ハロルド・シップマン"] if JA else ["215 NẠN NHÂN", "BÁC SĨ TỬ THẦN", "HAROLD SHIPMAN"]),
     },
     "40": {
         "script": WORK / ("script_tap40_EN.json" if EN else ("script_tap40_JA.json" if JA else "script_tap40.json")),
@@ -2661,6 +2663,8 @@ EPISODES = {
         "summary": ("1.02#1", "3.02#1"),
         "need": [],
         "cast": None,
+        "thumb_bg": "t41_a1_05_white_coat_silhouette_in_halo_blindspot",
+        "thumb": ["215 VICTIMS", "DOCTOR DEATH", "HAROLD SHIPMAN"] if EN else (["215人の犠牲者", "死の医師", "ハロルド・シップマン"] if JA else ["215 NẠN NHÂN", "BÁC SĨ TỬ THẦN", "HAROLD SHIPMAN"]),
     },
     "41": {
         "script": WORK / ("script_tap41_EN.json" if EN else "script_tap41.json"),
@@ -2686,6 +2690,8 @@ EPISODES = {
         "summary": ("1.02#1", "3.02#1"),
         "need": [],
         "cast": None,
+        "thumb_bg": "t41_a1_05_white_coat_silhouette_in_halo_blindspot",
+        "thumb": ["215 VICTIMS", "DOCTOR DEATH", "HAROLD SHIPMAN"] if EN else (["215人の犠牲者", "死の医師", "ハロルド・シップマン"] if JA else ["215 NẠN NHÂN", "BÁC SĨ TỬ THẦN", "HAROLD SHIPMAN"]),
     },
     "42": {
         "script": WORK / ("script_tap42_EN.json" if EN else "script_tap42.json"),
@@ -2720,6 +2726,8 @@ EPISODES = {
         "summary": ("1.02#1", "3.02#1"),
         "need": [],
         "cast": None,
+        "thumb_bg": "t41_a1_05_white_coat_silhouette_in_halo_blindspot",
+        "thumb": ["215 VICTIMS", "DOCTOR DEATH", "HAROLD SHIPMAN"] if EN else (["215人の犠牲者", "死の医師", "ハロルド・シップマン"] if JA else ["215 NẠN NHÂN", "BÁC SĨ TỬ THẦN", "HAROLD SHIPMAN"]),
     },
     "43": {
         "script": WORK / ("script_tap43_EN.json" if EN else "script_tap43.json"),
@@ -2747,13 +2755,86 @@ EPISODES = {
         "combo": {}, "inset": {}, "bg2": {},
         "flag_hold_shots": (),
         "route_pins": {},
-        "title": "Hồ Sơ Suzane von Richthofen — Màn Kịch Đẫm Nước Mắt & Chiếc Mặt Nạ Hối Hận",
+        # 19/12/2026: tiêu đề viết lại theo mẫu Tập 37 — < 100 ký tự, thương hiệu nằm ngay
+        # trong chuỗi nên with_brand() không nối thêm "| Amber eyes" lần nữa.
+        "title": ("Ep. 43: The Patricide of São Paulo — Suzane von Richthofen & the Mask of Remorse | Amber eyes" if EN else
+                  "第43話：スザンヌ・フォン・リヒトホーフェン — サンパウロ豪邸の尊属殺人と後悔の仮面 | Amber eyes" if JA else
+                  "Tập 43: Hồ Sơ Suzane von Richthofen — Màn Kịch Đẫm Nước Mắt & Chiếc Mặt Nạ Hối Hận | Amber eyes"),
         "case": "SuzaneVonRichthofen",
         "n1": ("NHÂN CHỨNG", "Nhân chứng hàng xóm Brooklin", "NHÂN CHỨNG"),
         "n2": ("NGƯỜI TRONG CUỘC", "Daniel Cravinhos", "NGƯỜI TRONG CUỘC"),
         "summary": ("1.02#1", "3.02#1"),
         "need": [],
         "cast": None,
+        # 18/12/2026 (Tập 43): intro bản EN dùng thẻ cảnh báo tiếng Anh (bản VI chỉ dùng cho bản VI);
+        # JA ép intro_kenh_JA_t43.mov ở cuối file (A11 #152: copy từ intro JA chuẩn).
+        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
+        # A7/A11 #114/#147: limiter có latency=1; EN/JA hạ trần -4 dBFS (0.63) để limiter
+        # kích hoạt thật trước AAC (đo master 18/12/2026: sample/TP -1,5 dBFS cả 3 NN).
+        "mux_af": ("alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
+                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
+        # Thumbnail đúng vụ án Tập 43 (trước đây trỏ nhầm ảnh/chữ của Tập 41 Shipman).
+        "thumb_bg": "t43_a1_27_porcelain_mask_closed_case_file",
+        "thumb": ["SUZANE VON RICHTHOFEN", "THE PERFECT MASQUERADE", "SAO PAULO 2002"] if EN else
+                 (["スザンヌ・フォン・リヒトホーフェン", "完璧な仮面", "サンパウロ 2002"] if JA else
+                  ["SUZANE VON RICHTHOFEN", "MẶT NẠ HOÀN HẢO", "SAO PAULO 2002"]),
+        # 18/12/2026 (Tập 43): tiêu đề hồi lấy nguyên từ kịch bản (Hồi 1..5) — dùng cho
+        # package.description() sinh mốc chapter; KHÔNG ảnh hưởng phần dựng hình.
+        "act_titles": (
+            {1: "Act 1 · The Origin of the Nightmare & the Alarm Bells",
+             2: "Act 2 · The Mask of Deceit & Hidden Behavioral Patterns",
+             3: "Act 3 · The Duel in the Interrogation Room & the Collapse of Ego",
+             4: "Act 4 · Forensic Science, the Mechanics of Remorse & the Courtroom Battle",
+             5: "Act 5 · The Final Verdict & Survival Red Flags"}
+            if EN else
+            {1: "第1幕 · 悪夢の起源と鳴り響く警鐘",
+             2: "第2幕 · 偽装の仮面と水面下の行動痕跡",
+             3: "第3幕 · 取調室の心理戦と崩壊する自我",
+             4: "第4幕 · 法科学、後悔のメカニズムと熾烈な法廷闘争",
+             5: "第5幕 · 最終判決と生存のための警告サイン"}
+            if JA else
+            {1: "Hồi 1 · Khởi nguồn cơn ác mộng & tiếng chuông báo động",
+             2: "Hồi 2 · Vỏ bọc nguỵ trang & dấu vết hành vi ngầm",
+             3: "Hồi 3 · Cuộc đấu trí trong phòng thẩm vấn & bản ngã vỡ vụn",
+             4: "Hồi 4 · Khoa học hình sự, cơ chế của sự hối hận & cuộc chiến pháp đình",
+             5: "Hồi 5 · Bản án cuối cùng & bài học cảnh báo đỏ sinh tồn"}),
+        # 19/12/2026: mô tả YouTube viết lại theo mẫu Tập 37 — tiêu đề < 100 ký tự,
+        # tổng nội dung < 5000 ký tự (T13/T15). Nguồn: nguon_mo_ta.txt (VI),
+        # nguon_mo_ta_JA.txt (JA), CHU_CO_DINH_EN.md (EN).
+        "summary_vn": (
+            "Rạng sáng 31/10/2002, trong dinh thự Brooklin ở phía nam São Paulo — sau hàng rào điện tử và chó canh — hai người chủ nhân bị giết chết trên phòng ngủ tầng hai: Manfred Albert von Richthofen, kỹ sư gốc Đức, và Marísia von Richthofen, bác sĩ tâm thần học. Người mở cánh cửa cho kẻ xâm nhập chính là con gái ruột 18 tuổi, nữ sinh luật Suzane von Richthofen, cùng bạn trai Daniel Cravinhos và anh trai Cristian. Động cơ là tài sản thừa kế hơn 11 triệu real; sự cấm đoán mối quan hệ với Daniel là ngòi nổ.\n\n"
+            "Ngay sau vụ án, cô ta ôm em trai 15 tuổi khóc lóc kể với cảnh sát về vụ cướp đeo mặt nạ. Nhưng báo động bị vô hiệu hóa, cửa sổ và ổ khóa không có dấu cạy phá, đồ quý vẫn nguyên vẹn — chỉ két sắt trống: hiện trường giả. Vài ngày sau, xe mô tô của Cristian được trả bằng tiền đô Mỹ 100 USD mới tinh, dẫn đường tới tiền trong két sắt nạn nhân. Phiên tòa mở 17/7/2006 tại Barra Funda, nơi hơn 5.000 người đăng ký giành 80 ghế; bản án tuyên lúc 3 giờ sáng 22/7/2006 bởi thẩm phán Alberto Anderson Filho: Suzane và Daniel cùng án 39 năm 6 tháng, Cristian 38 năm 6 tháng — dù luật Brazil chỉ cho giam tối đa 30 năm.\n\n"
+            "Amber eyes giải phẫu hồ sơ qua 10 chỉ dấu tâm lý & hành vi:\n"
+            "1. HIỆU ỨNG HÀO QUANG & ĐIỂM MÙ XÃ HỘI: \"giàu có + an ninh\" được coi là bức tường tuyệt đối — chính niềm tin ấy là điểm mù của xã hội và điều tra.\n"
+            "2. VẬT HÓA & TƯỚC ĐOẠT GIÁ TRỊ: cha mẹ bị tước đoạt tư cách làm người trong tâm trí cô ta, chỉ còn là chướng ngại trên đường tới tự do.\n"
+            "3. CHIA NGĂN TÂM TRÍ CỰC HẠN: ngay sau đêm mưu sát cô ta bơi hồ cạnh hiện trường, gọi điện bàn chuyện chia tiền; đồng cảm bị phong tỏa — nhân cách chống đối xã hội, không phải bệnh thần kinh.\n"
+            "4. MÀN KỊCH GIẢ VỜ ĐAU ĐỚN (SIGNATURE): nước mắt tính toán từng cử chỉ trước mộ người, rồi tiệc sinh nhật tối cùng ngày — cảm xúc giả không sống nổi qua niềm vui đầu tiên.\n"
+            "5. DARVO & TỰ THƯƠNG HẠI BỆNH LÝ: chối bỏ → công kích điều tra viên → đóng vai nạn nhân; nước mắt trong phòng thẩm vấn là bản ngã hoảng loạn, không phải ăn năn.\n"
+            "6. THAO TÚNG ĐỒNG PHẠM: cô ta biến Daniel thành công cụ và đẩy tội cho đồng phạm; hai anh em Cravinhos gục trước áp lực và gọi cô là kẻ chủ mưu.\n"
+            "7. CHỨNG CỨ TÀI CHÍNH & ĐỘNG CƠ THỰC TẾ: xe mô tô, số seri tiền đô và hồ sơ tài chính chỉ ra gia tài hơn 11 triệu real — không phải cơn bùng nổ tức thời.\n"
+            "8. BA CƠ CHẾ HỐI HẬN: \"hối hận công cụ\" (đóng kịch để giảm án), \"phản tỉnh vì sợ hãi\" (sợ bị trừng phạt) và \"ăn năn đạo đức chân thực\" (chấp nhận mọi hình phạt) — thước đo phân biệt lương tâm với mặt nạ.\n"
+            "9. NẠN NHÂN SỐNG SÓT & TĂNG TRƯỞNG SAU SANG CHẤN: Andreas 15 tuổi mất cả cha lẹ mẹ trong một đêm, lấy bằng tiến sĩ Hoá học nhưng năm 2017 lội trong hoảng loạn — vết thương phản bội không tự lành.\n"
+            "10. BA BÀI HỌC CẢNH BÁO ĐỎ: (1) nhận diện sớm mầm mống ái kỷ bệnh lý trong gia đình; (2) không đồng nhất thao túng với tình yêu; (3) mở kênh đối thoại và tìm hỗ trợ chuyên môn trước khi xung đột thành bạo lực."
+        ),
+        "summary_ja": (
+            "2002年10月31日の未明、サンパウロ南区のブルックリン地区にあったヴォン・リヒトホーフェン家の豪邸。二階の寝室で、ドイツ生まれの技師マンフレッド・フォン・リヒトホーフェンと精神科医の妻マリシアが殺されました。18歳の娘で法学部生のスザンヌ・フォン・リヒトホーフェンが自ら扉を開けたのです。侵入したのは、恋人ダニエル・クラヴィニョスとその兄クリスティアン。動機は1,100万レアルを超える遺産の相続で、両親がダニエルとの交際を禁じていたことが引き金でした。\n\n"
+            "事件直後、彼女は15歳の弟を抱きしめ、覆面した強盗の襲撃だと泣きながら警察に話しました。しかし警報装置は停止され、窓や錠にこじ開けた痕跡はなく、高価な品もそのまま——失われたのは金庫の中身だけでした。数日後、クリスティアンのバイクが新品の100ドル札で支払われ、被害者の金庫にあった現金へ糸口が繋がります。裁判は2006年7月17日、Barra Funda刑法裁判所で開廷し、傍聴席80席に5,000人以上が応募しました。判決は7月22日午前3時、判事 Alberto Anderson Filho によって読み上げられ、スザンヌとダニエルに禁錮39年6か月、クリスティアンに38年6か月——ただしブラジルの法律では禁錮は最大30年です。\n\n"
+            "Amber eyes独自の「10の心理・行動指標」で本事件を徹底解剖します：\n"
+            "1. ハロー効果と社会的盲点：電子柵と番人を頼りにした豪邸の区画。「富と安全が絶対の壁」という思い込みそのものが、社会にも捜査にも盲点を作った。\n"
+            "2. 手段化と人間性の剥奪：両親が自分の自由と遺産を阻む存在になると、彼女の中で彼らから「人」としての資格が奪われ、道の障害物へと格下げされた。\n"
+            "3. 精神の極端な区画化：殺人の翌朝、彼女は自宅のプールで泳ぎ、恋人に電話で奪った金の分け方を話していた。共情は封じ込められていた——精神疾患ではなく、社会的規範を内側から拒絶した高機能な反社会人格である。\n"
+            "4. 悲嘆の演出（シグネチャー）：葬儀で流した涙の数時間後、恋人の家で誕生日会が開かれた。感情は仕草ごとに設計された模擬であり、直後に到来した最初の喜びを打ち消すには至らなかった。\n"
+            "5. DARVOと病的な自己憐憫：否認——捜査官への攻撃——弱い被害者の役。取調室の涙は仮面が剥がれた之日起の自我の動揺であり、罪悪感ではない。\n"
+            "6. 共犯者への操作：彼女はダニエルを道具に作り、罪を共犯者へ押しつけた。圧力の前でクラヴィニョス兄弟は屈し、彼女を「主謀」と名指しした——利益が脅かされない限り保たれる同盟関係。\n"
+            "7. 金銭的証拠と本物の動機：バイク、100ドル札の連番、被害者の財務記録——1,100万レアルという遺産であり、突発的な感情の爆発ではない。\n"
+            "8. 後悔の三つのメカニズム：「道具としての後悔」（減刑を得るための演技）、「恐怖と羞恥による覚醒」（自由を失うことへの後悔）、「真の倫理的後悔」（赦しを願わずにあらゆる罰を受け入れる）——良知が目を覚ましたか、精緻な仮面かの正確な物差し。\n"
+            "9. 生き残った被害者とトラウマ後の成長：アンドリアスは15歳で一晩に両親を亡くした。新聞には一切応じず、博士号を取得しても、2017年にはサンパウロの路上でパニック状態のまま目撃された——学位では治らない傷である。\n"
+            "10. 生存のための3つの危険信号：①家庭の中で早期に病的な自己愛と共情の欠如に気づく ②操作と絶対服従を愛情と混同しない ③衝突が暴力へ爆発する前に、率直な対話の窓口と専門家の助けを確保する。"
+        ),
+        "roles_line": "Lời của Điều tra viên, Chuyên gia tâm lý, Nhân chứng Brooklin và Daniel Cravinhos là lời dựng lại dựa trên tư liệu.",
+        "voice_credit": "This audio was created with Boson AI's Higgs Audio — https://www.boson.ai/higgs-audio",
+        "hashtags": "#AmberEyes #HoSoVuAn #SuzaneVonRichthofen #SaoPaulo #TamLyToiPham #CanhBaoDo",
+        "hashtags_ja": "#AmberEyes #TrueCrime #犯罪心理学 #スザンヌ・フォン・リヒトホーフェン #サンパウロ #尊属殺人",
     },
     "44": {
         # Hồ Sơ Kip Kinkel — từng mang số 36 cho tới 23/11/2026, đã đánh số lại thành 44.
@@ -2811,6 +2892,38 @@ EPISODES = {
                    "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
         "bg2": {}, "combo": {}, "flag_hold_shots": (), "inset": {}, "need": [],
         "route_pins": {}, "sfx_cues": [], "text_scrim": [],
+    },
+    "45": {
+        # Hồ Sơ Lâm Quá Vân — Đồ Tể Đêm Mưa & Phức Cảm Bái Vật Giáo Hồng Kông
+        # Kịch bản: 01_KICH_BAN/Ho_So_Toi_Pham/Tap45/kichban_tap45_22112026.md (VN)
+        "script": WORK / ("script_tap45_EN.json" if EN else "script_tap45.json"),
+        "dir": "Tap45_EN" if EN else "Tap45",
+        "plan": "KeHoach_Video_Tap45.md",
+        "master": "Tap45_EN_master" if EN else "Tap45_master",
+        "srt": "Tap45_EN.srt" if EN else "Tap45.srt",
+        "acting": WORK / ("acting_tap45_EN.json" if EN else "acting_tap45.json"),
+        "sfx_sheet": WORK / "sfx_tap45.json",
+        "title": "Hồ Sơ Lâm Quá Vân — Đồ Tể Đêm Mưa & Phức Cảm Bái Vật Giáo Hồng Kông",
+        "case": "LamKorWan",
+        "thumb_bg": "t45_a1_03_red_taxi_rain_midnight_street_wet_reflections",
+        "thumb": (["THE RAINY NIGHT", "BUTCHER", "1982 HONG KONG"] if EN else
+                  ["ĐỒ TỂ ĐÊM MƯA", "LÂM QUÁ VÂN", "HỒ SƠ HỒNG KÔNG 1982"]),
+        "n_element": {},
+        "cast": None,
+        "act1_cue": "1.02",
+        "silence_cue": "1.04",
+        "click_cues": ("1.02", "4.02"),
+        "act_titles": {
+            1: "Hồi 1 · Đêm mưa 1982 & Bước ngoặt tiệm rửa ảnh Vịnh Mông Cổ",
+            2: "Hồi 2 · Căn phòng bí mật Thổ Qua Loan & Kẻ bái vật giáo cực đoan",
+            3: "Hồi 3 · Đấu trí phòng hỏi cung & Lời thú nhận lạnh lùng",
+            4: "Hồi 4 · Đại chiến pháp đình 1983 & Bản án của bồi thẩm đoàn",
+            5: "Hồi 5 · Tổng kết vụ án & 3 bài học an toàn sinh tồn ban đêm",
+        },
+        "bed": {1: "bgm_cello_sad.mp3", 2: "bgm_ambient_deep.mp3",
+                3: "bgm_piano_minimal.mp3", 4: "bgm_violin_heart.mp3", 5: "bgm_piano_warm.mp3"},
+        "n1": ("NHÂN VIÊN TIỆM ẢNH", "Nhân chứng phát hiện vật chứng", "TIỆM ẢNH"),
+        "n2": ("NHÂN CHỨNG", "Người trong cuộc", "NHÂN CHỨNG"),
     },
     # Tin nóng Jensen Huang — chuyên đề Bẫy tâm lý & hành vi (audio-only, không phải tập đánh số).
     # Dùng khoá 70 để đi qua edition/paths; thư mục và tên thành phẩm giữ tên riêng.
@@ -2899,6 +3012,8 @@ EPISODES = {
         "summary": ("1.01#1", "3.01#1"),
         "need": [],
         "cast": None,
+        "thumb_bg": "t41_a1_05_white_coat_silhouette_in_halo_blindspot",
+        "thumb": ["215 VICTIMS", "DOCTOR DEATH", "HAROLD SHIPMAN"] if EN else (["215人の犠牲者", "死の医師", "ハロルド・シップマン"] if JA else ["215 NẠN NHÂN", "BÁC SĨ TỬ THẦN", "HAROLD SHIPMAN"]),
     },
 
     # ------------------------------------------------------------------ TẬP ĐẶC BIỆT "JL" — Tin nóng Jacky Liang (18/12/2026)
@@ -2908,7 +3023,7 @@ EPISODES = {
     # CHƯA có audio/acting/sfx/bed: khai khi tới bước 3–6 (dừng hỏi người dùng trước khi sinh giọng, L4).
     "JL": {
         "special": True,
-        "base": "BayTamLyVaHanhVi/TinNong_JieCaiLiang",
+        "base": "BayTamLyVaHanhVi",   # 19/12/2026: người dùng giao audio ở BayTamLyVaHanhVi/TinNong_JieCaiLiang[_EN|_JA]/xuat_ban (1 cấp, khác JH)
         "script": WORK / ("script_tJL_EN.json" if EN else "script_tJL_JA.json" if JA else "script_tJL.json"),
         "dir": "TinNong_JieCaiLiang_EN" if EN else ("TinNong_JieCaiLiang_JA" if JA else "TinNong_JieCaiLiang"),
         "plan": "KeHoach_Video_JL.md",

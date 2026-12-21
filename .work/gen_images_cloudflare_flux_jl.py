@@ -28,7 +28,7 @@ JOBS_FILE = WORK / "bg_jobs_jl.json"
 
 def update_provenance(records):
     prov = json.loads(PROV_FILE.read_text(encoding="utf-8"))
-    by_file = {r["file"]: i for i, r in enumerate(prov)}
+    by_file = {r["file"]: i for i, r in enumerate(prov) if "file" in r}
 
     added, updated = 0, 0
     today = str(date.today())

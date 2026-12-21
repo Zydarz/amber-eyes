@@ -74,3 +74,40 @@
   - `TK6.01#6` (H): 手錠がかけられたその瞬間、犯人の社会的な人生は事実上終わりを告げた。
   - `TK6.01#7` (H): 正義は執行されたが、地域社会を守るためにはあらゆる異常な兆候に対する警戒心が求められる。
   - `TK6.01#8` (H): Amber Eyes 第19話。完全な記録はプロフィールのリンクから。
+
+---
+
+## 4. 音声制作 19/12/2026 — Kaggle GPU 上の VoxCPM2（3 言語）
+
+| 項目 | 内容 |
+|---|---|
+| 台本 | `KE_HOACH_CLIP_TAP19*.md` + `SPEC_AUDIO_CLIP_TAP19.json` (6 clip · 51 câu) |
+| エンジン | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / データセット | `amber-eyes-voxcpm-tk19-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| 音声サンプル | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| 結果 | 51 câu/ngôn ngữ · 0 FAIL · 7 FLAG (thật 1) · **6/6 master đạt** |
+| ライセンス | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### 教訓（次の AI 向け）
+
+**エンジン**：Kaggle GPU 上の VoxCPM2（`amber-eyes-voxcpm-tk19-full`、1 文最大 3 take、CER 閾値 12 %、2 × Tesla T4）— TK08〜14 と同じエンジン。
+**音声サンプル**：H/D/C は TK08 セット（VI `H/D/C_TK08`・EN `*_EN_TK08`・JA `*_JA_TK08`）、脇役は Higgs セット（`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`）。
+**数字は語で読む**：VI は `vi_numbers`、JA は `ja_numbers`、EN は `en_read_text`（年は年の言い方：2019 →「twenty nineteen」、2020 →「twenty twenty」、月内の日は序数：「June ninth」）。
+**文 ID は VI/EN/JA で 100 % 一致**（GPU を消費する前に検証）— H23 の必須条件。
+**L9 回帰チェック**：共通スクリプト修正後も、TK15/TK16 の payload は公開済みの `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` と **100 % 一致**。
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 0.89, C-N2 = 2.64, N1-N2 = 3.53) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**6 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK19_JA.md` để nghe xác nhận 1 lần.
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_courtroom_tension.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_forensic_analysis.mp3` → `bgm_ambient_deep.mp3` · `bgm_interrogation_drone.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 129.8 Hz · N1 221.6 Hz · D 89.6 Hz · C 233.3 Hz · N2 271.7 Hz.
+
+### 役割 → 音声サンプル（読み上げの F0 YIN）
+
+| 役割 | F0 | 他役割との G9 |
+|---|---:|---|
+| H | 129.8 Hz | C-H=10.15, D-H=6.42, H-N1=9.26, H-N2=12.79 |
+| D | 89.6 Hz | C-D=16.57, D-H=6.42, D-N1=15.68, D-N2=19.21 |
+| C | 233.3 Hz | C-D=16.57, C-H=10.15, C-N1=0.89, C-N2=2.64 |
+| N1 | 221.6 Hz | C-N1=0.89, D-N1=15.68, H-N1=9.26, N1-N2=3.53 |
+| N2 | 271.7 Hz | C-N2=2.64, D-N2=19.21, H-N2=12.79, N1-N2=3.53 |
+
+**マスター:** 6/6 合格。要試聴: `CanNghe_TK19_JA.md`。

@@ -99,3 +99,42 @@
 | `TK6.01#6` | C | neutral | 0 | 0 s | `t17_community_vigilance_neighborhood_dawn`, `` | The Turpin case is a reminder that timely concern from neighbors can save an entire family. |
 | `TK6.01#7` | H | neutral | 0 | 0 s | `t17_broadcast_interview_studio_hope`, `` | From the darkness of Muir Woods Road, those thirteen children now finally hold the right to write their own futures. |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t17_amber_eyes_closing_dossier_turpin`, `` | Episode seventeen of Amber Eyes. Watch the full case file via the link in bio. |
+
+---
+
+## 4. Audio production 19/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP17*.md` + `SPEC_AUDIO_CLIP_TAP17.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk17-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Result | 51 câu/ngôn ngữ · 0 FAIL · 2 FLAG (thật 1) · **6/6 master đạt** |
+| License | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Lessons (for the next AI)
+
+**Engine**: VoxCPM2 on Kaggle GPU (`amber-eyes-voxcpm-tk17-full`, up to 3 takes/line, CER threshold 12 %, 2 × Tesla T4) — same engine as TK08–TK14.
+**Voice samples**: the TK08 set for H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); side roles from the Higgs set (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Numbers spelled out**: VI via `vi_numbers`, JA via `ja_numbers`, EN via `en_read_text` (years read as years: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; days in a month as ordinals: “June ninth”) — shared helper `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Line codes match 100 %** across VI/EN/JA (checked before spending GPU time) — required by H23.
+**L9 regression**: after editing the shared scripts, the TK15/TK16 payloads still match the published `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` **100 %**.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 0.66) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**Vòng 2 (giai take)**: **14 câu** đã thay bằng take khác đạt cổng (EN 4 · JA 3 · VI 7) — chỉ vá khi take mới có **CER thấp hơn bản gốc** (câu lỗi đọc thật) hoặc khi vai phụ cần đạt G14; bản gốc giữ ở `.work/_cu/tk17_g14_ban_goc/`, chi tiết trong `regen_selection_tk17.json`.
+**G14 vòng 2 (vai phụ)**: `N2` 3.32 → **4.42 nc** so với vai kề `C` · `N1` 6.7 → **8.77 nc** so với vai kề `H` ⇒ cổng G14 đạt (≥ 4 nửa cung), không đổi vai (L4).
+**1 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK17_EN.md` để nghe xác nhận 1 lần.
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_courtroom_tension.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_turpin_ambient.mp3` → `bgm_ambient_deep.mp3` · `bgm_turpin_hope.mp3` → `bgm_piano_warm.mp3` · `bgm_turpin_tension.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 117.0 Hz · N1 194.2 Hz · D 90.7 Hz · C 201.8 Hz · N2 260.5 Hz.
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 117.0 Hz | C-H=9.44, D-H=4.41, H-N1=8.77, H-N2=13.86 |
+| D | 90.7 Hz | C-D=13.85, D-H=4.41, D-N1=13.18, D-N2=18.27 |
+| C | 201.8 Hz | C-D=13.85, C-H=9.44, C-N1=0.66, C-N2=4.42 |
+| N1 | 194.2 Hz | C-N1=0.66, D-N1=13.18, H-N1=8.77, N1-N2=5.08 |
+| N2 | 260.5 Hz | C-N2=4.42, D-N2=18.27, H-N2=13.86, N1-N2=5.08 |
+
+**Master:** 6/6 clips pass. Listen: `CanNghe_TK17_EN.md`.

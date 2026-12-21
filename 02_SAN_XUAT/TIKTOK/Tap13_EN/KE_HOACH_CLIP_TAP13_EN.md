@@ -88,3 +88,39 @@
 - `TK6.01#6` [C] (neutral): A child who dares not tell the truth about stumbling is a sign the door to dialogue has slammed shut.
 - `TK6.01#7` [C] (neutral): Home must be a safe haven when you fail, not a courtroom of inescapable judgment.
 - `TK6.01#8` [H] (neutral): Episode thirteen of Amber Eyes. Check the full dossier at the link in bio.
+
+---
+
+## Audio production 18/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP13*.md` + `SPEC_AUDIO_CLIP_TAP13.json` (6 clips · 50 lines) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, 3 takes/line, in-kernel CER QC |
+| Kernel / dataset | `amber-eyes-voxcpm-tk13-full` + `…-tk13-g14` (vá G14/FLAG) / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N2 = W5_HIGH` · EN `*_EN_TK08` + `N2_EN` · JA `*_JA_TK08` + `N2_JA` |
+| Result | 50 lines/language · 0 FAIL · 0 FLAG · **3/6 masters pass** |
+| License | VoxCPM2 Apache-2.0 · voice samples from VoxCPM2 Voice Design (Apache-2.0) · recorded in `provenance.json` |
+
+### Lessons (for the next AI)
+
+1. **Tap 13 side role N2** follows the Tap 13 script cast (`.work/generate_higgs_prod_tk13_all.py`, 04/12/2026): VI `W5_HIGH.wav` (292 Hz) · EN `N2_EN.wav` (267 Hz) · JA `N2_JA.wav` (288 Hz). `TK1.01#5` was changed N1 → N2 on 04/12/2026 to avoid a female↔female pair under 4 semitones (G14); the SPEC already uses N2.
+2. **911 (VI) is read “chín một một”**: replace `911` → `chín một một` BEFORE `vi_numbers` when building the payload (otherwise it becomes “chín trăm mười một”, wrong for an emergency number). On-screen text/subtitles stay “911”.
+3. **All 5 BGM tracks exist** in `assets/bgm` (`bgm_cello_sad`, `bgm_ambient_deep`, `bgm_piano_minimal`, `bgm_violin_heart`, `bgm_piano_warm`) ⇒ no fallback track needed.
+4. **The previous masters (04/12/2026, Higgs Audio v3 on Mac) were deleted during the media cleanup**; this run re-creates them on the engine the TikTok series currently uses (VoxCPM2 on Kaggle, same as TK08–TK12). The old report `BAO_CAO_AUDIO_TAP13_20261204.md` is for reference only.
+5. **VI N2 voice sample mis-assigned**: round 1 used `W6_LOW.wav` (177 Hz) ⇒ N2 only 3.05 semitones from C (211.5 Hz), G14 fail. Cast fixed to `W5_HIGH.wav` (292 Hz), 8 takes/line for the 3 VI N2 lines (kernel `amber-eyes-voxcpm-tk13-g14`), lowest-CER take passing the gate chosen ⇒ N2 median 303.5 Hz, **6.25 nc** from C.
+6. **EN N2 short by 0.93 nc**: round-1 takes were 243.1 Hz vs C 203.6 Hz (3.07 nc). Round 2 generated 8 takes/line (same `N2_EN.wav` sample, G14(b)) and picked the highest-F0 gated take ⇒ median 266.2 Hz, **4.64 nc**.
+7. **Whisper VI writes digits** (“22h 8 11 2010 238”) although the script spells numbers out: `cer_norm.py` adds `vi_expand`/`vi_num` to read digits as Vietnamese words before CER (`TK3.01#2`: 56.25 % → **3.1 %** ⇒ ASR artifact, not a reading error).
+8. **No CER gain by swallowing words**: for proper-name FLAG lines only takes whose ASR word count is not worse than the original qualify. `VI TK1.01#2` keeps the original (“Huei Hann Pan” → “Hue Hang Pang”); `EN TK1.01#2` patched to take v4 (“Hue Han Pan”, CER 17.65 % → 11.76 %) — both stay in `CanNghe_TK13_*.md`.
+9. **User decision 18/12/2026**: keep the three EN clips under the 45 s mark (`TK1` 44.36 s · `TK5` 44.38 s · `TK6` 44.18 s; voice stretched to the max atempo 0.930, LUFS/TP/silence all pass) — no further processing.
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 116.5 Hz | C-H=9.66, D-H=5.48, H-N2=14.31 |
+| D | 84.9 Hz | C-D=15.14, D-H=5.48, D-N2=19.78 |
+| C | 203.6 Hz | C-D=15.14, C-H=9.66, C-N2=4.64 |
+| N2 | 266.2 Hz | C-N2=4.64, D-N2=19.78, H-N2=14.31 |
+
+**Master:** 3/6 clips pass. Listen: `CanNghe_TK13_EN.md`.

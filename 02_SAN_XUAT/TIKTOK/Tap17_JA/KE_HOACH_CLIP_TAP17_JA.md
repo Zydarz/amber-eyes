@@ -99,3 +99,42 @@
 | `TK6.01#6` | C | neutral | 0 | 0 s | `t17_community_vigilance_neighborhood_dawn`, `` | ターピン事件は、隣人の適切な関心が家族全員を救い得るという教訓を残しました。 |
 | `TK6.01#7` | H | neutral | 0 | 0 s | `t17_broadcast_interview_studio_hope`, `` | ミュアー・ウッズ・ロードの闇を抜け出し、かつての13人の子どもたちは今、自らの手で人生を書き継ぐ権利を手にしたのです。 |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t17_amber_eyes_closing_dossier_turpin`, `` | Amber Eyes 第17話。完全版ファイルはプロフィールのリンクから。 |
+
+---
+
+## 4. 音声制作 19/12/2026 — Kaggle GPU 上の VoxCPM2（3 言語）
+
+| 項目 | 内容 |
+|---|---|
+| 台本 | `KE_HOACH_CLIP_TAP17*.md` + `SPEC_AUDIO_CLIP_TAP17.json` (6 clip · 51 câu) |
+| エンジン | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / データセット | `amber-eyes-voxcpm-tk17-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| 音声サンプル | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| 結果 | 51 câu/ngôn ngữ · 0 FAIL · 12 FLAG (thật 6) · **6/6 master đạt** |
+| ライセンス | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### 教訓（次の AI 向け）
+
+**エンジン**：Kaggle GPU 上の VoxCPM2（`amber-eyes-voxcpm-tk17-full`、1 文最大 3 take、CER 閾値 12 %、2 × Tesla T4）— TK08〜14 と同じエンジン。
+**音声サンプル**：H/D/C は TK08 セット（VI `H/D/C_TK08`・EN `*_EN_TK08`・JA `*_JA_TK08`）、脇役は Higgs セット（`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`）。
+**数字は語で読む**：VI は `vi_numbers`、JA は `ja_numbers`、EN は `en_read_text`（年は年の言い方：2019 →「twenty nineteen」、2020 →「twenty twenty」、月内の日は序数：「June ninth」）。
+**文 ID は VI/EN/JA で 100 % 一致**（GPU を消費する前に検証）— H23 の必須条件。
+**L9 回帰チェック**：共通スクリプト修正後も、TK15/TK16 の payload は公開済みの `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` と **100 % 一致**。
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 1.13) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**Vòng 2 (giai take)**: **14 câu** đã thay bằng take khác đạt cổng (EN 4 · JA 3 · VI 7) — chỉ vá khi take mới có **CER thấp hơn bản gốc** (câu lỗi đọc thật) hoặc khi vai phụ cần đạt G14; bản gốc giữ ở `.work/_cu/tk17_g14_ban_goc/`, chi tiết trong `regen_selection_tk17.json`.
+**G14 vòng 2 (vai phụ)**: `N2` 4.06 → **4.8 nc** so với vai kề `C` · `N1` 8.51 → **8.79 nc** so với vai kề `H` ⇒ cổng G14 đạt (≥ 4 nửa cung), không đổi vai (L4).
+**6 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK17_JA.md` để nghe xác nhận 1 lần.
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_courtroom_tension.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_turpin_ambient.mp3` → `bgm_ambient_deep.mp3` · `bgm_turpin_hope.mp3` → `bgm_piano_warm.mp3` · `bgm_turpin_tension.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 128.3 Hz · N1 215.4 Hz · D 87.3 Hz · C 229.9 Hz · N2 303.4 Hz.
+
+### 役割 → 音声サンプル（読み上げの F0 YIN）
+
+| 役割 | F0 | 他役割との G9 |
+|---|---:|---|
+| H | 128.3 Hz | C-H=10.1, D-H=6.67, H-N1=8.97, H-N2=14.9 |
+| D | 87.3 Hz | C-D=16.76, D-H=6.67, D-N1=15.64, D-N2=21.57 |
+| C | 229.9 Hz | C-D=16.76, C-H=10.1, C-N1=1.13, C-N2=4.8 |
+| N1 | 215.4 Hz | C-N1=1.13, D-N1=15.64, H-N1=8.97, N1-N2=5.93 |
+| N2 | 303.4 Hz | C-N2=4.8, D-N2=21.57, H-N2=14.9, N1-N2=5.93 |
+
+**マスター:** 6/6 合格。要試聴: `CanNghe_TK17_JA.md`。

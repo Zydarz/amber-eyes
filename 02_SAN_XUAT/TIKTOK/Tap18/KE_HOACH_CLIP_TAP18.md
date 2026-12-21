@@ -186,3 +186,70 @@
 | 7 | V9 — không từ cấm bạo lực / tình dục nhạy cảm | ✅ 0 lỗi từ cấm |
 | 8 | Nguồn 16:9 của các nền dùng trong clip có tiền tố `t18_*` | ✅ 100% khớp bộ nền Tập 18 trong `assets/bg/` |
 | 9 | K2 — dữ kiện & trích dẫn chuẩn xác từ kịch bản gốc | ✅ 100% đối chiếu `.work/script_tap18.json` |
+
+---
+
+## 4. Sản xuất audio 19/12/2026 — VoxCPM2 trên Kaggle GPU (3 ngôn ngữ)
+
+| Mục | Nội dung |
+|---|---|
+| Kịch bản | `KE_HOACH_CLIP_TAP18*.md` + `SPEC_AUDIO_CLIP_TAP18.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk18-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Giọng mẫu | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` · vai `N` (Tập 18) dùng giọng N1 (`W6_LOW` / `N1_EN` / `N1_JA` — người dùng duyệt 19/12/2026) |
+| Kết quả | 51 câu/ngôn ngữ · 0 FAIL · 0 FLAG (thật 0) · **6/6 master đạt** |
+| Ghi công | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Bài học (cho AI sau)
+
+**Engine**: VoxCPM2 trên Kaggle GPU (`amber-eyes-voxcpm-tk18-full`, tối đa 3 take/câu, ngưỡng CER 12 %, 2 × Tesla T4) — cùng engine với TK08–TK14.
+**Giọng mẫu**: bộ TK08 cho H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); vai phụ lấy từ bộ Higgs (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Số đọc bằng chữ**: VI qua `vi_numbers`, JA qua `ja_numbers`, EN qua `en_read_text` (năm đọc theo kiểu năm: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; ngày trong tháng đọc số thứ tự: “June ninth”) — helper dùng chung `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Mã câu khớp 100 %** giữa VI/EN/JA (đã kiểm trước khi tốn GPU) — bắt buộc theo H23.
+**Kiểm hồi quy L9**: sau khi sửa script dùng chung, payload TK15/TK16 vẫn khớp **100 %** với `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` đã công bố.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N = 1.96) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**Vòng 2 (giai take)**: **4 câu** đã thay bằng take khác đạt cổng (EN 1 · VI 3) — chỉ vá khi take mới có **CER thấp hơn bản gốc** (câu lỗi đọc thật) hoặc khi vai phụ cần đạt G14; bản gốc giữ ở `.work/_cu/tk18_g14_ban_goc/`, chi tiết trong `regen_selection_tk18.json`.
+**G14 vòng 2 (vai phụ)**: `N` 7.27 → **7.24 nc** so với vai kề `H` ⇒ cổng G14 đạt (≥ 4 nửa cung), không đổi vai (L4).
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_acid_drone.mp3` → `bgm_church_organ.mp3` · `bgm_courtroom_tension.mp3` → `bgm_cello_sad.mp3` · `bgm_dark_investigation.mp3` → `bgm_ambient_deep.mp3` · `bgm_psychological_drone.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_reflective_outro.mp3` → `bgm_piano_warm.mp3` · `bgm_tension_pulse.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 124.0 Hz · D 91.7 Hz · C 211.3 Hz · N 188.7 Hz.
+
+### Vai → giọng mẫu (F0 YIN trên bản đọc)
+
+| Vai | F0 đọc | G9 với vai khác |
+|---|---:|---|
+| H | 124.0 Hz | C-H=9.23, D-H=5.22, H-N=7.27 |
+| D | 91.7 Hz | C-D=14.45, D-H=5.22, D-N=12.49 |
+| C | 211.3 Hz | C-D=14.45, C-H=9.23, C-N=1.96 |
+| N | 188.7 Hz | C-N=1.96, D-N=12.49, H-N=7.27 |
+
+**Master:** 6/6 clip đạt mỗi ngôn ngữ. Cần nghe: `CanNghe_TK18_VI.md`.
+
+---
+
+## 5. Dựng video — TẠM DỪNG chờ ảnh nền (20/12/2026)
+
+- **Audio sẵn sàng:** 18/18 master (VI/EN/JA × TK1–TK6) có trên đĩa, thời lượng mp3 khớp `master_timeline.json` (.work/kaggle_voxcpm/tk/ep18/) từng clip.
+- **Ảnh nền chưa đủ:** SPEC cần **44** nền dọc `tk18_*`; `assets/bg/` mới có **8/44**, thiếu **36** (nguyên nhân: MiniMax hết credit, lỗi 402 ngày 11/12 — xem `BAO_CAO_ANH_NEN_DOC_TAP18.md`). Trong `.work/tk_img_raw_t18/` còn 2 JPG thô chưa hậu kỳ (`tk18_fbi_convoy_freemont_farmhouse_dawn`, `tk18_pet_cemetery_excavation_trench`) → hậu kỳ nốt được 10/44 không tốn credit.
+- **Quyết định người dùng 20/12/2026:** **dừng, chờ sinh ảnh sau** — không tái dùng nền sẵn có, không gọi MiniMax lượt này. Khi có credit: sinh 34 nền thiếu theo prompt trong `.work/_tk_src_t18.py` (script `.work/_tk_gen_bg_t18.py`), soi 100% (H2/H19/H26), rồi dựng bằng pipeline chung `.work/tk_video/build_tk_video.py --ep 18` như Tập 17.
+- **Cập nhật cùng ngày 20/12/2026:** người dùng chốt sinh nền bằng **Cloudflare Workers AI FLUX.2 Klein 4b** (`@cf/black-forest-labs/flux-2-klein-4b`, multipart/form-data, 768×1365) qua `.work/_tk_gen_bg_t18_cf2.py` → đủ **44/44** nền; render + QC **18/18 PASS** (mục 10 bên dưới).
+
+<!-- DUNG-VIDEO-TIKTOK -->
+## 10. Dựng video TikTok — 2026-12-20
+
+| Mục | Nội dung |
+|---|---|
+| Sản phẩm | **18 file** `02_SAN_XUAT/TIKTOK/Tap18[_EN|_JA]/TK{1..6}_video.mp4` — 1080×1920, 30 fps, H.264 + AAC |
+| Hình | nền dọc 9:16 `assets/bg/tk18_*.png` (dùng chung 3 ngôn ngữ) · chuyển động still/push/pull/pan theo SPEC |
+| Chữ trên hình | **không có** (H26) — chỉ logo kênh 96 px tại (684, 60) (H29) |
+| Mốc thời gian | `master_timeline.json` → mốc **bắt đầu tiếng thật** đo RMS 20 ms ngưỡng −35 dB trên chính master mp3 |
+| Cổng QC | 14 cổng T1–T14 + H29 + H26 + H10 → **FAIL 0/18** |
+| Thời lượng | 46.7–68.0 s/clip · I -16.1…-15.9 LUFS · TP -1.6…-2.9 dBFS |
+| Script dùng chung | `.work/tk_video/build_tk_video.py --ep XX` (L8) · QC `.work/tk_video/qc_tk_video.py --ep XX` |
+| Báo cáo | `BAO_CAO_QC_VIDEO_TAP18_20261220.md` |
+
+### Bài học (cho AI sau)
+
+1. **Không cần sinh ảnh mới**: bộ nền `assets/bg/tk18_*.png` đã đủ 100 % nền mà SPEC dùng — audit (`t18_*` → `tk18_*`) khớp 0 thiếu / 0 thừa ⇒ **không gọi MiniMax image-gen**.
+2. **SPEC T13–T16 dùng khoá `code` + `cam`**, khác T12 (`id` + `motion`) ⇒ script dùng chung phải đọc cả hai biến thể, không được viết cứng cho một tập (L8).
+3. **`master_timeline.json` nằm 2 chỗ**: T13/T14 ở `.work/kaggle_voxcpm/tkXX/`, T15/T16 ở `.work/kaggle_voxcpm/tk/epXX/` (pipeline dùng chung mới) ⇒ phải thử cả hai đường dẫn.
+4. **Mốc cắt cảnh = bắt đầu tiếng thật**, không phải `start` của câu: WAV VoxCPM2 có khoảng lặng đầu 0–1,3 s ⇒ dùng `start` sẽ lệch hình–tiếng ~1 s ở mọi câu.

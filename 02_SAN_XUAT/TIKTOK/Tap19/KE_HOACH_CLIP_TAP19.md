@@ -187,3 +187,61 @@
 | 7 | V9 — không từ cấm bạo lực / tình dục nhạy cảm | ✅ 0 lỗi từ cấm |
 | 8 | Nguồn 16:9 của các nền dùng trong clip có tiền tố `t19_*` | ✅ 100% khớp bộ nền Tập 19 |
 | 9 | K2 — dữ kiện & trích dẫn chuẩn xác từ kịch bản gốc | ✅ 100% đối chiếu `script_tap19.json` |
+
+---
+
+## 4. Sản xuất audio 19/12/2026 — VoxCPM2 trên Kaggle GPU (3 ngôn ngữ)
+
+| Mục | Nội dung |
+|---|---|
+| Kịch bản | `KE_HOACH_CLIP_TAP19*.md` + `SPEC_AUDIO_CLIP_TAP19.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk19-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Giọng mẫu | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Kết quả | 51 câu/ngôn ngữ · 0 FAIL · 3 FLAG (thật 1) · **6/6 master đạt** |
+| Ghi công | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Bài học (cho AI sau)
+
+**Engine**: VoxCPM2 trên Kaggle GPU (`amber-eyes-voxcpm-tk19-full`, tối đa 3 take/câu, ngưỡng CER 12 %, 2 × Tesla T4) — cùng engine với TK08–TK14.
+**Giọng mẫu**: bộ TK08 cho H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); vai phụ lấy từ bộ Higgs (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Số đọc bằng chữ**: VI qua `vi_numbers`, JA qua `ja_numbers`, EN qua `en_read_text` (năm đọc theo kiểu năm: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; ngày trong tháng đọc số thứ tự: “June ninth”) — helper dùng chung `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Mã câu khớp 100 %** giữa VI/EN/JA (đã kiểm trước khi tốn GPU) — bắt buộc theo H23.
+**Kiểm hồi quy L9**: sau khi sửa script dùng chung, payload TK15/TK16 vẫn khớp **100 %** với `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` đã công bố.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 2.77) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**2 câu artifact ASR** (CER gốc > 12 % nhưng CER sau chuẩn hoá chính tả ≤ 12 %) → tách riêng trong `CanNghe_TK19_VI.md` để nghe xác nhận 1 lần.
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_courtroom_tension.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_forensic_analysis.mp3` → `bgm_ambient_deep.mp3` · `bgm_interrogation_drone.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 123.3 Hz · N1 180.1 Hz · D 86.8 Hz · C 211.4 Hz · N2 310.4 Hz.
+
+### Vai → giọng mẫu (F0 YIN trên bản đọc)
+
+| Vai | F0 đọc | G9 với vai khác |
+|---|---:|---|
+| H | 123.3 Hz | C-H=9.33, D-H=6.08, H-N1=6.56, H-N2=15.98 |
+| D | 86.8 Hz | C-D=15.41, D-H=6.08, D-N1=12.64, D-N2=22.06 |
+| C | 211.4 Hz | C-D=15.41, C-H=9.33, C-N1=2.77, C-N2=6.65 |
+| N1 | 180.1 Hz | C-N1=2.77, D-N1=12.64, H-N1=6.56, N1-N2=9.42 |
+| N2 | 310.4 Hz | C-N2=6.65, D-N2=22.06, H-N2=15.98, N1-N2=9.42 |
+
+**Master:** 6/6 clip đạt mỗi ngôn ngữ. Cần nghe: `CanNghe_TK19_VI.md`.
+
+<!-- DUNG-VIDEO-TIKTOK -->
+## 10. Dựng video TikTok — 2026-12-20
+
+| Mục | Nội dung |
+|---|---|
+| Sản phẩm | **18 file** `02_SAN_XUAT/TIKTOK/Tap19[_EN|_JA]/TK{1..6}_video.mp4` — 1080×1920, 30 fps, H.264 + AAC |
+| Hình | nền dọc 9:16 `assets/bg/tk19_*.png` (dùng chung 3 ngôn ngữ) · chuyển động still/push/pull/pan theo SPEC |
+| Chữ trên hình | **không có** (H26) — chỉ logo kênh 96 px tại (684, 60) (H29) |
+| Mốc thời gian | `master_timeline.json` → mốc **bắt đầu tiếng thật** đo RMS 20 ms ngưỡng −35 dB trên chính master mp3 |
+| Cổng QC | 14 cổng T1–T14 + H29 + H26 + H10 → **FAIL 0/18** |
+| Thời lượng | 45.4–69.8 s/clip · I -16.1…-15.9 LUFS · TP -1.5…-3.8 dBFS |
+| Script dùng chung | `.work/tk_video/build_tk_video.py --ep XX` (L8) · QC `.work/tk_video/qc_tk_video.py --ep XX` |
+| Báo cáo | `BAO_CAO_QC_VIDEO_TAP19_20261220.md` |
+
+### Bài học (cho AI sau)
+
+1. **Không cần sinh ảnh mới**: bộ nền `assets/bg/tk19_*.png` đã đủ 100 % nền mà SPEC dùng — audit (`t19_*` → `tk19_*`) khớp 0 thiếu / 0 thừa ⇒ **không gọi MiniMax image-gen**.
+2. **SPEC T13–T16 dùng khoá `code` + `cam`**, khác T12 (`id` + `motion`) ⇒ script dùng chung phải đọc cả hai biến thể, không được viết cứng cho một tập (L8).
+3. **`master_timeline.json` nằm 2 chỗ**: T13/T14 ở `.work/kaggle_voxcpm/tkXX/`, T15/T16 ở `.work/kaggle_voxcpm/tk/epXX/` (pipeline dùng chung mới) ⇒ phải thử cả hai đường dẫn.
+4. **Mốc cắt cảnh = bắt đầu tiếng thật**, không phải `start` của câu: WAV VoxCPM2 có khoảng lặng đầu 0–1,3 s ⇒ dùng `start` sẽ lệch hình–tiếng ~1 s ở mọi câu.
