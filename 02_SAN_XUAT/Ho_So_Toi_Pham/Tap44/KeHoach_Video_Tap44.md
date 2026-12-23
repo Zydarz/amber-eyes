@@ -71,3 +71,20 @@
 - Thêm chữ EN/JA vào khoá `thumb` của `EPISODES['44']` (`edition.py`, sao lưu `.work/_cu/edition_py_t44thumb_*`): EN "THE VOICES WITHIN / KIP KINKEL 1998" · JA "心の中の声 / キップ・キンケル 1998". Hồi quy Tập 01 giữ nguyên.
 - Sinh bằng `package.thumbnail()` riêng (không chạy cả `package.py` ⇒ mô tả không bị ghi đè): `Tap44*/xuat_ban/thumbnail.png` (1280×720) · nền `t44_a1_26_motionless_silhouette_end_of_smoky_corridor_long_coat`.
 - ⚠ Nền có **chữ AI trên các tấm bảng hai bên hành lang** (kiểu "COLLECTION CAS…"); chữ VI dài, chạm sát avatar Sói/Cáo. Chưa xử lý — chờ người dùng chọn nền khác hoặc sinh lại.
+
+## Audio sinh lại 18/12/2026 (Higgs Mac, 239 câu ×3) — B4
+
+Sinh mới toàn bộ bằng `.work/run_audio_qc.py --ep 44` + bản tách pha `.work/generate_higgs_prod_t44.py` (dựng 18/12 từ mẫu Tập 43, giữ bộ giọng theo `g9_role_map*.json` của Tập 44; payload xuất lại bằng `export_higgs_payload.py`). `sfx_tap44.json` lập theo mẫu Tập 43 (đã kiểm file tồn tại). Số đo từ `_qc_summary_t44_<lang>.json` (239 câu) + cổng chạy trên master 18/12:
+
+| Mục | VI | EN | JA |
+|---|---|---|---|
+| Master mp3 (s) | 1938,69 | 1885,93 | 2204,82 |
+| LUFS / TP / LRA | −16,2 / −1,7 / 3,2 | −16,2 / −1,7 / 3,3 | −16,2 / −1,7 / 4,3 |
+| CER median/mean | 11,48% / 11,52% | **0,00% / 0,92%** | 7,90% / 8,53% |
+| UTMOS TB | 2,57 | **3,43** | 2,95 |
+| F0 H/D/C/N1/N2 (Hz) | 122,3/88,2/208,7/294,5/158,5 | 112,4/83,3/187,5/171,4/240,6 | 122,8/85,4/228,6/210,5/284,9 |
+| Cổng A13/A14/A17/H24 | ĐẠT | ĐẠT | ĐẠT |
+
+- **Sửa lỗi kịch bản `2.11#4`:** dòng chú thích `**[NGHI]:** 0.6 | …` sai định dạng parser (đúng phải là `**[Nghỉ 0.6 giây …]**`) nên bị đọc thành câu thoại ở cả 3 ngôn ngữ (ASR: VI "không phải xấu…", EN "NGHN.6…"). Đã xoá dòng này khỏi 3 file md + gỡ câu khỏi script/acting/bg_jobs, sinh lại bảng shot (`map_shot_anh.py 44`: 231 shot, 0 lỗi), dựng lại master — 240→**239 câu**. Bản cũ lưu `.work/_cu/t44_nghi_fix_20261218/`.
+- **Lỗi cứng còn sót:** VI 4 câu cờ M3b (2.08#5, 4.03#8, 5.04#2, 5.04#3) — đã kiểm chứng M3c: khoảng câm thật lớn nhất 0,44–0,58 s, ASR đủ nội dung ⇒ hiện tượng đo của giọng D trầm, giữ nguyên. EN 18 + JA 21 câu bị `qc_head_gate` gắn CUT sau 3 vòng + vòng bổ sung (EN nhận 0/19, JA nhận 4/25): offset cố định theo câu qua nhiều take khác seed, ASR toàn file có đủ nội dung (EN có câu CER 0,00%) ⇒ xếp loại cờ hệ thống của phép đo ở từ đầu yếu; đưa vào `CanNghe_Tap44*_higgs.md` để nghe xác nhận.
+- ⚠ **Video dựng 11/12/2026 ở trên dùng audio cũ (240 câu, còn câu chú thích `2.11#4`)** — mốc timeline đã lệch so với master mới (1938,69/1885,93/2204,82 s vs mp4 cũ 1946,03/1790,20/2114,00 s). Muốn dùng audio mới phải dựng lại hình (bước 9) từ `map_shot_anh.py --shots 44` + timeline mới.

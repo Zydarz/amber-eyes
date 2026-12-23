@@ -1,7 +1,7 @@
 # BẢNG MAPPING SHOT ↔ ẢNH NỀN · TẬP 44
 
-- Nguồn: `.work/bg_jobs_tap44.json` + kịch bản VN hiện tại · **231 shot · 231 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 240/240 câu
-- Ảnh đã có file `assets/bg/`: **0/231** · Tổng thời lượng ƯỚC LƯỢNG: 32.0 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
+- Nguồn: `.work/bg_jobs_tap44.json` + kịch bản VN hiện tại · **231 shot · 231 ảnh khác nhau · ảnh bị dùng lặp ở >1 shot: 0** · phủ 239/239 câu
+- Ảnh đã có file `assets/bg/`: **0/231** · Tổng thời lượng ƯỚC LƯỢNG: 31.9 phút (chỉ để tham khảo; thời lượng thật lấy từ `timeline_s` sau khi có audio, H14)
 - **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap44.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự. Trước khi dựng chạy `py -3 .work/map_shot_anh.py --check 44` phải ĐẠT.
 - Cách dùng: dựng theo đúng thứ tự dòng; shot bắt đầu ở câu đầu của cột Câu và kéo tới hết câu cuối; ảnh = cột Tên ảnh.
 - Lỗi mapping (cần xử lý): 0
@@ -106,7 +106,7 @@
 | 2-095 | 2 | `2.10#6` | 1 | 8.0 | `t44_a2_51_single_raindrop_falling_into_black_pool_ripples` | ⏳ | Một giọt mưa rơi xuống vũng nước đen, gợn sóng lan. |
 | 2-096 | 2 | `2.11#1` | 1 | 5.5 | `t44_a2_52_dark_thunderhead_above_oregon_pine_forest_building_pressure` | ⏳ | Đám mây giông đen trên rừng thông Oregon, áp suất tích tụ. |
 | 2-097 | 2 | `2.11#2` | 1 | 8.0 | `t44_a2_53_lightning_flash_above_school_roof_silhouette_trees` | ⏳ | Tia chớp trên mái trường, bóng cây đen. |
-| 2-098 | 2 | `2.11#3 – 2.11#4` | 2 | 10.9 | `t44_a2_54_falling_dominoes_dark_corridor_first_one_toppled` | ⏳ | Dãy quân cờ domino đổ dần trong hành lang tối, quân đầu tiên đã ngã. |
+| 2-098 | 2 | `2.11#3` | 1 | 7.1 | `t44_a2_54_falling_dominoes_dark_corridor_first_one_toppled` | ⏳ | Dãy quân cờ domino đổ dần trong hành lang tối, quân đầu tiên đã ngã. |
 | 3-099 | 3 | `3.02#1` | 1 | 6.8 | `t44_a3_01_yellow_school_bus_misty_road_ordinary_morning` | ⏳ | Chiếc xe buýt vàng trên con đường sương, buổi sáng thường ngày. |
 | 3-100 | 3 | `3.02#2` | 1 | 7.4 | `t44_a3_02_fragile_glass_globe_windowsill_hairline_crack_spreading` | ⏳ | Quả cầu thủy tinh mỏng trên bệ cửa sổ, vết nứt lan dần. |
 | 3-101 | 3 | `3.02#3` | 1 | 7.4 | `t44_a3_03_heavy_school_office_door_closed_stern_bench_outside_empty` | ⏳ | Cánh cửa văn phòng trường nặng nề đóng kín, băng ghế nghiêm nghị. |

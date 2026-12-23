@@ -173,7 +173,7 @@ The internal tempest within Kipland Kinkel reached critical, unsustainable press
 A fateful spark arrived on May 20, 1998, within the administrative offices of Thurston High School.
 And that singular spark detonated a chain reaction of devastating violence that shook an entire nation.
 
-**[NGHI]:** 0.6 | Melancholy drone echoing into silence
+
 
 ## ACT 3: THE MAY 20 TIPPING POINT AND THE CAFETERIA NIGHTMARE
 
