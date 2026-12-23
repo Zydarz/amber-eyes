@@ -1,0 +1,25 @@
+{
+ "episode": "JL",
+ "lang": "en",
+ "sentences": 190,
+ "cer_median": 0.0,
+ "cer_mean": 1.059,
+ "cer_max": 14.815,
+ "cer_trigger_pct": 2.0,
+ "utmos_mean": 3.394,
+ "utmos_min": 2.062,
+ "utmos_max": 4.209,
+ "f0_medians": {
+  "H": 113.5,
+  "N1": 161.8,
+  "D": 86.0,
+  "C": 184.6,
+  "N2": 272.7
+ },
+ "timeline_total": 1057.54,
+ "pause_median": 0.75,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "4.2"
+}
