@@ -1,0 +1,24 @@
+{
+ "episode": "48",
+ "lang": "ja",
+ "sentences": 240,
+ "cer_median": 6.473,
+ "cer_mean": 7.689,
+ "cer_max": 39.286,
+ "cer_trigger_pct": 15.0,
+ "utmos_mean": 3.192,
+ "utmos_min": 2.418,
+ "utmos_max": 3.962,
+ "f0_medians": {
+  "H": 105.7,
+  "D": 92.0,
+  "N1": 205.1,
+  "C": 226.4
+ },
+ "timeline_total": 2133.57,
+ "pause_median": 0.65,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "3.8"
+}
