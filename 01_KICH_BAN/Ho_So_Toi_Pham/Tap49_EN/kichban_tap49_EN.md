@@ -57,11 +57,11 @@ By dispensing favors and counterfeit generosity, he placed his victims in a stat
 When victims feel grateful, the vigilance center in their brains is almost completely disabled.
 They have no idea that every welcoming drink and every delicious meal he prepared was the first step in a process of ruthless biological control.
 The key psychological indicator here is Role Reversal: the predator appears in the form of a life-saving benefactor.
-Once suspicion has been extinguished, the subject can freely lead the victim into any dark scenario he has already set.
+Once suspicion has been extinguished, the subject can freely lead the victim into any dark scenario he has already set. Now, imagine the voice of a young traveler who has just fallen into that very trap.
 
 **[SFX]:** A trembling whisper, and the sound of cups shattering on the floor.
 
-**ORDINARY PERSON** *(N1 - Dominique Rennelleau, the voice of a stunned, choked-up traveler)*:
+**ORDINARY PERSON** *(N1 - an illustrative voice of a young traveler, reconstructed from accounts of victims; stunned and choked-up)*:
 When I had just arrived in Bangkok, my luggage and passport vanished without a trace.
 I was completely panicked and lost in a strange city, with no money and no relatives.
 At the very moment of utter despair, Alain appeared as a polite gentleman and offered to take me in at his Kanit House apartment.
@@ -72,7 +72,7 @@ I once wept with emotion at his kindness, regarding him as an older brother who 
 I never suspected that those very pills were a poison gnawing at my life every single day.
 
 **HOST** *(subdued voice, stressing the danger)*:
-The painful account of the young Frenchman Dominique Rennelleau is a miniature picture of the fate of the victims at Kanit House.
+The illustrative monologue you just heard is a miniature picture of the fate of the victims at Kanit House, reconstructed from what investigators and witnesses later recounted.
 Sobhraj turned that luxurious apartment into a perfectly isolated fortress.
 He did not act alone, but built around himself a network of capable helpers.
 His lover, Marie-Andrée Leclerc, a French-Canadian woman who went by the alias Monique, played the part of a gentle, caring wife to soothe every suspicion among the travelers.
@@ -116,7 +116,7 @@ He discovered that if a con man took on the look of a refined gentleman and the 
 **[SFX]:** The strike of a match lighting a cigar, and wine swirling as it is poured into a crystal glass.
 
 **PSYCHOLOGIST** *(in-depth analysis of the psychological indicators)*:
-In the structure of Charles Sobhraj's personality, we see a textbook case of Parasitic Antisocial Personality combined with Malignant Narcissism.
+Charles Sobhraj's behavior carries many features commonly described in the theoretical framework of Parasitic Antisocial Personality combined with Malignant Narcissism, a framework that helps explain how he operated.
 He does not possess the empathy of an ordinary human being.
 Instead, he possesses a kind of dark emotional intelligence, which allows him to read precisely the desires, fears and weaknesses of the person in front of him.
 He knew very well that the Western backpackers of that time were often rebellious, eager for spiritual experiences, yet lacking real-world experience.
@@ -143,19 +143,19 @@ The people who suffered most painfully, psychologically, were the people close t
 Marie-Andrée Leclerc, a gentle medical secretary from Canada, fell into his infatuating web of love during a trip to India.
 With vows of eternal love and a thorough art of mind control, Sobhraj step by step turned this young woman into a tool for his plans of escape and disguise.
 Alongside her was the French neighbor Nadine Gires, who at first was also completely won over by the charm of Alain Gautier.
-But the intuition of this woman gradually picked up on the chilling abnormalities taking place behind the walls of the Kanit House apartment.
+But the intuition of this woman gradually picked up on the chilling abnormalities taking place behind the walls of the Kanit House apartment. Imagine the voice of a neighbor in that position, recounting what she may have witnessed.
 
 **[SFX]:** Stealthy footsteps in an empty corridor, and a panicked whisper behind a half-closed door.
 
-**ORDINARY PERSON** *(N2 - Nadine Gires, a trembling but courageous female voice)*:
+**ORDINARY PERSON** *(N2 - an illustrative voice of a neighbor; a trembling but courageous female voice)*:
 At first, Alain was extremely polite and enthusiastic toward my husband and me.
 He often invited us over for wine, talked about French culture, and introduced us to new friends.
 But then I began to notice that the young guests who came to his home always quickly fell strangely ill.
 They lay semi-conscious day after day in pitch-dark rooms, their eyes glazed as if their souls had gone.
-One day, when Alain was away, Dominique desperately slipped over and knocked on my door for help.
+One day, when Alain was away, a desperate young traveler slipped over and knocked on my door for help.
 Trembling, he said he was being slowly poisoned and begged us to save his life.
 Only then did I realize, stunned, that the charming man beside me was in truth a monster in human skin.
-I was so frightened that every night I kept a baseball bat under my bed, but I knew I could not keep silent while innocent lives disappeared.
+I was so frightened that I could not sleep soundly any night, but I knew I could not keep silent while innocent lives disappeared.
 
 **HOST** *(subdued voice, stressing the turning point)*:
 Nadine Gires's courageous decision created the first crack in the solid wall of Charles Sobhraj's disguise.
@@ -168,7 +168,7 @@ Quietly she gathered every scrap of paper and every photograph, and watched Sobh
 **INVESTIGATOR** *(adding to the investigative analysis)*:
 The mysterious disappearance of the young Dutch couple, Henk Bintanja and Cornelia Hemker, at the end of nineteen seventy-five sounded the red alarm.
 They were honest, ambitious students who wrote home every week before losing contact completely in Bangkok.
-When their bodies were found in a suburb, the cold-blooded brutality of the case forced diplomatic missions to step in.
+When their tragic fate was confirmed in a suburb, the cold-blooded nature of the case forced diplomatic missions to step in.
 However, the lack of any mechanism for sharing information between countries at the time created an ideal legal gap for Sobhraj.
 He moved freely back and forth between Thailand, Nepal and India with almost no obstacle.
 
@@ -209,7 +209,7 @@ Piece by piece, he painstakingly organized it all into a file hundreds of pages 
 **PSYCHOLOGIST** *(analyzing the psychology of the confrontation and the criminal's ego)*:
 The confrontation between Herman Knippenberg and Charles Sobhraj was a collision between two diametrically opposed poles of personality.
 On one side were the discipline, devotion and highly developed social conscientiousness of an upright diplomat.
-On the other were the supreme arrogance and delusion of invincibility of a narcissistic personality disorder.
+On the other were the supreme arrogance and delusion of invincibility of a man with pronounced narcissistic traits.
 Sobhraj was always confident that his cunning and his power of manipulation could stand above the law of any nation.
 He despised the sluggishness of the bureaucratic machine and believed that scattered murders in many countries could never be linked together.
 But he had utterly underestimated the power of perseverance and of logical record keeping.
@@ -248,7 +248,7 @@ His narcissistic ego was not shaken; on the contrary, the attention of the world
 
 **HOST** *(summing up Act Three)*:
 Knippenberg's file proved that evil, however sophisticated, always leaves its remnants behind.
-Complacency, the illusion of control, and boundless greed are the fatal breaking points of those with antisocial personalities.
+Complacency, the illusion of control, and boundless greed are the fatal breaking points of those with antisocial traits.
 But the fight against this cunning serpent could not be closed so easily.
 Because even in the darkest of prisons, Sobhraj was quietly scheming his next life-or-death moves.
 
@@ -337,7 +337,7 @@ Based on that irrefutable evidence, the Supreme Court of Nepal sentenced Charles
 **PSYCHOLOGIST** *(summing up the collapse of the narcissistic ego)*:
 The arrest in Nepal in two thousand and three was a fatal shock striking straight at Charles Sobhraj's illusion of invincibility.
 For many decades, he had lived in the illusion that he was smarter than the entire justice system of humankind.
-He returned to the scene of his old crimes not out of a need to survive, but to satisfy the reckless pride of a pathologically narcissistic man.
+He returned to the scene of his old crimes not out of a need to survive, but to satisfy the reckless pride of a man with severe narcissistic traits.
 He wanted to prove that he could stroll freely at the very place where he had once committed crimes, and that no one could do anything to him.
 But that very arrogance became the rope that tightened around his own fate.
 When he realized he would have to bury the rest of his life behind the bars of the Kathmandu central prison, the proud ego of the Cunning Serpent finally collapsed completely.
@@ -352,20 +352,20 @@ When he realized he would have to bury the rest of his life behind the bars of t
 Nearly two decades after the sentence in Nepal, in December of two thousand and twenty-two, the Supreme Court of Nepal ruled to release Charles Sobhraj, at the age of seventy-eight, on grounds of health and old age.
 He was deported back to France and is now living out his final days in society's oblivion.
 Looking back over the whole life of the man nicknamed the Cunning Serpent, what astonishes behavioral researchers most is not only his brazenness before the law, but the way he viewed his own crimes.
-When answering journalists and the biographer Richard Neville, Sobhraj never showed a single sincere word of remorse or regret toward the victims and their families.
-He calmly made one cold statement: “I never killed good people.”
+According to accounts from journalists and biographers such as Richard Neville, Sobhraj never showed a single sincere word of remorse or regret toward the victims and their families.
+He habitually justified himself by claiming that the people he harmed were not decent people.
 In his distorted mind, the Western victims on the Hippie Trail were labeled by him as drug smugglers, spoiled youths, or social parasites.
 He deluded himself into being a self-appointed judge, punishing only those he considered deserving of punishment.
 
 **[SFX]:** The turning of pages of a psychology research document, and the soft tapping of a pen on a tabletop.
 
 **PSYCHOLOGIST** *(analyzing the self-justification mechanism and compartmentalization)*:
-Charles Sobhraj's chilling statement is a typical example of the Mechanism of Self-Justification and Criminal Rationalization in those with antisocial personality disorder.
+That chilling justification from Charles Sobhraj is a typical example of the Mechanism of Self-Justification and Criminal Rationalization commonly described in people with antisocial traits.
 To keep his self-image from collapsing, the subject's mind is forced to distort its perception of the victims.
-He strips them of their dignity and human worth, pinning negative labels on them to justify that his actions were only a “business activity” or a “necessary purge.”
+He strips them of their dignity and human worth, pinning negative labels on them to justify that his actions were only a business activity or a necessary purge.
 He viewed robbing and destroying others as merely a fierce game of survival, in which the strong have the right to manipulate the weak.
 Alongside this, the Mechanism of Compartmentalization of the mind allows him to cut completely the tie between his bloody crimes and his everyday life.
-He could be a gentle father and a refined friend, and at the same time a cold-blooded predator, without going through any inner conflict at all.
+He could be an attentive lover and a refined friend, and at the same time a cold-blooded predator, without going through any inner conflict at all.
 Empathy in such subjects has been eliminated at the very root, giving way to selfishness and a craving for absolute control.
 
 **[SFX]:** A busy airport crowd, the zip of a travel backpack, and a loudspeaker announcing a flight.
@@ -380,14 +380,6 @@ Third, be highly wary of food, drink and medicine of unknown origin.
 Modern anesthetics can be colorless, odorless, and subtly mixed into everyday meals to wear down the victim's will to defend themselves.
 And finally, always keep regular contact with your family and with the diplomatic missions of the host country.
 An individual's unusual silence is the first sign that lets the support network promptly activate protective measures.
-
-**HOST** *(warm, deep voice, distilling the final message)*:
-The Hippie Trail of the nineteen-seventies has receded deep into the past, but the nature of evil disguised as kindness has never changed.
-The phantom of Charles Sobhraj reminds us that the safety of every journey lies not only in the map or the luggage, but in the clarity of our reason.
-Faith in human goodness is precious, but a blind faith without any guard becomes fertile ground for predators to sow tragedy.
-The file on the Cunning Serpent closes as a steely wake-up call to every generation: step out into the world with an open heart, but always bring a sharp pair of eyes to recognize the darkness hidden behind charming smiles.
-Thank you for listening to today's criminal psychology file on the Amber Eyes channel.
-Goodbye, and see you in the next files.
 
 **[SFX]:** Wind chimes ringing softly, and a breeze whispering across the vast grassland.
 
@@ -404,3 +396,11 @@ The lesson from the Charles Sobhraj file is also a profound reminder to law enfo
 Transnational criminals always seek to exploit the fragmentation of information across borders and the looseness of administrative procedure.
 Without swift intelligence coordination and the dedication of individuals like Herman Knippenberg, justice might have been buried forever.
 Persistently pursuing the truth to the end, even through decades, is proof that evil, however cunning, can never escape the net of justice.
+
+**HOST** *(warm, deep voice, distilling the final message)*:
+The Hippie Trail of the nineteen-seventies has receded deep into the past, but the nature of evil disguised as kindness has never changed.
+The phantom of Charles Sobhraj reminds us that the safety of every journey lies not only in the map or the luggage, but in the clarity of our reason.
+Faith in human goodness is precious, but a blind faith without any guard becomes fertile ground for predators to sow tragedy.
+The file on the Cunning Serpent closes as a steely wake-up call to every generation: step out into the world with an open heart, but always bring a sharp pair of eyes to recognize the darkness hidden behind charming smiles.
+Thank you for listening to today's criminal psychology file on the Amber Eyes channel.
+Goodbye, and see you in the next files.
