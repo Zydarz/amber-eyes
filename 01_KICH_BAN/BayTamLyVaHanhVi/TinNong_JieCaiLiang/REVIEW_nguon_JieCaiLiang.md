@@ -348,3 +348,38 @@ Vụ này có ít nhất **sáu bên** với sáu logic tâm lý khác nhau — 
 - `jl_bg_plan.py` sau sửa: 101 shot · 65 nền · 0 vi phạm H22 · 64/64 prompt khác nhau · ĐẠT.
 - **Bản dịch:** `.work/jl_translate_en.py` → `script_tJL_EN.json` (190 câu, 2.629 từ, ~18,3 phút ước) · `.work/jl_translate_ja.py` → `script_tJL_JA.json` (190 câu, 6.707 ký tự, ~16,3 phút ước). Cùng mã câu với VI. Tên: EN "Liang Jiecai / Jacky", JA "リャン・ジエツァイ". `edition.py` JL: `script` chọn theo ngôn ngữ (hồi quy JH/01/30 × vi/en/ja: không đổi).
 - Chưa làm: thu giọng (chờ chọn engine), cập nhật tình trạng cô gái 15 tuổi / cậu 13 tuổi trước khi thu.
+
+## 9h. Nhận audio người dùng + phương án dựng (19/12/2026)
+
+**Audio người dùng giao** (Higgs): `02_SAN_XUAT/BayTamLyVaHanhVi/TinNong_JieCaiLiang[_EN|_JA]/xuat_ban/JackyLiang*_master.{mp3,wav}` + `.srt` + `CanNghe_JL*_higgs.md`.
+- Đo: VI 1026,81 s · EN 1057,54 s · JA 1287,75 s; cả 3: −16,2 LUFS, đỉnh −1,7 dBFS, 0 khoảng câm > 0,3 s @ −60 dB; wav = mp3.
+- `CanNghe` đánh dấu VI 164 · EN 62 · JA 59 câu (CER Whisper VI là cận trên — A15).
+- `edition.py` JL: `base` đổi `BayTamLyVaHanhVi/TinNong_JieCaiLiang` → `BayTamLyVaHanhVi` (thư mục 1 cấp như người dùng giao; khác JH lồng 2 cấp). Sao lưu `.work/_cu/edition_truoc_JLbase_20261219.py`.
+
+**Timeline (T20):** `.work/jl_build_timeline.py` khớp chuỗi ký tự SRT ↔ 190 câu → `timeline_s[_EN|_JA]_tJL.json`. 190/190 khớp CHÍNH XÁC cả 3 NN, 0 khớp mờ, đơn điệu, total = mp3, đuôi 9,8 s.
+
+**Cổng audio:** intro music box (A17) ĐẠT ×3 · stem giả `make_pseudo_stems.py` + sóng H24 ĐẠT ×3 (chạm trần 1,2–2,7 %) · A14 kiểm thay thế (`qc_master_voice_presence.py`): VI/EN ĐẠT; **JA TRƯỢT ②**: lặng trong câu `4.07#2` 1,10 s, `5.07#5` 1,05 s — cả hai câu JA có「。」giữa câu (ngắt tự nhiên?) ⇒ **chờ người dùng nghe** (chưa sinh lại).
+
+**Tách shot theo thời lượng THẬT:** audio EN/JA dài hơn ước lượng ⇒ JA 25 shot > 15 s + 11 nền > 30 s. Tách tại ranh giới câu (max 3 NN), phần tách ra có nền mới: `.work/jl_shot_split.json` (124 shot + thẻ kết). `jl_bg_plan.py` + `jl_build_shots.py` đọc file này. **+24 nền mới** (Cloudflare FLUX schnell) ⇒ **89 nền**, provenance 89 dòng; soi mắt 24/24: 4 lỗi vòng 1 (biển chữ ×2, biển trần, domino sai) → sửa prompt → vòng 3 sạch. Kết quả `shots*_tJL.json`: 125 shot, 89/89 nền dùng, **0 vi phạm H22 cả 3 NN**, chuỗi nền liền ≤ 2. Còn lại (chấp nhận, ghi nhận): JA 2 shot 1 câu > 15 s (`3.02#6` 15,3 s, `4.07#2` 18,0 s); shot < 3 s: VI `1.05#4`,`5.07#1` 2,6 s, câu cuối `6.04#6` (2,6/1,3/2,1 s, liền trước thẻ kết).
+- Ghi chú: `provenance.json` trên đĩa có 2 mục (chỉ số 11321–11322) không có khoá `file` do việc khác thêm ⇒ `gen_images_cloudflare_flux_jl.py` đã bỏ qua mục không có `file`.
+
+**Phương án dựng (còn lại):**
+1. Người dùng nghe JA `4.07#2`, `5.07#5` (+ các câu trong `CanNghe`) → chốt giữ hay sinh lại (sinh lại ⇒ chạy lại timeline + shots, H14).
+2. Ảnh tĩnh mọi shot ×3 NN: `AE_EP=JL AE_LANG=.. py -3 .work/build_video3.py --stills …` → soi montage (bước 8, dừng chờ duyệt).
+3. Dựng hình `--workers 6` ×3 NN (~40–50 phút/NN); `picture.mp4` = total ± 0,05 s; trích 3 khung kiểm sóng H24 + logo H29.
+4. Ghép: viết `jl_mux.py` theo mẫu `jh_mux.py` (AAC 192k, đo LUFS/TP/giải mã); thumbnail (`thumb`/`thumb_bg` JL đã khai); mô tả + nguồn (T13: `nguon_mo_ta.txt`, `nguon_tham_khao.md`).
+
+## 9i. Dựng video ×3 ngôn ngữ (19/12/2026)
+
+- Thay 4 nền còn bóng người (H1): `a1_02`, `a6_05`, `a6_05b`, `a1_07` (sân ga → đường ray trống). Nguyên nhân: câu NEG "every person is a silhouette" tự gọi bóng người ⇒ thêm thẻ `[EMPTY]` trong `jl_bg_plan.py` (chỉ `a1_07` dùng). Ảnh cũ: `.work/_cu/bg_old_20261218/jl_replaced/`.
+- Người dùng chốt bỏ qua bước duyệt ảnh tĩnh, render luôn.
+- `build_video3.py --workers 6` → `jl_mux.py`:
+  - VI 1026,80 s · −16,3 LUFS · TP −1,7 · lệch hình −0,01 s · 0 lỗi giải mã (dựng lại sau khi thay nền `a1_07`)
+  - EN 1057,53 s · −16,2 · −1,6 · −0,01 s · 0 lỗi
+  - JA 1287,73 s · −16,3 · −1,6 · −0,02 s · 0 lỗi
+- Khung trích: sóng giọng đổi giữa 3 khung (H24), logo góc dưới-phải (H29), thẻ kết đúng chữ ×3 (H12).
+- Còn treo: JA `4.07#2`/`5.07#5` câm ~1,1 s giữa câu (A14 ②) — chờ người dùng.
+
+## 9j. Mô tả + tiêu đề + thumbnail (19/12/2026)
+- `xuat_ban/mo_ta.txt` · `description_EN.txt` · `description_JA.txt` (viết tay, không qua `package.py`). Tiêu đề 86 / 74 / 39 ký tự (≤ 100); mô tả 2.898 / 2.897 / 1.773 ký tự (≤ 5.000). Mốc chương = câu đầu mỗi hồi trong timeline đo thật. Nguồn: 8 link "đã đọc trực tiếp" (mục 9). Không nêu tên bị cáo/cha mẹ; ghi rõ chưa xét xử, suy đoán vô tội, chưa có cáo buộc tội thù ghét, dữ kiện tính đến 18/12/2026.
+- Thumbnail: `package.thumbnail()` với `thumb`/`thumb_bg` của `EPISODES["JL"]` → `xuat_ban/thumbnail.png` ×3.

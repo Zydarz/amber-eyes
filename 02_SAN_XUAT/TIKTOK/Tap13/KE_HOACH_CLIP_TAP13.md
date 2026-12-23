@@ -185,3 +185,60 @@
 | 7 | V9 — không từ cấm bạo lực / tình dục nhạy cảm | ✅ 0 lỗi từ cấm |
 | 8 | Nguồn 16:9 của các nền dùng trong clip có tiền tố `t13_*` | ✅ 100% khớp bộ nền Tập 13 |
 | 9 | K2 — dữ kiện & trích dẫn chuẩn xác từ kịch bản gốc | ✅ 100% đối chiếu `KeHoach_Video_Tap13.md` |
+
+---
+
+## 9. Sản xuất audio 18/12/2026 — VoxCPM2 trên Kaggle GPU (3 ngôn ngữ)
+
+| Mục | Nội dung |
+|---|---|
+| Kịch bản | `KE_HOACH_CLIP_TAP13*.md` + `SPEC_AUDIO_CLIP_TAP13.json` (6 clip · 50 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk13-full` + `…-tk13-g14` (vá G14/FLAG) / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Giọng mẫu | VI `H/D/C_TK08` + `N2 = W5_HIGH` · EN `*_EN_TK08` + `N2_EN` · JA `*_JA_TK08` + `N2_JA` |
+| Kết quả | 50 câu/ngôn ngữ · 0 FAIL · 2 FLAG · **6/6 master đạt** |
+| Ghi công | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Bài học (cho AI sau)
+
+1. **Vai phụ N2 của Tập 13** theo cast kịch bản Tập 13 (`.work/generate_higgs_prod_tk13_all.py`, bản 04/12/2026): VI `W5_HIGH.wav` (292 Hz) · EN `N2_EN.wav` (267 Hz) · JA `N2_JA.wav` (288 Hz). `TK1.01#5` đổi N1 → N2 từ 04/12/2026 để tránh cặp nữ↔nữ dưới 4 nửa cung (G14); SPEC đã chốt vai N2.
+2. **911 (VI) đọc “chín một một”**: thay `911` → `chín một một` TRƯỚC `vi_numbers` khi dựng payload (nếu để `vi_numbers` tự đổi sẽ thành “chín trăm mười một” — sai cách đọc số khẩn cấp). Chữ trên hình/phụ đề vẫn là “911”.
+3. **5 file BGM của Tập 13 đều có sẵn** trong `assets/bgm` (`bgm_cello_sad`, `bgm_ambient_deep`, `bgm_piano_minimal`, `bgm_violin_heart`, `bgm_piano_warm`) ⇒ không cần file dự phòng.
+4. **Bản master cũ (04/12/2026, Higgs Audio v3 trên Mac) đã bị xoá trong đợt dọn media**; lượt này sinh lại trên engine đang chạy của series TikTok (VoxCPM2 trên Kaggle, y như TK08–TK12). Báo cáo cũ `BAO_CAO_AUDIO_TAP13_20261204.md` chỉ còn giá trị tham khảo.
+5. **Gán nhầm giọng mẫu N2 VI**: vòng sinh đầu dùng `W6_LOW.wav` (177 Hz) ⇒ N2 chỉ cách C (211,5 Hz) 3,05 nc, trượt G14. Đã sửa cast về `W5_HIGH.wav` (292 Hz), sinh 8 take/câu cho 3 câu N2 VI (kernel `amber-eyes-voxcpm-tk13-g14`) và chọn take CER thấp nhất đạt cổng ⇒ N2 trung vị 303,5 Hz, **6,25 nc** so với C.
+6. **EN N2 thiếu 0,93 nc**: 3 câu N2 vòng đầu chỉ 243,1 Hz so với C 203,6 Hz (3,07 nc). Vòng 2 sinh 8 take/câu (cùng giọng mẫu `N2_EN.wav`, cách G14(b)) và chọn take F0 cao nhất đạt cổng CER ⇒ trung vị 266,2 Hz, **4,64 nc**.
+7. **Whisper VI viết số ra chữ số** (“22h 8 11 2010 238”) dù kịch bản viết bằng chữ: `cer_norm.py` thêm `vi_expand`/`vi_num` đổi số A ra chữ đọc tiếng Việt trước khi so CER (`TK3.01#2`: 56,25 % → **3,1 %** ⇒ artifact ASR, không phải lỗi đọc).
+8. **Không vá CER bằng take nuốt từ**: với câu FLAG tên riêng, chỉ nhận take có số từ ASR nghe được không kém bản gốc. `VI TK1.01#2` giữ bản gốc (“Huei Hann Pan” → “Hue Hang Pang”), `EN TK1.01#2` vá take v4 (“Hue Han Pan”, CER 17,65 % → 11,76 %) — cả hai vẫn nằm trong `CanNghe_TK13_*.md`.
+9. **Quyết định người dùng 18/12/2026**: giữ nguyên 3 clip EN dưới mốc 45 s (`TK1` 44,36 s · `TK5` 44,38 s · `TK6` 44,18 s; đã kéo giãn giọng tối đa atempo 0,930, LUFS/TP/câm đều đạt) — không xử lý thêm.
+
+### Vai → giọng mẫu (F0 YIN trên bản đọc)
+
+| Vai | F0 đọc | G9 với vai khác |
+|---|---:|---|
+| H | 121.7 Hz | C-H=9.57, D-H=5.97, H-N2=15.82 |
+| D | 86.2 Hz | C-D=15.54, D-H=5.97, D-N2=21.79 |
+| C | 211.5 Hz | C-D=15.54, C-H=9.57, C-N2=6.25 |
+| N2 | 303.5 Hz | C-N2=6.25, D-N2=21.79, H-N2=15.82 |
+
+**Master:** 6/6 clip đạt mỗi ngôn ngữ. Cần nghe: `CanNghe_TK13_VI.md`.
+
+<!-- DUNG-VIDEO-TIKTOK -->
+## 10. Dựng video TikTok — 2026-12-18
+
+| Mục | Nội dung |
+|---|---|
+| Sản phẩm | **18 file** `02_SAN_XUAT/TIKTOK/Tap13[_EN|_JA]/TK{1..6}_video.mp4` — 1080×1920, 30 fps, H.264 + AAC |
+| Hình | nền dọc 9:16 `assets/bg/tk13_*.png` (dùng chung 3 ngôn ngữ) · chuyển động still/push/pull/pan theo SPEC |
+| Chữ trên hình | **không có** (H26) — chỉ logo kênh 96 px tại (684, 60) (H29) |
+| Mốc thời gian | `master_timeline.json` → mốc **bắt đầu tiếng thật** đo RMS 20 ms ngưỡng −35 dB trên chính master mp3 |
+| Cổng QC | 14 cổng T1–T14 + H29 + H26 + H10 → **FAIL 1/18** |
+| Thời lượng | 44.2–62.6 s/clip · I -16.2…-15.9 LUFS · TP -1.5…-3.5 dBFS |
+| Script dùng chung | `.work/tk_video/build_tk_video.py --ep XX` (L8) · QC `.work/tk_video/qc_tk_video.py --ep XX` |
+| Báo cáo | `BAO_CAO_QC_VIDEO_TAP13_20261218.md` |
+
+### Bài học (cho AI sau)
+
+1. **Không cần sinh ảnh mới**: bộ nền `assets/bg/tk13_*.png` đã đủ 100 % nền mà SPEC dùng — audit (`t13_*` → `tk13_*`) khớp 0 thiếu / 0 thừa ⇒ **không gọi MiniMax image-gen**.
+2. **SPEC T13–T16 dùng khoá `code` + `cam`**, khác T12 (`id` + `motion`) ⇒ script dùng chung phải đọc cả hai biến thể, không được viết cứng cho một tập (L8).
+3. **`master_timeline.json` nằm 2 chỗ**: T13/T14 ở `.work/kaggle_voxcpm/tkXX/`, T15/T16 ở `.work/kaggle_voxcpm/tk/epXX/` (pipeline dùng chung mới) ⇒ phải thử cả hai đường dẫn.
+4. **Mốc cắt cảnh = bắt đầu tiếng thật**, không phải `start` của câu: WAV VoxCPM2 có khoảng lặng đầu 0–1,3 s ⇒ dùng `start` sẽ lệch hình–tiếng ~1 s ở mọi câu.

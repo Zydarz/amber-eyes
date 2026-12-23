@@ -85,7 +85,27 @@ def font(name, size):
     return ImageFont.truetype(str(FONTS / name), size)
 
 
-F_LABEL = font("consola.ttf", 34)
+def _has_cjk(text):
+    """True nếu text chứa ký tự CJK / Hangul / fullwidth."""
+    return any(
+        "\u3000" <= ch <= "\u30ff" or   # hiragana + katakana
+        "\u3400" <= ch <= "\u9fff" or   # CJK thống nhất
+        "\uff00" <= ch <= "\uffef" or   # fullwidth
+        "\uac00" <= ch <= "\ud7af"      # hangul
+        for ch in text
+    )
+
+
+def label_font(text):
+    """Font cho nhãn đỏ trên thẻ cảnh báo.
+
+    Consolas KHÔNG có glyph CJK/Hangul ⇒ nhãn tiếng Nhật/Hàn bị render thành ô vuông
+    (lỗi có sẵn trong asset intro JA t16→t43). Chọn font theo script của nhãn:
+    Latin → Consolas (như cũ, VI/EN không đổi), CJK → Yu Gothic Bold (đủ glyph).
+    """
+    if _has_cjk(text):
+        return font("YuGothB.ttc", 34)
+    return font("consola.ttf", 34)
 
 # Hình học thẻ cảnh báo. Mặc định = bản cũ (1 gạch đầu dòng = 1 dòng, cách nhau 112 px).
 # Bản EN Tập 02 dùng card_geom trong edition.py: thẻ rộng hơn, chữ nhỏ hơn, mỗi gạch đầu dòng
@@ -158,7 +178,7 @@ def card_base(label, mark_small):
     card = Image.fromarray(paper, "RGB").convert("RGBA")
     d = ImageDraw.Draw(card)
     d.rectangle([0, 0, cw - 1, ch - 1], outline=(196, 186, 168, 255), width=3)
-    d.text((90, 66), label, font=F_LABEL, fill=RED + (255,))
+    d.text((90, 66), label, font=label_font(label), fill=RED + (255,))
     d.line([90, 120, 90 + 130, 120], fill=RED + (255,), width=4)
     card.alpha_composite(mark_small, (cw - mark_small.width - 56, 40))
     # soft drop shadow

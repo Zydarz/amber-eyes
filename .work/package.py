@@ -209,7 +209,13 @@ def description_en():
     src = ("📚 SOURCES\n" + (links if links else
             "[PENDING — add the verified public links from nguon_tham_khao_EN.md before publishing]")
             + "\n\n")
-    if "📚 SOURCES" in body:
+    # 19/12/2026: CHU_CO_DINH_EN.md có thể đã soạn sẵn khối SOURCES ghi nguồn thật
+    # (có tên nguồn + link). Khi đó GIỮ NGUYÊN khối đó; chỉ khi template còn
+    # placeholder [PENDING] mới ghi đè bằng danh sách link đã kiểm chứng.
+    m_src = re.search(r"📚 SOURCES\n((?:.*\n)*?)(?=\n)", body)
+    if m_src and "http" in m_src.group(1):
+        pass
+    elif "📚 SOURCES" in body:
         body = re.sub(r"📚 SOURCES\n(?:.*\n)*?(?=\n)", src, body, count=1)
     else:
         m = re.search(r"^#\S", body, re.M)
@@ -303,6 +309,10 @@ def description_ja():
 緊急の場合は110番または119番通報を行ってください。""")
     tags = ED.EP.get("hashtags_ja", "")
     tag_block = ("\n\n" + tags) if tags else ""
+    # 19/12/2026: dòng credit Higgs (chỉ khi tập khai khoá "voice_credit"),
+    # đặt ngay trước dòng hashtag — cùng vị trí với bản EN/VN.
+    credit = ED.EP.get("voice_credit", "")
+    credit_block = ("\n\n" + credit) if credit else ""
     body = f"""{title}
 
 {summary}
@@ -325,7 +335,7 @@ def description_ja():
 📚 参考資料・出典
 {src_text}
 
-{sos_block}{tag_block}
+{sos_block}{credit_block}{tag_block}
 """
     (OUT_DIR / "description.txt").write_text(body, encoding="utf-8")
     (OUT_DIR / "mo_ta.txt").write_text(body, encoding="utf-8")

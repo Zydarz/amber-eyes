@@ -88,3 +88,39 @@
 - `TK6.01#6` [C] (neutral): 挫折について本当のことを言えない子どもは、対話の扉が固く閉ざされたサインだ。
 - `TK6.01#7` [C] (neutral): 家庭は失敗した時に安全な場所であるべきで、逃げ場のない裁きの法廷であってはならない。
 - `TK6.01#8` [H] (neutral): Amber Eyes 第13話。完全な記録はプロフィールのリンクから。
+
+---
+
+## 音声制作 18/12/2026 — Kaggle GPU 上の VoxCPM2（3 言語）
+
+| 項目 | 内容 |
+|---|---|
+| 台本 | `KE_HOACH_CLIP_TAP13*.md` + `SPEC_AUDIO_CLIP_TAP13.json`（6 クリップ · 50 文） |
+| エンジン | **VoxCPM2**（`openbmb/VoxCPM2`）、mode `ultimate`、2 × Tesla T4、1 文 3 take、kernel 内 CER QC |
+| Kernel / データセット | `amber-eyes-voxcpm-tk13-full` + `…-tk13-g14` (vá G14/FLAG) / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| 音声サンプル | VI `H/D/C_TK08` + `N2 = W5_HIGH` · EN `*_EN_TK08` + `N2_EN` · JA `*_JA_TK08` + `N2_JA` |
+| 結果 | 50 文/言語 · 0 FAIL · 6 FLAG · **マスター 6/6 合格** |
+| ライセンス | VoxCPM2 Apache-2.0 · 音声サンプルは VoxCPM2 Voice Design（Apache-2.0） · `provenance.json` に記録済み |
+
+### 教訓（次の AI 向け）
+
+1. **Tập 13 の脇役 N2** は Tập 13 台本のキャスト（`.work/generate_higgs_prod_tk13_all.py`、2026/12/04）に従う：VI `W5_HIGH.wav`（292 Hz）・EN `N2_EN.wav`（267 Hz）・JA `N2_JA.wav`（288 Hz）。`TK1.01#5` は 2026/12/04 に女性同士の 4 半音未満を避けるため N1 → N2 に変更済み（G14）。SPEC も N2。
+2. **911（VI）は「chín một một」と読む**：payload 生成時、`vi_numbers` の前に `911` → `chín một một` へ置換（そのままだと「chín trăm mười một」になり誤り）。画面の文字・字幕は「911」のまま。
+3. **Tập 13 の BGM 5 曲はすべて `assets/bgm` に存在**（`bgm_cello_sad`、`bgm_ambient_deep`、`bgm_piano_minimal`、`bgm_violin_heart`、`bgm_piano_warm`）⇒ 代替ファイル不要。
+4. **旧マスター（2026/12/04、Mac の Higgs Audio v3）はメディア整理で削除済み**。今回は TikTok シリーズで現在稼働中のエンジン（Kaggle の VoxCPM2、Tập 08〜12 と同じ）で再生成。旧レポート `BAO_CAO_AUDIO_TAP13_20261204.md` は参考用。
+5. **VI の N2 音声サンプル誤割当**：第 1 回は `W6_LOW.wav`（177 Hz）を使用 ⇒ C（211.5 Hz）と 3.05 半音しか離れず G14 不合格。キャストを `W5_HIGH.wav`（292 Hz）に修正し、VI N2 の 3 文に 1 文 8 take を生成（kernel `amber-eyes-voxcpm-tk13-g14`）、ゲート通過のうち CER 最小 take を採用 ⇒ N2 中央値 303.5 Hz、**6.25 nc**。
+6. **EN N2 は 0.93 nc 不足**：第 1 回は 243.1 Hz（C 203.6 Hz、3.07 nc）。第 2 回で 1 文 8 take を生成（同じ `N2_EN.wav`、G14(b)）し、ゲート通過の最高 F0 take を採用 ⇒ 中央値 266.2 Hz、**4.64 nc**。
+7. **Whisper VI が数字を算用数字で書く**（“22h 8 11 2010 238”）：台本は漢数字ではなく語で書いてある。`cer_norm.py` に `vi_expand`/`vi_num` を追加し CER 前にベトナム語の読みへ変換（`TK3.01#2`: 56.25 % → **3.1 %** ⇒ ASR アーティファクト）。
+8. **語を飲み込んで CER を稼ぐ take は不採用**：固有名詞の FLAG 行は ASR の語数が元より悪化しない take のみ採用。`VI TK1.01#2` は元のまま（“Huei Hann Pan” → “Hue Hang Pang”）、`EN TK1.01#2` は v4 に差替（“Hue Han Pan”、CER 17.65 % → 11.76 %）— どちらも `CanNghe_TK13_*.md` に残す。
+9. **ユーザー決定（2026/12/18）**：EN の 45 秒未満 3 クリップ（`TK1` 44.36 秒・`TK5` 44.38 秒・`TK6` 44.18 秒、音声は atempo 0.930 まで最大限延長、LUFS/TP/無音は合格）はそのまま保持し、追加処理しない。
+
+### 役割 → 音声サンプル（読み上げの F0 YIN）
+
+| 役割 | F0 | 他役割との G9 |
+|---|---:|---|
+| H | 129.8 Hz | C-H=9.98, D-H=6.97, H-N2=14.23 |
+| D | 86.8 Hz | C-D=16.95, D-H=6.97, D-N2=21.2 |
+| C | 231.0 Hz | C-D=16.95, C-H=9.98, C-N2=4.25 |
+| N2 | 295.3 Hz | C-N2=4.25, D-N2=21.2, H-N2=14.23 |
+
+**マスター:** 6/6 合格。要試聴: `CanNghe_TK13_JA.md`。

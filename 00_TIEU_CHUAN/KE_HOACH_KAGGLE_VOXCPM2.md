@@ -167,6 +167,135 @@ vòng sinh lại Q5 cho cả 3 ngôn ngữ (gom câu trượt)
 2. **Tăng `_pause_after` giữa câu** (A13) nếu sau bước 1 vẫn thấy dồn — cổng `qc_pause_gate` vẫn là chuẩn.
 3. Thử `cfg_value`/`inference_timesteps` khác hoặc giọng mẫu đọc chậm hơn — chỉ khi 1–2 không đủ (đổi giọng mẫu ⇒ L4).
 
+## 7e. Pipeline TikTok (VoxCPM2) — bản dùng chung, tham số hoá theo tập (18/12/2026)
+
+> Áp dụng cho **mọi tập TikTok** (TK15, TK16, …). Thay cho các thư mục rời `tk13/`, `tk14/`: mọi script nằm trong **`.work/kaggle_voxcpm/tk/`**, tham số hoá bằng `--ep XX` (L8 — không viết script riêng cho một tập).
+
+| Bước | Lệnh | Việc |
+|---|---|---|
+| 1 | `py -3 .work/kaggle_voxcpm/tk/build.py --ep 15` | Sinh payload (3 ngôn ngữ) + thư mục kernel `ep15/kernel_tk15-full`. **Tự kiểm mã câu khớp 100 % giữa VI/EN/JA** (H23) trước khi tốn GPU |
+| 2 | `kaggle kernels push -p ep15/kernel_tk15-full` | Đẩy kernel (2 × T4) |
+| 3 | `py -3 .work/kaggle_voxcpm/tk/watch.py --ep 15` | Theo dõi + tải output (tự thử lại khi Kaggle lỗi SSL) |
+| 4 | `py -3 .work/kaggle_voxcpm/tk/build_master.py --ep 15` | Dựng 18 master (BGM + ambience + loudnorm 2 lượt) |
+| 5 | `py -3 .work/kaggle_voxcpm/tk/qc.py --ep 15` | QC: CER · F0 YIN · G9/G14 · cổng master (LUFS/TP/45–95 s/câm) + `CanNghe_TK15_*.md` |
+| 6 | `py -3 .work/kaggle_voxcpm/tk/build_g14.py --ep 15 --targets=vi:TK1.01#8,…` | Kernel **vòng 2**: 8 take/câu cho câu FLAG thật (chỉ câu thật, **không** sinh lại vai phụ nếu G14 đã đạt) |
+| 7 | `py -3 .work/kaggle_voxcpm/tk/select_g14.py --ep 15` | Chọn take theo cổng (CER ≤ 12 % · câm ≤ 1,3 s · F0 lệch ≤ 2 nc) + **vá vào bản đọc** (backup `.work/_cu/tkXX_g14_ban_goc/`) |
+| 8 | `py -3 .work/kaggle_voxcpm/tk/report.py / prov.py / doc.py --ep 15` | Báo cáo + `provenance.json` (L7) + ghi vào `KE_HOACH_CLIP_TAPXX*.md` (L6) |
+
+### ⚠ LỖI ĐÃ Gặp — duck BGM bị áp HAI LẦN (TK14)
+
+`build_master_tk14.py` dòng `bgm = bgm * gain` rồi lại `mix = voice + bgm * gain + amb` ⇒ **gain áp 2 lần** ⇒ BGM bị đẩy xuống **−60,7 dBFS khi nói** (thấp hơn giọng 45,9 dB ⇒ **không nghe được** dưới giọng). TK13 áp 1 lần ⇒ BGM **−37,7 dBFS** (thấp hơn giọng 22,9 dB ⇒ nghe được nền nhạc).
+Đo lại bằng `.work/_measure_bgm_duck.py` (chạy trên chính audio giọng của TK14).
+
+**Luật:** duck BGM **đúng 1 lần** (đúng ý A2/A9). Script dùng chung `.work/kaggle_voxcpm/tk/build_master.py` đã sửa, có công tắc `AE_TK_BGM_DUCK=1` (mặc định) / `2` (y hệt TK14) để dựng lại khi cần.
+
+### ⚠ Lỗi khác
+
+- **Worker `multiprocessing` (Windows `spawn`) không thấy hàm nạp ở `if __name__ == "__main__"`** ⇒ `qc.py` phải nạp `voxcpm_yin_f0` **ở cấp module**, nếu không `NameError: name 'yin' is not defined` khi đo F0 song song.
+- **Whisper JA nghe "Amber Eyes" ra nhiều biến thể** → `cer_norm.py` phải có đủ danh sách katakana **và** chuỗi Latin (TK15 gặp `Unrealize`, `アンベレアイズ`, `アンバラアイズ`; TK16 gặp `アンベアイズ`). Không có ⇒ 6–8 câu CTA bị báo lỗi đọc giả.
+- **Kaggle CLI hay lỗi SSL (`SSLEOFError`) giữa chừng** khi tải output ⇒ **phải thử lại**; lỗi mạng tạm thời **không** phải kernel hỏng (`watch.py` đã tự phân biệt).
+
+### Kết quả đo (18/12/2026)
+
+| Tập | Câu/ngôn ngữ | FLAG thật | artifact ASR | Master đạt | G14 |
+|---|---|---|---|---|---|
+| TK15 | 51 × 3 | 1 (JA `TK6.01#1`) | 6 (JA CTA) | **18/18** | không trượt |
+| TK16 | 51 × 3 | 2 (JA `TK1.01#1`, `TK5.01#6`) | 4 JA CTA + 2 VI (số) | **18/18** | không trượt |
+
+- Vòng 2 (`tk15-g14`, `tk16-g14`, 8 take/câu): **không câu nào có take đạt cổng** ⇒ giữ bản gốc, đưa vào `CanNghe_*` — cùng tiền lệ TK14.
+- Thời gian kernel vòng 1: **~30 phút/tập** (2 × T4, 153 câu, 3 take/câu tối đa).
+
+
+## 7f. TikTok Tập 17 & 18 — VoxCPM2 trên Kaggle (19/12/2026)
+
+> 51 câu × 3 ngôn ngữ × 2 tập = **306 câu**, dùng **đúng pipeline dùng chung** của §7e (`--ep 17` / `--ep 18`) — không copy script riêng (L8/A19).
+
+### Quyết định của người dùng (19/12/2026)
+
+| # | Vấn đề | Quyết định |
+|---|---|---|
+| 1 | SPEC Tập 17/18 trỏ **9 file BGM chưa có** trong `assets/bgm` (`bgm_turpin_ambient`, `bgm_tension_pulse`, `bgm_psychological_drone`, `bgm_acid_drone`, `bgm_reflective_outro`, `bgm_dark_investigation`, `bgm_courtroom_tension`, `bgm_turpin_hope`, `bgm_turpin_tension`) | **Map sang track có sẵn theo cảm xúc từng clip** (bảng `BGM_FALLBACK` trong `tk_common.py`) |
+| 2 | Tập 18 có **vai mới `N`** (nhân chứng bà Kay Woodcock) | Dùng **giọng N1**: VI `W6_LOW.wav` · EN `N1_EN.wav` · JA `N1_JA.wav` (cần người duyệt theo L4) |
+| 3 | Mức duck BGM khi trộn master | **1 lần** (−37,7 dBFS, nghe được dưới giọng — đúng A2/A9, y Tập 13) |
+
+### Ba "khác biệt đầu vào" phải đi qua helper dùng chung (A20)
+
+1. **Số trong lời đọc** — Tập 18 EN viết số thô (`2019`, `9`, `2020`, `12`, `30`) ⇒ chuẩn hoá bằng `en_read_text` (`.work/kaggle_voxcpm/tk/en_norm.py`, tái dùng `en_cer.en_year`): "twenty nineteen", "June ninth", "twenty twenty three", "May thirtieth, twenty twenty four". `display` giữ bản gốc để phụ đề vẫn hiện số. JA giữ chữ số Hán (đúng master YouTube: "九百十一"), VI không còn số.
+2. **So số theo GIÁ TRỊ, không theo chuỗi ký tự** — xem bài học dưới.
+3. **BGM fallback** — `build_master.py` chỉ dùng `BGM_FALLBACK` khi **file trong SPEC THIẾU** ⇒ Tập 15/16 giữ nguyên hình thức (hồi quy L9 an toàn). Báo cáo + `provenance.json` ghi **cả tên gốc (SPEC) lẫn file dùng thật**.
+
+### ⚠ Bài học CER — kernel chỉ bỏ *chữ số*, không bỏ *ordinal* và *năm kiểu "twenty twenty"*
+
+Kernel (`voxcpm_tk08_robust.py`) so CER bằng cách bỏ `NUMW` (chữ số + chữ đọc số cơ bản **tới "tenth"**) ở **cả hai vế** ⇒:
+
+| Kịch bản (chữ) | Whisper viết | Hệ quả |
+|---|---|---|
+| "January **fourteenth**" | "January **14**" | "fourteenth" **không** bị bỏ ⇒ lệch |
+| "May **twelfth**" | "May **12th**" | "twelfth" lưu lại, "th" lọt vào ⇒ lệch 2 edit |
+| "twenty twenty three" | "2023" | OK (cả vế đều bị bỏ) |
+
+⇒ 4 câu EN (TK17 `fourteenth` ×2, TK18 `twelfth`, `thirtieth`) **có nguy cơ FLAG oan** và tốn vòng 2 vô ích.
+
+**Cách sửa (đã áp dụng):** thêm nhánh EN vào `cer_norm.py` — so theo **giá trị số**:
+* hai vế ghi **cùng giá trị** (chữ ↔ chữ số: "June ninth" ↔ "June 9th", "twenty twenty" ↔ "2020", "nine-one-one" ↔ "911", "two hundred thousand" ↔ "$200,000") ⇒ **bỏ phần số** khi tính CER ⇒ coi là artifact ASR;
+* hai vế **khác giá trị** ("eighteen" ↔ "17", "twelfth" ↔ "thirteenth") ⇒ **giữ số** ở cả hai vế ⇒ lỗi đọc sai số vẫn bị phát hiện.
+
+**Hồi quy L9:** 14 ca đơn vị đạt · TK13–TK16 (**102 câu VI/JA + 204 câu EN**) ⇒ **0 câu đổi phân loại** artifact/lỗi thật; VI/JA khớp 100 % bản cũ (không đổi nhánh), EN chỉ hạ giá trị `cer_norm`.
+
+**Hiệu quả thật:** TK17 EN `TK1.01#2` ("At dawn on January fourteenth, two thousand eighteen" ↔ "At dawn on January 14, 2018") **12,5 % → 5,9 %** ⇒ artifact, **khỏi tốn vòng 2**; TK17 VI `TK6.01#2` ("Năm hai nghìn không trăm mười chín" ↔ "Năm 2019") → artifact.
+
+### ⚠ Bài học — biến thể katakana của "Amber Eyes" **tăng theo từng tập**
+
+| Tập | Biến thể Whisper dùng | Đã bổ sung `KANA_VARIANTS` |
+|---|---|---|
+| TK15 | アンベレアイズ · アンバラアイズ | có |
+| TK16 | アンベライズ · アンベアイズ | có |
+| TK17 | **アンベラーイズ** · **アンブレアライズ** | bổ sung 19/12/2026 |
+| TK18 | **ヤンバライズ** (3 câu CTA) · アンバライズ · アンバラアイズ | bổ sung 19/12/2026 |
+
+⇒ **Mỗi tập phải quét `report.json` của kernel** (`.work/_kana_variants_scan2.py`) và bổ sung danh sách, nếu không các câu CTA bị báo lỗi đọc giả. Lưu ý: regex khi quét phải **có kana nhỏ** (`ャュョヵヶ`) — "ヤンバライズ" mất kana nhỏ ⇒ quét không thấy.
+
+### Kết quả đo vòng 1 (19/12/2026)
+
+| Tập | Câu/ngôn ngữ | Master đạt | LUFS | TP | Thời lượng | G14 vòng 1 |
+|---|---|---|---|---|---|---|
+| TK17 | 51 × 3 | **18/18** | −15,9…−16,1 | ≤ −1,5 dBFS | 46,4–72,4 s | **TRƯỢT (EN)**: TK4 C→N2 = 3,32 · TK4 N2→C = 3,32 · TK6 N2→C = 3,32 |
+| TK18 | 51 × 3 | **18/18** | −15,9…−16,1 | ≤ −1,5 dBFS | 46,7–68,1 s | không trượt (C–N không đứng liền nhau) |
+
+- **Dự báo G14 trước khi tốn GPU** (`.work/_g14_forecast.py`, dựa trên F0 Tập 16) đã **đúng**: TK17 EN trượt ở cặp C–N2, TK18 xanh.
+- **Lỗi đọc thật vòng 1:** TK17 = VI 2 · EN 1 · JA 6 · artifact ASR = VI 1 + EN 1 + JA 6 (CTA); TK18 = VI 1 · EN 1 · JA 4 · artifact = JA 6 (CTA).
+- **Vòng 2:** TK18 = 19 câu (6 lỗi thật + 10 lệch F0 + vai N + …) × 8 take; TK17 = 27 câu (9 lỗi thật + 12 vai phụ N1/N2 cho G14 + 6 lệch F0) × 8 take.
+
+### Kết quả CUỐI (sau vòng 2 — 19/12/2026)
+
+| Tập | Ngôn ngữ | Câu | PASS | FLAG | lỗi thật | artifact ASR | FAIL |
+|---|---|---:|---:|---:|---:|---:|---:|
+| TK17 | VI | 51 | 49 | 2 | **1** | 1 | 0 |
+| TK17 | EN | 51 | 49 | 2 | **1** | 1 | 0 |
+| TK17 | JA | 51 | 39 | 12 | **6** | 6 | 0 |
+| TK18 | VI | 51 | 51 | 0 | **0** | 0 | 0 |
+| TK18 | EN | 51 | 50 | 1 | **1** | 0 | 0 |
+| TK18 | JA | 51 | 41 | 10 | **4** | 6 | 0 |
+
+| Tập | Master đạt | LUFS | TP | Thời lượng | Câm > 0,3 s | G14 cuối | Take đã vá | Duck BGM |
+|---|---|---|---|---|---|---|---|---|
+| TK17 | **18/18** | −15,9…−16,1 | ≤ −1,5 dBFS | 46,4–72,0 s | 0 | **không trượt** (EN `N2` 3,32 → **4,42 nc**) | **14** (VI 7 · EN 4 · JA 3) | −37,2…−42,7 dBFS |
+| TK18 | **18/18** | −15,9…−16,1 | ≤ −1,5 dBFS | 46,7–68,0 s | 0 | **không trượt** | **4** (VI 3 · EN 1) | −36,9…−43,1 dBFS |
+
+- **Take đã vá (vòng 2):** chỉ vá khi take mới **CER thấp hơn bản gốc** (câu lỗi đọc thật) hoặc khi vai phụ cần **G14 ≥ 4 nc**; bản gốc giữ ở `.work/_cu/tk{ep}_g14_ban_goc/`.
+  * TK17: `vi TK6.01#1` (5,0 %→0 %) · `vi TK1.01#1` (8,7 %→4,35 %) · `vi TK2.01#4` (13,0 %→8,7 %) + 11 take vai phụ N1/N2 (EN `N2` 3,32→4,42 nc, EN `N1` 6,70→8,77 nc).
+  * TK18: `vi TK5.01#5` (15,8 %→10,5 %, lỗi đọc thật) + 3 take khác ⇒ **VI 0 FLAG**.
+- **Còn lại cần nghe thật:** TK17 = VI 1 · EN 1 · JA 6; TK18 = VI 0 · EN 1 · JA 4 (chi tiết trong `CanNghe_TK17_*` / `CanNghe_TK18_*`).
+- **G9 dưới 4 nc chỉ là cảnh báo** (C–N1 ở TK17; C–N ở TK18) — cặp này **không đứng liền nhau** trong clip nào ⇒ cổng quyết định G14 vẫn đạt, **không tự sửa** (L4).
+
+### ⚠ Bài học — YIN thuần numpy quá chậm, phải vector hoá (đo F0)
+
+- **Bản gốc** `.work/voxcpm_yin_f0.py` (vòng lặp tính `d[t]` bằng 800 phép trừ trên **mỗi khung**) chạy **10–30 s/file**, chỉ dùng ~10 % CPU ⇒ 243 file take vòng 2 của TK17 mất **~60 phút**, dễ bị gián đoạn khi runtime khởi động lại.
+- **Bản vector hoá** (correlation bằng **FFT** + `cumsum` cho tổng bình phương trượt) chạy **0,3–0,6 s/file** ⇒ **nhanh 19–27×**, 243 file xong trong **85 s**.
+- **Kiểm chứng (bắt buộc trước khi dùng):** đối chiếu **từng phần tử** với bản gốc trên 7 file (2 master + 5 take) ⇒ **cùng số phần tử**, sai số lớn nhất **0,0006 Hz**, trung vị lệch **≤ 0,00003 Hz**.
+- **Hồi quy L9:** chạy lại `qc.py --ep 15/16` ⇒ **mọi giá trị F0 / G9 / G14 / cổng master giống hệt bản đã công bố**, `CanNghe_*` **IDENTICAL** (khác biệt duy nhất là `cer_norm` EN — nhánh số đã kiểm ở trên, không phải do YIN).
+- Bản gốc giữ ở `.work/voxcpm_yin_f0_ref.py` + `.work/_cu/voxcpm_yin_f0_goc.py`; hàm `yin_ref()` còn nằm trong `voxcpm_yin_f0.py` để đối chiếu bất cứ lúc nào.
+
 ## 7d. Kế hoạch Tập 37 (VoxCPM2 trên Kaggle)
 
 Đầu vào đã sẵn: `edition.py` khối `"37"` đã sửa (vụ Nguyễn Đức Anh), payload VI 221 · EN 234 · JA 223 câu.

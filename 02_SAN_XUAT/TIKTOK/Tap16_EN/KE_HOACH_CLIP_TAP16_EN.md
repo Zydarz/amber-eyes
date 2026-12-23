@@ -99,3 +99,38 @@
 | `TK6.01#6` | H | neutral | 0 | 0 s | `t16_a5_c01_sentencing_five_life_terms`, `` | The court sentenced John List to five consecutive life terms, with no chance of parole. |
 | `TK6.01#7` | C | neutral | 0 | 0 s | `t16_a5_c03_trenton_prison_cemetery_tombstone`, `` | Until his death in prison in two thousand eight, he never showed a single ounce of remorse, exposing the utter coldness of a control-obsessed mind. |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t16_amber_eyes_closing_dossier_list`, `` | Episode sixteen of Amber Eyes. Watch the full case file via the link in bio. |
+
+---
+
+## 4. Audio production 18/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP16*.md` + `SPEC_AUDIO_CLIP_TAP16.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk16-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Result | 51 câu/ngôn ngữ · 0 FAIL · 0 FLAG (thật 0) · **6/6 master đạt** |
+| License | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Lessons (for the next AI)
+
+**Engine**: VoxCPM2 on Kaggle GPU (`amber-eyes-voxcpm-tk16-full`, up to 3 takes/line, CER threshold 12 %, 2 × Tesla T4) — same engine as TK08–TK14.
+**Voice samples**: the TK08 set for H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); side roles from the Higgs set (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Numbers spelled out**: VI via `vi_numbers`, JA via `ja_numbers`, EN via `en_read_text` (years read as years: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; days in a month as ordinals: “June ninth”) — shared helper `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Line codes match 100 %** across VI/EN/JA (checked before spending GPU time) — required by H23.
+**L9 regression**: after editing the shared scripts, the TK15/TK16 payloads still match the published `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` **100 %**.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N1 = 1.39, C-N2 = 3.01) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**F0 trung vị theo vai**: H 114.6 Hz · D 84.8 Hz · C 197.5 Hz · N1 182.3 Hz · N2 235.0 Hz.
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 114.6 Hz | C-H=9.42, D-H=5.21, H-N1=8.04, H-N2=12.43 |
+| D | 84.8 Hz | C-D=14.64, D-H=5.21, D-N1=13.25, D-N2=17.65 |
+| C | 197.5 Hz | C-D=14.64, C-H=9.42, C-N1=1.39, C-N2=3.01 |
+| N1 | 182.3 Hz | C-N1=1.39, D-N1=13.25, H-N1=8.04, N1-N2=4.4 |
+| N2 | 235.0 Hz | C-N2=3.01, D-N2=17.65, H-N2=12.43, N1-N2=4.4 |
+
+**Master:** 6/6 clips pass. Listen: `CanNghe_TK16_EN.md`.

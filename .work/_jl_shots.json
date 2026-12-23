@@ -1,0 +1,1012 @@
+{
+ "n_sent": 190,
+ "total_s": 1007.1,
+ "by_role": {
+  "H": 30,
+  "D": 59,
+  "C": 84,
+  "N1": 8,
+  "N2": 9
+ },
+ "n_shot": 101,
+ "shots": [
+  {
+   "shot": 1,
+   "sentences": [
+    "1.01#1",
+    "1.01#2"
+   ],
+   "role": "H",
+   "dur": 10.34,
+   "text": "Chào mừng quý vị đã quay trở lại với Amber Eyes — kênh phân tích tâm lý hành vi qua những hồ sơ có thật. Hôm nay là một hồ sơ còn đang mở."
+  },
+  {
+   "shot": 2,
+   "sentences": [
+    "1.01#3",
+    "1.01#4"
+   ],
+   "role": "H",
+   "dur": 10.34,
+   "text": "Một vụ án chưa có bản án, với ba nghi phạm đều chưa tới tuổi trưởng thành. Vì vậy, chúng tôi sẽ không nêu tên các em, và không kết luận ai có tội."
+  },
+  {
+   "shot": 3,
+   "sentences": [
+    "1.01#5"
+   ],
+   "role": "H",
+   "dur": 8.78,
+   "text": "Người ở trung tâm câu chuyện là ông Lương Kiệt Tài, bạn bè gọi là Jacky, một đầu bếp bốn mươi hai tuổi đến từ tỉnh Quảng Đông, Trung Quốc."
+  },
+  {
+   "shot": 4,
+   "sentences": [
+    "1.01#6",
+    "1.01#7"
+   ],
+   "role": "H",
+   "dur": 11.46,
+   "text": "Đêm hai mươi lăm tháng mười một, đêm trước Lễ Tạ ơn của nước Mỹ, ông rời bếp sau một ca làm dài, lên tàu điện ngầm ở Brooklyn để về nhà. Ông đã không về tới nhà."
+  },
+  {
+   "shot": 5,
+   "sentences": [
+    "1.01#8"
+   ],
+   "role": "H",
+   "dur": 8.78,
+   "text": "Hôm nay, Amber Eyes sẽ đặt mình vào vị trí của từng người trong câu chuyện, để hiểu vì sao một chuyến tàu bình thường lại kết thúc như vậy."
+  },
+  {
+   "shot": 6,
+   "sentences": [
+    "1.01#9"
+   ],
+   "role": "H",
+   "dur": 6.84,
+   "text": "Và vì sao cái chết của một người lao động bình thường lại khiến cả New York, và cả Trung Quốc, lên tiếng."
+  },
+  {
+   "shot": 7,
+   "sentences": [
+    "1.02#1",
+    "1.02#2",
+    "1.02#3"
+   ],
+   "role": "N1",
+   "dur": 9.96,
+   "text": "Một bình luận nhận nhiều lượt thích viết: Ông ấy chỉ đang đi làm về thôi mà. Ai trong chúng ta cũng từng ngồi trên một chuyến tàu đêm như thế."
+  },
+  {
+   "shot": 8,
+   "sentences": [
+    "1.03#1",
+    "1.03#2"
+   ],
+   "role": "D",
+   "dur": 10.07,
+   "text": "Tôi chỉ nêu những gì đã được xác nhận. Ông Liang sang New York năm hai nghìn không trăm hai mươi hai, làm đầu bếp ở các nhà hàng Quảng Đông tại Brooklyn."
+  },
+  {
+   "shot": 9,
+   "sentences": [
+    "1.03#3"
+   ],
+   "role": "D",
+   "dur": 9.06,
+   "text": "Theo người thân, ông làm khoảng mười một tiếng mỗi ngày, gửi tiền về nuôi vợ đang bệnh, mẹ bảy mươi lăm tuổi và con trai mười một tuổi ở quê."
+  },
+  {
+   "shot": 10,
+   "sentences": [
+    "1.03#4",
+    "1.03#5"
+   ],
+   "role": "D",
+   "dur": 13.4,
+   "text": "Khoảng chín giờ hai mươi tối hôm đó, trên chuyến tàu tuyến D hướng bắc, có ba thiếu niên mười hai, mười lăm và mười bảy tuổi. Một cuộc xô xát bắt đầu trên toa tàu và tiếp diễn trên sân ga Fort Hamilton Parkway."
+  },
+  {
+   "shot": 11,
+   "sentences": [
+    "1.03#6",
+    "1.03#7",
+    "1.03#8"
+   ],
+   "role": "D",
+   "dur": 14.96,
+   "text": "Theo CNN, toàn bộ sự việc kéo dài chưa đầy một phút. Ông Liang bị thương nặng, hôn mê suốt chín ngày, và qua đời ngày bốn tháng mười hai. Ngày hôm sau, Văn phòng Giám định Y khoa thành phố kết luận đây là một vụ án mạng."
+  },
+  {
+   "shot": 12,
+   "sentences": [
+    "1.04#1",
+    "1.04#2"
+   ],
+   "role": "H",
+   "dur": 10.9,
+   "text": "Gia đình ông quyết định hiến tạng. Và theo báo chí Trung Quốc, người mẹ già và cậu con trai nhỏ ở quê vẫn chưa được báo tin, vì người thân sợ họ không chịu nổi."
+  },
+  {
+   "shot": 13,
+   "sentences": [
+    "1.04#3"
+   ],
+   "role": "H",
+   "dur": 4.62,
+   "text": "Ông đã mua sẵn vé máy bay để về thăm nhà trong tháng mười hai."
+  },
+  {
+   "shot": 14,
+   "sentences": [
+    "1.05#1",
+    "1.05#2"
+   ],
+   "role": "C",
+   "dur": 10.07,
+   "text": "Trước khi phân tích, tôi xin đặt một nguyên tắc. Giải thích một hành vi không có nghĩa là bào chữa cho hành vi đó, và cũng không có nghĩa là kết tội."
+  },
+  {
+   "shot": 15,
+   "sentences": [
+    "1.05#3",
+    "1.05#4"
+   ],
+   "role": "C",
+   "dur": 11.18,
+   "text": "Câu chuyện này có ít nhất sáu bên: ông Liang, ba thiếu niên, gia đình hai phía, giới chức Mỹ, và dư luận ở cả Mỹ lẫn Trung Quốc. Mỗi bên có một logic tâm lý riêng."
+  },
+  {
+   "shot": 16,
+   "sentences": [
+    "1.05#5"
+   ],
+   "role": "C",
+   "dur": 6.01,
+   "text": "Và chỗ thú vị nhất, cũng là chỗ đau lòng nhất, nằm ở những khoảng trống giữa các logic đó."
+  },
+  {
+   "shot": 17,
+   "sentences": [
+    "2.01#1",
+    "2.01#2"
+   ],
+   "role": "D",
+   "dur": 12.84,
+   "text": "Theo đơn khiếu nại của cảnh sát và lời công tố tại toà, sự việc bắt đầu khi cậu bé mười hai tuổi hất chiếc mũ khỏi đầu ông Liang lúc ông đang ngồi. Ông Liang đứng dậy, và hai bên xô xát."
+  },
+  {
+   "shot": 18,
+   "sentences": [
+    "2.01#3",
+    "2.01#4",
+    "2.01#5",
+    "2.01#6"
+   ],
+   "role": "D",
+   "dur": 12.91,
+   "text": "Khi cửa tàu mở, ông Liang rời khỏi toa. Hai cậu bé đuổi theo ông ra sân ga. Tại đó, ông ngã xuống và bị tấn công khi đã nằm trên sàn. Tôi sẽ không mô tả chi tiết hơn."
+  },
+  {
+   "shot": 19,
+   "sentences": [
+    "2.01#7"
+   ],
+   "role": "D",
+   "dur": 9.89,
+   "text": "Khi thẩm phán quyết định giữ vụ của cậu thiếu niên mười bảy tuổi ở toà người lớn, theo hãng AP, ông dẫn bằng chứng rằng nạn nhân đã chịu mười cú đánh nặng."
+  },
+  {
+   "shot": 20,
+   "sentences": [
+    "2.02#1",
+    "2.02#2",
+    "2.02#3"
+   ],
+   "role": "C",
+   "dur": 13.85,
+   "text": "Hãy bắt đầu với một chi tiết nhỏ: chiếc mũ. Trong tâm lý học xung đột, có một khái niệm gọi là \"thăm dò ranh giới\". Một hành động nhỏ, có vẻ như trêu đùa, được dùng để xem người kia phản ứng ra sao."
+  },
+  {
+   "shot": 21,
+   "sentences": [
+    "2.02#4",
+    "2.02#5",
+    "2.02#6"
+   ],
+   "role": "C",
+   "dur": 13.01,
+   "text": "Nếu người kia im lặng, nhóm có thể tiến thêm một bước. Nếu người kia phản ứng, nhóm có thể coi đó là cái cớ. Ở đây, ta thấy một điều đáng chú ý: người khởi đầu là đứa nhỏ tuổi nhất."
+  },
+  {
+   "shot": 22,
+   "sentences": [
+    "2.03#1",
+    "2.03#2",
+    "2.03#3"
+   ],
+   "role": "N2",
+   "dur": 6.07,
+   "text": "Có người viết: Mười hai tuổi thôi mà. Ở tuổi đó tôi còn sợ người lớn lắm."
+  },
+  {
+   "shot": 23,
+   "sentences": [
+    "2.04#1",
+    "2.04#2",
+    "2.04#3"
+   ],
+   "role": "C",
+   "dur": 14.96,
+   "text": "Chính sự ngạc nhiên đó cần được giải thích. Một đứa trẻ mười hai tuổi đứng một mình thường ít dám gây sự với một người đàn ông trưởng thành. Nhưng khi đứng cạnh những người lớn tuổi hơn mà nó muốn được công nhận, cán cân thay đổi."
+  },
+  {
+   "shot": 24,
+   "sentences": [
+    "2.04#4",
+    "2.04#5"
+   ],
+   "role": "C",
+   "dur": 9.24,
+   "text": "Tâm lý học gọi đó là hiệu ứng \"khán giả\". Hành vi không chỉ nhắm vào người bị trêu, mà còn để biểu diễn cho những người đang đứng xem."
+  },
+  {
+   "shot": 25,
+   "sentences": [
+    "2.04#6"
+   ],
+   "role": "C",
+   "dur": 6.01,
+   "text": "Và với một nhóm thiếu niên, phần thưởng xã hội từ bạn bè thường mạnh hơn nỗi sợ hậu quả."
+  },
+  {
+   "shot": 26,
+   "sentences": [
+    "2.05#1",
+    "2.05#2",
+    "2.05#3"
+   ],
+   "role": "H",
+   "dur": 7.74,
+   "text": "Còn ông Liang thì sao? Ông không nói được tiếng Anh, theo lời người thân. Khi cửa tàu mở, ông chọn rời đi."
+  },
+  {
+   "shot": 27,
+   "sentences": [
+    "2.06#1",
+    "2.06#2",
+    "2.06#3"
+   ],
+   "role": "C",
+   "dur": 13.01,
+   "text": "Đó là phản ứng rất con người. Khi bị đe doạ trong một không gian hẹp như toa tàu, bản năng đầu tiên của nhiều người là thoát ra. Thoát ra có nghĩa là tạo khoảng cách, là chấm dứt xung đột."
+  },
+  {
+   "shot": 28,
+   "sentences": [
+    "2.06#4",
+    "2.06#5",
+    "2.06#6"
+   ],
+   "role": "C",
+   "dur": 14.96,
+   "text": "Nhưng chính ở đây có một điểm gãy. Với người đang rút lui, cửa tàu là lối thoát. Còn với những người đang đuổi theo, việc ông bỏ đi có thể được đọc thành một tín hiệu khác: người này yếu thế, và cuộc đối đầu chưa kết thúc."
+  },
+  {
+   "shot": 29,
+   "sentences": [
+    "2.06#7"
+   ],
+   "role": "C",
+   "dur": 6.28,
+   "text": "Rồi có một câu hỏi khó hơn nữa: vì sao bạo lực vẫn tiếp tục khi ông đã nằm trên sàn?"
+  },
+  {
+   "shot": 30,
+   "sentences": [
+    "2.07#1",
+    "2.07#2"
+   ],
+   "role": "C",
+   "dur": 13.4,
+   "text": "Có ba khung lý thuyết giúp giải thích, nhưng không cái nào là lời bào chữa. Thứ nhất, vùng não giúp con người dừng lại và cân nhắc hậu quả là vùng phát triển muộn nhất, thường tới giữa tuổi hai mươi mới hoàn thiện."
+  },
+  {
+   "shot": 31,
+   "sentences": [
+    "2.07#3",
+    "2.07#4"
+   ],
+   "role": "C",
+   "dur": 14.23,
+   "text": "Thứ hai, trong một nhóm, trách nhiệm cá nhân bị pha loãng: mỗi người đều có thể nghĩ người kia mới là người quyết định. Thứ ba, khi cơ thể đã ở trạng thái kích động cao, việc dừng lại khó hơn nhiều so với việc tiếp tục."
+  },
+  {
+   "shot": 32,
+   "sentences": [
+    "2.07#5",
+    "2.07#6"
+   ],
+   "role": "C",
+   "dur": 9.23,
+   "text": "Những điều này giúp ta hiểu vì sao bạo lực leo thang. Nhưng không điều nào thay đổi được việc một người đàn ông đã không còn được về nhà."
+  },
+  {
+   "shot": 33,
+   "sentences": [
+    "3.01#1",
+    "3.01#2"
+   ],
+   "role": "H",
+   "dur": 8.68,
+   "text": "Mỗi vụ án đều có ít nhất hai câu chuyện. Ở vụ này, khoảnh khắc bị tranh cãi nhiều nhất là vài giây đầu tiên trên toa tàu."
+  },
+  {
+   "shot": 34,
+   "sentences": [
+    "3.02#1",
+    "3.02#2"
+   ],
+   "role": "D",
+   "dur": 10.62,
+   "text": "Phía công tố quận Brooklyn khẳng định không nghi ngờ gì việc nhóm thiếu niên là bên khởi đầu bạo lực, và ông Liang chỉ tự vệ. Phía cô gái mười lăm tuổi kể khác."
+  },
+  {
+   "shot": 35,
+   "sentences": [
+    "3.02#3",
+    "3.02#4"
+   ],
+   "role": "D",
+   "dur": 14.79,
+   "text": "Mẹ cô nói với báo New York Post rằng ông Liang đã đẩy con gái bà ngã trước. Tại phiên toà gia đình ngày mười tháng mười hai, luật sư của cô cũng cho rằng ông Liang đã đánh cô ngã xuống ghế, và cô không hề ra sân ga."
+  },
+  {
+   "shot": 36,
+   "sentences": [
+    "3.02#5"
+   ],
+   "role": "D",
+   "dur": 3.23,
+   "text": "Đây là lời của một bên, chưa được chứng minh."
+  },
+  {
+   "shot": 37,
+   "sentences": [
+    "3.02#6"
+   ],
+   "role": "D",
+   "dur": 12.39,
+   "text": "Sau đó, thẩm phán Toà gia đình đã bác lập luận của phía thành phố rằng cô gái là người khởi đầu vụ việc, và lưu ý rằng cậu bé mười ba tuổi đã hất mũ ông Liang trước khi cô xen vào."
+  },
+  {
+   "shot": 38,
+   "sentences": [
+    "3.03#1",
+    "3.03#2"
+   ],
+   "role": "C",
+   "dur": 10.06,
+   "text": "Điều tôi muốn quý vị chú ý không phải là ai đúng ai sai, vì việc đó thuộc về toà án. Tôi muốn quý vị chú ý đến cách mỗi bên kể chuyện."
+  },
+  {
+   "shot": 39,
+   "sentences": [
+    "3.03#3",
+    "3.03#4",
+    "3.03#5"
+   ],
+   "role": "C",
+   "dur": 14.12,
+   "text": "Trong tâm lý học có một hiện tượng gọi là \"dấu chấm câu của chuỗi sự kiện\". Mỗi bên chọn một điểm khác nhau để gọi là \"khởi đầu\". Nếu câu chuyện bắt đầu từ chiếc mũ bị hất, ông Liang là người bị khiêu khích."
+  },
+  {
+   "shot": 40,
+   "sentences": [
+    "3.03#6",
+    "3.03#7"
+   ],
+   "role": "C",
+   "dur": 13.68,
+   "text": "Nếu câu chuyện bắt đầu từ lúc ông đứng dậy, ông có thể bị kể thành người ra tay trước. Cùng một chuỗi sự việc, chỉ cần dời điểm bắt đầu vài giây, người kể đã có thể đổi vai nạn nhân và người gây sự."
+  },
+  {
+   "shot": 41,
+   "sentences": [
+    "3.04#1",
+    "3.04#2",
+    "3.04#3"
+   ],
+   "role": "N1",
+   "dur": 8.57,
+   "text": "Một bình luận viết: Người mẹ nào cũng muốn bảo vệ con mình. Nhưng có những lời bảo vệ khiến người nghe càng đau lòng hơn."
+  },
+  {
+   "shot": 42,
+   "sentences": [
+    "3.05#1",
+    "3.05#2",
+    "3.05#3"
+   ],
+   "role": "C",
+   "dur": 14.96,
+   "text": "Phản ứng của người mẹ có thể được hiểu qua khái niệm \"phòng vệ thay cho người thân\". Khi con mình bị cả xã hội chỉ trích, cha mẹ thường tìm một câu chuyện giúp con bớt có lỗi. Không nhất thiết là họ đang cố tình nói sai."
+  },
+  {
+   "shot": 43,
+   "sentences": [
+    "3.05#4",
+    "3.05#5"
+   ],
+   "role": "C",
+   "dur": 9.51,
+   "text": "Trí nhớ và cách diễn giải của con người luôn nghiêng về phía người mình yêu thương. Chính vì vậy, toà án cần bằng chứng, chứ không chỉ cần lời kể."
+  },
+  {
+   "shot": 44,
+   "sentences": [
+    "3.06#1"
+   ],
+   "role": "H",
+   "dur": 2.67,
+   "text": "Còn một khoảng trống lớn nữa: động cơ."
+  },
+  {
+   "shot": 45,
+   "sentences": [
+    "3.07#1",
+    "3.07#2"
+   ],
+   "role": "D",
+   "dur": 13.68,
+   "text": "Công tố viên quận Brooklyn Eric Gonzalez nói ông đã xem video có âm thanh, và hiện chưa đủ bằng chứng để kết luận đây là tội thù ghét. Ông kêu gọi bất kỳ ai có bằng chứng về yếu tố định kiến hãy trình báo."
+  },
+  {
+   "shot": 46,
+   "sentences": [
+    "3.07#3"
+   ],
+   "role": "D",
+   "dur": 7.67,
+   "text": "Luật sư gia đình nạn nhân nói gia đình tin vụ việc có yếu tố thù ghét, nhưng không yêu cầu truy tố tội danh đó."
+  },
+  {
+   "shot": 47,
+   "sentences": [
+    "3.07#4"
+   ],
+   "role": "D",
+   "dur": 7.67,
+   "text": "Nhiều chính khách, như Hạ nghị sĩ Hakeem Jeffries và nghị sĩ thành phố Susan Zhuang, đã yêu cầu điều tra theo hướng tội thù ghét."
+  },
+  {
+   "shot": 48,
+   "sentences": [
+    "3.08#1"
+   ],
+   "role": "C",
+   "dur": 3.78,
+   "text": "Đây là khoảng cách giữa \"cảm nhận\" và \"bằng chứng pháp lý\"."
+  },
+  {
+   "shot": 49,
+   "sentences": [
+    "3.08#2"
+   ],
+   "role": "C",
+   "dur": 11.84,
+   "text": "Với một cộng đồng từng trải qua làn sóng bạo lực nhắm vào người gốc Á trong những năm đại dịch, một người gốc Á bị đánh không lý do sẽ được đọc qua lăng kính của những ký ức đó."
+  },
+  {
+   "shot": 50,
+   "sentences": [
+    "3.08#3",
+    "3.08#4",
+    "3.08#5",
+    "3.08#6"
+   ],
+   "role": "C",
+   "dur": 13.75,
+   "text": "Cảm nhận ấy có cơ sở trong kinh nghiệm sống. Nhưng luật đòi hỏi chứng minh điều đang diễn ra trong đầu người gây án. Và đó luôn là thứ khó chứng minh nhất. Amber Eyes sẽ không kết luận thay toà án."
+  },
+  {
+   "shot": 51,
+   "sentences": [
+    "3.08#7"
+   ],
+   "role": "C",
+   "dur": 6.84,
+   "text": "Chúng tôi chỉ ghi nhận rằng cả hai cách nhìn đều đang tồn tại, và cả hai đều có lý do của nó."
+  },
+  {
+   "shot": 52,
+   "sentences": [
+    "4.01#1",
+    "4.01#2"
+   ],
+   "role": "H",
+   "dur": 8.12,
+   "text": "Ba thiếu niên có mặt trong cùng một vụ việc. Nhưng trước pháp luật, các em đang đi trên ba con đường hoàn toàn khác nhau."
+  },
+  {
+   "shot": 53,
+   "sentences": [
+    "4.02#1",
+    "4.02#2",
+    "4.02#3"
+   ],
+   "role": "D",
+   "dur": 14.4,
+   "text": "Thứ nhất, cậu thiếu niên mười bảy tuổi. Ngày mười bốn tháng mười hai, cậu nhận không có tội với bản cáo trạng mười ba tội danh, trong đó có giết người cấp độ hai. Thẩm phán Craig Walker quyết định giữ vụ ở toà người lớn."
+  },
+  {
+   "shot": 54,
+   "sentences": [
+    "4.02#4",
+    "4.02#5"
+   ],
+   "role": "D",
+   "dur": 11.18,
+   "text": "Nếu bị kết án, cậu có thể nhận mức án từ hai mươi lăm năm tới chung thân. Phiên toà tiếp theo dự kiến vào ngày tám tháng hai năm hai nghìn không trăm hai mươi bảy."
+  },
+  {
+   "shot": 55,
+   "sentences": [
+    "4.03#1",
+    "4.03#2"
+   ],
+   "role": "D",
+   "dur": 12.01,
+   "text": "Thứ hai, cậu bé mười hai tuổi lúc xảy ra vụ việc, nay đã mười ba tuổi. Cậu bị cáo buộc hai tội giết người cấp độ hai và một tội ngộ sát cấp độ một tại Toà gia đình."
+  },
+  {
+   "shot": 56,
+   "sentences": [
+    "4.03#3",
+    "4.03#4"
+   ],
+   "role": "D",
+   "dur": 13.68,
+   "text": "Vì dưới mười ba tuổi lúc phạm tội, cậu không thể bị xét xử như người lớn. Mức tối đa là mười tám tháng trong cơ sở dành cho vị thành niên, có thể được gia hạn từng năm cho tới khi cậu mười tám tuổi."
+  },
+  {
+   "shot": 57,
+   "sentences": [
+    "4.03#5"
+   ],
+   "role": "D",
+   "dur": 5.17,
+   "text": "Thẩm phán đã hai lần từ chối chuyển cậu sang cơ sở giam giữ an ninh cao."
+  },
+  {
+   "shot": 58,
+   "sentences": [
+    "4.04#1",
+    "4.04#2"
+   ],
+   "role": "D",
+   "dur": 10.06,
+   "text": "Thứ ba, cô gái mười lăm tuổi. Phía công tố coi cô là người có mặt chứ không phải người gây ra cái chết, và hạ cáo buộc xuống còn ba tội nhẹ."
+  },
+  {
+   "shot": 59,
+   "sentences": [
+    "4.04#3"
+   ],
+   "role": "D",
+   "dur": 6.01,
+   "text": "Tính đến ngày mười tám tháng mười hai, chúng tôi chưa thấy nguồn nào xác nhận cô đã được thả."
+  },
+  {
+   "shot": 60,
+   "sentences": [
+    "4.05#1",
+    "4.05#2",
+    "4.05#3"
+   ],
+   "role": "N2",
+   "dur": 7.73,
+   "text": "Một bình luận viết: Cùng một vụ, người thì chung thân, người thì mười tám tháng. Luật như vậy có công bằng không?"
+  },
+  {
+   "shot": 61,
+   "sentences": [
+    "4.06#1",
+    "4.06#2"
+   ],
+   "role": "N1",
+   "dur": 6.46,
+   "text": "Một người khác trả lời: Nhưng nhốt một đứa mười ba tuổi cả đời thì có sửa được gì không?"
+  },
+  {
+   "shot": 62,
+   "sentences": [
+    "4.07#1"
+   ],
+   "role": "C",
+   "dur": 5.73,
+   "text": "Hai bình luận này chính là hai đầu của một cuộc tranh luận đã kéo dài nhiều thập kỷ."
+  },
+  {
+   "shot": 63,
+   "sentences": [
+    "4.07#2"
+   ],
+   "role": "C",
+   "dur": 14.34,
+   "text": "Luật \"Raise the Age\" của bang New York, có hiệu lực từ năm hai nghìn không trăm mười tám, dựa trên một hiểu biết khoa học: não bộ thiếu niên chưa hoàn thiện khả năng kiềm chế, và thiếu niên có khả năng thay đổi lớn hơn người trưởng thành."
+  },
+  {
+   "shot": 64,
+   "sentences": [
+    "4.07#3",
+    "4.07#4"
+   ],
+   "role": "C",
+   "dur": 8.95,
+   "text": "Đó là lý do luật tách trẻ em khỏi nhà tù người lớn. Nhưng ở phía bên kia là cảm giác công bằng của nạn nhân và cộng đồng."
+  },
+  {
+   "shot": 65,
+   "sentences": [
+    "4.07#5"
+   ],
+   "role": "C",
+   "dur": 6.84,
+   "text": "Khi hậu quả là một mạng người, một mức án mười tám tháng có thể bị cảm nhận như một sự xúc phạm."
+  },
+  {
+   "shot": 66,
+   "sentences": [
+    "4.07#6"
+   ],
+   "role": "C",
+   "dur": 10.17,
+   "text": "Một luật sư nói với CNN rằng nếu vụ việc xảy ra muộn hơn vài ngày, sau sinh nhật mười ba tuổi của cậu bé, cậu đã có thể bị đưa ra toà người lớn."
+  },
+  {
+   "shot": 67,
+   "sentences": [
+    "4.07#7",
+    "4.07#8",
+    "4.07#9"
+   ],
+   "role": "C",
+   "dur": 14.12,
+   "text": "Chỉ vài ngày trên tờ lịch, mà hai con đường cách nhau cả một đời người. Tâm lý học không trả lời được đâu là mức án đúng. Nhưng nó giúp ta thấy vì sao cả hai phía đều tin mình đang bảo vệ công lý."
+  },
+  {
+   "shot": 68,
+   "sentences": [
+    "4.08#1",
+    "4.08#2",
+    "4.08#3"
+   ],
+   "role": "D",
+   "dur": 11.63,
+   "text": "Thêm một bối cảnh. Theo nguồn thực thi pháp luật mà CNN dẫn, cậu thiếu niên mười bảy tuổi từng có tiền án. Cậu bé mười ba tuổi đang có những vụ việc khác chưa xét xử."
+  },
+  {
+   "shot": 69,
+   "sentences": [
+    "4.08#4",
+    "4.08#5"
+   ],
+   "role": "D",
+   "dur": 8.95,
+   "text": "Cô gái mười lăm tuổi được phía thành phố mô tả là thường xuyên bỏ nhà đi. Đây là những cáo buộc và mô tả, chưa phải bản án."
+  },
+  {
+   "shot": 70,
+   "sentences": [
+    "4.09#1"
+   ],
+   "role": "C",
+   "dur": 9.06,
+   "text": "Nếu những thông tin đó đúng, chúng cho thấy một điều mà các nhà nghiên cứu tội phạm vị thành niên gọi là \"các dấu hiệu cảnh báo bị bỏ lỡ\"."
+  },
+  {
+   "shot": 71,
+   "sentences": [
+    "4.09#2"
+   ],
+   "role": "C",
+   "dur": 7.39,
+   "text": "Ba đứa trẻ, ba hoàn cảnh, và nhiều lần hệ thống đã có cơ hội can thiệp trước đêm hai mươi lăm tháng mười một."
+  },
+  {
+   "shot": 72,
+   "sentences": [
+    "4.09#3",
+    "4.09#4"
+   ],
+   "role": "C",
+   "dur": 12.85,
+   "text": "Chủ tịch Cơ quan Giao thông Đô thị New York, ông Janno Lieber, đã đặt một câu hỏi mà nhiều phụ huynh cảm thấy bị chạm tới: lúc chín giờ rưỡi tối, cha mẹ các em ở đâu? Câu hỏi đó gay gắt."
+  },
+  {
+   "shot": 73,
+   "sentences": [
+    "4.09#5"
+   ],
+   "role": "C",
+   "dur": 6.01,
+   "text": "Nhưng nó chỉ ra rằng bạo lực của trẻ em hiếm khi bắt đầu từ chính đêm xảy ra án."
+  },
+  {
+   "shot": 74,
+   "sentences": [
+    "5.01#1"
+   ],
+   "role": "H",
+   "dur": 4.62,
+   "text": "Cái chết của ông Liang không chỉ ở lại trong một sân ga ở Brooklyn."
+  },
+  {
+   "shot": 75,
+   "sentences": [
+    "5.02#1",
+    "5.02#2"
+   ],
+   "role": "D",
+   "dur": 10.9,
+   "text": "Ngày năm tháng mười hai, hàng nghìn người tuần hành qua cầu Brooklyn tới Toà thị chính. Thị trưởng Zohran Mamdani tới thăm gia đình và ra tuyên bố bằng cả tiếng Anh lẫn tiếng Trung."
+  },
+  {
+   "shot": 76,
+   "sentences": [
+    "5.02#3",
+    "5.02#4"
+   ],
+   "role": "D",
+   "dur": 11.18,
+   "text": "Thống đốc Kathy Hochul mở rộng lực lượng Vệ binh Quốc gia ra hơn hai trăm nhà ga. Tổng thống Donald Trump đồng ý cấp thị thực để con trai và người thân ông Liang sang Mỹ."
+  },
+  {
+   "shot": 77,
+   "sentences": [
+    "5.02#5",
+    "5.02#6"
+   ],
+   "role": "D",
+   "dur": 13.13,
+   "text": "Bộ Ngoại giao Trung Quốc chia buồn và yêu cầu vụ việc được xử lý công bằng theo pháp luật. Một chiến dịch gây quỹ cho gia đình ông vượt mười một triệu đô la Mỹ, tính đến ngày mười một tháng mười hai."
+  },
+  {
+   "shot": 78,
+   "sentences": [
+    "5.02#7",
+    "5.02#8"
+   ],
+   "role": "D",
+   "dur": 9.23,
+   "text": "Và hôm nay, ngày mười tám tháng mười hai, tang lễ của ông diễn ra tại Brooklyn. Gia đình đề nghị người tới viếng không mang băng rôn chính trị."
+  },
+  {
+   "shot": 79,
+   "sentences": [
+    "5.03#1",
+    "5.03#2"
+   ],
+   "role": "C",
+   "dur": 8.95,
+   "text": "Vì sao cái chết của một người lao động bình thường lại chạm tới hàng triệu người? Tâm lý học có khái niệm \"nạn nhân có thể nhận diện\"."
+  },
+  {
+   "shot": 80,
+   "sentences": [
+    "5.03#3"
+   ],
+   "role": "C",
+   "dur": 7.12,
+   "text": "Con người ít xúc động trước những con số thống kê, nhưng xúc động mạnh trước một gương mặt, một câu chuyện cụ thể."
+  },
+  {
+   "shot": 81,
+   "sentences": [
+    "5.03#4"
+   ],
+   "role": "C",
+   "dur": 11.28,
+   "text": "Ông Liang có tất cả những chi tiết khiến người ta nhìn thấy chính mình: một ca làm dài, một chuyến tàu về nhà, một gia đình đang chờ ở quê, một tấm vé máy bay chưa kịp dùng."
+  },
+  {
+   "shot": 82,
+   "sentences": [
+    "5.03#5"
+   ],
+   "role": "C",
+   "dur": 6.01,
+   "text": "Và với hàng triệu người nhập cư, ông là hình ảnh của chính cha mẹ họ, anh chị em họ."
+  },
+  {
+   "shot": 83,
+   "sentences": [
+    "5.04#1",
+    "5.04#2",
+    "5.04#3"
+   ],
+   "role": "N2",
+   "dur": 8.02,
+   "text": "Một bình luận viết: Bố tôi cũng làm bếp, cũng đi tàu đêm về nhà. Đọc tin này tôi gọi điện cho bố ngay."
+  },
+  {
+   "shot": 84,
+   "sentences": [
+    "5.05#1"
+   ],
+   "role": "H",
+   "dur": 2.39,
+   "text": "Nhưng cũng có những tiếng nói khác."
+  },
+  {
+   "shot": 85,
+   "sentences": [
+    "5.06#1"
+   ],
+   "role": "D",
+   "dur": 9.62,
+   "text": "Báo Global Times của Trung Quốc chỉ trích Thị trưởng Mamdani phản ứng chậm, và cáo buộc nước Mỹ có \"tiêu chuẩn kép\" khi thể hiện sự cảm thông tuỳ theo màu da."
+  },
+  {
+   "shot": 86,
+   "sentences": [
+    "5.06#2"
+   ],
+   "role": "D",
+   "dur": 9.89,
+   "text": "Hãng AP ghi nhận, giới vận động gốc Á muốn điều tra yếu tố chủng tộc, nhưng đồng thời cảnh báo không được dùng vụ việc để kích động thù ghét người da đen."
+  },
+  {
+   "shot": 87,
+   "sentences": [
+    "5.07#1",
+    "5.07#2"
+   ],
+   "role": "C",
+   "dur": 12.01,
+   "text": "Đây là hiện tượng \"biểu tượng bị tranh giành\". Khi một bi kịch thu hút đủ sự chú ý, nhiều nhóm sẽ muốn nó mang thông điệp của mình: an ninh, nhập cư, chủng tộc, quan hệ hai cường quốc."
+  },
+  {
+   "shot": 88,
+   "sentences": [
+    "5.07#3",
+    "5.07#4",
+    "5.07#5"
+   ],
+   "role": "C",
+   "dur": 14.68,
+   "text": "Mỗi thông điệp có thể chứa một phần sự thật. Nhưng càng nhiều người kể, con người thật của ông Liang càng dễ bị che khuất. Có lẽ vì vậy mà gia đình chỉ xin một điều giản dị: đừng mang băng rôn chính trị tới tang lễ."
+  },
+  {
+   "shot": 89,
+   "sentences": [
+    "5.08#1",
+    "5.08#2"
+   ],
+   "role": "D",
+   "dur": 10.9,
+   "text": "Một bối cảnh để không vẽ sai bức tranh. Theo số liệu của cảnh sát New York mà CNN dẫn, tội phạm nghiêm trọng trong tàu điện ngầm năm nay tăng ba phẩy chín phần trăm."
+  },
+  {
+   "shot": 90,
+   "sentences": [
+    "5.08#3",
+    "5.08#4"
+   ],
+   "role": "D",
+   "dur": 12.01,
+   "text": "Nhưng năm hai nghìn không trăm hai mươi sáu vẫn là năm an toàn thứ nhì trong mười lăm năm qua, không tính các năm đại dịch. Mỗi ngày làm việc, hệ thống này chở hơn bốn triệu lượt khách."
+  },
+  {
+   "shot": 91,
+   "sentences": [
+    "5.09#1",
+    "5.09#2"
+   ],
+   "role": "C",
+   "dur": 9.23,
+   "text": "Cả hai con số đều đúng, và cả hai đều quan trọng. Một vụ việc gây chấn động có thể khiến chúng ta cảm thấy nguy hiểm ở khắp nơi."
+  },
+  {
+   "shot": 92,
+   "sentences": [
+    "5.09#3",
+    "5.09#4"
+   ],
+   "role": "C",
+   "dur": 11.18,
+   "text": "Các nhà tâm lý gọi đó là \"thiên kiến sẵn có\": điều gì dễ nhớ, ta sẽ nghĩ nó xảy ra thường xuyên. Hiểu điều đó không làm nhẹ đi nỗi đau của gia đình ông Liang."
+  },
+  {
+   "shot": 93,
+   "sentences": [
+    "5.09#5"
+   ],
+   "role": "C",
+   "dur": 4.62,
+   "text": "Nó chỉ giúp chúng ta phản ứng bằng lý trí, thay vì bằng nỗi sợ."
+  },
+  {
+   "shot": 94,
+   "sentences": [
+    "6.01#1",
+    "6.01#2"
+   ],
+   "role": "H",
+   "dur": 9.51,
+   "text": "Hồ sơ này vẫn đang mở. Amber Eyes không dự đoán bản án, nhưng có thể chỉ ra những câu hỏi mà các phiên toà sắp tới sẽ phải trả lời."
+  },
+  {
+   "shot": 95,
+   "sentences": [
+    "6.02#1",
+    "6.02#2"
+   ],
+   "role": "C",
+   "dur": 13.12,
+   "text": "Câu hỏi thứ nhất: ở toà người lớn, phía bào chữa của cậu thiếu niên mười bảy tuổi có dựa vào lập luận rằng ông Liang ra tay trước hay không. Nếu có, video và lời nhân chứng sẽ là yếu tố quyết định."
+  },
+  {
+   "shot": 96,
+   "sentences": [
+    "6.02#3",
+    "6.02#4"
+   ],
+   "role": "C",
+   "dur": 9.23,
+   "text": "Câu hỏi thứ hai: liệu có bằng chứng mới nào về động cơ định kiến hay không. Nếu có, vụ việc có thể bước sang một hướng pháp lý khác."
+  },
+  {
+   "shot": 97,
+   "sentences": [
+    "6.02#5",
+    "6.02#6"
+   ],
+   "role": "C",
+   "dur": 11.46,
+   "text": "Câu hỏi thứ ba: bang New York có xem xét lại giới hạn tuổi của Toà gia đình hay không. Gia đình nạn nhân đã kêu gọi sửa luật, và đây sẽ là một cuộc tranh luận dài."
+  },
+  {
+   "shot": 98,
+   "sentences": [
+    "6.03#1",
+    "6.03#2"
+   ],
+   "role": "D",
+   "dur": 12.57,
+   "text": "Những gì chúng tôi trình bày hôm nay là thông tin tính đến ngày mười tám tháng mười hai năm hai nghìn không trăm hai mươi sáu. Các bị cáo đều được suy đoán vô tội cho tới khi có bản án."
+  },
+  {
+   "shot": 99,
+   "sentences": [
+    "6.04#1",
+    "6.04#2",
+    "6.04#3"
+   ],
+   "role": "H",
+   "dur": 14.97,
+   "text": "Ông Lương Kiệt Tài đã làm việc mười một tiếng mỗi ngày trong một căn bếp nóng, ở một thành phố cách quê nhà nửa vòng trái đất. Ông đang học tiếng Anh để chuẩn bị thi nhập tịch. Ông đã mua vé về thăm mẹ và con trai."
+  },
+  {
+   "shot": 100,
+   "sentences": [
+    "6.04#4",
+    "6.04#5"
+   ],
+   "role": "H",
+   "dur": 12.29,
+   "text": "Câu chuyện của ông nhắc chúng ta rằng sau mỗi cuộc tranh luận về luật pháp, an ninh hay chính trị, luôn có một con người đã không về tới nhà. Cảm ơn quý vị đã đồng hành cùng Amber Eyes."
+  },
+  {
+   "shot": 101,
+   "sentences": [
+    "6.04#6"
+   ],
+   "role": "H",
+   "dur": 3.23,
+   "text": "Hẹn gặp lại quý vị trong hồ sơ tiếp theo."
+  }
+ ]
+}

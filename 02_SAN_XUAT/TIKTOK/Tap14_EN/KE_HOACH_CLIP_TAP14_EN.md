@@ -98,3 +98,41 @@
 | `TK6.01#6` | H | neutral | 0 | 0 s | `t14_toxic_ties_severed_chain`, `` | Revenge can never heal the wounds inflicted by psychological manipulation. |
 | `TK6.01#7` | H | neutral | 0 | 0 s | `t14_b5_stone_bench_blooming_cliff_garden`, `` | The Betty Broderick case is a reminder: never trade your entire identity and peace of mind for hatred. |
 | `TK6.01#8` | H | neutral | 0 | 0 s | `t14_b1_san_diego_coastal_fog_morning`, `` | Episode fourteen of Amber Eyes. Watch the full case file via the link in bio. |
+
+---
+
+## 4. Audio production 18/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP14*.md` + `SPEC_AUDIO_CLIP_TAP14.json` (6 clips · 50 lines) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, 3 takes/line, in-kernel CER QC |
+| Kernel / dataset | `amber-eyes-voxcpm-tk14-full` + `amber-eyes-voxcpm-tk14-g14` (patch round: 4 real FLAG lines, 8 takes/line) / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` |
+| Result | 50 lines/language · 0 FAIL · 1 FLAG · **5/6 masters pass** |
+| License | VoxCPM2 Apache-2.0 · voice samples from VoxCPM2 Voice Design (Apache-2.0) · recorded in `provenance.json` |
+
+### Lessons (for the next AI)
+
+1. **Two side roles in Tap 14**: N2 (Kim Broderick — elder daughter) at `TK4.01#6`, `TK5.01#3`; N1 (close friend in La Jolla) at `TK5.01#4`. In TK5 the three lines are adjacent: H → N2 → N1 → D ⇒ the **N2–N1** pair is also subject to G14, not just N2–D/N2–C.
+2. **Voice samples follow the Tap 14 cast** (`.work/generate_higgs_prod_t14{vi,en,ja}.py`): VI N1 `W6_LOW.wav` · N2 `W5_HIGH.wav`; EN `N1_EN.wav` / `N2_EN.wav`; JA `N1_JA.wav` / `N2_JA.wav`; H/D/C from the TK08 set.
+3. **Numbers spelled out**: VI via `vi_numbers` (1983 → “một nghìn chín trăm tám mươi ba”; 5/11/1989 → “năm tháng mười một năm một nghìn chín trăm tám mươi chín”), JA via `ja_numbers`; the EN script already spells them out.
+4. **All 5 BGM tracks exist** in `assets/bgm` (`bgm_cello_sad`, `bgm_ambient_deep`, `bgm_piano_minimal`, `bgm_violin_heart`, `bgm_piano_warm`) ⇒ no fallback track needed.
+5. **Engine**: VoxCPM2 on Kaggle GPU (`amber-eyes-voxcpm-tk14-full`, 3 takes/line, th 0.12), same as TK08–TK13; not Higgs Audio v3 (Mac).
+6. **G14 passed in round 1** — no need to re-generate the side roles: the adjacent run in TK5 is H→N2→N1→D, measured EN N2–N1 = 5.45 nc (≥ 4), N2–D = 16.84 nc, N1–D = 11.39 nc. The sub-4 nc pairs (EN C–N1 = 2.29, EN C–N2 = 3.17) **never sit next to each other in any clip** ⇒ the deciding gate (G14) still passes; do not self-edit (L4).
+7. **Round 2 was generated for the 4 real FLAG lines only** (kernel `amber-eyes-voxcpm-tk14-g14`, 8 takes/line, seed 54000 + …): VI `TK1.01#8` patched with take v1 (CER 13.04 % → **8.70 %**), JA `TK5.01#1` patched with take v5 (13.95 % → **11.63 %**); EN `TK4.01#5` (12.5 %) and JA `TK5.01#5` (23.3 %) had **no take passing the gate** ⇒ keep the original and move them to the listening list.
+8. **The 6 JA “Amber Eyes 第十四話…” lines are ASR artifacts, not reading errors**: Whisper JA writes “アンブライズ／アンベライズ／アンバライズ” + “第14話” instead of “Amber Eyes第十四話” ⇒ raw CER 29 % but CER after normalisation 0–3.6 %. Re-generating cannot fix them; they are listed separately in `CanNghe_TK14_JA.md` for a one-off confirmation listen.
+9. **45 s gate**: `EN TK6` = 44.82 s (voice already stretched to atempo 0.930 — the safe ceiling per `KE_HOACH_KAGGLE_VOXCPM2.md` §7c) ⇒ **user decision 18/12/2026: KEEP AS-IS**, no further processing (same precedent as Tap 13). The other 17/18 masters pass the full gate.
+10. **Backups before patching (L5)**: originals of the 2 patched lines in `.work/_cu/tk14_g14_ban_goc/{vi,ja}/`, the 18 round-1 masters in `.work/_cu/tk14_master_vong1/{vi,en,ja}/` (36 files).
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 116.7 Hz | C-H=9.14, D-H=4.54, H-N1=6.86, H-N2=12.31 |
+| D | 89.8 Hz | C-D=13.68, D-H=4.54, D-N1=11.39, D-N2=16.84 |
+| C | 197.9 Hz | C-D=13.68, C-H=9.14, C-N1=2.29, C-N2=3.17 |
+| N1 | 173.4 Hz | C-N1=2.29, D-N1=11.39, H-N1=6.86, N1-N2=5.45 |
+| N2 | 237.6 Hz | C-N2=3.17, D-N2=16.84, H-N2=12.31, N1-N2=5.45 |
+
+**Master:** 5/6 clips pass. Listen: `CanNghe_TK14_EN.md`.

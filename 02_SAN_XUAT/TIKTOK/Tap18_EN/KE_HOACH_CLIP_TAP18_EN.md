@@ -74,3 +74,40 @@
   - `TK6.01#6` (H): The memory of JJ Vallow and Tylee Ryan endures as a reminder of our duty to protect innocent children.
   - `TK6.01#7` (H): Staying vigilant against supernatural promises is the first shield to protect yourself and your family.
   - `TK6.01#8` (H): Episode eighteen of Amber Eyes. See the full dossier at the link in bio.
+
+---
+
+## 4. Audio production 19/12/2026 — VoxCPM2 on Kaggle GPU (3 languages)
+
+| Item | Content |
+|---|---|
+| Script | `KE_HOACH_CLIP_TAP18*.md` + `SPEC_AUDIO_CLIP_TAP18.json` (6 clip · 51 câu) |
+| Engine | **VoxCPM2** (`openbmb/VoxCPM2`), mode `ultimate`, 2 × Tesla T4, tối đa 3 take/câu, QC CER trong kernel |
+| Kernel / dataset | `amber-eyes-voxcpm-tk18-full` / `amber-eyes-voxcpm-tk08` + `…-voice-ref-voxcpm2{,-en,-ja}` |
+| Voice samples | VI `H/D/C_TK08` + `N1 = W6_LOW` · `N2 = W5_HIGH` · EN `*_EN_TK08` + `N1_EN` / `N2_EN` · JA `*_JA_TK08` + `N1_JA` / `N2_JA` · vai `N` (Tập 18) dùng giọng N1 (`W6_LOW` / `N1_EN` / `N1_JA` — người dùng duyệt 19/12/2026) |
+| Result | 51 câu/ngôn ngữ · 0 FAIL · 1 FLAG (thật 1) · **6/6 master đạt** |
+| License | VoxCPM2 Apache-2.0 · giọng mẫu VoxCPM2 Voice Design (Apache-2.0) · đã ghi `provenance.json` |
+
+### Lessons (for the next AI)
+
+**Engine**: VoxCPM2 on Kaggle GPU (`amber-eyes-voxcpm-tk18-full`, up to 3 takes/line, CER threshold 12 %, 2 × Tesla T4) — same engine as TK08–TK14.
+**Voice samples**: the TK08 set for H/D/C (VI `H/D/C_TK08` · EN `*_EN_TK08` · JA `*_JA_TK08`); side roles from the Higgs set (`W6_LOW` / `W5_HIGH` / `N1_EN` / `N2_EN` / `N1_JA` / `N2_JA`).
+**Numbers spelled out**: VI via `vi_numbers`, JA via `ja_numbers`, EN via `en_read_text` (years read as years: 2019 → “twenty nineteen”, 2020 → “twenty twenty”; days in a month as ordinals: “June ninth”) — shared helper `.work/kaggle_voxcpm/tk/en_norm.py`.
+**Line codes match 100 %** across VI/EN/JA (checked before spending GPU time) — required by H23.
+**L9 regression**: after editing the shared scripts, the TK15/TK16 payloads still match the published `BaoCao_QC_TK15_3NN.json` / `BaoCao_QC_TK16_3NN.json` **100 %**.
+**G14 đạt** — mọi cặp vai liền nhau trong clip ≥ 4 nửa cung; các cặp dưới 4 nc (C-N = 0.37) **không đứng liền nhau** trong clip nào ⇒ cổng quyết định vẫn đạt, không tự sửa (L4).
+**Vòng 2 (giai take)**: **4 câu** đã thay bằng take khác đạt cổng (EN 1 · VI 3) — chỉ vá khi take mới có **CER thấp hơn bản gốc** (câu lỗi đọc thật) hoặc khi vai phụ cần đạt G14; bản gốc giữ ở `.work/_cu/tk18_g14_ban_goc/`, chi tiết trong `regen_selection_tk18.json`.
+**G14 vòng 2 (vai phụ)**: `N` 9.13 → **9.32 nc** so với vai kề `H` ⇒ cổng G14 đạt (≥ 4 nửa cung), không đổi vai (L4).
+**BGM trong SPEC chưa có trong `assets/bgm`** ⇒ đã map sang track có sẵn gần cảm xúc nhất (người dùng duyệt 19/12/2026): `bgm_acid_drone.mp3` → `bgm_church_organ.mp3` · `bgm_courtroom_tension.mp3` → `bgm_cello_sad.mp3` · `bgm_dark_investigation.mp3` → `bgm_ambient_deep.mp3` · `bgm_psychological_drone.mp3` → `bgm_cello_sad_v2.mp3` · `bgm_reflective_outro.mp3` → `bgm_piano_warm.mp3` · `bgm_tension_pulse.mp3` → `bgm_sub_drone.mp3`. Cơ chế nằm trong `BGM_FALLBACK` của `tk_common.py` — chỉ kích hoạt khi file SPEC THIẾU nên Tập 15/16 không đổi hình thức (L9).
+**F0 trung vị theo vai**: H 116.2 Hz · N 199.1 Hz · D 81.7 Hz · C 203.4 Hz.
+
+### Role → voice sample (F0 YIN on the read audio)
+
+| Role | F0 read | G9 vs other roles |
+|---|---:|---|
+| H | 116.2 Hz | C-H=9.69, D-H=6.1, H-N=9.32 |
+| D | 81.7 Hz | C-D=15.79, D-H=6.1, D-N=15.42 |
+| C | 203.4 Hz | C-D=15.79, C-H=9.69, C-N=0.37 |
+| N | 199.1 Hz | C-N=0.37, D-N=15.42, H-N=9.32 |
+
+**Master:** 6/6 clips pass. Listen: `CanNghe_TK18_EN.md`.

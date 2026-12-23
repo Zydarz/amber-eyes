@@ -29,22 +29,34 @@ SAFE = (", every person a featureless silhouette with the face hidden in shadow,
 
 
 def scene_only(scene):
+    if scene.startswith("[EMPTY] "):
+        scene = scene[len("[EMPTY] "):]
+        return (scene[0].upper() + scene[1:] + ", an empty scene with absolutely no people, no human figures, "
+                "no silhouettes, all surfaces completely blank and unmarked with no writing at all.")
     return scene[0].upper() + scene[1:] + SAFE + "."
 
 
+EMPTY_TAG = "[EMPTY] "
+
+
 def prompt(scene, ar):
+    # [EMPTY] = cảnh không người: bỏ câu "every person is a silhouette" (câu đó tự gọi bóng người ra)
+    if scene.startswith(EMPTY_TAG):
+        neg = NEG.replace("Every person is a featureless silhouette with the face completely hidden in shadow, ",
+                          "An empty scene with no people, no human figures, no silhouettes, no bodies, ")
+        return STYLE + scene[len(EMPTY_TAG):] + MOOD + neg.format(ar=ar)
     return STYLE + scene + MOOD + NEG.format(ar=ar)
 
 
 # (tên, [shot...], mô tả VN, cảnh EN) — shot theo jl_shots.py
 LONG = [
  ("a1_01_subway_tunnel_lights", [1, 2], "Đường hầm tàu điện ngầm về đêm, đèn tín hiệu xa dần", "a long dark subway tunnel at night, rails gleaming, a row of small signal lamps fading into the distance"),
- ("a1_02_restaurant_kitchen_empty", [3], "Bếp nhà hàng Quảng Đông sau giờ làm, chảo và hơi nước, không người", "an empty restaurant kitchen after closing seen from low angle, steel woks on cold burners, the last wisps of steam under a single hanging bulb, plain bare white tiled walls with nothing hanging on them, nobody present"),
+ ("a1_02_restaurant_kitchen_empty", [3], "Bếp nhà hàng Quảng Đông sau giờ làm, chảo và hơi nước, không người", "extreme close view of a blackened steel wok resting on a cold gas burner, a ladle laid across it, a last thin wisp of steam, dark tiled background out of focus"),
  ("a1_03_empty_train_car_night", [4, 5], "Toa tàu điện ngầm trống về đêm, ghế nhựa, đèn huỳnh quang", "the interior of an empty subway car at night, rows of plastic seats under harsh flickering fluorescent light, dark windows reflecting the lights"),
  ("a1_04_bridge_lanterns_two_shores", [6], "Cây cầu treo về đêm nối hai bờ, đèn lồng đỏ trôi trên mặt nước", "a great suspension bridge at night spanning dark water, a few red paper lanterns floating on the water below, distant city lights on both shores"),
  ("a1_05_bus_commenter_phone", [7], "Người phụ nữ trên xe buýt đêm đọc điện thoại", "a woman silhouette sitting on a night bus, face lit from below by a blank glowing phone screen, blurred street lights through the window"),
  ("a1_06_apron_on_hook", [8, 9], "Tạp dề đầu bếp treo trên móc ở cửa sau nhà bếp", "a worn white chef's apron hanging alone on a metal hook on a plain bare door at night, rain streaks on a small dark window beside it, nothing else on the walls"),
- ("a1_07_platform_night_empty", [10], "Sân ga tàu điện ngầm vắng về đêm", "a deserted subway platform at night, a train waiting with its doors open, long shadows stretching across the concrete"),
+ ("a1_07_platform_night_empty", [10], "Sân ga tàu điện ngầm vắng về đêm", "[EMPTY] macro still life of two steel railway rails and gravel at night, wet metal glinting under cold blue light, deep black shadows, empty landscape, nature morte composition"),
  ("a1_08_hospital_corridor_night", [11], "Hành lang bệnh viện về đêm, một cửa phòng hắt sáng", "a quiet hospital corridor at night, one closed door with soft light leaking underneath, an empty chair beside it"),
  ("a1_09_unused_ticket_suitcase", [12, 13], "Tấm vé máy bay trắng cạnh chiếc vali nhỏ chưa mở", "a small closed suitcase on a neatly made bed in a modest dark rented room, a plain unfolded blank white envelope resting on top, a window with soft distant city lights"),
  ("a1_10_psychologist_study", [14, 15, 16], "Phòng làm việc chuyên gia tâm lý: ghế bành, sổ ghi chép trống", "a psychologist's study at night, an empty leather armchair beside a small table with a closed dark leather notebook and a pen, heavy curtains, warm lamp glow, no books open"),
@@ -100,7 +112,7 @@ LONG = [
  ("a6_02_witness_stand_screen", [95, 96], "Bục nhân chứng và màn hình trống trong phòng xử", "a courtroom witness stand beside a large blank screen on a stand, empty seats, pale light"),
  ("a6_03_state_capitol_night", [97], "Toà nhà nghị viện bang về đêm", "a grand state capitol building with towers at night, wide empty plaza, a few lit windows"),
  ("a6_04_empty_jury_box", [98], "Ghế bồi thẩm đoàn trống", "an empty jury box with twelve wooden chairs in a dark courtroom, a single beam of light across them"),
- ("a6_05_kitchen_dawn_cold_wok", [99, 100], "Bếp lúc bình minh, chảo nguội, nắng sớm qua cửa sổ", "a small restaurant kitchen at dawn, a cold wok on the stove, pale early light through a window, a chef's cap folded on the counter, nobody present"),
+ ("a6_05_kitchen_dawn_cold_wok", [99, 100], "Bếp lúc bình minh, chảo nguội, nắng sớm qua cửa sổ", "close view of a folded white chef's cap lying on a clean steel counter beside a cold wok, pale dawn light falling across them, plain dark background"),
  ("a6_06_train_into_tunnel_light", [101], "Đoàn tàu chạy vào đường hầm hướng về vệt sáng", "a subway train pulling away into a tunnel toward a distant soft light"),
 ]
 ENDCARD = ("endcard_lantern_bridge", "Thẻ kết: cầu đêm với một chiếc đèn lồng (chữ AMBER EYES do Pillow vẽ, H12)",
@@ -137,6 +149,25 @@ if __name__ == "__main__":
     jobs, rows, st = build(shots)
     end = {"name": "jl_" + ENDCARD[0], "shots": ["endcard"], "sentences": "", "desc": ENDCARD[1],
            "prompt": scene_only(ENDCARD[2]), "prompt_full": prompt(ENDCARD[2], "16:9"), "aspect": "16:9"}
+    # 19/12/2026: tách shot dài theo timeline THẬT VI/EN/JA (.work/jl_shot_split.json, max 15 s/shot, H10/H22)
+    SP = json.loads((ROOT / ".work/jl_shot_split.json").read_text(encoding="utf-8"))
+    by_bg = {}
+    for p in SP: by_bg.setdefault(p["bg"], []).append(p)
+    for j in jobs:   # cắt lại mã câu của job cũ theo phần còn giữ (H28e)
+        j["sentences"] = ",".join(x for p in by_bg[j["name"]] for x in p["sentences"])
+        j["shots"] = [p["shot"] if p["part"] == 0 else f'{p["shot"]}.{p["part"]}' for p in by_bg[j["name"]]]
+    for name, ps in by_bg.items():
+        if any(j["name"] == name for j in jobs): continue
+        sc = ps[0]["scene"]
+        jobs.append({"name": name, "shots": [f'{p["shot"]}.{p["part"]}' for p in ps],
+                     "sentences": ",".join(x for p in ps for x in p["sentences"]), "desc": ps[0]["desc"],
+                     "prompt": scene_only(sc), "prompt_full": prompt(sc, "16:9"), "aspect": "16:9"})
+        for p in ps:
+            ids = p["sentences"]
+            rows.append((p["shot"] + p["part"] / 10, ids[0] + (".." + ids[-1] if len(ids) > 1 else ""), "", p["maxdur"], name, ""))
+    rows.sort(key=lambda r: r[0])
+    st["split_shots"] = len(SP); st["bg"] = len(jobs); st["new_bg_split"] = sum(1 for p in SP if p["part"] > 0)
+    st["prompt_unique"] = f"{len({j['prompt'] for j in jobs})}/{len(jobs)}"
     jobs.append(end); st["bg"] += 1; st["note"] = "+1 nền thẻ kết riêng (H12/H22)"
     (ROOT / ".work/bg_jobs_jl.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1), encoding="utf-8")
     L = ["# BẢNG SHOT ↔ ẢNH — TIN NÓNG JACKY LIANG (16:9)", "",
