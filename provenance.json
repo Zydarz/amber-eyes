@@ -163826,5 +163826,71 @@
   "dieu_khoan": "Cloudflare Workers AI Terms of Service",
   "kiem_tra_thuong_mai": "đạt",
   "ghi_chu": "Sinh nền bằng Cloudflare FLUX.1 schnell, chuẩn Deep Noir H21/H25/H26, crop 16:9 và resize 2112x1188"
- }
+ },
+ {
+  "file": "02_SAN_XUAT/BayTamLyVaHanhVi/TinNong_JieCaiLiang/TinNong_JieCaiLiang/xuat_ban/JackyLiang_master.mp3",
+  "loai": "master audio Tập đặc biệt JL — Tin nóng Jacky Liang · Tiếng Việt · 190 câu · 1026.8s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2 theo g9_role_map) · sinh 19/12/2026 bằng .work/generate_higgs_prod_tJL.py + run_audio_qc.py 6 vòng multi-take (xem BaoCao_Audio_JL_20261219.md); trộn .work/build_audio3.py (bed theo hồi + sfx_tJL.json, nhạc intro kênh A17) · cổng sau trộn pause/voice-gap/intro/wave ĐẠT cả 3 ngôn ngữ · CER trung vị 9,78% · MOS TB 2,61 · còn 4 lỗi cứng đưa người dùng quyết",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX trên Mac); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-19",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/BayTamLyVaHanhVi/TinNong_JieCaiLiang/TinNong_JieCaiLiang_EN/xuat_ban/JackyLiang_EN_master.mp3",
+  "loai": "master audio Tập đặc biệt JL — Tin nóng Jacky Liang · Tiếng Anh · 190 câu · 1057.5s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2 theo g9_role_map) · sinh 19/12/2026 bằng .work/generate_higgs_prod_tJL.py + run_audio_qc.py 6 vòng multi-take (xem BaoCao_Audio_JL_20261219.md); trộn .work/build_audio3.py (bed theo hồi + sfx_tJL.json, nhạc intro kênh A17) · cổng sau trộn pause/voice-gap/intro/wave ĐẠT cả 3 ngôn ngữ · CER trung vị 0,00% · MOS TB 3,39 · còn 18 lỗi cứng đưa người dùng quyết",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX trên Mac); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-19",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+ {
+  "file": "02_SAN_XUAT/BayTamLyVaHanhVi/TinNong_JieCaiLiang/TinNong_JieCaiLiang_JA/xuat_ban/JackyLiang_JA_master.mp3",
+  "loai": "master audio Tập đặc biệt JL — Tin nóng Jacky Liang · Tiếng Nhật · 190 câu · 1287.8s · Higgs Audio v3 (MLX, giọng mẫu VoxCPM2 theo g9_role_map) · sinh 19/12/2026 bằng .work/generate_higgs_prod_tJL.py + run_audio_qc.py 6 vòng multi-take (xem BaoCao_Audio_JL_20261219.md); trộn .work/build_audio3.py (bed theo hồi + sfx_tJL.json, nhạc intro kênh A17) · cổng sau trộn pause/voice-gap/intro/wave ĐẠT cả 3 ngôn ngữ · CER trung vị 3,66% · MOS TB 3,15 · còn 17 lỗi cứng đưa người dùng quyết",
+  "cong_cu": "Higgs Audio v3 (bosonai/higgs-audio-v3-tts-4b, MLX trên Mac); QC qc_voice_sentence/qc_head_gate --tail/qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate; trộn .work/build_audio3.py (loudnorm -16 LUFS)",
+  "ngay": "2026-12-19",
+  "prompt": null,
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "đạt"
+ },
+{
+ "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap48/xuat_ban/Tap48_master.mp3",
+ "loai": "audio master Tập 48 tiếng Việt — 240 câu · 1983,45 s · −16,2 LUFS · TP −1,7 dBFS · còn 1 lỗi cứng 1.04#6 + 19 câu CER>15% chờ nghe duyệt",
+ "cong_cu": ".work/generate_higgs_prod_t48.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b trên MLX Apple Silicon, pre-encode giọng mẫu 1 lần/vai) + .work/run_audio_qc.py (M3b qc_voice_sentence + ASR CER + qc_head_gate + 3 vòng chọn take + UTMOS) + .work/build_audio3.py (loudnorm I=-16 TP=-1.5 LRA=11, intro bgm_music_box 22,41s) + cổng qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate",
+ "ngay": "2026-12-22",
+ "prompt": "giọng mẫu VoxCPM2 tách riêng theo ngôn ngữ (dataset khôi phục từ provenance: EN H/D/C từ voice_ref_voxcpm2_en2, N1 W6_LOW_vnctrl_t01, N2 W5_HIGH_enctrl_t01; JA H ja2/H_vnctrl_ja_t02, D ja3/D_lowgrowl_ja3_t01, C ja3/C_deepalto_ja3_t03, N1 ja3/W6_LOW_huskycontralto_ja3_t04, N2 ja2/W5_HIGH_vnctrl_ja_t02; VI theo g9_role_map.json)",
+ "seed": null,
+ "font": null,
+ "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+ "kiem_tra_thuong_mai": "đạt"
+},
+{
+ "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap48_EN/xuat_ban/Tap48_EN_master.mp3",
+ "loai": "audio master Tập 48 tiếng Anh — 240 câu · 1817,97 s · −16,2 LUFS · TP −1,7 dBFS · còn 28 lỗi cứng chờ người quyết",
+ "cong_cu": ".work/generate_higgs_prod_t48.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b trên MLX Apple Silicon, pre-encode giọng mẫu 1 lần/vai) + .work/run_audio_qc.py (M3b qc_voice_sentence + ASR CER + qc_head_gate + 3 vòng chọn take + UTMOS) + .work/build_audio3.py (loudnorm I=-16 TP=-1.5 LRA=11, intro bgm_music_box 22,41s) + cổng qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate",
+ "ngay": "2026-12-22",
+ "prompt": "giọng mẫu VoxCPM2 tách riêng theo ngôn ngữ (dataset khôi phục từ provenance: EN H/D/C từ voice_ref_voxcpm2_en2, N1 W6_LOW_vnctrl_t01, N2 W5_HIGH_enctrl_t01; JA H ja2/H_vnctrl_ja_t02, D ja3/D_lowgrowl_ja3_t01, C ja3/C_deepalto_ja3_t03, N1 ja3/W6_LOW_huskycontralto_ja3_t04, N2 ja2/W5_HIGH_vnctrl_ja_t02; VI theo g9_role_map.json)",
+ "seed": null,
+ "font": null,
+ "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+ "kiem_tra_thuong_mai": "đạt"
+},
+{
+ "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap48_JA/xuat_ban/Tap48_JA_master.mp3",
+ "loai": "audio master Tập 48 tiếng Nhật — 240 câu · 2133,57 s · −16,2 LUFS · TP −1,7 dBFS · còn 16 lỗi cứng + 1 UNKNOWN chờ người quyết",
+ "cong_cu": ".work/generate_higgs_prod_t48.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b trên MLX Apple Silicon, pre-encode giọng mẫu 1 lần/vai) + .work/run_audio_qc.py (M3b qc_voice_sentence + ASR CER + qc_head_gate + 3 vòng chọn take + UTMOS) + .work/build_audio3.py (loudnorm I=-16 TP=-1.5 LRA=11, intro bgm_music_box 22,41s) + cổng qc_pause_gate/qc_voice_gap/qc_intro_gate/qc_wave_gate",
+ "ngay": "2026-12-22",
+ "prompt": "giọng mẫu VoxCPM2 tách riêng theo ngôn ngữ (dataset khôi phục từ provenance: EN H/D/C từ voice_ref_voxcpm2_en2, N1 W6_LOW_vnctrl_t01, N2 W5_HIGH_enctrl_t01; JA H ja2/H_vnctrl_ja_t02, D ja3/D_lowgrowl_ja3_t01, C ja3/C_deepalto_ja3_t03, N1 ja3/W6_LOW_huskycontralto_ja3_t04, N2 ja2/W5_HIGH_vnctrl_ja_t02; VI theo g9_role_map.json)",
+ "seed": null,
+ "font": null,
+ "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
+ "kiem_tra_thuong_mai": "đạt"
+}
 ]

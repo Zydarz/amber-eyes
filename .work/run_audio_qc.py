@@ -461,6 +461,11 @@ class Pipeline:
                     continue
                 more = self.one_round(r)
                 self.st["done"].append(key)
+                if more:
+                    # Vòng mới có thể đã đổi take ⇒ A16/UTMOS/finalize của lượt trước không còn đúng
+                    # với bộ file hiện tại (A11 #211, JL 19/12/2026) ⇒ gỡ cờ để các bước này chạy lại.
+                    self.st["done"] = [d for d in self.st["done"]
+                                       if d not in ("a16", "utmos", "finalize")]
                 self.save()
                 if not more:
                     break
@@ -546,7 +551,8 @@ def main():
         selftest()
     if not (a.ep and a.lang):
         ap.error("cần --ep và --lang (hoặc --selftest)")
-    a.ep = "%02d" % int(a.ep)                       # T18: khoá luôn 2 chữ số
+    # T18: khoá số luôn 2 chữ số; tập đặc biệt ngoài chuỗi số (JL/JH) giữ nguyên mã chữ (19/12/2026)
+    a.ep = ("%02d" % int(a.ep)) if a.ep.isdigit() else a.ep.upper()
     sys.exit(Pipeline(a).run())
 
 
