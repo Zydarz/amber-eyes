@@ -180,9 +180,10 @@
   "act": 1,
   "name": "t49_a1_20_suspicion_extinguished_candle_snuffed",
   "codes": [
-   "1.06#8"
+   "1.06#8",
+   "1.06#9"
   ],
-  "est": 8.8
+  "est": 14.5
  },
  {
   "id": "1-021",
@@ -240,7 +241,7 @@
    "1.09#1",
    "1.09#2"
   ],
-  "est": 13.1
+  "est": 15.6
  },
  {
   "id": "1-027",
@@ -426,7 +427,7 @@
    "2.04#1",
    "2.04#2"
   ],
-  "est": 14.0
+  "est": 17.0
  },
  {
   "id": "2-047",
@@ -572,9 +573,10 @@
   "act": 2,
   "name": "t49_a2_24_woman_listens_at_corridor_door_light_strip",
   "codes": [
-   "2.07#6"
+   "2.07#6",
+   "2.07#7"
   ],
-  "est": 8.5
+  "est": 15.6
  },
  {
   "id": "2-063",
@@ -604,7 +606,7 @@
    "2.09#5",
    "2.09#6"
   ],
-  "est": 12.8
+  "est": 13.7
  },
  {
   "id": "2-066",
@@ -622,7 +624,7 @@
   "codes": [
    "2.09#8"
   ],
-  "est": 10.4
+  "est": 8.5
  },
  {
   "id": "2-068",
@@ -677,7 +679,7 @@
   "codes": [
    "2.12#3"
   ],
-  "est": 9.9
+  "est": 9.6
  },
  {
   "id": "2-074",
@@ -845,7 +847,7 @@
    "3.06#3",
    "3.06#4"
   ],
-  "est": 14.5
+  "est": 14.8
  },
  {
   "id": "3-092",
@@ -1422,7 +1424,7 @@
   "codes": [
    "4.12#3"
   ],
-  "est": 9.1
+  "est": 9.9
  },
  {
   "id": "4-154",
@@ -1477,7 +1479,7 @@
   "codes": [
    "5.02#4"
   ],
-  "est": 11.3
+  "est": 12.1
  },
  {
   "id": "5-160",
@@ -1486,7 +1488,7 @@
   "codes": [
    "5.02#5"
   ],
-  "est": 6.3
+  "est": 6.0
  },
  {
   "id": "5-161",
@@ -1513,7 +1515,7 @@
   "codes": [
    "5.04#1"
   ],
-  "est": 10.2
+  "est": 11.6
  },
  {
   "id": "5-164",
@@ -1629,137 +1631,137 @@
  {
   "id": "5-176",
   "act": 5,
-  "name": "t49_a5_21_abandoned_painted_bus_overgrown_road_golden_hour",
-  "codes": [
-   "5.07#1"
-  ],
-  "est": 10.2
- },
- {
-  "id": "5-177",
-  "act": 5,
-  "name": "t49_a5_22_pale_translucent_figure_behind_modern_traveller",
-  "codes": [
-   "5.07#2"
-  ],
-  "est": 10.7
- },
- {
-  "id": "5-178",
-  "act": 5,
-  "name": "t49_a5_23_blindfolded_walker_white_cloth_path_lit_house",
-  "codes": [
-   "5.07#3"
-  ],
-  "est": 11.3
- },
- {
-  "id": "5-179",
-  "act": 5,
-  "name": "t49_a5_24_traveller_mountain_pass_sunrise_open_arms_lantern",
-  "codes": [
-   "5.07#4"
-  ],
-  "est": 15.4
- },
- {
-  "id": "5-180",
-  "act": 5,
-  "name": "t49_a5_25_studio_corner_ribbon_microphone_amber_rim_goodbye",
-  "codes": [
-   "5.07#5",
-   "5.07#6"
-  ],
-  "est": 10.6
- },
- {
-  "id": "5-181",
-  "act": 5,
   "name": "t49_a5_26_amber_lamp_inside_chest_outline_gift_of_fear",
   "codes": [
-   "5.09#1"
+   "5.08#1"
   ],
   "est": 9.3
  },
  {
-  "id": "5-182",
+  "id": "5-177",
   "act": 5,
   "name": "t49_a5_27_goosebumps_forearm_rim_light_smiling_stranger_blur",
   "codes": [
-   "5.09#2"
+   "5.08#2"
   ],
   "est": 9.1
  },
  {
-  "id": "5-183",
+  "id": "5-178",
   "act": 5,
   "name": "t49_a5_28_alley_dusk_cold_breath_mist_around_ankles",
   "codes": [
-   "5.09#3"
+   "5.08#3"
   ],
   "est": 8.8
  },
  {
-  "id": "5-184",
+  "id": "5-179",
   "act": 5,
   "name": "t49_a5_29_polite_smile_mask_hand_over_mouth_inner_glow",
   "codes": [
-   "5.09#4"
+   "5.08#4"
   ],
   "est": 7.4
  },
  {
-  "id": "5-185",
+  "id": "5-180",
   "act": 5,
   "name": "t49_a5_30_wide_open_door_welcome_light_unlit_warning_lantern",
   "codes": [
-   "5.09#5"
+   "5.08#5"
   ],
   "est": 9.6
  },
  {
-  "id": "5-186",
+  "id": "5-181",
   "act": 5,
   "name": "t49_a5_31_amber_shield_in_doorway_calm_traveller_behind",
   "codes": [
-   "5.09#6"
+   "5.08#6"
+  ],
+  "est": 10.2
+ },
+ {
+  "id": "5-182",
+  "act": 5,
+  "name": "t49_a5_32_briefing_room_torn_map_pieces_officials_facing",
+  "codes": [
+   "5.09#1"
+  ],
+  "est": 8.8
+ },
+ {
+  "id": "5-183",
+  "act": 5,
+  "name": "t49_a5_33_jigsaw_pieces_floating_across_gap_bridge_needed",
+  "codes": [
+   "5.09#2"
+  ],
+  "est": 8.2
+ },
+ {
+  "id": "5-184",
+  "act": 5,
+  "name": "t49_a5_34_torch_relay_hands_arc_over_dark_valley",
+  "codes": [
+   "5.09#3"
+  ],
+  "est": 9.1
+ },
+ {
+  "id": "5-185",
+  "act": 5,
+  "name": "t49_a5_35_lone_lantern_old_folders_window_day_night_bands",
+  "codes": [
+   "5.09#4"
+  ],
+  "est": 11.8
+ },
+ {
+  "id": "5-186",
+  "act": 5,
+  "name": "t49_a5_21_abandoned_painted_bus_overgrown_road_golden_hour",
+  "codes": [
+   "5.10#1"
   ],
   "est": 10.2
  },
  {
   "id": "5-187",
   "act": 5,
-  "name": "t49_a5_32_briefing_room_torn_map_pieces_officials_facing",
+  "name": "t49_a5_22_pale_translucent_figure_behind_modern_traveller",
   "codes": [
-   "5.10#1"
+   "5.10#2"
   ],
-  "est": 8.8
+  "est": 10.7
  },
  {
   "id": "5-188",
   "act": 5,
-  "name": "t49_a5_33_jigsaw_pieces_floating_across_gap_bridge_needed",
+  "name": "t49_a5_23_blindfolded_walker_white_cloth_path_lit_house",
   "codes": [
-   "5.10#2"
+   "5.10#3"
   ],
-  "est": 8.2
+  "est": 11.3
  },
  {
   "id": "5-189",
   "act": 5,
-  "name": "t49_a5_34_torch_relay_hands_arc_over_dark_valley",
+  "name": "t49_a5_24_traveller_mountain_pass_sunrise_open_arms_lantern",
   "codes": [
-   "5.10#3"
+   "5.10#4"
   ],
-  "est": 9.1
+  "est": 15.4
  },
  {
   "id": "5-190",
   "act": 5,
-  "name": "t49_a5_35_lone_lantern_old_folders_window_day_night_bands",
+  "name": "t49_a5_25_studio_corner_ribbon_microphone_amber_rim_goodbye",
   "codes": [
-   "5.10#4"
+   "5.10#5",
+   "5.10#6"
   ],
-  "est": 11.8
+  "est": 10.6
  }
 ]

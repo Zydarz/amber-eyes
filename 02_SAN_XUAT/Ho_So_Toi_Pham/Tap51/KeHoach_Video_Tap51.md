@@ -71,3 +71,16 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`, `qc_bg_usage.py`)
 - [ ] Render video hoàn thiện (`build_video3.py --workers 6`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## B4. Nhật ký dựng video 3 ngôn ngữ (24/12/2026)
+
+| Bản | File `xuat_ban/*_master.mp4` | Thời lượng (s) | LUFS | True peak (dBFS) | Lỗi giải mã | Cue phụ đề |
+|---|---|---:|---:|---:|---:|---:|
+| VI | `Tap51_master.mp4` (936 MB) | 2358,40 | −16,0 | −1,9 | 0 | 626 |
+| EN | `Tap51_EN_master.mp4` (832 MB) | 2097,37 | −16,0 | −1,8 | 0 | 612 |
+| JA | `Tap51_JA_master.mp4` (970 MB) | 2445,60 | −16,0 | −1,6 | 0 | 495 (49 cue > 6 s bị cắt bớt thời gian hiện) |
+
+- Audio master, SRT, `CanNghe_*` do máy khác dựng. Trên máy này dựng lại `script_tap51*.json` và `timeline_s*_t51.json` từ SRT; sóng giọng dùng stem giả từ master (`qc_wave_gate` ĐẠT ×3). Cổng mất giọng A14 **chưa chạy lại** ở đây.
+- Ảnh: 133 → 209 (76 ảnh thêm, 31 ảnh thay; Kaggle FLUX.2-klein). `map_shot_anh --check`, `qc_bg_mapping`, `qc_bg_usage`, `qc_intro_gate` ĐẠT. Shot trung bình 9,9–11,5 s, dài nhất 19,4 s; còn 17–29 shot > 15 s (quá mức H10).
+- Đã soi trên mp4: intro, chữ thẻ kết, logo, sóng giọng đổi hình.
+- Mô tả YouTube 3 ngôn ngữ viết lại 25/12/2026 theo mẫu Tập 50 (`.work/_t51_desc.py`), tag ở `tag_youtube_3ngonngu.txt`. 3 chỗ lời đọc lệch nguồn đã ghi ở mục ĐÍNH CHÍNH của mô tả: giờ bắt giữ, thời điểm mua dụng cụ, số thẻ căn cước.

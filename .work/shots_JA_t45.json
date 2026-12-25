@@ -4946,15 +4946,33 @@
    "end": 2188.13,
    "role": null,
    "sentences": [],
-   "template": null,
+   "template": "T2",
    "variant": "",
    "bg": "t45_a5_21_closed_dossier_amber_light_in_darkness_final",
    "bg2": null,
    "inset": null,
    "camera": "still",
-   "segments": [],
+   "segments": [
+    {
+     "at_sentence": null,
+     "elems": [
+      [
+       "ital",
+       "事件ファイル · 終結"
+      ],
+      [
+       "bold",
+       "第45話"
+      ],
+      [
+       "ital",
+       "AMBER EYES · 実録の事件記録から読み解く犯罪心理学"
+      ]
+     ]
+    }
+   ],
    "beats": [],
-   "beat_text": "",
+   "beat_text": "—",
    "flags": {
     "bust": false,
     "nobust": false,

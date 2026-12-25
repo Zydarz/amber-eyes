@@ -44,12 +44,13 @@
 ## B3. Trạng thái các bước kỹ thuật (Checklist)
 
 - [x] Kịch bản Tiếng Việt chuẩn 240 câu (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47/kichban_tap47_19112026.md`)
-- [ ] Đồng bộ bổ sung kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47_EN/`)
-- [ ] Đồng bộ bổ sung kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47_JA/`)
+- [x] Đồng bộ bổ sung kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47_EN/`) — đo 20/12/2026: 240 câu, khớp 1-1 với VN
+- [x] Đồng bộ bổ sung kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47_JA/`) — đo 20/12/2026: 240 câu, khớp 1-1 với VN
 - [ ] Đồng bộ bổ sung kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap47_KO/`)
-- [x] Kiểm tra tách câu (`.work/parse_kichban.py`: 240 câu đạt chuẩn 100%)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
+- [x] Kiểm tra tách câu (`.work/parse_kichban.py`: 240 câu đạt chuẩn 100%; VI/EN/JA đều 240 — `script_tap47{,_EN,_JA}.json`)
+- [x] Diễn xuất (`make_acting_tap47.py`: 240 câu/ngôn ngữ, N1 = Trương Phương Hinh 4.05, N2 = đồng nghiệp 1.08/3.07/5.05) — 20/12/2026
+- [x] Sinh audio Higgs Mac (`generate_higgs_prod_t47.py` + `run_audio_qc.py`) — **xong cả 3 ngôn ngữ 21/12/2026**: VI 02:22 (điểm dừng chờ người dùng 09:56 do swap phình) · EN 11:30 · JA 16:48. RAM watchdog `.work/_ram_watchdog_t47.py` (SIGTERM gen khi swap>9 GB/đĩa<9 GiB) can thiệp 5 lần trong JA, tự khởi chạy lại 2 lần; bài học: 1 ngôn ngữ sinh 240 câu phình swap ~10–22 GB — phải quản lý RAM theo phút, không theo giờ
+- [x] QC âm thanh, nhịp nghỉ, LUFS — cả 3 ngôn ngữ ĐẠT `qc_pause_gate` (trung vị nghỉ VI 0,75 · EN 0,75 · JA 0,65 s; <0,4 s đều 0%) + `qc_wave_gate` + `qc_voice_gap` + `qc_intro_gate`; −16,2 LUFS · TP −1,7 dBFS cả 3. Còn tồn (nghe quyết): VI lỗi cứng 1 (`3.03#4` M3b "có lời 68%") + MOS 2,65 · EN lỗi cứng 18 (đầu câu) + F0 N1–C cách 1,9 nửa cung · JA lỗi cứng 65 (đầu câu, đa số offset 2–6) + MOS 2,96 + UNKNOWN 2. Chi tiết: `.work/logs/run_audio_qc_*t47_ketqua.md`, số đo `.work/_qc_summary_t47_*.json`
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)

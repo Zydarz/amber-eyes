@@ -69,3 +69,12 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`, `qc_bg_shared.py`, `qc_bg_usage.py`)
 - [ ] Render video hoàn thiện (`build_video3.py --workers 6`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+
+## Trạng thái dựng (24/12/2026)
+
+- [x] MP4 VI 2089,03 s / EN 1837,07 s / JA 2280,77 s; −16,0 LUFS; TP −1,9 dBFS cả 3; thẻ kết đã xem trên khung MP4
+- [x] Thumbnail, phụ đề (555/531/500 cue), mô tả + mốc chương + đính chính 3 ngôn ngữ
+- [ ] 24/190 nền lỗi H1/H2/H26/V9 CHƯA thay: người dùng yêu cầu dừng sinh ảnh, dựng luôn. Chỉ số trong `bg_jobs_tap50.json` và prompt sửa sẵn: `.work/_regen_bg_t50.py`. Nặng nhất: job 111 (shot 3-112, thòng lọng) và 189 (thẻ kết)
+- [ ] Lời đọc sai so với bản tuyên án 28/02/2014 (đã đính chính ở mô tả): John Rogers 56 tuổi, không phải 68; nhận tội 18/11/2013; lập luận bị ép buộc của đồng phạm bị bác
+- [ ] Stem giọng là pseudo (tách từ master); người dùng nghe duyệt CanNghe_*

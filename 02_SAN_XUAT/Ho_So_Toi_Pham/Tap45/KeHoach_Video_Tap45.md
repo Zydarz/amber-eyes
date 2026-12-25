@@ -35,3 +35,6 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+---
+**Ngoại lệ H22 ④ — Tập 45 JA (21/12/2026, người dùng chấp nhận):** thẻ kết (shot 5-163) mượn ảnh `t45_a5_21_closed_dossier_amber_light_in_darkness_final` của shot 5-162; tổng 20,44 + 10,0 = 30,44 s (> 30 s, vượt 0,44 s). VN/EN không vượt. Không sinh thêm ảnh.

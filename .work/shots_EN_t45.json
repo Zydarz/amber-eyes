@@ -4946,15 +4946,29 @@
    "end": 1884.46,
    "role": null,
    "sentences": [],
-   "template": null,
+   "template": "T2",
    "variant": "",
    "bg": "t45_a5_21_closed_dossier_amber_light_in_darkness_final",
    "bg2": null,
    "inset": null,
    "camera": "still",
-   "segments": [],
+   "segments": [
+    {
+     "at_sentence": null,
+     "elems": [
+      [
+       "bold",
+       "CASE FILE 45 · CONCLUDED"
+      ],
+      [
+       "ital",
+       "AMBER EYES · True Crime Criminal Psychology Analysis"
+      ]
+     ]
+    }
+   ],
    "beats": [],
-   "beat_text": "",
+   "beat_text": "—",
    "flags": {
     "bust": false,
     "nobust": false,

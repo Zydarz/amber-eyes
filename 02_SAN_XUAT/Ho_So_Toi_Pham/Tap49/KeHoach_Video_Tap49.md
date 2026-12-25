@@ -47,3 +47,10 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+
+## Trạng thái dựng (24/12/2026)
+
+- [x] MP4 VI 2043,8 s / EN 1870,7 s / JA 2249,1 s; −16,0 LUFS; TP −1,6 / −1,7 / −1,8 dBFS; giải mã 0 lỗi
+- [x] Thumbnail, phụ đề, mô tả + tiêu đề 3 ngôn ngữ
+- [ ] Người dùng nghe duyệt (CanNghe_*), quyết định G9 bản JA
