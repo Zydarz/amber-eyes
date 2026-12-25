@@ -57,12 +57,11 @@ By dispensing favors and counterfeit generosity, he placed his victims in a stat
 When victims feel grateful, the vigilance center in their brains is almost completely disabled.
 They have no idea that every welcoming drink and every delicious meal he prepared was the first step in a process of ruthless biological control.
 The key psychological indicator here is Role Reversal: the predator appears in the form of a life-saving benefactor.
-Once suspicion has been extinguished, the subject can freely lead the victim into any dark scenario he has already set.
-Now, imagine the voice of a young traveler who has just fallen into that very trap.
+Once suspicion has been extinguished, the subject can freely lead the victim into any dark scenario he has already set. Now, imagine the voice of a young traveler who has just fallen into that very trap.
 
 **[SFX]:** A trembling whisper, and the sound of cups shattering on the floor.
 
-**ORDINARY PERSON** *(N1 - Dominique Rennelleau, the voice of a stunned, choked-up traveler)*:
+**ORDINARY PERSON** *(N1 - an illustrative voice of a young traveler, reconstructed from accounts of victims; stunned and choked-up)*:
 When I had just arrived in Bangkok, my luggage and passport vanished without a trace.
 I was completely panicked and lost in a strange city, with no money and no relatives.
 At the very moment of utter despair, Alain appeared as a polite gentleman and offered to take me in at his Kanit House apartment.
@@ -144,12 +143,11 @@ The people who suffered most painfully, psychologically, were the people close t
 Marie-Andrée Leclerc, a gentle medical secretary from Canada, fell into his infatuating web of love during a trip to India.
 With vows of eternal love and a thorough art of mind control, Sobhraj step by step turned this young woman into a tool for his plans of escape and disguise.
 Alongside her was the French neighbor Nadine Gires, who at first was also completely won over by the charm of Alain Gautier.
-But the intuition of this woman gradually picked up on the chilling abnormalities taking place behind the walls of the Kanit House apartment.
-Imagine the voice of a neighbor in that position, recounting what she may have witnessed.
+But the intuition of this woman gradually picked up on the chilling abnormalities taking place behind the walls of the Kanit House apartment. Imagine the voice of a neighbor in that position, recounting what she may have witnessed.
 
 **[SFX]:** Stealthy footsteps in an empty corridor, and a panicked whisper behind a half-closed door.
 
-**ORDINARY PERSON** *(N2 - Nadine Gires, a trembling but courageous female voice)*:
+**ORDINARY PERSON** *(N2 - an illustrative voice of a neighbor; a trembling but courageous female voice)*:
 At first, Alain was extremely polite and enthusiastic toward my husband and me.
 He often invited us over for wine, talked about French culture, and introduced us to new friends.
 But then I began to notice that the young guests who came to his home always quickly fell strangely ill.

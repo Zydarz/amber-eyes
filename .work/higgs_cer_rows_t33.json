@@ -8,7 +8,8 @@
   "cer": 0.06172839506172839,
   "f0": 125.0,
   "variant": 0,
-  "seed": 235234056
+  "seed": 235234056,
+  "utmos": 2.7676265239715576
  },
  {
   "id": "1.02#2",
@@ -19,7 +20,8 @@
   "cer": 0.176056338028169,
   "f0": 123.07692307692308,
   "variant": 0,
-  "seed": 2341042027
+  "seed": 2341042027,
+  "utmos": 2.573049783706665
  },
  {
   "id": "1.02#3",
@@ -30,7 +32,8 @@
   "cer": 0.12903225806451613,
   "f0": 118.81188118811882,
   "variant": 0,
-  "seed": 3578808130
+  "seed": 3578808130,
+  "utmos": 2.496917963027954
  },
  {
   "id": "1.02#4",
@@ -41,7 +44,8 @@
   "cer": 0.09,
   "f0": 118.81188118811882,
   "variant": 0,
-  "seed": 3730034911
+  "seed": 3730034911,
+  "utmos": 2.77085280418396
  },
  {
   "id": "1.02#5",
@@ -52,7 +56,8 @@
   "cer": 0.08771929824561403,
   "f0": 130.0822561692127,
   "variant": 0,
-  "seed": 2104439976
+  "seed": 2104439976,
+  "utmos": 2.3022663593292236
  },
  {
   "id": "1.02#6",
@@ -63,7 +68,8 @@
   "cer": 0.1310344827586207,
   "f0": 122.13819537967471,
   "variant": 1,
-  "seed": 1733531591
+  "seed": 1733531591,
+  "utmos": 2.344334363937378
  },
  {
   "id": "1.02#7",
@@ -74,7 +80,8 @@
   "cer": 0.03546099290780142,
   "f0": 126.3157894736842,
   "variant": 0,
-  "seed": 3139785711
+  "seed": 3139785711,
+  "utmos": 2.805665969848633
  },
  {
   "id": "1.02#8",
@@ -85,7 +92,8 @@
   "cer": 0.12658227848101267,
   "f0": 131.86813186813185,
   "variant": 1,
-  "seed": 1725024625
+  "seed": 1725024625,
+  "utmos": 2.184199333190918
  },
  {
   "id": "1.02#9",
@@ -96,7 +104,8 @@
   "cer": 0.09722222222222222,
   "f0": 106.19469026548673,
   "variant": 0,
-  "seed": 3214880439
+  "seed": 3214880439,
+  "utmos": 2.631525754928589
  },
  {
   "id": "1.02#10",
@@ -107,18 +116,20 @@
   "cer": 0.08,
   "f0": 125.6544502617801,
   "variant": 1,
-  "seed": 1711254783
+  "seed": 1711254783,
+  "utmos": 2.3616831302642822
  },
  {
   "id": "1.02#11",
   "role": "H",
   "file": "s1_02_11.wav",
   "text": "Hồ sơ vụ án Natascha Kampusch và Wolfgang Priklopil chính là một trong những minh chứng chấn động nhất cho sự đứt gãy niềm tin ấy.",
-  "asr": "Hồ Sơ Vũ án Natascha Campus,  Gavurvgan Prick-Lopiu,  chính là một trong những minh chứng chấm đồng nhất  cho sự đức giảy niềm tin ấy.",
-  "cer": 0.15503875968992248,
-  "f0": 122.44897959183673,
-  "variant": 0,
-  "seed": 2256259239
+  "asr": "Hồ Sơ Vũ án Natasacampus và Yuufgang Crick-Lopio.  Chính là một trong những minh chứng chấn đồng nhất cho sự đất dậy niềm tin ấy.",
+  "cer": 0.13953488372093023,
+  "f0": 137.14285714285714,
+  "variant": 2,
+  "seed": 1057889870,
+  "utmos": 2.3795318603515625
  },
  {
   "id": "1.02#12",
@@ -129,7 +140,8 @@
   "cer": 0.05405405405405406,
   "f0": 135.59322033898306,
   "variant": 0,
-  "seed": 3132043061
+  "seed": 3132043061,
+  "utmos": 2.7144598960876465
  },
  {
   "id": "1.04#1",
@@ -140,7 +152,8 @@
   "cer": 0.14035087719298245,
   "f0": 117.6470588235294,
   "variant": 1,
-  "seed": 4080466480
+  "seed": 4080466480,
+  "utmos": 2.52681040763855
  },
  {
   "id": "1.04#2",
@@ -151,7 +164,8 @@
   "cer": 0.06015037593984962,
   "f0": 109.33997509339974,
   "variant": 0,
-  "seed": 1373556061
+  "seed": 1373556061,
+  "utmos": 2.461872100830078
  },
  {
   "id": "1.04#3",
@@ -162,7 +176,8 @@
   "cer": 0.09243697478991597,
   "f0": 129.03225806451613,
   "variant": 0,
-  "seed": 2771687185
+  "seed": 2771687185,
+  "utmos": 2.215986967086792
  },
  {
   "id": "1.04#4",
@@ -173,18 +188,20 @@
   "cer": 0.06666666666666667,
   "f0": 129.03225806451613,
   "variant": 0,
-  "seed": 970746630
+  "seed": 970746630,
+  "utmos": 2.7902092933654785
  },
  {
   "id": "1.04#5",
   "role": "H",
   "file": "s1_04_05.wav",
   "text": "Cô bé bước đi thoăn thoắt trên con đường quen thuộc cách trường học chỉ chừng vài trăm mét.",
-  "asr": "Bộ bé bước đi thần thắc trên con đường quen thuộc các trường học chỉ trừng dại trong mẹ.",
-  "cer": 0.17777777777777778,
-  "f0": 127.65957446808511,
-  "variant": 0,
-  "seed": 2000864728
+  "asr": "Cô bé bước đi thuần thoát trên con đường quen thủ các trường học, chỉ trừng gại trăm mết.",
+  "cer": 0.13333333333333333,
+  "f0": 134.8314606741573,
+  "variant": 2,
+  "seed": 3553675751,
+  "utmos": 2.3387398719787598
  },
  {
   "id": "1.04#6",
@@ -195,7 +212,8 @@
   "cer": 0.13821138211382114,
   "f0": 134.8314606741573,
   "variant": 0,
-  "seed": 1232616564
+  "seed": 1232616564,
+  "utmos": 2.596548557281494
  },
  {
   "id": "1.06#1",
@@ -206,7 +224,8 @@
   "cer": 0.10204081632653061,
   "f0": 123.07692307692308,
   "variant": 0,
-  "seed": 2891775958
+  "seed": 2891775958,
+  "utmos": 2.246263027191162
  },
  {
   "id": "1.06#2",
@@ -217,7 +236,8 @@
   "cer": 0.21428571428571427,
   "f0": 126.98412698412699,
   "variant": 0,
-  "seed": 3947456320
+  "seed": 3947456320,
+  "utmos": 2.049797773361206
  },
  {
   "id": "1.06#3",
@@ -228,7 +248,8 @@
   "cer": 0.18085106382978725,
   "f0": 128.68725202691047,
   "variant": 1,
-  "seed": 2243913033
+  "seed": 2243913033,
+  "utmos": 2.557262897491455
  },
  {
   "id": "1.06#4",
@@ -239,7 +260,8 @@
   "cer": 0.20512820512820512,
   "f0": 130.43478260869566,
   "variant": 1,
-  "seed": 434733037
+  "seed": 434733037,
+  "utmos": 2.621466636657715
  },
  {
   "id": "1.06#5",
@@ -250,7 +272,8 @@
   "cer": 0.1015625,
   "f0": 105.72687224669603,
   "variant": 0,
-  "seed": 2514368208
+  "seed": 2514368208,
+  "utmos": 2.662160873413086
  },
  {
   "id": "1.06#6",
@@ -261,7 +284,8 @@
   "cer": 0.1792452830188679,
   "f0": 120.0,
   "variant": 0,
-  "seed": 3433718441
+  "seed": 3433718441,
+  "utmos": 2.2456161975860596
  },
  {
   "id": "1.07#1",
@@ -272,18 +296,20 @@
   "cer": 0.1565217391304348,
   "f0": 188.9763779527559,
   "variant": 1,
-  "seed": 100880999
+  "seed": 100880999,
+  "utmos": 3.1524856090545654
  },
  {
   "id": "1.07#2",
   "role": "N1",
   "file": "s1_07_02.wav",
   "text": "Tôi nhìn thấy chiếc xe van nhỏ màu trắng mang biển số ngoại ô đỗ bất thường bên vỉa hè từ nhiều phút trước.",
-  "asr": "Nhìn thấy chức xe vang nhỏ, màu trắng, mang biển xuống ngoại ô,  đổ bất thường bên viễn hệ từ nhiều phút trước.",
-  "cer": 0.1509433962264151,
-  "f0": 179.1044776119403,
-  "variant": 1,
-  "seed": 1675487740
+  "asr": "Nhìn thấy chiếc xe và nhỏ, màu trắng, mang biển số ngoài ô độ bất thường bên vĩa hệ từ nhiều phút trước.",
+  "cer": 0.09433962264150944,
+  "f0": 181.13465481886533,
+  "variant": 3,
+  "seed": 1845848661,
+  "utmos": 2.8506546020507812
  },
  {
   "id": "1.07#3",
@@ -294,7 +320,8 @@
   "cer": 0.12745098039215685,
   "f0": 187.5,
   "variant": 0,
-  "seed": 2871126708
+  "seed": 2871126708,
+  "utmos": 2.871603488922119
  },
  {
   "id": "1.07#4",
@@ -305,7 +332,8 @@
   "cer": 0.14545454545454545,
   "f0": 181.13465481886533,
   "variant": 0,
-  "seed": 2911419096
+  "seed": 2911419096,
+  "utmos": 2.4981343746185303
  },
  {
   "id": "1.07#5",
@@ -316,7 +344,8 @@
   "cer": 0.13138686131386862,
   "f0": 179.1044776119403,
   "variant": 0,
-  "seed": 3314729864
+  "seed": 3314729864,
+  "utmos": 3.3069357872009277
  },
  {
   "id": "1.09#1",
@@ -327,7 +356,8 @@
   "cer": 0.06837606837606838,
   "f0": 131.86813186813185,
   "variant": 0,
-  "seed": 2817205557
+  "seed": 2817205557,
+  "utmos": 2.437577247619629
  },
  {
   "id": "1.09#2",
@@ -338,7 +368,8 @@
   "cer": 0.08411214953271028,
   "f0": 125.6544502617801,
   "variant": 0,
-  "seed": 3092792926
+  "seed": 3092792926,
+  "utmos": 2.134089946746826
  },
  {
   "id": "1.09#3",
@@ -349,7 +380,8 @@
   "cer": 0.10091743119266056,
   "f0": 103.44827586206897,
   "variant": 0,
-  "seed": 649738084
+  "seed": 649738084,
+  "utmos": 2.623753070831299
  },
  {
   "id": "1.09#4",
@@ -360,7 +392,8 @@
   "cer": 0.10112359550561797,
   "f0": 108.5972850678733,
   "variant": 0,
-  "seed": 3642442684
+  "seed": 3642442684,
+  "utmos": 2.5252232551574707
  },
  {
   "id": "1.09#5",
@@ -371,7 +404,8 @@
   "cer": 0.024193548387096774,
   "f0": 127.32185072610605,
   "variant": 0,
-  "seed": 3679198687
+  "seed": 3679198687,
+  "utmos": 2.7056570053100586
  },
  {
   "id": "1.10#1",
@@ -382,18 +416,20 @@
   "cer": 0.14864864864864866,
   "f0": 87.75166439400016,
   "variant": 0,
-  "seed": 1873843624
+  "seed": 1873843624,
+  "utmos": 3.137718915939331
  },
  {
   "id": "1.10#2",
   "role": "D",
   "file": "s1_10_02.wav",
   "text": "Khi cảnh sát đến ngôi nhà số sáu mươi đường Heinestrasse tại thị trấn Strasshof an der Nordbahn, Priklopil xuất hiện với vẻ ngoài vô cùng nhã nhặn và điềm tĩnh.",
-  "asr": "Ấn sắc đến người nhà số 60 đường, Hainer Straser, Tại thì Tấn Strashof, Under Notban,  Rick Lothield, xuất hiện với vẻ ngoài bô cùng nhá nhàng và điểm tính.",
-  "cer": 0.23417721518987342,
-  "f0": 86.95652173913044,
-  "variant": 1,
-  "seed": 2759528793
+  "asr": "Đi cảnh sát đếm ngồi nhà số 60 đường Hénestraser,  tại thì trấn Strashof, Under Notban, Rick Lopil,  xuất hiện với bán ngoài pô cùng nhá nhàng và điểm tính.",
+  "cer": 0.17088607594936708,
+  "f0": 93.75,
+  "variant": 2,
+  "seed": 3208868486,
+  "utmos": 3.05151104927063
  },
  {
   "id": "1.10#3",
@@ -404,40 +440,44 @@
   "cer": 0.10084033613445378,
   "f0": 89.05410987195373,
   "variant": 1,
-  "seed": 3891425609
+  "seed": 3891425609,
+  "utmos": 2.7072973251342773
  },
  {
   "id": "1.10#4",
   "role": "D",
   "file": "s1_10_04.wav",
   "text": "Priklopil thậm chí còn đưa ra một chứng cứ ngoại phạm hoàn hảo rằng vào sáng ngày mùng hai tháng ba, hắn đang ở nhà một mình ngủ say.",
-  "asr": "Rịch Lột Viu tham chí còn đưa ra một chứng cứ ngoài phạm hoàn hảo đằng, bảo sáng ngày 1-2-3, hẳn đang ở nhà mục mình ngủ xây.",
-  "cer": 0.22137404580152673,
-  "f0": 83.33333333333333,
-  "variant": 0,
-  "seed": 1919939136
+  "asr": "Iglopiu tham chí còn đưa ra một chứng cưới ngoài phạm hoàn hảo đang vào sáng ngày 1-2-3  hẳn đang ở nhà một mình mũ sây.",
+  "cer": 0.19083969465648856,
+  "f0": 81.35593220338983,
+  "variant": 3,
+  "seed": 3763470982,
+  "utmos": 3.0265212059020996
  },
  {
   "id": "1.10#5",
   "role": "D",
   "file": "s1_10_05.wav",
   "text": "Điều tra viên khi ấy nhìn thấy khu vườn được cắt tỉa tỉ mỉ, ngôi nhà ngăn nắp và thái độ hợp tác lịch sự của một kỹ sư độc thân sống cùng mẹ.",
-  "asr": "Chúng ta viên khi ấy nhìn thấy khu buồn được các tĩa tĩa Mỹ, ngồi nhà Nam Nắp, và thay đồ hợp tắt lịch sử của một kí sư độc thương sống cùng mẹ.",
-  "cer": 0.20863309352517986,
+  "asr": "Chủ tra viên khi ấy, nhìn thấy khu vường được các tế tĩ Mỹ, môi nhà ngàn nắp và thay đồ hợp tác lịch sử của một kí sư độc thân, sống cùng mẹ.",
+  "cer": 0.14388489208633093,
   "f0": 86.95652173913044,
-  "variant": 1,
-  "seed": 1207399824
+  "variant": 2,
+  "seed": 333979236,
+  "utmos": 2.5725607872009277
  },
  {
   "id": "1.10#6",
   "role": "D",
   "file": "s1_10_06.wav",
   "text": "Chính Hiệu ứng Hào quang về một người đàn ông hiền lành, trí thức đã khiến lực lượng chức năng không tiến hành khám xét sâu bên trong garage.",
-  "asr": "Hãy nhẹ ứng hậu quan về một người đàn ông hiện lạnh.  Trí thức đã khiến lực lượng chiếc năng không tính hành cám sách sâu bên trong cả rách.",
-  "cer": 0.2158273381294964,
-  "f0": 90.56603773584905,
-  "variant": 0,
-  "seed": 1622321240
+  "asr": "Hữu ứng hào quan về một người đàn ông Hình Lan.  Chí thức đã kính lực lượng chức năng không tính hạnh cảm xét sầu bên trong garage.",
+  "cer": 0.2014388489208633,
+  "f0": 88.88888888888889,
+  "variant": 2,
+  "seed": 2583458083,
+  "utmos": 2.9052011966705322
  },
  {
   "id": "1.10#7",
@@ -448,18 +488,20 @@
   "cer": 0.17647058823529413,
   "f0": 88.88888888888889,
   "variant": 1,
-  "seed": 2045510552
+  "seed": 2045510552,
+  "utmos": 2.5944347381591797
  },
  {
   "id": "1.11#1",
   "role": "H",
   "file": "s1_11_01.wav",
   "text": "Natascha Kampusch bị đưa về thị trấn Strasshof, cách hiện trường bắt cóc hơn hai mươi lăm cây số về phía đông bắc Vienna.",
-  "asr": "Atasakaampus bị đưa về thị trấn Strashhove,  cắt hiện trường bắt cốc hơn 25 kỳ số,  dễ phía đồng bắt Viana.",
-  "cer": 0.19327731092436976,
-  "f0": 131.14754098360655,
-  "variant": 1,
-  "seed": 665071181
+  "asr": "Atasha Campus bị đưa về thì trấn Strashhoff,  các hình trường bắt cóc hơn 25 kỳ số dễ phía đông bắt vena.",
+  "cer": 0.16806722689075632,
+  "f0": 127.65957446808511,
+  "variant": 2,
+  "seed": 3289027374,
+  "utmos": 2.7430176734924316
  },
  {
   "id": "1.11#2",
@@ -470,7 +512,8 @@
   "cer": 0.14285714285714285,
   "f0": 126.98412698412699,
   "variant": 0,
-  "seed": 943583620
+  "seed": 943583620,
+  "utmos": 2.7101757526397705
  },
  {
   "id": "1.11#3",
@@ -481,7 +524,8 @@
   "cer": 0.1320754716981132,
   "f0": 114.28571428571429,
   "variant": 0,
-  "seed": 4233175957
+  "seed": 4233175957,
+  "utmos": 2.342374801635742
  },
  {
   "id": "1.11#4",
@@ -492,7 +536,8 @@
   "cer": 0.12396694214876033,
   "f0": 106.66666666666667,
   "variant": 0,
-  "seed": 582894216
+  "seed": 582894216,
+  "utmos": 2.227992534637451
  },
  {
   "id": "1.11#5",
@@ -503,29 +548,32 @@
   "cer": 0.07272727272727272,
   "f0": 132.23240847550238,
   "variant": 0,
-  "seed": 1519187227
+  "seed": 1519187227,
+  "utmos": 2.390720844268799
  },
  {
   "id": "2.02#1",
   "role": "H",
   "file": "s2_02_01.wav",
   "text": "Căn hầm giam giữ Natascha Kampusch là một công trình ngầm được tính toán cơ học tỉ mỉ đến từng chi tiết.",
-  "asr": "Họng Giang Dữ, Natasakaampus là một công trình ngầm được tính toán cơ học tỉ Mỹ đến tưởng chi tiết.",
-  "cer": 0.20388349514563106,
-  "f0": 135.59322033898306,
-  "variant": 0,
-  "seed": 2458814180
+  "asr": "Anh Hầm Giám giữ Natascha Campus là một công trình nằm được tính toán cơ học tỉ Mỹ đến từng kỳ tiết.",
+  "cer": 0.1262135922330097,
+  "f0": 119.40298507462687,
+  "variant": 2,
+  "seed": 4019850668,
+  "utmos": 2.5568463802337646
  },
  {
   "id": "2.02#2",
   "role": "H",
   "file": "s2_02_02.wav",
   "text": "Nó có diện tích vỏn vẹn chỉ khoảng năm mét vuông, với trần nhà thấp chưa đầy một mét tám.",
-  "asr": "hoặc có diễn tích dọn biện chỉ khoảng 5 mp buồn  với trần nhà thấp chưa đầy 1 mp tắm.",
-  "cer": 0.20689655172413793,
-  "f0": 126.3157894736842,
-  "variant": 0,
-  "seed": 1640507275
+  "asr": "Nó có diện tích vỏng viện chỉ khoảng 5 mét vùng, dưới trần nhà thấp chưa đầy 1 mét tảm.",
+  "cer": 0.09195402298850575,
+  "f0": 120.0,
+  "variant": 2,
+  "seed": 3501013942,
+  "utmos": 2.2366979122161865
  },
  {
   "id": "2.02#3",
@@ -536,7 +584,8 @@
   "cer": 0.09701492537313433,
   "f0": 131.86813186813185,
   "variant": 0,
-  "seed": 3524654571
+  "seed": 3524654571,
+  "utmos": 2.4192655086517334
  },
  {
   "id": "2.02#4",
@@ -547,7 +596,8 @@
   "cer": 0.09009009009009009,
   "f0": 127.65957446808511,
   "variant": 0,
-  "seed": 1127314493
+  "seed": 1127314493,
+  "utmos": 2.982396125793457
  },
  {
   "id": "2.02#5",
@@ -558,7 +608,8 @@
   "cer": 0.1111111111111111,
   "f0": 130.7911617961511,
   "variant": 0,
-  "seed": 1561678611
+  "seed": 1561678611,
+  "utmos": 2.1915454864501953
  },
  {
   "id": "2.02#6",
@@ -569,18 +620,20 @@
   "cer": 0.13821138211382114,
   "f0": 115.94202898550725,
   "variant": 1,
-  "seed": 2021801208
+  "seed": 2021801208,
+  "utmos": 2.624338388442993
  },
  {
   "id": "2.04#1",
   "role": "D",
   "file": "s2_04_01.wav",
   "text": "Về mặt hành vi học tội phạm, Wolfgang Priklopil đã thể hiện một Chữ ký tâm lý đặc trưng của những kẻ mang ảo tưởng kiểm soát toàn năng.",
-  "asr": "Mà Canby học tồi phạm,  Buvcang Bridge Lothpill đã thấy hiện 1  Chỉ ký Tâm Lý đặc trưng của những kẻ mang áo tưởng kiểm soát toàn năng.",
-  "cer": 0.21641791044776118,
-  "f0": 85.1063829787234,
-  "variant": 0,
-  "seed": 3827862498
+  "asr": "Cái mặt hành vi học tồi phạm, Bufgang Bridge Lộc biên đã thể hiện một chữ ký tầm lý đặt trừng của những kẻ mang áo tưởng kiểm soát còn năng.",
+  "cer": 0.1865671641791045,
+  "f0": 86.64259927797833,
+  "variant": 2,
+  "seed": 872362700,
+  "utmos": 2.9427337646484375
  },
  {
   "id": "2.04#2",
@@ -591,18 +644,20 @@
   "cer": 0.11666666666666667,
   "f0": 92.66409266409266,
   "variant": 1,
-  "seed": 2528806430
+  "seed": 2528806430,
+  "utmos": 3.3099026679992676
  },
  {
   "id": "2.04#3",
   "role": "D",
   "file": "s2_04_03.wav",
   "text": "Trong sáu tháng đầu tiên, hắn nhốt cô bé hoàn toàn trong bóng tối và sự im lặng tuyệt đối dưới lòng đất.",
-  "asr": "Ủm sao tháng đầu tiên hẳn nhúc cô bé hoàn toàn trong 4 tối  và sự im lặng tuyệt đối giữ lầm đất.",
-  "cer": 0.18627450980392157,
-  "f0": 89.55223880597015,
-  "variant": 0,
-  "seed": 3961429972
+  "asr": "Cũng xáo tháng đầu tiên, hắn nhốt cô bé hoàn toàn trong bóng tối  và sự im lặng tuyệt đối giữ lậm đất.",
+  "cer": 0.11764705882352941,
+  "f0": 95.80876494023904,
+  "variant": 2,
+  "seed": 233678715,
+  "utmos": 3.167856454849243
  },
  {
   "id": "2.04#4",
@@ -613,7 +668,8 @@
   "cer": 0.045871559633027525,
   "f0": 84.80565371024736,
   "variant": 1,
-  "seed": 1847243119
+  "seed": 1847243119,
+  "utmos": 3.1362524032592773
  },
  {
   "id": "2.04#5",
@@ -624,7 +680,8 @@
   "cer": 0.06796116504854369,
   "f0": 88.72488724887248,
   "variant": 0,
-  "seed": 1839972416
+  "seed": 1839972416,
+  "utmos": 2.8466763496398926
  },
  {
   "id": "2.04#6",
@@ -635,7 +692,8 @@
   "cer": 0.1282051282051282,
   "f0": 85.71428571428571,
   "variant": 0,
-  "seed": 2445016891
+  "seed": 2445016891,
+  "utmos": 2.8442461490631104
  },
  {
   "id": "2.04#7",
@@ -646,7 +704,8 @@
   "cer": 0.15671641791044777,
   "f0": 85.56176919166242,
   "variant": 0,
-  "seed": 73639260
+  "seed": 73639260,
+  "utmos": 2.8869102001190186
  },
  {
   "id": "2.04#8",
@@ -657,7 +716,8 @@
   "cer": 0.12056737588652482,
   "f0": 82.75862068965517,
   "variant": 1,
-  "seed": 1224938122
+  "seed": 1224938122,
+  "utmos": 3.1077890396118164
  },
  {
   "id": "2.04#9",
@@ -668,7 +728,8 @@
   "cer": 0.12396694214876033,
   "f0": 87.91208791208791,
   "variant": 0,
-  "seed": 585300506
+  "seed": 585300506,
+  "utmos": 2.840529203414917
  },
  {
   "id": "2.04#10",
@@ -679,7 +740,8 @@
   "cer": 0.14728682170542637,
   "f0": 83.04498269896193,
   "variant": 0,
-  "seed": 3820816982
+  "seed": 3820816982,
+  "utmos": 2.7224748134613037
  },
  {
   "id": "2.05#1",
@@ -690,7 +752,8 @@
   "cer": 0.1292517006802721,
   "f0": 105.96078125609138,
   "variant": 0,
-  "seed": 4212043259
+  "seed": 4212043259,
+  "utmos": 2.7330729961395264
  },
  {
   "id": "2.05#2",
@@ -701,7 +764,8 @@
   "cer": 0.125,
   "f0": 111.11111111111111,
   "variant": 1,
-  "seed": 796365742
+  "seed": 796365742,
+  "utmos": 2.5933210849761963
  },
  {
   "id": "2.05#3",
@@ -712,7 +776,8 @@
   "cer": 0.11811023622047244,
   "f0": 131.86813186813185,
   "variant": 0,
-  "seed": 322957561
+  "seed": 322957561,
+  "utmos": 2.351534843444824
  },
  {
   "id": "2.05#4",
@@ -723,7 +788,8 @@
   "cer": 0.08403361344537816,
   "f0": 117.36011477761836,
   "variant": 0,
-  "seed": 4079592679
+  "seed": 4079592679,
+  "utmos": 2.554504156112671
  },
  {
   "id": "2.05#5",
@@ -734,18 +800,20 @@
   "cer": 0.047619047619047616,
   "f0": 126.98412698412699,
   "variant": 0,
-  "seed": 388112608
+  "seed": 388112608,
+  "utmos": 2.575711250305176
  },
  {
   "id": "2.06#1",
   "role": "C",
   "file": "s2_06_01.wav",
   "text": "Dưới góc độ tâm lý học sang chấn, hiện tượng mà Natascha Kampusch trải qua thường bị dư luận ngộ nhận một cách sai lệch là Hội chứng Stockholm.",
-  "asr": "Ừ góc độ tâm lý học sang chấn, hiện tưởng Manata Sakaampus trải qua cường bị dư luận ngộ nhận 1 cách sai lịch là hội chính stoc hôm.",
-  "cer": 0.15492957746478872,
-  "f0": 205.12820512820514,
-  "variant": 1,
-  "seed": 4079637492
+  "asr": "Cứ góc độ tâm lý học sang chấn, hiện tưởng Mà Nà Tát Sa Campus trải qua thường bị dư luận ngổ nhận một cách sai lịch là hội chính Stockholm.",
+  "cer": 0.1267605633802817,
+  "f0": 201.68067226890756,
+  "variant": 2,
+  "seed": 2098197641,
+  "utmos": 2.5163381099700928
  },
  {
   "id": "2.06#2",
@@ -756,7 +824,8 @@
   "cer": 0.12121212121212122,
   "f0": 200.0,
   "variant": 0,
-  "seed": 835200964
+  "seed": 835200964,
+  "utmos": 2.0872962474823
  },
  {
   "id": "2.06#3",
@@ -767,7 +836,8 @@
   "cer": 0.1032258064516129,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 3239209603
+  "seed": 3239209603,
+  "utmos": 2.1329245567321777
  },
  {
   "id": "2.06#4",
@@ -778,18 +848,20 @@
   "cer": 0.11904761904761904,
   "f0": 210.52631578947367,
   "variant": 1,
-  "seed": 3992204991
+  "seed": 3992204991,
+  "utmos": 2.413963794708252
  },
  {
   "id": "2.06#5",
   "role": "C",
   "file": "s2_06_05.wav",
   "text": "Ở ngăn thứ nhất, cô bé thể hiện sự ngoan ngoãn tuyệt đối, phục tùng mọi mệnh lệnh của Priklopil để làm dịu cơn thịnh nộ bạo lực của hắn.",
-  "asr": "ở ngang thứ nhất, cô bé thể hiện sự quan quản tuyệt đối,  phục tùng mọi mệnh lệnh của Crick-Lopio để làm diệu cân thành nộ bảo luật của Hắn.",
-  "cer": 0.15789473684210525,
-  "f0": 202.53525138869105,
-  "variant": 0,
-  "seed": 3315437366
+  "asr": "ngăn thứ nhất, cô bé thể hiện sự ngoan quãn tuyệt đối,  phục tục mọi mệnh lệnh của Pric Loppil để làm diệu cơn thình nộ bảo luật của hắn.",
+  "cer": 0.13533834586466165,
+  "f0": 200.0,
+  "variant": 3,
+  "seed": 3261903183,
+  "utmos": 2.8148062229156494
  },
  {
   "id": "2.06#6",
@@ -800,7 +872,8 @@
   "cer": 0.046153846153846156,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 839349963
+  "seed": 839349963,
+  "utmos": 2.5073294639587402
  },
  {
   "id": "2.06#7",
@@ -811,7 +884,8 @@
   "cer": 0.11926605504587157,
   "f0": 206.89655172413794,
   "variant": 0,
-  "seed": 702193968
+  "seed": 702193968,
+  "utmos": 2.5358726978302
  },
  {
   "id": "2.06#8",
@@ -822,7 +896,8 @@
   "cer": 0.08870967741935484,
   "f0": 201.68067226890756,
   "variant": 0,
-  "seed": 173453838
+  "seed": 173453838,
+  "utmos": 2.3905093669891357
  },
  {
   "id": "2.06#9",
@@ -833,7 +908,8 @@
   "cer": 0.1076923076923077,
   "f0": 200.0,
   "variant": 0,
-  "seed": 2980025475
+  "seed": 2980025475,
+  "utmos": 1.7770006656646729
  },
  {
   "id": "2.06#10",
@@ -844,7 +920,8 @@
   "cer": 0.1452991452991453,
   "f0": 200.0,
   "variant": 0,
-  "seed": 425527785
+  "seed": 425527785,
+  "utmos": 2.374256134033203
  },
  {
   "id": "2.06#11",
@@ -855,7 +932,8 @@
   "cer": 0.06293706293706294,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 556738802
+  "seed": 556738802,
+  "utmos": 3.021559238433838
  },
  {
   "id": "2.06#12",
@@ -866,7 +944,8 @@
   "cer": 0.1391304347826087,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 770251808
+  "seed": 770251808,
+  "utmos": 2.2427587509155273
  },
  {
   "id": "2.07#1",
@@ -877,7 +956,8 @@
   "cer": 0.09900990099009901,
   "f0": 125.0,
   "variant": 1,
-  "seed": 2249937123
+  "seed": 2249937123,
+  "utmos": 2.538861036300659
  },
  {
   "id": "2.07#2",
@@ -888,29 +968,32 @@
   "cer": 0.1276595744680851,
   "f0": 115.94202898550725,
   "variant": 0,
-  "seed": 2756078726
+  "seed": 2756078726,
+  "utmos": 2.864652395248413
  },
  {
   "id": "2.07#3",
   "role": "H",
   "file": "s2_07_03.wav",
   "text": "Hắn cho phép cô bước lên nhà trên vào ban ngày để làm việc nhà, dọn dẹp phòng khách và chăm sóc cây cối.",
-  "asr": "Đãn cho phép cố bước lên nhà tên giáo băng ngày để làm việc nhà, giọng dẹp phòng khách và chăm sóc kỳ cuối.",
-  "cer": 0.1568627450980392,
-  "f0": 114.83253588516746,
-  "variant": 1,
-  "seed": 1083112653
+  "asr": "Đó lắm cho phép cố bước lên nhà trên, dào băng ngày để làm việc nhà.  Dổn dịch phòng khách và chăm sóc cây cối.",
+  "cer": 0.12745098039215685,
+  "f0": 116.50485436893204,
+  "variant": 2,
+  "seed": 446955862,
+  "utmos": 2.227083683013916
  },
  {
   "id": "2.07#4",
   "role": "H",
   "file": "s2_07_04.wav",
   "text": "Tuy nhiên, mỗi buổi tối, Natascha vẫn bị áp giải xuống căn hầm bê tông và khóa chặt bằng nhiều lớp mật mã kiên cố.",
-  "asr": "Nhưng mỗi buổi tối, Natascha dẫn bị áp giải xuống căng hầm bé tông,  giả quá trạch bằng nhiều lớp mật mạ kinh cố.",
-  "cer": 0.21621621621621623,
-  "f0": 126.3157894736842,
-  "variant": 0,
-  "seed": 1567391335
+  "asr": "Nhưng, mỗi buổi tối, Natasya vẫn bị áp giải xuống căn Hàm B-Tong  và khóa chặt bằng nhiều lớp mật mạch chiên cố.",
+  "cer": 0.15315315315315314,
+  "f0": 121.21212121212122,
+  "variant": 3,
+  "seed": 1433214086,
+  "utmos": 2.559612989425659
  },
  {
   "id": "2.08#1",
@@ -921,7 +1004,8 @@
   "cer": 0.2,
   "f0": 91.95402298850574,
   "variant": 1,
-  "seed": 2094950010
+  "seed": 2094950010,
+  "utmos": 2.8827123641967773
  },
  {
   "id": "2.08#2",
@@ -932,7 +1016,8 @@
   "cer": 0.17073170731707318,
   "f0": 88.88888888888889,
   "variant": 1,
-  "seed": 2049807571
+  "seed": 2049807571,
+  "utmos": 3.047727584838867
  },
  {
   "id": "2.08#3",
@@ -943,7 +1028,8 @@
   "cer": 0.12244897959183673,
   "f0": 89.88764044943821,
   "variant": 1,
-  "seed": 2802264390
+  "seed": 2802264390,
+  "utmos": 2.8925845623016357
  },
  {
   "id": "2.08#4",
@@ -954,7 +1040,8 @@
   "cer": 0.12878787878787878,
   "f0": 84.21052631578948,
   "variant": 0,
-  "seed": 1994231996
+  "seed": 1994231996,
+  "utmos": 2.552713394165039
  },
  {
   "id": "2.08#5",
@@ -965,7 +1052,8 @@
   "cer": 0.11971830985915492,
   "f0": 85.71428571428571,
   "variant": 0,
-  "seed": 3040933132
+  "seed": 3040933132,
+  "utmos": 3.0283215045928955
  },
  {
   "id": "2.08#6",
@@ -976,7 +1064,8 @@
   "cer": 0.16129032258064516,
   "f0": 86.95652173913044,
   "variant": 1,
-  "seed": 3427337123
+  "seed": 3427337123,
+  "utmos": 3.123547315597534
  },
  {
   "id": "2.08#7",
@@ -987,7 +1076,8 @@
   "cer": 0.13559322033898305,
   "f0": 85.40925266903915,
   "variant": 1,
-  "seed": 2539356793
+  "seed": 2539356793,
+  "utmos": 2.7838804721832275
  },
  {
   "id": "2.09#1",
@@ -998,7 +1088,8 @@
   "cer": 0.11206896551724138,
   "f0": 110.34541073013995,
   "variant": 1,
-  "seed": 2584333076
+  "seed": 2584333076,
+  "utmos": 2.771514654159546
  },
  {
   "id": "2.09#2",
@@ -1009,7 +1100,8 @@
   "cer": 0.07608695652173914,
   "f0": 112.67605633802818,
   "variant": 0,
-  "seed": 3145498947
+  "seed": 3145498947,
+  "utmos": 2.657470226287842
  },
  {
   "id": "2.09#3",
@@ -1020,7 +1112,8 @@
   "cer": 0.12903225806451613,
   "f0": 129.72972972972974,
   "variant": 0,
-  "seed": 4197325729
+  "seed": 4197325729,
+  "utmos": 2.978450298309326
  },
  {
   "id": "2.09#4",
@@ -1031,7 +1124,8 @@
   "cer": 0.14728682170542637,
   "f0": 131.14754098360655,
   "variant": 0,
-  "seed": 337356892
+  "seed": 337356892,
+  "utmos": 2.3641483783721924
  },
  {
   "id": "2.10#1",
@@ -1042,7 +1136,8 @@
   "cer": 0.14414414414414414,
   "f0": 203.38983050847457,
   "variant": 1,
-  "seed": 2409167230
+  "seed": 2409167230,
+  "utmos": 2.480867624282837
  },
  {
   "id": "2.10#2",
@@ -1053,7 +1148,8 @@
   "cer": 0.050505050505050504,
   "f0": 206.89655172413794,
   "variant": 0,
-  "seed": 1296644368
+  "seed": 1296644368,
+  "utmos": 2.530125856399536
  },
  {
   "id": "2.10#3",
@@ -1064,18 +1160,20 @@
   "cer": 0.04424778761061947,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 3598234643
+  "seed": 3598234643,
+  "utmos": 2.4213650226593018
  },
  {
   "id": "2.10#4",
   "role": "C",
   "file": "s2_10_04.wav",
   "text": "Hiện tượng này tạo ra một sự bất lực tập nhiễm sâu sắc nhưng lại bị giằng xé bởi ý thức tự do âm ỉ cháy bỏng.",
-  "asr": "Tuyện này tạo ra một sự bất lực tập nhiễm sâu sắc,  nhưng lại bị dành xe bởi ý thức tự do âm ý chế bỏng.",
-  "cer": 0.1651376146788991,
-  "f0": 203.38983050847457,
-  "variant": 0,
-  "seed": 3590648326
+  "asr": "Cuyện tượng này tạo ra một sự bất lực tập nhiễm sâu sắc,  nhưng lại bị dành xe bởi ý thức từ do âm ý chế bổng.",
+  "cer": 0.11926605504587157,
+  "f0": 196.72131147540983,
+  "variant": 3,
+  "seed": 1297783137,
+  "utmos": 2.836923122406006
  },
  {
   "id": "2.10#5",
@@ -1086,7 +1184,8 @@
   "cer": 0.07575757575757576,
   "f0": 201.68067226890756,
   "variant": 0,
-  "seed": 3007108874
+  "seed": 3007108874,
+  "utmos": 2.6094970703125
  },
  {
   "id": "2.10#6",
@@ -1097,7 +1196,8 @@
   "cer": 0.06748466257668712,
   "f0": 212.38938053097345,
   "variant": 0,
-  "seed": 2925295201
+  "seed": 2925295201,
+  "utmos": 2.2156569957733154
  },
  {
   "id": "2.11#1",
@@ -1108,18 +1208,20 @@
   "cer": 0.1016949152542373,
   "f0": 126.3157894736842,
   "variant": 0,
-  "seed": 201482341
+  "seed": 201482341,
+  "utmos": 2.475831985473633
  },
  {
   "id": "2.11#2",
   "role": "H",
   "file": "s2_11_02.wav",
   "text": "Và rồi, khoảnh khắc định mệnh của sự giải thoát cuối cùng cũng xuất hiện vào một buổi trưa hè đầy nắng của năm hai nghìn không trăm lẻ sáu.",
-  "asr": "Bà Rồi, khoản hết đỉnh mở của sự giải thoát cuối cùng,  cũng xuất hiện giao một bũi trưa hẹn đầy nắng của năm 2000 không trong lẽ sấu.",
-  "cer": 0.15328467153284672,
-  "f0": 109.84039210757823,
-  "variant": 1,
-  "seed": 1202282745
+  "asr": "Arroy, khoảng hát định mở của sự giải thoát cuối cùng cũng xuất hiện vào một buổi trưa hệ đầy nắng của năm 2000 không trong lẽ xấu.",
+  "cer": 0.1386861313868613,
+  "f0": 109.0909090909091,
+  "variant": 2,
+  "seed": 2398173874,
+  "utmos": 2.943950891494751
  },
  {
   "id": "2.11#3",
@@ -1130,18 +1232,20 @@
   "cer": 0.12048192771084337,
   "f0": 108.5972850678733,
   "variant": 0,
-  "seed": 2939460441
+  "seed": 2939460441,
+  "utmos": 2.424922466278076
  },
  {
   "id": "3.02#1",
   "role": "H",
   "file": "s3_02_01.wav",
   "text": "Bước sang năm hai nghìn không trăm lẻ sáu, Natascha Kampusch đã tròn mười tám tuổi, mang vóc dáng của một thiếu nữ nhưng thể lực suy kiệt trầm trọng vì thiếu ánh sáng mặt trời.",
-  "asr": "Cũng lúc sang 52.060 lẽ sau, Natasacampus đã tròn 18 tủy,  mang vốc gián của một thiếu nữ nhưng thể lực suy kịt trầm trọng  vì thiếu án sáng mặt trời.",
-  "cer": 0.21965317919075145,
-  "f0": 131.86813186813185,
-  "variant": 0,
-  "seed": 2771943055
+  "asr": "Cước sang năm 2002 không trăm lẽ xấu, Natascha Campus đã tròn 18 tủy,  mang vốt gián của một thiếu nữ, nhưng thấy lực suy kịt trầm trọng,  vì thiếu án sáng mặt trời.",
+  "cer": 0.20809248554913296,
+  "f0": 124.35233160621762,
+  "variant": 2,
+  "seed": 3773474107,
+  "utmos": 2.2977659702301025
  },
  {
   "id": "3.02#2",
@@ -1152,7 +1256,8 @@
   "cer": 0.1347517730496454,
   "f0": 131.14754098360655,
   "variant": 1,
-  "seed": 4185830854
+  "seed": 4185830854,
+  "utmos": 2.4705190658569336
  },
  {
   "id": "3.02#3",
@@ -1163,7 +1268,8 @@
   "cer": 0.10071942446043165,
   "f0": 119.10743313137284,
   "variant": 0,
-  "seed": 357355345
+  "seed": 357355345,
+  "utmos": 3.061143636703491
  },
  {
   "id": "3.02#4",
@@ -1174,18 +1280,20 @@
   "cer": 0.1320754716981132,
   "f0": 110.34541073013995,
   "variant": 0,
-  "seed": 3136341249
+  "seed": 3136341249,
+  "utmos": 2.559901714324951
  },
  {
   "id": "3.04#1",
   "role": "H",
   "file": "s3_04_01.wav",
   "text": "Buổi trưa ngày hai mươi ba tháng tám năm hai nghìn không trăm lẻ sáu, trời nắng gắt tại thị trấn Strasshof an der Nordbahn.",
-  "asr": "Whitcher ngày 23-8, 52.016, trời nắng gắc tại thì trấn Strashoff Under Noteboard.",
-  "cer": 0.2644628099173554,
-  "f0": 129.72972972972974,
-  "variant": 0,
-  "seed": 1283006562
+  "asr": "Bối trưa ngày 23-8,52.016, trời nắng gác tại thị trứng Strashoff Under-Northban.",
+  "cer": 0.21487603305785125,
+  "f0": 134.0782122905028,
+  "variant": 3,
+  "seed": 656423407,
+  "utmos": 2.5607762336730957
  },
  {
   "id": "3.04#2",
@@ -1196,7 +1304,8 @@
   "cer": 0.20754716981132076,
   "f0": 116.50485436893204,
   "variant": 1,
-  "seed": 1974905418
+  "seed": 1974905418,
+  "utmos": 2.5379767417907715
  },
  {
   "id": "3.04#3",
@@ -1207,7 +1316,8 @@
   "cer": 0.11403508771929824,
   "f0": 131.14754098360655,
   "variant": 1,
-  "seed": 772734101
+  "seed": 772734101,
+  "utmos": 2.4963295459747314
  },
  {
   "id": "3.04#4",
@@ -1218,18 +1328,20 @@
   "cer": 0.14782608695652175,
   "f0": 132.59668508287294,
   "variant": 0,
-  "seed": 776215269
+  "seed": 776215269,
+  "utmos": 2.564512252807617
  },
  {
   "id": "3.05#1",
   "role": "D",
   "file": "s3_05_01.wav",
   "text": "Đúng mười hai giờ năm mươi ba phút trưa hôm ấy, chiếc điện thoại di động trong túi quần của Wolfgang Priklopil bất ngờ đổ chuông reo vang.",
-  "asr": "cũng 12 giờ 53 phục trừ hò máy, chức điện thoại dì động trong thức quần của buộc cần  Prick Lothpieu bất ngờ đối chung trào vang.",
-  "cer": 0.25735294117647056,
-  "f0": 81.91126279863481,
-  "variant": 1,
-  "seed": 2482030111
+  "asr": "Túng 12 giờ 53 phút chưa hờ mấy, chức điện thoại dị động trong tối quần của Guofcan, Rick Loppio, bất ngờ đấu trung treo văn.",
+  "cer": 0.20588235294117646,
+  "f0": 85.40925266903915,
+  "variant": 2,
+  "seed": 3993446639,
+  "utmos": 2.841534376144409
  },
  {
   "id": "3.05#2",
@@ -1240,7 +1352,8 @@
   "cer": 0.10743801652892562,
   "f0": 90.22556390977444,
   "variant": 0,
-  "seed": 2146732194
+  "seed": 2146732194,
+  "utmos": 2.8924951553344727
  },
  {
   "id": "3.05#3",
@@ -1251,7 +1364,8 @@
   "cer": 0.12307692307692308,
   "f0": 87.27272727272727,
   "variant": 0,
-  "seed": 3586597416
+  "seed": 3586597416,
+  "utmos": 3.119340181350708
  },
  {
   "id": "3.05#4",
@@ -1262,18 +1376,20 @@
   "cer": 0.13,
   "f0": 87.91208791208791,
   "variant": 1,
-  "seed": 1893491254
+  "seed": 1893491254,
+  "utmos": 3.09116792678833
  },
  {
   "id": "3.05#5",
   "role": "D",
   "file": "s3_05_05.wav",
   "text": "Đó là một khoảnh khắc sơ hở hiếm hoi kéo dài chỉ trong vòng chưa đầy ba mươi giây trong suốt tám năm kiểm soát tuyệt đối.",
-  "asr": "đó là một quán khác sơ hợi hím hồi,  cáo dài chỉ trong vòng chứ đầy 30 dày,  trong sút 8 năm kiểm soát tuyệt đối.",
-  "cer": 0.16666666666666666,
+  "asr": "đó là một quán khác sơ hở hiếm hồi.  Kéo dài chỉ trông vòng chưa đầy 30 dây,  trong suốt 8 năm kiểm soát tuyệt đối.",
+  "cer": 0.08333333333333333,
   "f0": 84.21052631578948,
-  "variant": 0,
-  "seed": 1209984167
+  "variant": 3,
+  "seed": 2371329569,
+  "utmos": 2.929569721221924
  },
  {
   "id": "3.05#6",
@@ -1284,7 +1400,8 @@
   "cer": 0.16666666666666666,
   "f0": 89.21933085501858,
   "variant": 0,
-  "seed": 1048537028
+  "seed": 1048537028,
+  "utmos": 2.5870606899261475
  },
  {
   "id": "3.05#7",
@@ -1295,29 +1412,32 @@
   "cer": 0.14285714285714285,
   "f0": 89.21933085501858,
   "variant": 0,
-  "seed": 3911904675
+  "seed": 3911904675,
+  "utmos": 3.2042040824890137
  },
  {
   "id": "3.06#1",
   "role": "H",
   "file": "s3_06_01.wav",
   "text": "Trong khoảnh khắc sinh tử ấy, toàn bộ hệ thống thần kinh của Natascha Kampusch như bùng nổ trước tín hiệu sinh tồn nguyên thủy.",
-  "asr": "Còn quán khác sinh tự ấy, toàn bộ hệ thống thầm cân của Natasakaampus như bộ nổ trước tính hiểu sinh tồn nguyên thủy.",
-  "cer": 0.208,
-  "f0": 126.3157894736842,
-  "variant": 1,
-  "seed": 1089726233
+  "asr": "quản khách sinh tự ấy, toàn bộ hệ thống thần kinh của Natasha campus như bùng nổ trước tính hiệu sinh tồn quên thủy.",
+  "cer": 0.168,
+  "f0": 135.59322033898306,
+  "variant": 2,
+  "seed": 3427631209,
+  "utmos": 2.736741781234741
  },
  {
   "id": "3.06#2",
   "role": "H",
   "file": "s3_06_02.wav",
   "text": "Cô bé không hề do dự, không hề nhìn lại phía sau mà lập tức buông chiếc vòi hút bụi đang chạy rền rĩ xuống bãi cỏ.",
-  "asr": "Cũng bé không hệ goi dự, không hệ nhìn lại phía sau mà lập tức buôn chiếc giỏi hút buổi đang chạy trên rĩ xuống bảy cỏ.",
-  "cer": 0.15178571428571427,
-  "f0": 111.62790697674419,
-  "variant": 1,
-  "seed": 3081122565
+  "asr": "Cũng bé không hề do dự, không hề nhìn lại phía sau,  mà lập tức buông chiếc giỏi hút bụi đang trả trên rĩ xuống bãi có.",
+  "cer": 0.11607142857142858,
+  "f0": 114.02004152748938,
+  "variant": 2,
+  "seed": 2062261302,
+  "utmos": 2.150803327560425
  },
  {
   "id": "3.06#3",
@@ -1328,18 +1448,20 @@
   "cer": 0.19491525423728814,
   "f0": 125.6544502617801,
   "variant": 1,
-  "seed": 212129698
+  "seed": 212129698,
+  "utmos": 2.527439832687378
  },
  {
   "id": "3.06#4",
   "role": "H",
   "file": "s3_06_04.wav",
   "text": "Một cuộc đào thoát nghẹt thở chống lại tử thần chính thức bắt đầu giữa trưa hè tĩnh lặng.",
-  "asr": "của cuộc đau thoát nạt thở, trong lại tử thần chính thức bắt đầu dưới trưa hẹt tính lặng.",
-  "cer": 0.20454545454545456,
-  "f0": 111.11111111111111,
-  "variant": 0,
-  "seed": 701497115
+  "asr": "Oc cuộc đau thoát nghệ thử, trong lại tử thần, chính thức bắt đầu dưới trưa hệ tỉnh lặng.",
+  "cer": 0.19318181818181818,
+  "f0": 109.58904109589041,
+  "variant": 2,
+  "seed": 1069590134,
+  "utmos": 2.2679617404937744
  },
  {
   "id": "3.07#1",
@@ -1350,7 +1472,8 @@
   "cer": 0.10619469026548672,
   "f0": 201.68067226890756,
   "variant": 1,
-  "seed": 849876793
+  "seed": 849876793,
+  "utmos": 2.3549795150756836
  },
  {
   "id": "3.07#2",
@@ -1361,7 +1484,8 @@
   "cer": 0.08461538461538462,
   "f0": 200.84033613445376,
   "variant": 0,
-  "seed": 3691017105
+  "seed": 3691017105,
+  "utmos": 2.3318161964416504
  },
  {
   "id": "3.07#3",
@@ -1372,18 +1496,20 @@
   "cer": 0.04,
   "f0": 216.21621621621622,
   "variant": 0,
-  "seed": 1324654007
+  "seed": 1324654007,
+  "utmos": 2.0372843742370605
  },
  {
   "id": "3.07#4",
   "role": "C",
   "file": "s3_07_04.wav",
   "text": "Não bộ của cô đã vượt qua rào cản của nỗi sợ hãi tê liệt về những lời đe dọa cài bom hay bắn súng mà Priklopil đã gieo rắc suốt tám năm.",
-  "asr": "áo bộ của cô đã vượt qua rau cánh của nỗi sợ hãi tên liệt  về những lời đê do à cài bom hay bánh súng mà pre-clo-têu đã dâu rắc xuất 8 năm.",
-  "cer": 0.18518518518518517,
+  "asr": "áo bộ của cô đã vượt qua rau cánh của nổi sợ hãi tê liệt  về những lời đe do à cài bom hay bánh súng mà pricklopian đã dêu rất xuất 8 năm.",
+  "cer": 0.16296296296296298,
   "f0": 206.89655172413794,
-  "variant": 1,
-  "seed": 3691432515
+  "variant": 2,
+  "seed": 4148202599,
+  "utmos": 1.9186066389083862
  },
  {
   "id": "3.07#5",
@@ -1394,7 +1520,8 @@
   "cer": 0.021739130434782608,
   "f0": 214.28571428571428,
   "variant": 0,
-  "seed": 1981828404
+  "seed": 1981828404,
+  "utmos": 2.127728223800659
  },
  {
   "id": "3.07#6",
@@ -1405,7 +1532,8 @@
   "cer": 0.088,
   "f0": 201.68067226890756,
   "variant": 1,
-  "seed": 4258178024
+  "seed": 4258178024,
+  "utmos": 2.3824422359466553
  },
  {
   "id": "3.07#7",
@@ -1416,7 +1544,8 @@
   "cer": 0.09473684210526316,
   "f0": 222.22222222222223,
   "variant": 0,
-  "seed": 1145919207
+  "seed": 1145919207,
+  "utmos": 2.6352367401123047
  },
  {
   "id": "3.07#8",
@@ -1427,18 +1556,20 @@
   "cer": 0.09821428571428571,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 2266441538
+  "seed": 2266441538,
+  "utmos": 2.86563777923584
  },
  {
   "id": "3.07#9",
   "role": "C",
   "file": "s3_07_09.wav",
   "text": "Hành vi đào thoát này đập tan hoàn toàn luận điệu ngụy biện cho rằng nạn nhân đồng thuận hay cam chịu số phận giam cầm.",
-  "asr": "Vì đau thoát này đập tăng hoàn toàn lũi điều nguy biển cho rằng, nạn nhân đồng thượng hay căm triệu số phẩm dân cầm.",
-  "cer": 0.2542372881355932,
+  "asr": "Anh vì đau thoát này đập tăng hoang toàn luận điều nguy biện cho rằng nẵng nhân đồng thượng hay căm triệu số phẩm giám cầm.",
+  "cer": 0.2033898305084746,
   "f0": 188.9763779527559,
-  "variant": 0,
-  "seed": 1934274082
+  "variant": 3,
+  "seed": 4257731325,
+  "utmos": 2.4158287048339844
  },
  {
   "id": "3.07#10",
@@ -1449,7 +1580,8 @@
   "cer": 0.0603448275862069,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 1435450856
+  "seed": 1435450856,
+  "utmos": 2.3925621509552
  },
  {
   "id": "3.07#11",
@@ -1460,51 +1592,56 @@
   "cer": 0.09375,
   "f0": 205.12820512820514,
   "variant": 0,
-  "seed": 4225015271
+  "seed": 4225015271,
+  "utmos": 2.2949962615966797
  },
  {
   "id": "3.08#1",
   "role": "H",
   "file": "s3_08_01.wav",
   "text": "Natascha chạy thục mạng qua những khu vườn tiếp giáp, nhảy qua các hàng rào gỗ ngăn cách giữa các ngôi nhà ngoại ô.",
-  "asr": "Ataxa chạy thuộc mạng, qua những khu vườn tiếp giáp, dễ qua các hạm rào gỗ năng cất giữa các nô nhà ngoài ô.",
-  "cer": 0.18584070796460178,
-  "f0": 116.50485436893204,
-  "variant": 0,
-  "seed": 1916756973
+  "asr": "Nà Tát Sa chạy Thục Mạng, qua những khu vường tiếp giáp,  nhễ qua các hàng rào gỗ ngăn cách giữa các ngôi nhà ngoài ô.",
+  "cer": 0.08849557522123894,
+  "f0": 112.14953271028037,
+  "variant": 2,
+  "seed": 2125504508,
+  "utmos": 2.4934353828430176
  },
  {
   "id": "3.08#2",
   "role": "H",
   "file": "s3_08_02.wav",
   "text": "Cô gái kiệt sức, nhịp thở đứt quãng, tim đập như muốn vỡ tung lồng ngực khi nhìn thấy một ngôi nhà cách đó vài trăm mét.",
-  "asr": "OGAI KIEG SID, Nhịch Thở Đức Quảng, tiêm đậm như muốn vỡ tôn lòng ngực khi nhìn thấy một ngôi nhà cách đó dài trăm mẹ.",
-  "cer": 0.17094017094017094,
-  "f0": 131.14754098360655,
-  "variant": 1,
-  "seed": 3849498876
+  "asr": "U gái kia sức.  Nhịt thở đất quản, tiên đập như muốn vỡ tôn lòng ngực khi nhìn thấy một ngôi nhà cách đó đại trăm mẹ.",
+  "cer": 0.1452991452991453,
+  "f0": 126.6499582289056,
+  "variant": 2,
+  "seed": 2746871751,
+  "utmos": 2.482043981552124
  },
  {
   "id": "3.08#3",
   "role": "H",
   "file": "s3_08_03.wav",
   "text": "Tại khu vườn số sáu đường Heinestrasse, một người phụ nữ lớn tuổi đang cặm cụi chăm sóc những luống hoa ven lối đi.",
-  "asr": "ãy khu vừng số 6 đường 2NZ Traser.  Một người phụ nữ lớn tủy đang cảm cộ ý chăm sóc những lũng hoa vên lối đi.",
-  "cer": 0.17699115044247787,
-  "f0": 129.03225806451613,
-  "variant": 1,
-  "seed": 1466681384
+  "asr": "tại khu vườn số 6 đường Hainest Trudse.  Một người phụ nữ lớn tủy đang cảm cộy chăm sóc những lũng hòa vang nối đi.",
+  "cer": 0.1415929203539823,
+  "f0": 134.0782122905028,
+  "variant": 3,
+  "seed": 1228169693,
+  "utmos": 2.479322910308838
  },
  {
   "id": "3.08#4",
   "role": "H",
   "file": "s3_08_04.wav",
   "text": "Natascha lao thẳng tới bên cửa sổ nhà bếp, gõ dồn dập vào mặt kính và cất lên tiếng kêu cứu thảm thiết.",
-  "asr": "Ataxa lao thẳng tới bên cửa sổ nhạc biết, gọi dồn nhập giao mặt kinh,  và cấp lên tiếng kêu cử thẳng thiết.",
-  "cer": 0.21782178217821782,
-  "f0": 137.93103448275863,
-  "variant": 1,
-  "seed": 1305523940
+  "asr": "Nathasalao thẳng tới bên cửa sổ nhà bếp,  lỗi dồn dập dào mặt kính và cấp lên tiếng kêu cướp thẳng thiết.",
+  "cer": 0.1485148514851485,
+  "f0": 136.36363636363637,
+  "variant": 2,
+  "seed": 4085325005,
+  "utmos": 2.453784942626953
  },
  {
   "id": "3.08#5",
@@ -1515,7 +1652,8 @@
   "cer": 0.13740458015267176,
   "f0": 126.3157894736842,
   "variant": 0,
-  "seed": 930604442
+  "seed": 930604442,
+  "utmos": 2.4446887969970703
  },
  {
   "id": "3.08#6",
@@ -1526,7 +1664,8 @@
   "cer": 0.10185185185185185,
   "f0": 109.0909090909091,
   "variant": 0,
-  "seed": 403952272
+  "seed": 403952272,
+  "utmos": 2.195281744003296
  },
  {
   "id": "3.08#7",
@@ -1537,7 +1676,8 @@
   "cer": 0.11607142857142858,
   "f0": 124.35233160621762,
   "variant": 1,
-  "seed": 832046312
+  "seed": 832046312,
+  "utmos": 2.078082799911499
  },
  {
   "id": "3.08#8",
@@ -1548,7 +1688,8 @@
   "cer": 0.11851851851851852,
   "f0": 109.0909090909091,
   "variant": 0,
-  "seed": 478842410
+  "seed": 478842410,
+  "utmos": 2.088076114654541
  },
  {
   "id": "3.09#1",
@@ -1559,7 +1700,8 @@
   "cer": 0.09523809523809523,
   "f0": 203.38983050847457,
   "variant": 0,
-  "seed": 317445919
+  "seed": 317445919,
+  "utmos": 2.5172808170318604
  },
  {
   "id": "3.09#2",
@@ -1570,7 +1712,8 @@
   "cer": 0.05185185185185185,
   "f0": 206.89655172413794,
   "variant": 0,
-  "seed": 267562532
+  "seed": 267562532,
+  "utmos": 1.9961862564086914
  },
  {
   "id": "3.09#3",
@@ -1581,7 +1724,8 @@
   "cer": 0.13636363636363635,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 1963955987
+  "seed": 1963955987,
+  "utmos": 1.6355576515197754
  },
  {
   "id": "3.09#4",
@@ -1592,7 +1736,8 @@
   "cer": 0.1016949152542373,
   "f0": 203.38983050847457,
   "variant": 0,
-  "seed": 2951521386
+  "seed": 2951521386,
+  "utmos": 1.991445541381836
  },
  {
   "id": "3.09#5",
@@ -1603,7 +1748,8 @@
   "cer": 0.07142857142857142,
   "f0": 201.68067226890756,
   "variant": 0,
-  "seed": 1341253761
+  "seed": 1341253761,
+  "utmos": 2.5884320735931396
  },
  {
   "id": "3.09#6",
@@ -1614,7 +1760,8 @@
   "cer": 0.12396694214876033,
   "f0": 212.38938053097345,
   "variant": 0,
-  "seed": 58244475
+  "seed": 58244475,
+  "utmos": 2.3089723587036133
  },
  {
   "id": "3.09#7",
@@ -1625,7 +1772,8 @@
   "cer": 0.14193548387096774,
   "f0": 212.38938053097345,
   "variant": 0,
-  "seed": 2192250559
+  "seed": 2192250559,
+  "utmos": 2.274491786956787
  },
  {
   "id": "3.09#8",
@@ -1636,18 +1784,20 @@
   "cer": 0.027777777777777776,
   "f0": 196.72131147540983,
   "variant": 0,
-  "seed": 3929445327
+  "seed": 3929445327,
+  "utmos": 2.655625343322754
  },
  {
   "id": "3.10#1",
   "role": "H",
   "file": "s3_10_01.wav",
   "text": "Bên ngoài khung cửa sổ, Natascha đứng run rẩy trong ánh nắng trưa hè chói chang, nước mắt giàn giụa trên đôi gò má hốc hác.",
-  "asr": "Nguyễn ngoài không cửa sổ, Natasya đứng rung rõi trong ăn nắng trưa hệ chói chân, nước mắt dành duệ trên đôi gò mã hốc hát.",
-  "cer": 0.2,
-  "f0": 135.59322033898306,
-  "variant": 1,
-  "seed": 1867754113
+  "asr": "từng ngoài không cửa sổ, Natasya đứng rung rủi trong Ấn nắng trưa hệ chói chân,  nước mắt dành dùa trên đôi gò mã hốc hát.",
+  "cer": 0.18333333333333332,
+  "f0": 130.43478260869566,
+  "variant": 3,
+  "seed": 3865254265,
+  "utmos": 2.6803202629089355
  },
  {
   "id": "3.10#2",
@@ -1658,7 +1808,8 @@
   "cer": 0.12396694214876033,
   "f0": 122.44897959183673,
   "variant": 0,
-  "seed": 1039328544
+  "seed": 1039328544,
+  "utmos": 2.680380344390869
  },
  {
   "id": "3.10#3",
@@ -1669,18 +1820,20 @@
   "cer": 0.05511811023622047,
   "f0": 134.8314606741573,
   "variant": 0,
-  "seed": 3166612380
+  "seed": 3166612380,
+  "utmos": 2.3147315979003906
  },
  {
   "id": "4.02#1",
   "role": "H",
   "file": "s4_02_01.wav",
   "text": "Chỉ vài giây sau khi kết thúc cuộc gọi điện thoại, Wolfgang Priklopil quay lại và nhận ra bãi cỏ trước sân đã hoàn toàn trống không.",
-  "asr": "và giây sau khi cất thúc cục gọi điểm thoại.  Wutland Bridge Lothpill quay lại dạ nhận ra bãi có trước sân đã hoàn toàn trống không.",
-  "cer": 0.2076923076923077,
-  "f0": 125.6544502617801,
-  "variant": 1,
-  "seed": 2581367683
+  "asr": "Thì vài dây, sau khi cất thúc cục ngồi điện thoại, Guisgan Pricklopew quay lại dạ nhận ra bài có trước sân đã hoàn toàn chống không.",
+  "cer": 0.18461538461538463,
+  "f0": 124.35233160621762,
+  "variant": 2,
+  "seed": 2904757879,
+  "utmos": 2.5555741786956787
  },
  {
   "id": "4.02#2",
@@ -1691,7 +1844,8 @@
   "cer": 0.15,
   "f0": 122.44897959183673,
   "variant": 0,
-  "seed": 3975817245
+  "seed": 3975817245,
+  "utmos": 2.216651678085327
  },
  {
   "id": "4.02#3",
@@ -1702,29 +1856,32 @@
   "cer": 0.08130081300813008,
   "f0": 135.59322033898306,
   "variant": 0,
-  "seed": 2441746170
+  "seed": 2441746170,
+  "utmos": 2.9403433799743652
  },
  {
   "id": "4.02#4",
   "role": "H",
   "file": "s4_02_04.wav",
   "text": "Cơn hoảng loạn tột độ lập tức nhấn chìm toàn bộ sự điên rồ và ngạo mạn mà hắn đã dày công xây dựng suốt tám năm qua.",
-  "asr": "tương hãng loạn tộc đồ, lập tích những chiền toàn bộ sự điên rồ, già nghảo mạng, mà hắn đã dày công xây dựng xúc 8 năm qua.",
-  "cer": 0.2,
-  "f0": 105.26315789473684,
-  "variant": 0,
-  "seed": 3724896955
+  "asr": "Tân Hoảng Loạn Tộc Độ lập tức nhấn kiện toàn bộ sự điên rộ,  dàng nghảo mạng mà hắn đã dày công xây dựng sốt 8 năm qua.",
+  "cer": 0.13043478260869565,
+  "f0": 107.14285714285714,
+  "variant": 3,
+  "seed": 2080495957,
+  "utmos": 2.6276309490203857
  },
  {
   "id": "4.02#5",
   "role": "H",
   "file": "s4_02_05.wav",
   "text": "Hắn hiểu rằng lâu đài bí mật dưới lòng đất đã sụp đổ, và công lý đang bủa vây quanh ngôi nhà số sáu mươi đường Heinestrasse.",
-  "asr": "Hẳn hiểu rằng lâu đại bí mật dưới lòng đất đã sợn nổ.  Giả công lý đang bộ vây quan môi nhà số 60 đường Hênh Esterhs.",
-  "cer": 0.1721311475409836,
-  "f0": 129.72972972972974,
-  "variant": 0,
-  "seed": 769033243
+  "asr": "Hẳn hiểu rằng lâu đại bí mật dưới lòng đất đã xuất đổ,  và công lý đang bố vây quan môi nhà số 60 đường 2M stresser.",
+  "cer": 0.13114754098360656,
+  "f0": 134.0782122905028,
+  "variant": 2,
+  "seed": 1748052835,
+  "utmos": 2.4504871368408203
  },
  {
   "id": "4.03#1",
@@ -1735,18 +1892,20 @@
   "cer": 0.19827586206896552,
   "f0": 84.50704225352112,
   "variant": 0,
-  "seed": 3668968260
+  "seed": 3668968260,
+  "utmos": 2.9475910663604736
  },
  {
   "id": "4.03#2",
   "role": "D",
   "file": "s4_03_02.wav",
   "text": "Hắn nhảy lên chiếc xe BMW và phóng thục mạng rời khỏi thị trấn Strasshof hướng về trung tâm thủ đô Vienna.",
-  "asr": "Ngày lên chích xe bềm nếp lù và pón thục mạng trời khỏi thị trấn Strassock, hướng về Trung Tâm Thủ Đô Biên nào.",
-  "cer": 0.26666666666666666,
-  "f0": 85.71428571428571,
-  "variant": 0,
-  "seed": 2548401271
+  "asr": "Hắn nghĩ lên chức xe BMW và pón thục mạng,  rồi có thì trấn Strashock,  hướng về Trung Tâm Thủ Đô Vien Nạ.",
+  "cer": 0.17142857142857143,
+  "f0": 84.21052631578948,
+  "variant": 3,
+  "seed": 2451710039,
+  "utmos": 3.0958352088928223
  },
  {
   "id": "4.03#3",
@@ -1757,29 +1916,32 @@
   "cer": 0.17391304347826086,
   "f0": 83.47851335656213,
   "variant": 1,
-  "seed": 2337269973
+  "seed": 2337269973,
+  "utmos": 3.143495559692383
  },
  {
   "id": "4.03#4",
   "role": "D",
   "file": "s4_03_04.wav",
   "text": "Hắn van nài Holzapfel đến đón hắn gấp tại một bãi đỗ xe trung tâm thương mại gần ga tàu điện ngầm Donauzentrum.",
-  "asr": "Bằng này ho sắp vệo, lến đóng hắn gấp tại 1 7 đổ xe tung tâm thương mại. Gần ga tàu liên ngầm, do now, Zen Trung.",
-  "cer": 0.2636363636363636,
-  "f0": 85.71428571428571,
-  "variant": 0,
-  "seed": 2737962949
+  "asr": "Đãng vàng này hôn giạp vô.  Đến đóng hăng gấp tại 1 bãi đấu xe Trung Tâm Thương Mại Gần Gá Tau Điện Năm.  Do no zentrum.",
+  "cer": 0.24545454545454545,
+  "f0": 84.21052631578948,
+  "variant": 2,
+  "seed": 1372991485,
+  "utmos": 2.9079463481903076
  },
  {
   "id": "4.03#5",
   "role": "D",
   "file": "s4_03_05.wav",
   "text": "Khi Holzapfel lái xe đến nơi, Priklopil xuất hiện trong trạng thái run rẩy bần bật, đồng tử giãn nở và mồ hôi nhễ nhại khắp người.",
-  "asr": "Khi Hoan Giap vèo lái xe đến nơi,  Prick Lột Pieu xuất hiện trong cảnh thái rung trảy, bần bật,  đồng tử dạng nở, và mồ hồi nhễ nhại cấp người.",
-  "cer": 0.2440944881889764,
-  "f0": 89.55223880597015,
-  "variant": 0,
-  "seed": 262824198
+  "asr": "Eho Zap vèo Lacea đến nơi,  Pricklopio xuất hiện trong trạng thái đun rễ bần bật,  đồng tử dán nở và mò hồi nhễ nhại các người.",
+  "cer": 0.2204724409448819,
+  "f0": 83.91608391608392,
+  "variant": 3,
+  "seed": 1270395868,
+  "utmos": 3.053940534591675
  },
  {
   "id": "4.03#6",
@@ -1790,18 +1952,20 @@
   "cer": 0.13829787234042554,
   "f0": 83.33333333333333,
   "variant": 1,
-  "seed": 685122884
+  "seed": 685122884,
+  "utmos": 3.0202245712280273
  },
  {
   "id": "4.03#7",
   "role": "D",
   "file": "s4_03_07.wav",
   "text": "Trong suốt nhiều giờ đồng hồ sau đó, Holzapfel đã chở Priklopil chạy lòng vòng qua những con phố đông đúc của Vienna.",
-  "asr": "Hôm sức nhiều giờ đồng hậu sau đó,  Hồ Sạp vỡ đẹp chở Prick Lúc biên,  chạy lòng vòng qua những công phố đồng đúc của BNA.",
-  "cer": 0.2956521739130435,
-  "f0": 82.1917808219178,
-  "variant": 1,
-  "seed": 508312606
+  "asr": "Phúc xuất nhiều giờ đồng hồ sâu đó,  hôn rắc phèo đất trở Priquelopin  trảy lòng vòng qua những con phố đồng đúc của vietn à.",
+  "cer": 0.28695652173913044,
+  "f0": 81.63265306122449,
+  "variant": 3,
+  "seed": 3593797569,
+  "utmos": 2.835439682006836
  },
  {
   "id": "4.03#8",
@@ -1812,7 +1976,8 @@
   "cer": 0.1864406779661017,
   "f0": 89.88764044943821,
   "variant": 1,
-  "seed": 3358993935
+  "seed": 3358993935,
+  "utmos": 2.7361676692962646
  },
  {
   "id": "4.03#9",
@@ -1823,7 +1988,8 @@
   "cer": 0.06766917293233082,
   "f0": 84.80565371024736,
   "variant": 0,
-  "seed": 3742091162
+  "seed": 3742091162,
+  "utmos": 3.0005686283111572
  },
  {
   "id": "4.04#1",
@@ -1834,7 +2000,8 @@
   "cer": 0.13333333333333333,
   "f0": 121.21212121212122,
   "variant": 0,
-  "seed": 2217088401
+  "seed": 2217088401,
+  "utmos": 2.4262027740478516
  },
  {
   "id": "4.04#2",
@@ -1845,7 +2012,8 @@
   "cer": 0.09090909090909091,
   "f0": 112.14953271028037,
   "variant": 1,
-  "seed": 1711272140
+  "seed": 1711272140,
+  "utmos": 2.584686756134033
  },
  {
   "id": "4.04#3",
@@ -1856,7 +2024,8 @@
   "cer": 0.15517241379310345,
   "f0": 119.40298507462687,
   "variant": 1,
-  "seed": 3174836373
+  "seed": 3174836373,
+  "utmos": 2.3415257930755615
  },
  {
   "id": "4.04#4",
@@ -1867,7 +2036,8 @@
   "cer": 0.13013698630136986,
   "f0": 132.59668508287294,
   "variant": 1,
-  "seed": 2635548443
+  "seed": 2635548443,
+  "utmos": 2.4954588413238525
  },
  {
   "id": "4.04#5",
@@ -1878,7 +2048,8 @@
   "cer": 0.13636363636363635,
   "f0": 126.3157894736842,
   "variant": 1,
-  "seed": 2733506186
+  "seed": 2733506186,
+  "utmos": 2.4728212356567383
  },
  {
   "id": "4.05#1",
@@ -1889,7 +2060,8 @@
   "cer": 0.06578947368421052,
   "f0": 285.7142857142857,
   "variant": 0,
-  "seed": 1930614742
+  "seed": 1930614742,
+  "utmos": 3.73163104057312
  },
  {
   "id": "4.05#2",
@@ -1900,7 +2072,8 @@
   "cer": 0.09401709401709402,
   "f0": 280.71135430916553,
   "variant": 0,
-  "seed": 4135387832
+  "seed": 4135387832,
+  "utmos": 2.864372491836548
  },
  {
   "id": "4.05#3",
@@ -1911,7 +2084,8 @@
   "cer": 0.04964539007092199,
   "f0": 289.1566265060241,
   "variant": 0,
-  "seed": 286752515
+  "seed": 286752515,
+  "utmos": 2.688467025756836
  },
  {
   "id": "4.05#4",
@@ -1922,7 +2096,8 @@
   "cer": 0.08396946564885496,
   "f0": 292.6829268292683,
   "variant": 0,
-  "seed": 2650697841
+  "seed": 2650697841,
+  "utmos": 2.9366471767425537
  },
  {
   "id": "4.05#5",
@@ -1933,7 +2108,8 @@
   "cer": 0.043859649122807015,
   "f0": 282.3529411764706,
   "variant": 0,
-  "seed": 4184327093
+  "seed": 4184327093,
+  "utmos": 3.2683539390563965
  },
  {
   "id": "4.05#6",
@@ -1944,7 +2120,8 @@
   "cer": 0.04,
   "f0": 307.6923076923077,
   "variant": 0,
-  "seed": 3736950401
+  "seed": 3736950401,
+  "utmos": 3.35032320022583
  },
  {
   "id": "4.05#7",
@@ -1955,7 +2132,8 @@
   "cer": 0.09900990099009901,
   "f0": 292.6829268292683,
   "variant": 0,
-  "seed": 508972391
+  "seed": 508972391,
+  "utmos": 3.0161049365997314
  },
  {
   "id": "4.05#8",
@@ -1966,7 +2144,8 @@
   "cer": 0.014184397163120567,
   "f0": 289.1566265060241,
   "variant": 0,
-  "seed": 2354032620
+  "seed": 2354032620,
+  "utmos": 3.1600937843322754
  },
  {
   "id": "4.07#1",
@@ -1977,7 +2156,8 @@
   "cer": 0.14516129032258066,
   "f0": 128.3422459893048,
   "variant": 0,
-  "seed": 1200681237
+  "seed": 1200681237,
+  "utmos": 2.624971628189087
  },
  {
   "id": "4.07#2",
@@ -1988,7 +2168,8 @@
   "cer": 0.13675213675213677,
   "f0": 115.94202898550725,
   "variant": 0,
-  "seed": 204924667
+  "seed": 204924667,
+  "utmos": 2.4200093746185303
  },
  {
   "id": "4.07#3",
@@ -1999,18 +2180,20 @@
   "cer": 0.12295081967213115,
   "f0": 126.3157894736842,
   "variant": 1,
-  "seed": 3242560814
+  "seed": 3242560814,
+  "utmos": 2.1369733810424805
  },
  {
   "id": "4.07#4",
   "role": "H",
   "file": "s4_07_04.wav",
   "text": "Hắn đã chọn cái chết dưới bánh xe sắt để trốn chạy bản án của pháp luật và sự phán xét của nhân loại.",
-  "asr": "Đã trọn kết chết dưới bán xe sắc để trốn trạy bản án của pháp lực và sự phán sét của nhân loại.",
-  "cer": 0.17,
-  "f0": 132.59668508287294,
-  "variant": 0,
-  "seed": 3934865837
+  "asr": "hẳn đã trọn cái chết dưới bánh xe sắc để trốn chạy bản án của pháp lục và sự phán sét của nhân loại.",
+  "cer": 0.08,
+  "f0": 137.93103448275863,
+  "variant": 2,
+  "seed": 24631093,
+  "utmos": 2.358339548110962
  },
  {
   "id": "4.07#5",
@@ -2021,7 +2204,8 @@
   "cer": 0.08888888888888889,
   "f0": 112.14953271028037,
   "variant": 0,
-  "seed": 1090975877
+  "seed": 1090975877,
+  "utmos": 2.3325631618499756
  },
  {
   "id": "4.07#6",
@@ -2032,18 +2216,20 @@
   "cer": 0.12,
   "f0": 133.33333333333334,
   "variant": 1,
-  "seed": 1153896231
+  "seed": 1153896231,
+  "utmos": 2.3959133625030518
  },
  {
   "id": "4.08#1",
   "role": "D",
   "file": "s4_08_01.wav",
   "text": "Hành vi tự sát của Wolfgang Priklopil không phải là một sự ăn năn sám hối đạo đức trước tội ác tày trời của mình.",
-  "asr": "Hành vi từ xác của buộc càng Prik Lockheal, không phải là một sự ăn năng sám hối đảo đức, trước tối ác tầy trời của mình.",
-  "cer": 0.17857142857142858,
-  "f0": 87.27272727272727,
-  "variant": 1,
-  "seed": 515601780
+  "asr": "Anh vì tự xác của Wolfgang Prick Lopim không phải là một sự ăn năng sám hối đảo lức trước tối ác tầy trời của mình.",
+  "cer": 0.11607142857142858,
+  "f0": 91.77853821181012,
+  "variant": 3,
+  "seed": 738387162,
+  "utmos": 2.723818778991699
  },
  {
   "id": "4.08#2",
@@ -2054,7 +2240,8 @@
   "cer": 0.11650485436893204,
   "f0": 86.17622031407132,
   "variant": 1,
-  "seed": 3027790572
+  "seed": 3027790572,
+  "utmos": 3.003162384033203
  },
  {
   "id": "4.08#3",
@@ -2065,7 +2252,8 @@
   "cer": 0.12878787878787878,
   "f0": 86.64259927797833,
   "variant": 0,
-  "seed": 2008020265
+  "seed": 2008020265,
+  "utmos": 3.0825119018554688
  },
  {
   "id": "4.08#4",
@@ -2076,7 +2264,8 @@
   "cer": 0.14893617021276595,
   "f0": 89.05410987195373,
   "variant": 1,
-  "seed": 2384111973
+  "seed": 2384111973,
+  "utmos": 2.817418336868286
  },
  {
   "id": "4.09#1",
@@ -2087,7 +2276,8 @@
   "cer": 0.009523809523809525,
   "f0": 217.1990171990172,
   "variant": 0,
-  "seed": 1617295671
+  "seed": 1617295671,
+  "utmos": 2.057635545730591
  },
  {
   "id": "4.09#2",
@@ -2098,7 +2288,8 @@
   "cer": 0.11475409836065574,
   "f0": 192.0,
   "variant": 0,
-  "seed": 3477382941
+  "seed": 3477382941,
+  "utmos": 1.9024311304092407
  },
  {
   "id": "4.09#3",
@@ -2109,7 +2300,8 @@
   "cer": 0.0743801652892562,
   "f0": 203.38983050847457,
   "variant": 0,
-  "seed": 3924065357
+  "seed": 3924065357,
+  "utmos": 2.5598905086517334
  },
  {
   "id": "4.09#4",
@@ -2120,7 +2312,8 @@
   "cer": 0.07258064516129033,
   "f0": 196.72131147540983,
   "variant": 0,
-  "seed": 911789584
+  "seed": 911789584,
+  "utmos": 2.506157159805298
  },
  {
   "id": "4.09#5",
@@ -2131,7 +2324,8 @@
   "cer": 0.11363636363636363,
   "f0": 203.38983050847457,
   "variant": 0,
-  "seed": 3925657114
+  "seed": 3925657114,
+  "utmos": 1.696799397468567
  },
  {
   "id": "4.09#6",
@@ -2142,7 +2336,8 @@
   "cer": 0.09523809523809523,
   "f0": 208.69565217391303,
   "variant": 1,
-  "seed": 295515145
+  "seed": 295515145,
+  "utmos": 2.3951938152313232
  },
  {
   "id": "4.09#7",
@@ -2153,7 +2348,8 @@
   "cer": 0.11333333333333333,
   "f0": 208.69565217391303,
   "variant": 1,
-  "seed": 663759537
+  "seed": 663759537,
+  "utmos": 2.737109422683716
  },
  {
   "id": "4.09#8",
@@ -2164,7 +2360,8 @@
   "cer": 0.12844036697247707,
   "f0": 208.69565217391303,
   "variant": 0,
-  "seed": 3616588616
+  "seed": 3616588616,
+  "utmos": 1.8432469367980957
  },
  {
   "id": "4.09#9",
@@ -2175,29 +2372,32 @@
   "cer": 0.09009009009009009,
   "f0": 205.12820512820514,
   "variant": 0,
-  "seed": 3187900508
+  "seed": 3187900508,
+  "utmos": 1.9912543296813965
  },
  {
   "id": "4.10#1",
   "role": "H",
   "file": "s4_10_01.wav",
   "text": "Sau cái chết của kẻ bắt cóc, một sự kiện kỳ lạ và gây chấn động dư luận khác đã diễn ra tại nhà xác Viện Pháp y Vienna.",
-  "asr": "Sau kết chết của kẻ bắt cốt, một sự kiện kỳ lạ,  và gây chứng động như lượng khác đã diễn ra tại nhà sách biện pháp EVN.",
-  "cer": 0.1794871794871795,
-  "f0": 115.38461538461539,
-  "variant": 1,
-  "seed": 1263955146
+  "asr": "Sau kết chết của kẻ bắt cấp,  một sự kiện kỳ lạ,  và gây chứng đồng chưa luận khác,  đã giảnh ra tại nhà xác viện Pháp Y VNR.",
+  "cer": 0.15384615384615385,
+  "f0": 110.09174311926606,
+  "variant": 2,
+  "seed": 1002777541,
+  "utmos": 2.560713052749634
  },
  {
   "id": "4.10#2",
   "role": "H",
   "file": "s4_10_02.wav",
   "text": "Natascha Kampusch đã yêu cầu được đến viếng thi hài của Wolfgang Priklopil trước khi hắn được chôn cất.",
-  "asr": "Atatcha Campus đã yêu cầu được đến viễn thị hại của Puffgang,  Cryptlopio trước khi hắn được trung cấp.",
-  "cer": 0.21568627450980393,
-  "f0": 134.8314606741573,
-  "variant": 1,
-  "seed": 1859156678
+  "asr": "Atasha Campus đã yêu cầu được đến viên thị hại của Wolfgang pre-Cloppy trước khi hẳng được trồng cấp.",
+  "cer": 0.20588235294117646,
+  "f0": 123.07692307692308,
+  "variant": 2,
+  "seed": 2587656490,
+  "utmos": 2.2407891750335693
  },
  {
   "id": "4.10#3",
@@ -2208,7 +2408,8 @@
   "cer": 0.0847457627118644,
   "f0": 132.59668508287294,
   "variant": 0,
-  "seed": 2626616203
+  "seed": 2626616203,
+  "utmos": 2.636831045150757
  },
  {
   "id": "4.10#4",
@@ -2219,7 +2420,8 @@
   "cer": 0.14049586776859505,
   "f0": 108.5972850678733,
   "variant": 0,
-  "seed": 3694528521
+  "seed": 3694528521,
+  "utmos": 2.4924416542053223
  },
  {
   "id": "4.10#5",
@@ -2230,7 +2432,8 @@
   "cer": 0.09375,
   "f0": 137.93103448275863,
   "variant": 0,
-  "seed": 1296900241
+  "seed": 1296900241,
+  "utmos": 2.3936357498168945
  },
  {
   "id": "4.10#6",
@@ -2241,7 +2444,8 @@
   "cer": 0.12195121951219512,
   "f0": 119.70149253731344,
   "variant": 1,
-  "seed": 666769616
+  "seed": 666769616,
+  "utmos": 2.5198750495910645
  },
  {
   "id": "5.02#1",
@@ -2252,7 +2456,8 @@
   "cer": 0.1103448275862069,
   "f0": 136.36363636363637,
   "variant": 0,
-  "seed": 3147084092
+  "seed": 3147084092,
+  "utmos": 2.4492859840393066
  },
  {
   "id": "5.02#2",
@@ -2263,7 +2468,8 @@
   "cer": 0.1079136690647482,
   "f0": 139.53488372093022,
   "variant": 0,
-  "seed": 3594355703
+  "seed": 3594355703,
+  "utmos": 2.544726610183716
  },
  {
   "id": "5.02#3",
@@ -2274,18 +2480,20 @@
   "cer": 0.125,
   "f0": 128.3422459893048,
   "variant": 0,
-  "seed": 3972163406
+  "seed": 3972163406,
+  "utmos": 2.761331796646118
  },
  {
   "id": "5.02#4",
   "role": "H",
   "file": "s5_02_04.wav",
   "text": "Thế nhưng chính sự mạnh mẽ phi thường ấy lại khiến cô phải gánh chịu một làn sóng bạo lực mạng và định kiến dư luận vô cùng tàn nhẫn.",
-  "asr": "Nhưng chính sự mạnh mẽ phi thường ấy lại khiến cô phải gắn chiều một lạng sống bảo lực mạnh  và đỉnh kính dư lượng vô cùng tàn nhận.",
-  "cer": 0.1590909090909091,
-  "f0": 106.66666666666667,
-  "variant": 1,
-  "seed": 3028206031
+  "asr": "nhưng chính sự mạnh mẽ phía thường ấy lại khiến cô phải gắn chiều một lần xóm bảo lực mạnh  và đỉnh kính dư luận vô cùng tàn nhẫn.",
+  "cer": 0.15151515151515152,
+  "f0": 110.34541073013995,
+  "variant": 2,
+  "seed": 2517694479,
+  "utmos": 2.566300868988037
  },
  {
   "id": "5.02#5",
@@ -2296,7 +2504,8 @@
   "cer": 0.1271186440677966,
   "f0": 128.3422459893048,
   "variant": 0,
-  "seed": 549148669
+  "seed": 549148669,
+  "utmos": 2.411564350128174
  },
  {
   "id": "5.02#6",
@@ -2307,7 +2516,8 @@
   "cer": 0.11811023622047244,
   "f0": 127.65957446808511,
   "variant": 0,
-  "seed": 3856168994
+  "seed": 3856168994,
+  "utmos": 2.6294357776641846
  },
  {
   "id": "5.02#7",
@@ -2318,7 +2528,8 @@
   "cer": 0.07272727272727272,
   "f0": 124.0318359062016,
   "variant": 0,
-  "seed": 2198078511
+  "seed": 2198078511,
+  "utmos": 2.376655340194702
  },
  {
   "id": "5.02#8",
@@ -2329,7 +2540,8 @@
   "cer": 0.04794520547945205,
   "f0": 110.34541073013995,
   "variant": 0,
-  "seed": 1558294259
+  "seed": 1558294259,
+  "utmos": 2.2521605491638184
  },
  {
   "id": "5.03#1",
@@ -2340,7 +2552,8 @@
   "cer": 0.11851851851851852,
   "f0": 214.28571428571428,
   "variant": 1,
-  "seed": 4115249009
+  "seed": 4115249009,
+  "utmos": 2.242006778717041
  },
  {
   "id": "5.03#2",
@@ -2351,7 +2564,8 @@
   "cer": 0.09734513274336283,
   "f0": 206.89655172413794,
   "variant": 0,
-  "seed": 1060376192
+  "seed": 1060376192,
+  "utmos": 3.201368570327759
  },
  {
   "id": "5.03#3",
@@ -2362,7 +2576,8 @@
   "cer": 0.11764705882352941,
   "f0": 214.28571428571428,
   "variant": 0,
-  "seed": 3470245069
+  "seed": 3470245069,
+  "utmos": 2.646310567855835
  },
  {
   "id": "5.03#4",
@@ -2373,7 +2588,8 @@
   "cer": 0.125,
   "f0": 195.1219512195122,
   "variant": 0,
-  "seed": 616780726
+  "seed": 616780726,
+  "utmos": 2.5328450202941895
  },
  {
   "id": "5.03#5",
@@ -2384,7 +2600,8 @@
   "cer": 0.13924050632911392,
   "f0": 210.52631578947367,
   "variant": 0,
-  "seed": 3872766954
+  "seed": 3872766954,
+  "utmos": 2.6442248821258545
  },
  {
   "id": "5.03#6",
@@ -2395,7 +2612,8 @@
   "cer": 0.07407407407407407,
   "f0": 205.12820512820514,
   "variant": 0,
-  "seed": 940017026
+  "seed": 940017026,
+  "utmos": 2.588268280029297
  },
  {
   "id": "5.03#7",
@@ -2406,7 +2624,8 @@
   "cer": 0.0859375,
   "f0": 206.89655172413794,
   "variant": 0,
-  "seed": 3246837500
+  "seed": 3246837500,
+  "utmos": 2.2848763465881348
  },
  {
   "id": "5.04#1",
@@ -2417,18 +2636,20 @@
   "cer": 0.11688311688311688,
   "f0": 89.71993962770418,
   "variant": 0,
-  "seed": 2089240766
+  "seed": 2089240766,
+  "utmos": 2.8352386951446533
  },
  {
   "id": "5.04#2",
   "role": "D",
   "file": "s5_04_02.wav",
   "text": "Các ủy ban điều tra độc lập sau đó đã vạch trần hàng loạt sai sót nghiêm trọng trong công tác rà soát xe van và xử lý thông tin nhân chứng ban đầu.",
-  "asr": "quý bang điều tra độc lập, sau đó đã bật tận hàng hoạch sai soát nghiêm trọng  trong công tác trả soát xe bang và sử lý thông tin nhân chính bằng đầu.",
-  "cer": 0.1780821917808219,
-  "f0": 83.33333333333333,
-  "variant": 0,
-  "seed": 3679031485
+  "asr": "Quý bằng điều tra độc lập, sau đó đã vật trình hàng loạt xây xót nghiêm trọng  trong công tác ra soát xevan và xử lý thông tin nhân kiến bằng đầu.",
+  "cer": 0.1643835616438356,
+  "f0": 82.75862068965517,
+  "variant": 2,
+  "seed": 3236800443,
+  "utmos": 3.1195850372314453
  },
  {
   "id": "5.04#3",
@@ -2439,7 +2660,8 @@
   "cer": 0.0847457627118644,
   "f0": 89.21933085501858,
   "variant": 0,
-  "seed": 1528407913
+  "seed": 1528407913,
+  "utmos": 2.912212610244751
  },
  {
   "id": "5.04#4",
@@ -2450,7 +2672,8 @@
   "cer": 0.11764705882352941,
   "f0": 92.3076923076923,
   "variant": 0,
-  "seed": 1135182571
+  "seed": 1135182571,
+  "utmos": 3.0671803951263428
  },
  {
   "id": "5.04#5",
@@ -2461,7 +2684,8 @@
   "cer": 0.11486486486486487,
   "f0": 86.95652173913044,
   "variant": 0,
-  "seed": 3271429517
+  "seed": 3271429517,
+  "utmos": 2.9794952869415283
  },
  {
   "id": "5.04#6",
@@ -2472,7 +2696,8 @@
   "cer": 0.040268456375838924,
   "f0": 88.07369101486748,
   "variant": 0,
-  "seed": 2859956673
+  "seed": 2859956673,
+  "utmos": 2.9681856632232666
  },
  {
   "id": "5.05#1",
@@ -2483,7 +2708,8 @@
   "cer": 0.09302325581395349,
   "f0": 123.07692307692308,
   "variant": 0,
-  "seed": 3943381926
+  "seed": 3943381926,
+  "utmos": 2.7518770694732666
  },
  {
   "id": "5.05#2",
@@ -2494,7 +2720,8 @@
   "cer": 0.24358974358974358,
   "f0": 115.94202898550725,
   "variant": 0,
-  "seed": 3212309872
+  "seed": 3212309872,
+  "utmos": 2.475898265838623
  },
  {
   "id": "5.05#3",
@@ -2505,7 +2732,8 @@
   "cer": 0.125,
   "f0": 128.3422459893048,
   "variant": 0,
-  "seed": 2478785260
+  "seed": 2478785260,
+  "utmos": 2.792391538619995
  },
  {
   "id": "5.05#4",
@@ -2516,7 +2744,8 @@
   "cer": 0.125,
   "f0": 104.34782608695652,
   "variant": 0,
-  "seed": 1088068444
+  "seed": 1088068444,
+  "utmos": 2.3732783794403076
  },
  {
   "id": "5.05#5",
@@ -2527,7 +2756,8 @@
   "cer": 0.12258064516129032,
   "f0": 111.11111111111111,
   "variant": 0,
-  "seed": 2131517695
+  "seed": 2131517695,
+  "utmos": 2.5955514907836914
  },
  {
   "id": "5.05#6",
@@ -2538,7 +2768,8 @@
   "cer": 0.10588235294117647,
   "f0": 129.03225806451613,
   "variant": 1,
-  "seed": 3748803591
+  "seed": 3748803591,
+  "utmos": 2.377751350402832
  },
  {
   "id": "5.05#7",
@@ -2549,18 +2780,20 @@
   "cer": 0.13245033112582782,
   "f0": 106.19469026548673,
   "variant": 0,
-  "seed": 2610616634
+  "seed": 2610616634,
+  "utmos": 2.629314661026001
  },
  {
   "id": "5.05#8",
   "role": "H",
   "file": "s5_05_08.wav",
   "text": "Bài học thứ tư: Nuôi dưỡng Pháo đài tự do nội tâm trước mọi nghịch cảnh cùng cực.",
-  "asr": "Đại học thứ Tư, nui dưỡng pháo đại tự do nổi tâm trước mọi nịp cắn cùng cực.",
-  "cer": 0.175,
-  "f0": 114.83253588516746,
-  "variant": 1,
-  "seed": 227661224
+  "asr": "ai học thương tư, nui dưỡng pháo đại từ do nổi tâm trước mọi nghiệt cảnh cùng cực.",
+  "cer": 0.1625,
+  "f0": 107.14285714285714,
+  "variant": 2,
+  "seed": 666662628,
+  "utmos": 2.6042938232421875
  },
  {
   "id": "5.05#9",
@@ -2571,7 +2804,8 @@
   "cer": 0.12738853503184713,
   "f0": 118.22660098522168,
   "variant": 1,
-  "seed": 872907821
+  "seed": 872907821,
+  "utmos": 2.149303674697876
  },
  {
   "id": "5.05#10",
@@ -2582,7 +2816,8 @@
   "cer": 0.0875,
   "f0": 135.59322033898306,
   "variant": 0,
-  "seed": 1317413065
+  "seed": 1317413065,
+  "utmos": 2.6549148559570312
  },
  {
   "id": "5.05#11",
@@ -2593,7 +2828,8 @@
   "cer": 0.08270676691729323,
   "f0": 111.11111111111111,
   "variant": 1,
-  "seed": 3725383757
+  "seed": 3725383757,
+  "utmos": 2.7745563983917236
  },
  {
   "id": "5.05#12",
@@ -2604,7 +2840,8 @@
   "cer": 0.1322314049586777,
   "f0": 135.59322033898306,
   "variant": 0,
-  "seed": 1091249806
+  "seed": 1091249806,
+  "utmos": 2.4049336910247803
  },
  {
   "id": "5.05#13",
@@ -2615,7 +2852,8 @@
   "cer": 0.019801980198019802,
   "f0": 114.28571428571429,
   "variant": 0,
-  "seed": 927566912
+  "seed": 927566912,
+  "utmos": 2.807267427444458
  },
  {
   "id": "5.05#14",
@@ -2626,7 +2864,8 @@
   "cer": 0.12149532710280374,
   "f0": 128.3422459893048,
   "variant": 0,
-  "seed": 1218757343
+  "seed": 1218757343,
+  "utmos": 2.4208297729492188
  },
  {
   "id": "5.05#15",
@@ -2637,6 +2876,7 @@
   "cer": 0.05154639175257732,
   "f0": 105.72687224669603,
   "variant": 0,
-  "seed": 3582877378
+  "seed": 3582877378,
+  "utmos": 2.5600240230560303
  }
 ]

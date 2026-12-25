@@ -61,16 +61,69 @@
 - [x] Tài liệu nghiên cứu tâm lý chuyên sâu & đối chiếu tư pháp (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51/NghienCuu_TamLy_BoSung_KichBan_Tap51.md`)
 - [x] Báo cáo duyệt kịch bản 10 chỉ dấu tâm lý K10 (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51/REVIEW_kichban_tap51_10chiau.md`)
 - [x] Báo cáo review chính tả & ngôn ngữ V9/G1/A2 (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51/REVIEW_chinh_ta_ngon_ngu_Tap51.md`)
-- [ ] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51_EN/`)
-- [ ] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51_JA/`)
+- [x] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51_EN/`)
+- [x] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51_JA/`)
 - [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap51_KO/`)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Thiết lập bảng gán vai & diễn xuất (`make_acting_tap51.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
+- [x] Tách câu (`parse_kichban.py`)
+- [x] Thiết lập bảng gán vai & diễn xuất (`make_acting_tap51.py`)
+- [x] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
 - [ ] QC âm thanh, nhịp nghỉ, LUFS EBUR128 (`qc_pause_gate.py`, `build_audio3.py`)
 - [ ] Bảng shot hình ảnh (`parse_shots.py`, `qc_bg_usage.py`)
 - [ ] Render video hoàn thiện (`build_video3.py --workers 6`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+---
+
+## Audio Tập 51 (24/12/2026)
+
+| | VI | EN | JA |
+|---|---|---|---|
+| Thời lượng (s) | 2358.43 | 2096.57 | 2445.61 |
+| LUFS | -16.2 | -16.2 | -16.2 |
+| True peak (dBFS) | -1.7 | -1.7 | -1.7 |
+| CER trung vị (%) | 9.967 | 0.0 | 7.812 |
+| UTMOS | 2.569 | 3.433 | 3.224 |
+| Lỗi cứng còn lại | 0 | 12 | 23 |
+
+Cổng intro, sóng giọng, nhịp nghỉ, mất giọng: ĐẠT cả 3 ngôn ngữ. Kịch bản đã sửa theo `REVIEW_dukien_tap51_20261223.md` (người dùng duyệt).
+
+### Câu cần nghe (lỗi cứng do cổng tự động, chưa nghe xác nhận)
+
+- EN `2.04#7`: đầu câu bị cắt (offset 7)
+- EN `2.06#11`: đầu câu bị cắt (offset 4); CER 2.7%
+- EN `2.10#6`: đầu câu bị cắt (offset 4)
+- EN `3.05#7`: đầu câu bị cắt (offset 2); CER 3.6%
+- EN `3.07#1`: đầu câu bị cắt (offset 9); CER 3.7%
+- EN `3.07#11`: đầu câu bị cắt (offset 4)
+- EN `3.09#5`: đầu câu bị cắt (offset 4); CER 7.6%
+- EN `3.09#6`: đầu câu bị cắt (offset 4); CER 3.8%
+- EN `3.09#8`: đầu câu bị cắt (offset 4); CER 3.4%
+- EN `4.05#8`: đầu câu bị cắt (offset 6)
+- EN `4.09#2`: đầu câu bị cắt (offset 2)
+- EN `5.03#1`: đầu câu bị cắt (offset 13); CER 3.9%
+- JA `1.02#5`: M3b: ASR: đuôi 1.0s · khe 0.4s
+- JA `1.06#3`: đầu câu bị cắt (offset 3)
+- JA `2.02#4`: đầu câu bị cắt (offset 5)
+- JA `2.04#5`: đầu câu bị cắt (offset 3)
+- JA `2.04#7`: đầu câu bị cắt (offset 2)
+- JA `2.06#1`: đầu câu bị cắt (offset 2)
+- JA `2.10#6`: đầu câu bị cắt (offset 3)
+- JA `3.04#1`: đầu câu bị cắt (offset 2)
+- JA `3.04#4`: đầu câu bị cắt (offset 4)
+- JA `3.07#4`: đầu câu bị cắt (offset 5); CER 19.7%
+- JA `3.08#5`: đầu câu bị cắt (offset 4); CER 23.5%
+- JA `3.10#3`: đầu câu bị cắt (offset 5); CER 20.5%
+- JA `4.03#8`: đầu câu bị cắt (offset 4)
+- JA `4.04#1`: đầu câu bị cắt (offset 2)
+- JA `4.05#1`: đầu câu bị cắt (offset 5)
+- JA `4.09#2`: đầu câu bị cắt (offset 2)
+- JA `4.09#9`: đầu câu bị cắt (offset 2)
+- JA `5.02#5`: đầu câu bị cắt (offset 3)
+- JA `5.03#1`: đầu câu bị cắt (offset 2)
+- JA `5.04#2`: đầu câu bị cắt (offset 3)
+- JA `5.04#3`: đầu câu bị cắt (offset 2); CER 15.7%
+- JA `5.05#12`: đầu câu bị cắt (offset 2)
+- JA `5.05#6`: đầu câu bị cắt (offset 4)
 
 ## B4. Nhật ký dựng video 3 ngôn ngữ (24/12/2026)
 

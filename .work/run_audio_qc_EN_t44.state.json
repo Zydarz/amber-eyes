@@ -1,0 +1,3168 @@
+{
+ "done": [
+  "gen0",
+  "m3b0",
+  "asr0",
+  "head0",
+  "vong1",
+  "vong2",
+  "vong3",
+  "a16",
+  "utmos",
+  "finalize"
+ ],
+ "m3b": {
+  "1.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1fd24ed49f5f5cae"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "333b6911c6df362a"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "691113aa8f3c83f6"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fd3a7d5ce2058e6b"
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "39ff55ac47dac313"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6c414bd51291eb40"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "01f2b5d283f429ec"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bc4dfc17137271a8"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "64b06354f6cff8b7"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "12a5c59ff1ca3b56"
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8c3cc5837a77f5d1"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "088abdba196983c1"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e98f0f212f229b63"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b5be299e7727b8f0"
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "707154f70ed51511"
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "73d44793a4afa457"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1e96eaae51bc02cd"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b67a52c4937239b3"
+  },
+  "1.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cfd1e80b6d63d13f"
+  },
+  "1.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "448fb49ed903a27f"
+  },
+  "1.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d31c6ffce3448cf9"
+  },
+  "1.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "02cce1f1c0123f15"
+  },
+  "1.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e2da7d3ef905d10e"
+  },
+  "1.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "82107bfa17d3dbfd"
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "896a8134a316bac3"
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6d66293757dfc898"
+  },
+  "1.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6bad31cecc54c396"
+  },
+  "1.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "69e52577074ddd22"
+  },
+  "1.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "56b98f69d7bf89e4"
+  },
+  "1.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8c0026972cf3fe2e"
+  },
+  "1.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1c0a172ce6b0265e"
+  },
+  "1.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3bde3c3e2dbcb9d6"
+  },
+  "1.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7c2587b833c85802"
+  },
+  "1.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d0512a545fbf9cd1"
+  },
+  "1.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8a53fc28b8b6bb9e"
+  },
+  "1.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9a130703970b6758"
+  },
+  "1.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "767d9cee1fe0b6b4"
+  },
+  "1.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4393c3ff94ae2de7"
+  },
+  "1.10#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0398b45ff5fa707d"
+  },
+  "1.10#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "52eaa2abfeb580d1"
+  },
+  "1.10#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "35f56bdc41f84829"
+  },
+  "1.11#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7494d8a2b6c1c651"
+  },
+  "1.11#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c08e73b20e9e6279"
+  },
+  "1.11#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e638341f3eeb9f98"
+  },
+  "1.11#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "01f25c8e98247433"
+  },
+  "1.11#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f75308c0cab66e9c"
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e5314c68f54f1a15"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "62ff609ee6af7b81"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4a10b66f010e8012"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c9cbb084cec90ac2"
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "45835a9cb88acaf0"
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "19d2d06aca409f05"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0c0426f88fce9f7e"
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a0a473ce95511492"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5c6ce0c99cd2ec99"
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d4f0364ba5765372"
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "17c7bac1dc7f40f2"
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6623a51677884b59"
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b4bc8aa09700ca70"
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cadbe6b6a0a58a8f"
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6d34c5d711962d37"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "943ecb302655c195"
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "94fc312039fbd5fd"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e73aa3f0814c5eaf"
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2bbf1282f4858150"
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "74c2eee3fefe8bb8"
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "65656949a93ff0e4"
+  },
+  "2.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "95dadbb10c24b68d"
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4055984bed75dcdd"
+  },
+  "2.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "210dc479eba0c477"
+  },
+  "2.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "33a2d7d0e1a355ee"
+  },
+  "2.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "db5cc7f6f961621b"
+  },
+  "2.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "04b9e4417bc440b5"
+  },
+  "2.06#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3e6b3e1f5f50cc7f"
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ad45ac31a565e7fb"
+  },
+  "2.06#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "02c0caa5d16a77a5"
+  },
+  "2.06#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34b62f7bcb6d53c2"
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ec00289bbdfd9b29"
+  },
+  "2.06#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "11d415231474d8d5"
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "35a042faa30be58d"
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dd908978297ba7b9"
+  },
+  "2.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "60d5b4a3cf5c8b62"
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2bba3b6a3af73a7e"
+  },
+  "2.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c44b2f1ce7f31d5f"
+  },
+  "2.08#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9649c1fb486003a8"
+  },
+  "2.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0796b2cf7d37a94c"
+  },
+  "2.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c232a185d9f25533"
+  },
+  "2.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bf982701de37e95e"
+  },
+  "2.08#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "eb7828f205d77042"
+  },
+  "2.08#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "28a9730a7ca5db73"
+  },
+  "2.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e1b0d60a93043508"
+  },
+  "2.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6b3c88998991fa5d"
+  },
+  "2.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "411123fa127e75c2"
+  },
+  "2.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0f7a2106aa30f056"
+  },
+  "2.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a818166132e483c4"
+  },
+  "2.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b8121a23d971a547"
+  },
+  "2.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dcebbfcd576bfffe"
+  },
+  "2.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6894a2137c5b2b58"
+  },
+  "2.10#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6bb918376485273c"
+  },
+  "2.10#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ec86ac128e115075"
+  },
+  "2.11#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "abdbd5062d3aba8e"
+  },
+  "2.11#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e1fbf844439683c5"
+  },
+  "2.11#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dbb5eac96c962f97"
+  },
+  "2.11#4": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 4.8s / dự kiến 2.9s"
+   ],
+   "sha": "05b177c0a7c922eb"
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8d22f5f129f9f428"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "968e89e60460b026"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7a60ee86f7f40965"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fcde11e11b2dc792"
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "581b80c4c054ed99"
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "964b1daf8fb53e7e"
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7113acaf62784812"
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "957be2040381c4c9"
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4ab2a763ca94105b"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9654b114fcdb0de7"
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0138417c3de6b5fd"
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "14103eb45303b4d2"
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c08dfa109baba3a1"
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fac68d5b220e5f6a"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cd24b9825835c4f3"
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "715068e5d26fbfcc"
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ca3f4264b439f4b5"
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f624aefcf24f2979"
+  },
+  "3.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bcf2861a9a86e0cf"
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "24e232b34224f8c5"
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c905f69c6f38d201"
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "13d4d1f862c6db94"
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e3e8c3d8bf67b17a"
+  },
+  "3.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "649f565f959715d7"
+  },
+  "3.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "41ae3f3113f5710a"
+  },
+  "3.07#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c738995f6d3d76d1"
+  },
+  "3.07#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cb74526dd46b5f54"
+  },
+  "3.07#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "159aad3d3b97407b"
+  },
+  "3.07#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7164c8e2415d144b"
+  },
+  "3.07#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "eb30570cf5a7244c"
+  },
+  "3.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "054b99b532a0c2aa"
+  },
+  "3.08#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3c05b5e3b13259a0"
+  },
+  "3.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "95a9a77b47c0805d"
+  },
+  "3.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "207affdd6753ced5"
+  },
+  "3.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bb2daa28b27ecde1"
+  },
+  "3.08#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4098f95b1c540f09"
+  },
+  "3.08#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34d90473613418a1"
+  },
+  "3.08#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0e68b7e45377dce"
+  },
+  "3.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c502165c6ee197e0"
+  },
+  "3.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "db61c77437408158"
+  },
+  "3.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f4b59412ad1710b9"
+  },
+  "3.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a0b5b2ca96f0f4d4"
+  },
+  "3.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c78fdee73bdb610c"
+  },
+  "3.09#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "704c8caa4a2cc6c4"
+  },
+  "3.09#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8844ab8bb09ed9f6"
+  },
+  "3.09#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c9bc7d8eacc0c3f2"
+  },
+  "3.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0737c6bb59a6ed8"
+  },
+  "3.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6243df898a6a97fd"
+  },
+  "3.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e67dfdcaf70a545d"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1a16257f64b44984"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2a60b40c0f84bacc"
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bb8dd6a1fef507e5"
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "59f85020b35fcfcc"
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ac41b725b7ca7be1"
+  },
+  "4.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9e9c855ce46c414d"
+  },
+  "4.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4732ea9ea77d2f7b"
+  },
+  "4.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "923b9766bb398c34"
+  },
+  "4.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "809c06ecd574623a"
+  },
+  "4.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "38fd2871c5212a62"
+  },
+  "4.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cc11618e97d6314c"
+  },
+  "4.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "74da324e15dc2408"
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cd40c7721cbb5b33"
+  },
+  "4.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f139c72231b5ac8f"
+  },
+  "4.03#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ff50e0b8c60f9a99"
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4f7c1e64010448fb"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2ba8e4a486cfe3cf"
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fe17991f25205803"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "12fa1b8308a706ea"
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "86f84863b14bafb7"
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5af50d846cf29994"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "604362b62a5b7dab"
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "03421d869c822591"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0a4014a808155e1f"
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "288008f70c368be4"
+  },
+  "4.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3837b8ddf5560bbe"
+  },
+  "4.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8366f2c1b5913d52"
+  },
+  "4.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "accc71f77c6549a1"
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aee0439207c7dac5"
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9700fd092b843b06"
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "44f153f937fffaa0"
+  },
+  "4.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dc204481bfbe1a3e"
+  },
+  "4.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "17a357e4ad6e723a"
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f6d6d2b006c979e3"
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8d5e4ce5c0c1ee78"
+  },
+  "4.08#2": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 8.6s / dự kiến 5.3s"
+   ],
+   "sha": "d1bcc5637259f9ac"
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1e54e7238a1fab12"
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c53bfe498a2474b4"
+  },
+  "4.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "87a6ab50c4ad6776"
+  },
+  "4.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8a02c36932a0c20d"
+  },
+  "4.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d2b023b7c6151a38"
+  },
+  "4.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "522bccdf62643668"
+  },
+  "4.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b3f6f762b6d16b0b"
+  },
+  "4.09#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9796f44e4e9e2a5c"
+  },
+  "4.09#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ed78aa180874b84a"
+  },
+  "4.09#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "28125114866e215c"
+  },
+  "4.09#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ed1147798ba3aeca"
+  },
+  "4.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8bbdb61b80eb0488"
+  },
+  "4.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a45f09c3be94f945"
+  },
+  "4.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b411dde0a300afd8"
+  },
+  "4.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bec0face41331923"
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "27b185e3db4ead21"
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "adb3f4b368364bb3"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4279351e2999d272"
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ae50eb87319ef8cf"
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d8bb887fe4fc7eb7"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f6e254139e7b59c2"
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "14acb2e7e8ea9c7a"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "79ba708e75d54f38"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3768d5443e38dbb1"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a1097289d6b03c68"
+  },
+  "5.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f777995829b86389"
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0433fef57c4ac16"
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8fbdca03c4d4f755"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "93f7f04d3807988d"
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7aba66ab6b0cf444"
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6341795c3ccbbae3"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f6b72167a6e4dfac"
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cb86c2b71aa8a651"
+  },
+  "5.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2bb22bafaefbc748"
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "21d9dbf169b9386a"
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0ccc8b1d5c79f277"
+  },
+  "5.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b2343a8553dfa580"
+  },
+  "5.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f9e55f5acec6b0f5"
+  },
+  "5.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "724da8c689216c58"
+  },
+  "5.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1f79c6c3ed5f8851"
+  },
+  "5.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "630e4c77aba3fe66"
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "250a8a536e81e2b7"
+  },
+  "5.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bce846bcc76a545c"
+  },
+  "5.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b69b043fc1cbc2b1"
+  },
+  "5.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "092927eab44f0ade"
+  },
+  "5.05#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "31077b1b297b7689"
+  },
+  "5.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "63f3c0434348798c"
+  },
+  "5.05#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b0ed19bfeff1d2c2"
+  },
+  "5.05#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d92b02f014b8e531"
+  },
+  "5.05#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1cc90fa91a290004"
+  },
+  "5.05#15": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e358293c5bf82e00"
+  }
+ },
+ "head": {
+  "1.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In the late 1990s, the town of Springfield"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cradled by boundless Evergreen forests and the"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Quaint wooden residences behind white picket fence"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "People naturally extended complete, innocent trust."
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They carry to quiet conviction that heinous violence"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thurston High School was cherished as the vibrant heart"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet that very collective innocence woven exceptional"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In pastoral western towns like Springfield,"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The unblemished serenity of mundane routines"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Everyone assumed they intimately knew the boy next door."
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "That communal complacency transformed this piece"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "One of the most devastating school shootings in American"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "On the morning of May 21, 1998"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Inside the Thurston High School cafeteria"
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Carefree chatter echoed across metallic tables."
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Not a single student in that bustling room could have a mad..."
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Footsteps belonging to a 15-year-old youth in a-"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Beneath the folds of that heavy coat, rested not text..."
+  },
+  "1.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When the first sharp gunshots crack through the hallway"
+  },
+  "1.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Within a split second however, blood curdling"
+  },
+  "1.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Two youths collapse near the entrance while hundreds of tear"
+  },
+  "1.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A catastrophic tremor transformed a sunlit..."
+  },
+  "1.06#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Methodical gunfire echoed off bare-sinder block"
+  },
+  "1.06#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "and the teenager pulling the trigger was Kipplin Kinkle."
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "We were sitting at a corner table and at first if..."
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Then glass shattered everywhere and franticed."
+  },
+  "1.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "I saw Kip standing right there with an empty expression."
+  },
+  "1.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He never uttered a single word, just advanced."
+  },
+  "1.07#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Horror froze my arms and legs completely."
+  },
+  "1.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When the semi-automatic rifle briefly emptied its chain"
+  },
+  "1.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In that razor-thin fraction of time between life and..."
+  },
+  "1.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Jacob Reiker, a 17-year-old wrestler."
+  },
+  "1.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Other brave students piled on immediately, pinning the"
+  },
+  "1.09#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The gunfire inside the school was halted."
+  },
+  "1.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Springfield police officers arrived on scene with..."
+  },
+  "1.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The scene confronting us inside the cafeteria."
+  },
+  "1.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "25 young students suffered varying degrees."
+  },
+  "1.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The suspect, Kippland Kinkle, was..."
+  },
+  "1.10#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Upon inspecting his tactical gear, we see..."
+  },
+  "1.10#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet what sent an icy chill down every day?"
+  },
+  "1.10#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He begged our officers to shoot him dead on the spot."
+  },
+  "1.11#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "That horrifying confession struck law enforcement like"
+  },
+  "1.11#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A tactical patrol team was immediately dispatched in"
+  },
+  "1.11#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "And the reality awaiting investigators within that qu-"
+  },
+  "1.11#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A catastrophic familial tragedy lay concealed."
+  },
+  "1.11#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The psychological profile of Kipland Kinkl began."
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When officers pushed open the heavy front door of the kinkler"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Upon the living room turn table and opera records"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In the hallway and leading down to the basement, the..."
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "That unsettling gentleness toward the deceased."
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Throughout the residents, bomb disposal technicians on"
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A lethal booby trapped fortress had been silently"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Both adult victims were veteran, exceptional."
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bill King-Cole Tots Spanish at the local community."
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Years earlier, they took a sabbatical year-ends."
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Their eldest daughter, Kristen, excelled academic."
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet that shining standard of excellence in adverts."
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Struggling with profound dyslexia."
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Searching Kip's bedroom, investigators."
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Most crucially, beside his desk."
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He wrote that his head simply didn't work right."
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He swore he loved his parents with all his heart."
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "To neighborhood residents, Kip Kinkle never ex-"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He skateboarded regularly along tree line streets."
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet concealed beneath that plastic exterior."
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A ferocious neuropsychological war had been written."
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "His remarkable cognitive compartmentalization."
+  },
+  "2.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "From a clinical behavioral perspective,"
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This pathology is exceptionally rare among Adelaide."
+  },
+  "2.06#3": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Gaining at age 12, kit began enduring rel-"
+  },
+  "2.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Disembodied voices constantly berated."
+  },
+  "2.06#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Errified of being branded insane and committed to..."
+  },
+  "2.06#6": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "and sealing severe psychotic symptoms over extent."
+  },
+  "2.06#7": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Currently, her secutory delusions met..."
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He gravitated toward firearms and explosives."
+  },
+  "2.06#9": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "touching a weapon in his hands and add a lesson"
+  },
+  "2.06#10": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Conjunction of unmedicated schizophrenia"
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Compared theory of mind progressively stripped the ball."
+  },
+  "2.06#12": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Then Kip's walked reality, the boundary between..."
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Recognizing their son's chronic anxiety and grow"
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They sought clinical psychological evaluations."
+  },
+  "2.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet the sophisticated camouflage of emerging skits of..."
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "And from that foundational diagnostic misdirection."
+  },
+  "2.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bill Kinkle was historically a steadfast passive."
+  },
+  "2.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "yet confronted with Kips relentless obsession."
+  },
+  "2.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "believing that active paternal mentorship could"
+  },
+  "2.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He purchased Kip a semi-automatic 20."
+  },
+  "2.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Rigid household protocols dictated that all"
+  },
+  "2.08#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet the loving father could never conceive that..."
+  },
+  "2.08#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Breaching the gun cabinet became an inevitable..."
+  },
+  "2.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Herein lies the most harrowing paradox of the Kipli-"
+  },
+  "2.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A Father's boundless love and well-meaning concessions"
+  },
+  "2.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "An intellectual blind spot prevented parents from pursuing..."
+  },
+  "2.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They were the desperate distress flares of a neurobiological..."
+  },
+  "2.10#1": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Psychological phenomenon of normalcy bias"
+  },
+  "2.10#2": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "It reassures themselves that a child is merely ex..."
+  },
+  "2.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "societal expectations and subtle fear of"
+  },
+  "2.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet schizophrenia is an aggressive neurochemical."
+  },
+  "2.10#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "It systematically erodes the final anchors of rat."
+  },
+  "2.10#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "and when an intensely humiliating external Christ."
+  },
+  "2.11#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The internal tempest within Kipplenkinkl reached..."
+  },
+  "2.11#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A fateful spark arrived on May 20th, 1999."
+  },
+  "2.11#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "And that singular spark detonated a chain reaction"
+  },
+  "2.11#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "NGHN.6."
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "May 20, 1998."
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet for Kipling Kinkle, this day delivered the cap-"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A catastrophic juvenile blunder collided head"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The psychological breaking point materialized."
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "along the bustling hallways of Thurston High School."
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kip Kinkle was summoned into the principal's office after..."
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Searching Kip School Locker, Campus Safety."
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Handcuffs were immediately secured around the 15..."
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Corey Eward, an adolescent classmate."
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "You were covertly arranged to sell the stolen..."
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Both juveniles were formally arrested by police officers."
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kip was processed on felony possession charges."
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Following mandatory intake procedures."
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "During that grim drive back to their secluded"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The veteran educator felt profoundly shattered."
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Arriving home, Bill Kingcle placed an agonizing"
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Standing inches away, listening to his father's..."
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He became utterly convinced he was destined for a pew-"
+  },
+  "3.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "And in that singular fracture of reality, the key..."
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "From a psychoanalytic framework, KIPPIC SPI-"
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Who an adolescent possessing extremely fragile."
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Healthy emotional defense mechanisms collapsed."
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Command Auditory hallucinations detonated with..."
+  },
+  "3.07#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Voices persuaded Kip that his parents could never..."
+  },
+  "3.07#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This exemplifies the harrowing phenomenon of par-"
+  },
+  "3.07#7": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "He afflicted individual destroys loved ones, not..."
+  },
+  "3.07#8": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Round 3 o'clock on the afternoon of May 20."
+  },
+  "3.07#9": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Single-shot echoed through the home. Insta-"
+  },
+  "3.07#10": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Yip dragged his father's body into the bathroom."
+  },
+  "3.07#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When Faith King called to send it the garage stairs, the"
+  },
+  "3.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Throughout the night of May 20, Kip Kinkle remained."
+  },
+  "3.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Within rooms wreaking of cordite and silence."
+  },
+  "3.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He placed an opera record on repeat, blasting..."
+  },
+  "3.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He sat at his desk, writing a tear-stained confessional."
+  },
+  "3.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He wired multiple explosive devices around his"
+  },
+  "3.08#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet the unrelenting voices inside his mind riff."
+  },
+  "3.08#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They ordered him back to Thurston High School to direct his..."
+  },
+  "3.08#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The following morning draped in a trench coat concealing"
+  },
+  "3.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kipkinkul's assault on the first and high cafeteria."
+  },
+  "3.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He entered the building having psychologically crossed."
+  },
+  "3.09#3": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "It's charging in discriminant gunfire into crowds."
+  },
+  "3.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When intolerable internal anguish itself"
+  },
+  "3.09#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Get the instantaneous intervention of Jacob Reich."
+  },
+  "3.09#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The Heroic Survival Instinct of Adolescent P-"
+  },
+  "3.09#7": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Yip Kinkle was captured alive and his dilu.."
+  },
+  "3.09#8": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Trembling, sobbing 15 year old boy."
+  },
+  "3.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The nightmare within the Thurston High Cafeteria was"
+  },
+  "3.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet the psychological trauma inflicted upon spring..."
+  },
+  "3.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The heavy steel doors of the specialized police and terror"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Inside the secure interrogation suite of the Springfield"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Seated across from Detective Alworth and was a slight..."
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "One of Kip Kinkles ankles remained firmly shacked."
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This was no calculating psychological duel with..."
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This was an agonizing, breathless exchange with a..."
+  },
+  "4.03#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "across 30 years in homicide investigation."
+  },
+  "4.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kip Kinkle made no attempt to manufacture out."
+  },
+  "4.03#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "After nearly every sentence, the boy claims."
+  },
+  "4.03#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He repeatedly begged us to shoot him through the head."
+  },
+  "4.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When I gently asked about his mother, kip."
+  },
+  "4.03#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He stated he whispered, I love you mom before."
+  },
+  "4.03#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet midway through processing shear cycle."
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He screamed frantically, shoot me."
+  },
+  "4.03#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kill me, a desperate final attempt to-"
+  },
+  "4.03#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Officers were forced to deploy chemical spray."
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The audio recording of that 1998 interi-"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tears streaming down the cheeks of a 15-year-old man."
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Did that visceral emotional collapse constitute gen-"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Or did it represent mere biological panic of..."
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The psychological mechanisms underpinning human remorse."
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "For more than 20 years behind state prison walls"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "It stayed silent because I knew every time my name..."
+  },
+  "4.05#3": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "And I was 15. My mind was an unbearable"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet now, having reached age 38,"
+  },
+  "4.05#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "That lucid awakeness is the most excru-"
+  },
+  "4.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "I carry full responsibility for the catastrophic"
+  },
+  "4.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet I also bear responsibility for the ongoing"
+  },
+  "4.05#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This crushing guilt and shame will never ever"
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "That extraordinary public reflection in June 2012."
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "After 23 years of total isolation"
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "He filed no appeals for personal parole."
+  },
+  "4.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "His testimony stood as living proof of the deepest"
+  },
+  "4.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "From a shattered teenager overtaken by hallucinations"
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "This philosophical transition demands rigorous"
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "leading up to the 1999 trial."
+  },
+  "4.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Foremost psychiatric experts nationwide."
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet facing immense community grief and the..."
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The youth entered a full guilty plea."
+  },
+  "4.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "to understand why Kippland Kinkle achieved orphan"
+  },
+  "4.09#2": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "First involves the restorative influence of site."
+  },
+  "4.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Upon entering the correctional system and receiving system"
+  },
+  "4.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "For the first time since age 12, KIPPASS..."
+  },
+  "4.09#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Secondly, modern developmental neurosis."
+  },
+  "4.09#6": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Stage 15. Kips neurological arcades."
+  },
+  "4.09#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "only within fully matured neurological altitude."
+  },
+  "4.09#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hence, his 1998 breakdown was in"
+  },
+  "4.09#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The abandoned narcissistic self-pity."
+  },
+  "4.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kip kinkles enduring remorse cannot resurrect"
+  },
+  "4.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet it exposes the profound dilemma separating"
+  },
+  "4.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A civilized justice system must not merely punish v-"
+  },
+  "4.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The concluding chapter of the Kipland Kinkolda Sea."
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "In November 1999, Judge Jack..."
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kipplin Kinkl was condemned to 111..."
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A monumental decree of retribution, permanent..."
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Society demanded absolute retributive closure."
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet beneath that total penal closure the tragic"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "A sentence of 111 years, securely..."
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "How could an adolescent besieged by severe schizophrenia?"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "That remains the agonizing challenge modern civil"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "From the forensic behavioral archive of Kippland Kippland"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "First, never normalize severe psyche up."
+  },
+  "5.03#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "When a youth exhibits persistent social withdrawal"
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Second, domestic firearm security."
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Parents must never deploy lethal weaponry as"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Third, academic institutions and civil"
+  },
+  "5.03#7": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Add Kip, been routed to an emergency psychiatric."
+  },
+  "5.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The Kipland Kinkle case catalyzed a nation."
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The methodology of behavioral threat assessment."
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Furthermore, the extraordinary valor of Jake."
+  },
+  "5.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "They were rightfully bestowed with the highest honor."
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet the supreme legacy of this case remains."
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "True justice resides not merely in post-"
+  },
+  "5.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Reflecting across the quarter century legacy of the Kipli..."
+  },
+  "5.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The lifelong physical impairment and devastating grief"
+  },
+  "5.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "yet rigorously dissecting the behavioral evolution of"
+  },
+  "5.05#4": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Painless destruction does not exclusively originate."
+  },
+  "5.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Occasionally, it erupts from the silent, cattest-"
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kip Kinkles mature remorse after 23"
+  },
+  "5.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Human conscience can indeed awaken when neural arcs"
+  },
+  "5.05#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Yet chronological time never flows backward to recall."
+  },
+  "5.05#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Every family, academic institution and"
+  },
+  "5.05#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Let us learn to perceive the subtle, silent fishers."
+  },
+  "5.05#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Unwavering vigilance and authentic empathy remains..."
+  },
+  "5.05#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "The forensic examination of Kipland-Kinkel concludes."
+  },
+  "5.05#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "We extend our heartfelt gratitude to our dedicated-"
+  },
+  "5.05#14": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Please remain ever vigilant. Cherish your family."
+  },
+  "5.05#15": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Farewell, and we look forward to reuniting in our"
+  }
+ },
+ "cer": {
+  "1.02#1": {
+   "cer": 0.0
+  },
+  "1.02#2": {
+   "cer": 0.0
+  },
+  "1.02#3": {
+   "cer": 0.0
+  },
+  "1.02#4": {
+   "cer": 0.0
+  },
+  "1.02#5": {
+   "cer": 0.0
+  },
+  "1.02#6": {
+   "cer": 0.0
+  },
+  "1.02#7": {
+   "cer": 0.012195121951219513
+  },
+  "1.02#8": {
+   "cer": 0.0
+  },
+  "1.02#9": {
+   "cer": 0.023255813953488372
+  },
+  "1.02#10": {
+   "cer": 0.0
+  },
+  "1.02#11": {
+   "cer": 0.0
+  },
+  "1.02#12": {
+   "cer": 0.0
+  },
+  "1.04#1": {
+   "cer": 0.0
+  },
+  "1.04#2": {
+   "cer": 0.0
+  },
+  "1.04#3": {
+   "cer": 0.0
+  },
+  "1.04#4": {
+   "cer": 0.0
+  },
+  "1.04#5": {
+   "cer": 0.0
+  },
+  "1.04#6": {
+   "cer": 0.0
+  },
+  "1.06#1": {
+   "cer": 0.013888888888888888
+  },
+  "1.06#2": {
+   "cer": 0.008333333333333333
+  },
+  "1.06#3": {
+   "cer": 0.008130081300813009
+  },
+  "1.06#4": {
+   "cer": 0.0
+  },
+  "1.06#5": {
+   "cer": 0.017241379310344827
+  },
+  "1.06#6": {
+   "cer": 0.007633587786259542
+  },
+  "1.07#1": {
+   "cer": 0.0
+  },
+  "1.07#2": {
+   "cer": 0.0
+  },
+  "1.07#3": {
+   "cer": 0.0
+  },
+  "1.07#4": {
+   "cer": 0.0
+  },
+  "1.07#5": {
+   "cer": 0.03361344537815126
+  },
+  "1.09#1": {
+   "cer": 0.0
+  },
+  "1.09#2": {
+   "cer": 0.0
+  },
+  "1.09#3": {
+   "cer": 0.014598540145985401
+  },
+  "1.09#4": {
+   "cer": 0.0
+  },
+  "1.09#5": {
+   "cer": 0.0
+  },
+  "1.10#1": {
+   "cer": 0.08064516129032258
+  },
+  "1.10#2": {
+   "cer": 0.013422818791946308
+  },
+  "1.10#3": {
+   "cer": 0.0
+  },
+  "1.10#4": {
+   "cer": 0.02127659574468085
+  },
+  "1.10#5": {
+   "cer": 0.0
+  },
+  "1.10#6": {
+   "cer": 0.0
+  },
+  "1.10#7": {
+   "cer": 0.0
+  },
+  "1.11#1": {
+   "cer": 0.0125
+  },
+  "1.11#2": {
+   "cer": 0.03125
+  },
+  "1.11#3": {
+   "cer": 0.0
+  },
+  "1.11#4": {
+   "cer": 0.0
+  },
+  "1.11#5": {
+   "cer": 0.008695652173913044
+  },
+  "2.02#1": {
+   "cer": 0.017094017094017096
+  },
+  "2.02#2": {
+   "cer": 0.0
+  },
+  "2.02#3": {
+   "cer": 0.015625
+  },
+  "2.02#4": {
+   "cer": 0.0
+  },
+  "2.02#5": {
+   "cer": 0.015037593984962405
+  },
+  "2.02#6": {
+   "cer": 0.0
+  },
+  "2.04#1": {
+   "cer": 0.0
+  },
+  "2.04#2": {
+   "cer": 0.008771929824561403
+  },
+  "2.04#3": {
+   "cer": 0.0
+  },
+  "2.04#4": {
+   "cer": 0.008403361344537815
+  },
+  "2.04#5": {
+   "cer": 0.018018018018018018
+  },
+  "2.04#6": {
+   "cer": 0.0
+  },
+  "2.04#7": {
+   "cer": 0.0
+  },
+  "2.04#8": {
+   "cer": 0.0
+  },
+  "2.04#9": {
+   "cer": 0.0
+  },
+  "2.04#10": {
+   "cer": 0.0
+  },
+  "2.05#1": {
+   "cer": 0.019230769230769232
+  },
+  "2.05#2": {
+   "cer": 0.008264462809917356
+  },
+  "2.05#3": {
+   "cer": 0.0
+  },
+  "2.05#4": {
+   "cer": 0.025423728813559324
+  },
+  "2.05#5": {
+   "cer": 0.0
+  },
+  "2.06#1": {
+   "cer": 0.017241379310344827
+  },
+  "2.06#2": {
+   "cer": 0.0
+  },
+  "2.06#3": {
+   "cer": 0.010416666666666666
+  },
+  "2.06#4": {
+   "cer": 0.0196078431372549
+  },
+  "2.06#5": {
+   "cer": 0.017241379310344827
+  },
+  "2.06#6": {
+   "cer": 0.0
+  },
+  "2.06#7": {
+   "cer": 0.06
+  },
+  "2.06#8": {
+   "cer": 0.0
+  },
+  "2.06#9": {
+   "cer": 0.015625
+  },
+  "2.06#10": {
+   "cer": 0.03508771929824561
+  },
+  "2.06#11": {
+   "cer": 0.02586206896551724
+  },
+  "2.06#12": {
+   "cer": 0.02727272727272727
+  },
+  "2.07#1": {
+   "cer": 0.0
+  },
+  "2.07#2": {
+   "cer": 0.0
+  },
+  "2.07#3": {
+   "cer": 0.0
+  },
+  "2.07#4": {
+   "cer": 0.0
+  },
+  "2.08#1": {
+   "cer": 0.017391304347826087
+  },
+  "2.08#2": {
+   "cer": 0.0
+  },
+  "2.08#3": {
+   "cer": 0.0
+  },
+  "2.08#4": {
+   "cer": 0.08108108108108109
+  },
+  "2.08#5": {
+   "cer": 0.0
+  },
+  "2.08#6": {
+   "cer": 0.0
+  },
+  "2.08#7": {
+   "cer": 0.0
+  },
+  "2.09#1": {
+   "cer": 0.0
+  },
+  "2.09#2": {
+   "cer": 0.0
+  },
+  "2.09#3": {
+   "cer": 0.008064516129032258
+  },
+  "2.09#4": {
+   "cer": 0.009433962264150943
+  },
+  "2.10#1": {
+   "cer": 0.031746031746031744
+  },
+  "2.10#2": {
+   "cer": 0.04065040650406504
+  },
+  "2.10#3": {
+   "cer": 0.0
+  },
+  "2.10#4": {
+   "cer": 0.008547008547008548
+  },
+  "2.10#5": {
+   "cer": 0.0
+  },
+  "2.10#6": {
+   "cer": 0.0
+  },
+  "2.11#1": {
+   "cer": 0.024390243902439025
+  },
+  "2.11#2": {
+   "cer": 0.0
+  },
+  "2.11#3": {
+   "cer": 0.0
+  },
+  "2.11#4": {
+   "cer": 0.11764705882352941
+  },
+  "3.02#1": {
+   "cer": 0.0
+  },
+  "3.02#2": {
+   "cer": 0.027777777777777776
+  },
+  "3.02#3": {
+   "cer": 0.0
+  },
+  "3.02#4": {
+   "cer": 0.0
+  },
+  "3.04#1": {
+   "cer": 0.0
+  },
+  "3.04#2": {
+   "cer": 0.01834862385321101
+  },
+  "3.04#3": {
+   "cer": 0.0
+  },
+  "3.04#4": {
+   "cer": 0.0
+  },
+  "3.05#1": {
+   "cer": 0.02912621359223301
+  },
+  "3.05#2": {
+   "cer": 0.13636363636363635
+  },
+  "3.05#3": {
+   "cer": 0.0
+  },
+  "3.05#4": {
+   "cer": 0.009009009009009009
+  },
+  "3.05#5": {
+   "cer": 0.017699115044247787
+  },
+  "3.05#6": {
+   "cer": 0.0
+  },
+  "3.05#7": {
+   "cer": 0.0
+  },
+  "3.06#1": {
+   "cer": 0.015873015873015872
+  },
+  "3.06#2": {
+   "cer": 0.0
+  },
+  "3.06#3": {
+   "cer": 0.0
+  },
+  "3.06#4": {
+   "cer": 0.0
+  },
+  "3.07#1": {
+   "cer": 0.015748031496062992
+  },
+  "3.07#2": {
+   "cer": 0.018072289156626505
+  },
+  "3.07#3": {
+   "cer": 0.034482758620689655
+  },
+  "3.07#4": {
+   "cer": 0.025210084033613446
+  },
+  "3.07#5": {
+   "cer": 0.028169014084507043
+  },
+  "3.07#6": {
+   "cer": 0.0
+  },
+  "3.07#7": {
+   "cer": 0.0
+  },
+  "3.07#8": {
+   "cer": 0.015151515151515152
+  },
+  "3.07#9": {
+   "cer": 0.01904761904761905
+  },
+  "3.07#10": {
+   "cer": 0.007874015748031496
+  },
+  "3.07#11": {
+   "cer": 0.008333333333333333
+  },
+  "3.08#1": {
+   "cer": 0.015384615384615385
+  },
+  "3.08#2": {
+   "cer": 0.01639344262295082
+  },
+  "3.08#3": {
+   "cer": 0.0
+  },
+  "3.08#4": {
+   "cer": 0.0
+  },
+  "3.08#5": {
+   "cer": 0.0
+  },
+  "3.08#6": {
+   "cer": 0.008403361344537815
+  },
+  "3.08#7": {
+   "cer": 0.0
+  },
+  "3.08#8": {
+   "cer": 0.0
+  },
+  "3.09#1": {
+   "cer": 0.06363636363636363
+  },
+  "3.09#2": {
+   "cer": 0.009174311926605505
+  },
+  "3.09#3": {
+   "cer": 0.05714285714285714
+  },
+  "3.09#4": {
+   "cer": 0.0
+  },
+  "3.09#5": {
+   "cer": 0.05
+  },
+  "3.09#6": {
+   "cer": 0.02459016393442623
+  },
+  "3.09#7": {
+   "cer": 0.016260162601626018
+  },
+  "3.09#8": {
+   "cer": 0.0234375
+  },
+  "3.10#1": {
+   "cer": 0.0
+  },
+  "3.10#2": {
+   "cer": 0.0
+  },
+  "3.10#3": {
+   "cer": 0.0
+  },
+  "4.02#1": {
+   "cer": 0.0
+  },
+  "4.02#2": {
+   "cer": 0.017699115044247787
+  },
+  "4.02#3": {
+   "cer": 0.01818181818181818
+  },
+  "4.02#4": {
+   "cer": 0.0
+  },
+  "4.02#5": {
+   "cer": 0.008130081300813009
+  },
+  "4.03#1": {
+   "cer": 0.0
+  },
+  "4.03#2": {
+   "cer": 0.019230769230769232
+  },
+  "4.03#3": {
+   "cer": 0.0
+  },
+  "4.03#4": {
+   "cer": 0.0
+  },
+  "4.03#5": {
+   "cer": 0.0
+  },
+  "4.03#6": {
+   "cer": 0.0
+  },
+  "4.03#7": {
+   "cer": 0.0
+  },
+  "4.03#8": {
+   "cer": 0.0
+  },
+  "4.03#9": {
+   "cer": 0.0
+  },
+  "4.03#10": {
+   "cer": 0.0
+  },
+  "4.04#1": {
+   "cer": 0.0
+  },
+  "4.04#2": {
+   "cer": 0.0
+  },
+  "4.04#3": {
+   "cer": 0.0
+  },
+  "4.04#4": {
+   "cer": 0.0
+  },
+  "4.04#5": {
+   "cer": 0.0
+  },
+  "4.05#1": {
+   "cer": 0.0
+  },
+  "4.05#2": {
+   "cer": 0.008771929824561403
+  },
+  "4.05#3": {
+   "cer": 0.03418803418803419
+  },
+  "4.05#4": {
+   "cer": 0.0
+  },
+  "4.05#5": {
+   "cer": 0.03773584905660377
+  },
+  "4.05#6": {
+   "cer": 0.0
+  },
+  "4.05#7": {
+   "cer": 0.016260162601626018
+  },
+  "4.05#8": {
+   "cer": 0.0
+  },
+  "4.07#1": {
+   "cer": 0.0
+  },
+  "4.07#2": {
+   "cer": 0.017857142857142856
+  },
+  "4.07#3": {
+   "cer": 0.0
+  },
+  "4.07#4": {
+   "cer": 0.0
+  },
+  "4.07#5": {
+   "cer": 0.0
+  },
+  "4.07#6": {
+   "cer": 0.0
+  },
+  "4.08#1": {
+   "cer": 0.015267175572519083
+  },
+  "4.08#2": {
+   "cer": 0.008547008547008548
+  },
+  "4.08#3": {
+   "cer": 0.0
+  },
+  "4.08#4": {
+   "cer": 0.0072992700729927005
+  },
+  "4.09#1": {
+   "cer": 0.015267175572519083
+  },
+  "4.09#2": {
+   "cer": 0.02564102564102564
+  },
+  "4.09#3": {
+   "cer": 0.0072992700729927005
+  },
+  "4.09#4": {
+   "cer": 0.008333333333333333
+  },
+  "4.09#5": {
+   "cer": 0.0
+  },
+  "4.09#6": {
+   "cer": 0.0
+  },
+  "4.09#7": {
+   "cer": 0.03546099290780142
+  },
+  "4.09#8": {
+   "cer": 0.014814814814814815
+  },
+  "4.09#9": {
+   "cer": 0.007874015748031496
+  },
+  "4.10#1": {
+   "cer": 0.016666666666666666
+  },
+  "4.10#2": {
+   "cer": 0.0
+  },
+  "4.10#3": {
+   "cer": 0.0
+  },
+  "4.10#4": {
+   "cer": 0.0
+  },
+  "5.02#1": {
+   "cer": 0.015384615384615385
+  },
+  "5.02#2": {
+   "cer": 0.016129032258064516
+  },
+  "5.02#3": {
+   "cer": 0.0
+  },
+  "5.02#4": {
+   "cer": 0.0
+  },
+  "5.02#5": {
+   "cer": 0.008547008547008548
+  },
+  "5.02#6": {
+   "cer": 0.0
+  },
+  "5.02#7": {
+   "cer": 0.0
+  },
+  "5.02#8": {
+   "cer": 0.0
+  },
+  "5.03#1": {
+   "cer": 0.01652892561983471
+  },
+  "5.03#2": {
+   "cer": 0.015873015873015872
+  },
+  "5.03#3": {
+   "cer": 0.0
+  },
+  "5.03#4": {
+   "cer": 0.0
+  },
+  "5.03#5": {
+   "cer": 0.0
+  },
+  "5.03#6": {
+   "cer": 0.0
+  },
+  "5.03#7": {
+   "cer": 0.029850746268656716
+  },
+  "5.04#1": {
+   "cer": 0.01652892561983471
+  },
+  "5.04#2": {
+   "cer": 0.0
+  },
+  "5.04#3": {
+   "cer": 0.020689655172413793
+  },
+  "5.04#4": {
+   "cer": 0.008547008547008548
+  },
+  "5.04#5": {
+   "cer": 0.0
+  },
+  "5.04#6": {
+   "cer": 0.0
+  },
+  "5.05#1": {
+   "cer": 0.02127659574468085
+  },
+  "5.05#2": {
+   "cer": 0.009174311926605505
+  },
+  "5.05#3": {
+   "cer": 0.0
+  },
+  "5.05#4": {
+   "cer": 0.0
+  },
+  "5.05#5": {
+   "cer": 0.0
+  },
+  "5.05#6": {
+   "cer": 0.014285714285714285
+  },
+  "5.05#7": {
+   "cer": 0.0
+  },
+  "5.05#8": {
+   "cer": 0.0
+  },
+  "5.05#9": {
+   "cer": 0.0
+  },
+  "5.05#10": {
+   "cer": 0.022556390977443608
+  },
+  "5.05#11": {
+   "cer": 0.016260162601626018
+  },
+  "5.05#12": {
+   "cer": 0.01680672268907563
+  },
+  "5.05#13": {
+   "cer": 0.015151515151515152
+  },
+  "5.05#14": {
+   "cer": 0.0
+  },
+  "5.05#15": {
+   "cer": 0.0
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "dir": "audio_s_higgs_EN_t44_var1",
+   "asked": 65,
+   "taken": 16,
+   "kept": 49
+  },
+  {
+   "round": 2,
+   "dir": "audio_s_higgs_EN_t44_var2",
+   "asked": 53,
+   "taken": 12,
+   "kept": 41
+  },
+  {
+   "round": 3,
+   "dir": "audio_s_higgs_EN_t44_var3",
+   "asked": 45,
+   "taken": 9,
+   "kept": 36
+  }
+ ],
+ "created": "20261218_151905"
+}

@@ -26,6 +26,7 @@ Từ khoá bắt buộc: **PHẢI** · **CẤM** · **NÊN** (tuân thủ nguyê
 
 | **M3f** | **Quét "đọc thừa từ" bằng ĐẾM TỪ chỉ đúng cho VI/EN — VỚI JA phải dùng CĂN CHỈNH KÝ TỰ.** Whisper tự chèn khoảng trắng trong tiếng Nhật ⇒ mọi câu JA đều "thừa từ" ⇒ **46/240 câu bị cờ giả**. Script đúng cho JA: `qc_head_gate.py --tail` (căn chỉnh ký tự; bản gốc Tập 43: `.work/_t43_extra_tail.py <lang>`) (chuẩn hoá kana + số rồi `difflib` dò khối `insert`/`replace` ở **cuối** chuỗi hyp). | Tập 43 (08/12/2026): `_t43_scan_extra.py ja` báo 46/240 câu nghi ngờ, nhưng nghe thật cho thấy toàn bộ chỉ là lệch kanji/kana của Whisper ⇒ **0 câu đọc thừa thật**. `_t43_extra_tail.py` (căn chỉnh ký tự) ⇒ JA **0/240**, VI **1/240** (lỗi ASR "bốn"→"dreamturd"), EN **1/240** (ASR thêm " in tia") ⇒ **0 lỗi thành phẩm** ở cả 3 ngôn ngữ. Bài học: **đếm token chỉ là chỉ báo**, phải xác minh bằng phép đo khác (M3c/M3d/M3e). |
 | **M3h** | **Phải phát hiện lỗi "CẮT ĐÚNG RANH GIỚI TỪ" ở đầu câu — M3e/M3g KHÔNG bắt được.** Higgs v3 cắt mất từ đầu tiên ("The moment…" → "moment…") thì âm đầu nghe vẫn TRỌN VẸN (đầu của một từ) ⇒ câu hỏi "âm đầu có bị cắt giữa từ không?" trả lời **OK** ⇒ lọt vào master. Phép đo bắt buộc: **hỏi thẳng từ đầu tiên của kịch bản có mặt ở đầu audio không** (`HAS_WORD: YES/NO` + `FIRST_WORD`) ⇒ **2 vòng độc lập, cả 2 phải YES**. Cổng chung `qc_head_gate.py` (offset ≥ 2 ⇒ CUT bắt cả cắt đúng ranh giới từ, không cần connector). Hỏi connector chỉ là phép phụ — script Tập 43: `.work/_t43_takecheck2.py <lang> <vartag> <ids>` (gộp ONSET + HAS_WORD trong 1 lần gọi) hoặc `.work/_t43_wordprobe.py <lang> <vartag> <ids>`. Kèm **căn chỉnh vị trí** chép nguyên văn với kịch bản (`offset > 0` ⇒ đầu bị cắt). | Tập 43 (08/12/2026): câu hỏi "bắt đầu giữa từ?" cho **10/36 take JA** và **17/31 take EN** kết luận OK, nhưng probe từ đầu cho thấy âm thanh **thật sự thiếu từ đầu**: `そして`→`して`, `残され`→`こされた`, `鉄格子`→`ちとうごうし`, `第一に`→`いちに`, `The moment…`→`Moment…`, `Within…`→`thin…`, `I know…`→`know…` ⇒ **lỗi cắt ở ranh giới từ**. Hai phép đo độc lập (chép nguyên văn + hỏi HAS_WORD) **cùng kết luận** ⇒ đáng tin. ⇒ **Tiêu chí nhận take mới: 2 lần nghe ONSET = OK VÀ 2 vòng probe HAS_WORD = YES.** Bài học thêm: **sinh lại KHÔNG bảo đảm tốt hơn bản gốc** — có câu bản gốc còn tốt nhưng take sinh lại lại hỏng ⇒ chỉ thay thế file khi take mới đạt đủ tiêu chí, nếu không **giữ bản gốc**. |
+| **M8** | **Clip giọng mẫu PHẢI có khoảng 150 ms lặng ở đầu nếu giọng đó làm câu vào tiếng ngay (≤ 10 ms).** Tạo bản `_PAD150` riêng, không ghi đè clip gốc; đo lại cao độ (G8/G9). Tìm clip đúng bộ ngôn ngữ, CẤM glob giữa các bộ. Cổng `qc_head_gate.py` dùng base + small. Tập 52 còn thêm thẻ `<\|prosody:pause\|> ` ở đầu câu khi gửi Higgs (EN/JA từ lượt đầu, VI ở các vòng sinh lại); `text` trong manifest và phụ đề không chứa thẻ. | Thử nghiệm 24/12/2026: câu nghi mất đầu 10/40 → 3/40; một lượt chạy Tập 52 phải bỏ vì lấy nhầm Host bộ KO. `90_LUU_TRU/BaoCao_ThuNghiem_DauCau_GiongMau_20261224.md` |
 | **M5** | **Mô hình UTMOSv2 trên Mac BẮT BUỘC đặt `device="cpu"`** | PyTorch trên macOS không có CUDA; nếu không chỉ định `device="cpu"`, UTMOSv2 sẽ mặc định gọi `cuda:0` và crash `AssertionError`. |
 
 > [!IMPORTANT]
@@ -190,9 +191,53 @@ Higgs Audio v3 sinh âm thanh thường để lại khoảng lặng kéo dài sa
 
 ---
 
-## 7. Quy trình 7 Bước Sản xuất Audio Hoàn chỉnh trên Mac
+## 7. QUY TRÌNH TẠO AUDIO CHÍNH THỨC trên Mac (từ 25/12/2026, người dùng chốt)
 
-> **CHẠY TỰ ĐỘNG (08/12/2026, khuyến nghị):** `python3 .work/run_audio_qc.py --ep XX --lang vi|en|ja --notify` chạy trọn bước 1–7 (gen → M3b → ASR → `qc_head_gate` → tối đa 3 vòng sinh lại + chọn take có xét đầu câu → A16 → UTMOS → finalize), có watchdog 30 phút (L11), chạy lại = chạy tiếp. Xem tình trạng: `.work/logs/run_audio_qc_<TAG>.status.json` · kết quả + danh sách cần nghe: `.work/logs/run_audio_qc_<TAG>_ketqua.md`. Exit 0 ĐẠT · 1 còn lỗi cứng (người quyết) · 2 lỗi vận hành. Cần script tập có `--phase` (mẫu: `generate_higgs_prod_t43.py`). `--dry-run` để xem trước lệnh. Tiêu chuẩn A11 #206.
+Áp dụng cho mọi tập mới. Rút từ Tập 52; số liệu: `90_LUU_TRU/BaoCao_QC_Audio_Tap52_20261225.md`.
+
+### 7.1 Chuẩn bị (một lần mỗi tập)
+
+| # | Việc | Đạt khi |
+|---|---|---|
+| 1 | Kịch bản VI/EN/JA đã được người dùng duyệt (H23, K1–K10, V9) | Cùng mã câu ở 3 bản |
+| 2 | Khai tập trong `.work/edition.py` (`EPISODES["XX"]`, gồm `n_element` cho vai N1/N2); tách câu ra `script_tapXX{,_EN,_JA}.json` | `qc_script_vs_kichban.py` ĐẠT |
+| 3 | Diễn xuất `acting_tapXX{,_EN,_JA}.json` (nhịp nghỉ A13), tiếng động `sfx_tapXX.json` | Đủ 3 file diễn xuất, 0 mã câu lạ |
+| 4 | Bảng gán vai `g9_role_map{,_EN,_JA}_tXX.json`. Giọng làm câu vào tiếng ngay thì dùng clip `_PAD150` (M8) | Mọi clip và file `.txt` tồn tại trong đúng bộ ngôn ngữ |
+| 5 | Chép `generate_higgs_prod_t52.py` thành `generate_higgs_prod_tXX.py`: đổi mọi `t52`, `Tap52`, `tap52`, `Tập 52`, `"52"`, `ep52` và **`n_map`** (phải khớp `n_element`) | `grep -n 52` không còn sót |
+| 6 | `run_audio_qc.py --ep XX --lang vi --dry-run` | In đủ các bước, không báo thiếu file |
+
+### 7.2 Chạy
+
+```bash
+nohup caffeinate -i python3 .work/run_audio_all.py --ep XX > .work/logs/run_tXX_all.log 2>&1 &
+```
+
+Chạy lần lượt VI → EN → JA (M7). Không chạy việc nặng khác cùng lúc. Kiểm log mỗi 30 phút (L11). Bị ngắt thì chạy lại đúng lệnh đó, máy làm tiếp từ chỗ dừng.
+
+| Bước | Việc | Trượt thì |
+|---|---|---|
+| **0. Khoảng cách giọng (G16)** | Hai vai nói liền nhau cách ≥ 4 nửa cung, đo trên bản Higgs đọc. Giọng chưa có số đo: đọc thử 12 câu/vai, đạt thì dùng lại | **DỪNG trước khi sinh cả tập** |
+| 1. Sinh giọng | Thẻ `<\|prosody:pause\|> ` đầu câu: EN/JA mọi lượt, VI ở các vòng sinh lại | |
+| 2. Khoảng lặng (M3b) | Câm giữa câu, đuôi câm, tỉ lệ có lời | Lỗi cứng |
+| 3. Sai chữ (CER) | Ngưỡng VI/JA 15%, EN 2% | Lỗi mềm |
+| 4. Đầu và đuôi câu (M3e/M3h/M3f) | Mất chữ đầu, đọc thừa; Whisper base và small phải cùng báo | Lỗi cứng, cả 3 ngôn ngữ |
+| 5. Sinh lại | Tối đa 3 vòng, chỉ nhận bản sạch hơn | |
+| 6. Đo lại bộ cuối | Khoảng lặng (A16) và khoảng cách giọng | Lỗi cứng / G9 trượt |
+| 7. Độ tự nhiên (UTMOS) | Chỉ ghi báo cáo, không chặn | |
+| 8. Trộn master | Timeline, phụ đề, `build_audio3.py` | |
+| 9. Bốn cổng master | Nhịp nghỉ, mất giọng, sóng giọng, nhạc intro | Ngôn ngữ đó CHƯA ĐẠT |
+
+### 7.3 Kết thúc
+
+- `KẾT QUẢ: vi ĐẠT · en ĐẠT · ja ĐẠT` ⇒ người dùng nghe duyệt master.
+- `CHƯA ĐẠT` ⇒ đọc `.work/logs/run_audio_qc_<TAG>_ketqua.md`, chép các câu bị nêu tên cho người dùng nghe. CẤM báo "xong" khi còn lỗi cứng.
+- Khoảng cách giọng trượt ⇒ gửi người dùng nghe đoạn hai vai nói liền nhau TRƯỚC khi đề xuất đổi giọng (phép đo chỉ xét cao độ). Nghe khác rõ ⇒ ghi cặp vào `.work/g9_cap_da_duyet.json`, mọi tập sau không bị chặn. Nghe giống ⇒ đổi giọng mẫu (L4, G13). Chỉ chấp nhận cho một tập: `run_audio_qc.py --ep XX --lang ja --accept-g9 "lý do"`. AI KHÔNG tự dùng cờ này.
+- Đổi giọng sau khi đã sinh ⇒ dời thư mục `audio_s_higgs…_tXX` vào `.work/_cu/` và chạy `--fresh`; pha sinh chỉ so lời, không so giọng, nên file giọng cũ sẽ bị giữ lại.
+- Ghi `provenance.json` (L7), cập nhật checklist trong `KeHoach_Video_TapXX.md`. Chưa dựng hình trước khi chốt audio (H14).
+
+### 7.4 Các bước thủ công cũ (tham khảo khi luồng tự động hỏng)
+
+> `run_audio_qc.py` (một ngôn ngữ): `python3 .work/run_audio_qc.py --ep XX --lang vi|en|ja --notify` chạy trọn bước 1–7 (gen → M3b → ASR → `qc_head_gate` → tối đa 3 vòng sinh lại + chọn take có xét đầu câu → A16 → UTMOS → finalize), có watchdog 30 phút (L11), chạy lại = chạy tiếp. Xem tình trạng: `.work/logs/run_audio_qc_<TAG>.status.json` · kết quả + danh sách cần nghe: `.work/logs/run_audio_qc_<TAG>_ketqua.md`. Exit 0 ĐẠT · 1 còn lỗi cứng (người quyết) · 2 lỗi vận hành. Cần script tập có `--phase` (mẫu: `generate_higgs_prod_t43.py`). `--dry-run` để xem trước lệnh. Tiêu chuẩn A11 #206.
 
 ```mermaid
 flowchart TD

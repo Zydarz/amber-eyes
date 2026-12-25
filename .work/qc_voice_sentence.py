@@ -75,7 +75,8 @@ def measure(x, sr):
         run = run + 1 if v else 0
         mx = max(mx, run)
     return dict(dur=dur, lead=first * WIN, tail=(k - last) * WIN, gap_mid=mx * WIN,
-                active=float(act.sum()) / k, speech=float(act.sum()) * WIN, thr=thr, first=first, last=last)
+                active=float(act.sum()) / max(1, last - first),  # 24/12/2026: chỉ tính từ tiếng đầu tới tiếng cuối; câm 2 đầu có ngưỡng riêng
+                speech=float(act.sum()) * WIN, thr=thr, first=first, last=last)
 
 
 def write(p, x, sr):

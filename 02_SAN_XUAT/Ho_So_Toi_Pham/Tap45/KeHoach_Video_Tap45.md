@@ -25,14 +25,14 @@
 
 ## B3. Trạng thái các bước kỹ thuật (Checklist)
 
-- [x] Kịch bản Tiếng Việt (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45/kichban_tap45_22112026.md`)
-- [ ] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45_EN/`)
-- [ ] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45_JA/`)
+- [x] Kịch bản Tiếng Việt (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45/kichban_tap45_22112026.md`) — 240 câu
+- [x] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45_EN/kichban_tap45_EN.md`) — dịch mới 19/12/2026, 240 câu 1-1 đã kiểm `parse_kichban`
+- [x] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45_JA/kichban_tap45_JA.md`) — dịch mới 19/12/2026, 240 câu 1-1 đã kiểm
 - [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap45_KO/`)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
+- [x] Tách câu (`parse_kichban.py`) — `script_tap45{,_EN,_JA}.json`, đối chiếu `qc_script_vs_kichban` không lỗi Tập 45
+- [x] Diễn xuất & sinh audio TTS — Higgs v3 MLX (`generate_higgs_prod_t45.py` + `run_audio_qc.py`), acting/SFX khai mới, `edition.py` thêm khối `"45"` (19–20/12/2026)
+- [x] QC âm thanh, nhịp nghỉ, LUFS — `qc_pause_gate`/`qc_voice_gap`/`qc_intro_gate`/`qc_wave_gate` ĐẠT cả 3 ngôn ngữ; còn lỗi cứng đầu câu chờ nghe quyết (VI 1 · EN 19 · JA 38) — xem `CanNghe_Tap45*_higgs.md`
+- [ ] Bảng shot hình ảnh (`map_shot_anh.py --shots 45`, H28) — `Bang_Shot_Anh_Tap45.md` đã có (162 shot), ảnh nền 0/162 có file, chưa sinh
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
 

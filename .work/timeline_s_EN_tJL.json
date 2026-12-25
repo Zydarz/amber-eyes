@@ -1720,10 +1720,36 @@
    "end": 22.41
   },
   {
+   "type": "BGM",
+   "id": "1.00",
+   "at": 23.0,
+   "desc": "Piano trầm, tiếng bánh tàu điện ngầm xa dần"
+  },
+  {
+   "type": "NGHI",
+   "id": "1.94",
+   "start": 151.57,
+   "end": 152.37,
+   "desc": ""
+  },
+  {
    "type": "ACT",
    "act": 2,
    "start": 182.01,
    "end": 184.01
+  },
+  {
+   "type": "BGM",
+   "id": "2.00",
+   "at": 184.01,
+   "desc": "Cello chậm, tiếng còi tàu xa, ánh đèn sân ga nhấp nháy"
+  },
+  {
+   "type": "NGHI",
+   "id": "2.97",
+   "start": 366.03,
+   "end": 366.83,
+   "desc": ""
   },
   {
    "type": "ACT",
@@ -1732,10 +1758,36 @@
    "end": 368.83
   },
   {
+   "type": "BGM",
+   "id": "3.00",
+   "at": 368.83,
+   "desc": "Piano rời rạc, tiếng đồng hồ tích tắc trong phòng xử"
+  },
+  {
+   "type": "NGHI",
+   "id": "3.98",
+   "start": 558.9,
+   "end": 559.7,
+   "desc": ""
+  },
+  {
    "type": "ACT",
    "act": 4,
    "start": 559.7,
    "end": 561.7
+  },
+  {
+   "type": "BGM",
+   "id": "4.00",
+   "at": 561.7,
+   "desc": "Đàn dây trầm, tiếng búa toà gõ xa"
+  },
+  {
+   "type": "NGHI",
+   "id": "4.99",
+   "start": 769.29,
+   "end": 770.09,
+   "desc": ""
   },
   {
    "type": "ACT",
@@ -1744,36 +1796,48 @@
    "end": 772.09
   },
   {
+   "type": "BGM",
+   "id": "5.00",
+   "at": 772.09,
+   "desc": "Piano ấm, tiếng bước chân đoàn người trên cầu"
+  },
+  {
    "type": "ACT",
    "act": 6,
    "start": 967.53,
    "end": 969.53
+  },
+  {
+   "type": "BGM",
+   "id": "6.00",
+   "at": 969.53,
+   "desc": "Piano solo, tiếng tàu điện ngầm chạy qua rồi im dần, giữ nền môi trường"
   }
  ],
  "acts": {
   "1": [
    23.0,
-   181.21
+   182.01
   ],
   "2": [
    184.01,
-   365.23
+   366.83
   ],
   "3": [
    368.83,
-   558.1
+   559.7
   ],
   "4": [
    561.7,
-   768.49
+   770.09
   ],
   "5": [
    772.09,
-   966.73
+   967.53
   ],
   "6": [
    969.53,
-   1047.74
+   1048.54
   ]
  }
 }

@@ -1,0 +1,9 @@
+{
+ "_comment": "Gán vai Tập 52. H/D/C giữ bảng chung. G9: N2 (cư dân) = W5_HIGH vì liền kề H, C, D; N1 (bà ngoại) = W6_LOW, chỉ liền kề H, D. Cùng prompt giọng mẫu ở VI/EN/JA. 24/12/2026: *_PAD150 = cùng clip, thêm 150 ms lặng ở đầu (chống nuốt chữ đầu câu).",
+ "_emotion_tags": false,
+ "H": "H_PAD150.wav",
+ "D": "D_NEW_subbass-husky_t02_PAD150.wav",
+ "C": "C_NEW_alto-brisk_t03_PAD150.wav",
+ "N1": "W6_LOW_PAD150.wav",
+ "N2": "W5_HIGH_PAD150.wav"
+}

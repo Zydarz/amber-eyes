@@ -1,0 +1,25 @@
+{
+ "episode": "JL",
+ "lang": "ja",
+ "sentences": 190,
+ "cer_median": 3.661,
+ "cer_mean": 4.937,
+ "cer_max": 26.667,
+ "cer_trigger_pct": 15.0,
+ "utmos_mean": 3.145,
+ "utmos_min": 2.155,
+ "utmos_max": 3.926,
+ "f0_medians": {
+  "H": 120.3,
+  "N1": 203.8,
+  "D": 84.5,
+  "C": 224.3,
+  "N2": 285.7
+ },
+ "timeline_total": 1287.75,
+ "pause_median": 0.75,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "4.6"
+}

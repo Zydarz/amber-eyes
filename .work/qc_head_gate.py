@@ -51,7 +51,11 @@ LEAD_STRIP = " .…·-–—\"“”「"
 # (A15) ⇒ CUT giả ~75 % câu (T30–T40: 157–183 câu/tập), 3 vòng sinh lại ~3 giờ/tập mà vẫn còn 110–131 "lỗi";
 # nghe 15 file T40 (kể cả nhóm bị chấm tệ nhất) đều đủ chữ. VI vẫn giữ M3b (có tiếng/câm), CER, đuôi EXTRA.
 # Báo cáo: 90_LUU_TRU/BaoCao_ThuNghiem_CongDau_CTC_VI_20261215.md
-SKIP_HEAD_LANGS = {"vi"}
+# 24/12/2026 (người dùng duyệt): thay SKIP bằng 2 model. base báo CUT/UNKNOWN ⇒ hỏi lại CONFIRM_MODEL trên cùng crop;
+# chỉ giữ cờ khi CẢ HAI cùng báo. Ngôn ngữ trong WARN_HEAD_LANGS: cờ hạ thành UNKNOWN (chỉ nghe).
+# Thử nghiệm: 90_LUU_TRU/BaoCao_ThuNghiem_DauCau_GiongMau_20261224.md
+CONFIRM_MODEL = "small"
+WARN_HEAD_LANGS = set()   # 24/12/2026: người dùng nghe Tập 52 VI, xác nhận mất chữ thật ⇒ VI cũng là lỗi cứng
 
 
 def load_mod(lang):
@@ -90,6 +94,10 @@ def tail_extra(mod, lang, ref, hyp):
             break
         extra += j2 - j1
     return extra if extra >= MIN_TAIL[lang] else 0
+
+
+def head_verdict(off):
+    return "UNKNOWN" if off is None else ("CUT" if off >= CUT_OFFSET else "OK")
 
 
 def crop_head(src, dst):
@@ -183,7 +191,7 @@ def main():
     model = whisper.load_model(a.asr_model, device="cpu")
     cached = reuse_rows(a.cer_rows, text, d, mod) if a.tail else {}
 
-    rows, t0 = [], time.time()
+    rows, t0, confirm = [], time.time(), None
     with tempfile.TemporaryDirectory(prefix="qc_head_") as tmp:
         for n, it in enumerate(items, 1):
             sid, p = it["id"], d / sid_to_file(it["id"])
@@ -192,16 +200,22 @@ def main():
                 r.update(verdict="CUT", why="thiếu file", offset=None)
                 rows.append(r)
                 continue
-            if a.lang in SKIP_HEAD_LANGS:
-                off, frag, verdict = None, "", "OK"
-                r.update(verdict=verdict, head="SKIP", ref=it.get("text", "")[:120])
-            else:
-                crop = Path(tmp) / f"{sid}.wav"
-                crop_head(p, crop)
-                frag = asr_text(model, crop, a.lang)
+            crop = Path(tmp) / f"{sid}.wav"
+            crop_head(p, crop)
+            frag = asr_text(model, crop, a.lang)
+            off = head_offset(mod, a.lang, it.get("text", ""), frag)
+            verdict = head_verdict(off)
+            if verdict != "OK" and a.asr_model != CONFIRM_MODEL:
+                if confirm is None:
+                    confirm = whisper.load_model(CONFIRM_MODEL, device="cpu")
+                r.update(base_offset=off, base_frag=frag[:120])
+                frag = asr_text(confirm, crop, a.lang)
                 off = head_offset(mod, a.lang, it.get("text", ""), frag)
-                verdict = "UNKNOWN" if off is None else ("CUT" if off >= CUT_OFFSET else "OK")
-                r.update(verdict=verdict, offset=off, frag=frag[:120], ref=it.get("text", "")[:120])
+                verdict = head_verdict(off)
+            if verdict == "CUT" and a.lang in WARN_HEAD_LANGS:
+                verdict = "UNKNOWN"
+                r["why"] = "nghi mất đầu câu (2 model cùng báo) — nghe tay"
+            r.update(verdict=verdict, offset=off, frag=frag[:120], ref=it.get("text", "")[:120])
             if a.tail:
                 hyp = cached.get(sid) or asr_text(model, p, a.lang)
                 ex = tail_extra(mod, a.lang, it.get("text", ""), hyp)
@@ -215,7 +229,7 @@ def main():
     cnt = {v: sum(r["verdict"] == v for r in rows) for v in ("OK", "UNKNOWN", "CUT", "EXTRA")}
     bad = [r["id"] for r in rows if r["verdict"] in ("CUT", "EXTRA")]
     out = {"dir": str(d), "lang": a.lang, "crop_sec": CROP_SEC, "cut_offset": CUT_OFFSET,
-           "head_check": "SKIP" if a.lang in SKIP_HEAD_LANGS else "whisper",
+           "head_check": f"whisper {a.asr_model}+{CONFIRM_MODEL}",
            "tail": a.tail, "counts": cnt, "items": rows}
     (d / "qc_head_gate.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     (d / "regen_head_ids.txt").write_text("\n".join(bad) + ("\n" if bad else ""), encoding="utf-8")

@@ -14,6 +14,9 @@ Log đầy đủ: .work/logs/run_audio_qc_<TAG>_<thời điểm>.log
 (gen|asr|utmos|finalize) như Tập 42/43. Script kiểu cũ (một lèo) ⇒ DỪNG ngay, báo rõ.
 
 LUỒNG (mỗi bước là một tiến trình riêng ⇒ M2: không nạp Higgs + Whisper + UTMOS cùng lúc):
+  0. G9    qc_voice_distance --pre    hai vai nói liền nhau phải cách ≥ 4 nửa cung (đo trên bản Higgs đọc).
+           Giọng chưa có số đo ⇒ đọc thử 12 câu/vai (đạt thì dùng lại). TRƯỢT ⇒ DỪNG trước khi sinh cả tập (exit 1).
+           Người dùng chấp nhận hai giọng gần nhau (L4) ⇒ chạy lại với --accept-g9 "lý do".
   1. gen   v0                         → .work/audio_s_higgs{SUF}_tXX/
   2. M3b   qc_voice_sentence --fix --asr
   3. ASR   pha asr (CER từng câu)     → higgs_cer_rows_<TAG>.json
@@ -27,6 +30,7 @@ LUỒNG (mỗi bước là một tiến trình riêng ⇒ M2: không nạp Higgs
              · câu gốc chỉ CER cao ⇒ nhận take hợp lệ VÀ CER thấp hơn
              · bản gốc bị thay được sao lưu sang …/_truoc_doi_take/vongR/ (L5)
   6. A16   qc_voice_sentence --fix --asr trên BỘ FILE CUỐI
+     G9    qc_voice_distance trên BỘ FILE CUỐI; trượt mà chưa được chấp nhận ⇒ exit 1
   7. utmos, finalize (timeline + srt + build_audio3 + master + CanNghe) của script tập
 
 LỖI CỨNG = M3b REGEN · đầu câu CUT · đuôi EXTRA ⇒ còn sau mọi vòng thì exit 1, liệt kê đích danh.
@@ -76,6 +80,9 @@ class Paths:
         self.lock = HERE / f".run_audio_qc_{self.tag}.lock"
         self.status = LOGS / f"run_audio_qc_{self.tag}.status.json"
         self.report = LOGS / f"run_audio_qc_{self.tag}_ketqua.md"
+        self.g9 = LOGS / f"run_audio_qc_{self.tag}_g9.json"
+        self.g9_ids = HERE / f"_g9_ids_{self.tag}.txt"
+        self.g9_thu = HERE / f"{self.main.name}_g9thu"
 
     def var_dirs(self):
         out = []
@@ -268,8 +275,23 @@ def selftest():
     okp = set(pr) == {"a", "b", "d"} and is_hard(pr["a"]) and not is_hard(pr["d"])
     bad += not okp
     print(f"  {'OK ' if okp else 'LỖI'} phân loại lỗi: {sorted(pr)}")
+    cap = {"g9": {"cap": [{"cap": "D-H", "dat": False}, {"cap": "C-H", "dat": True}]}}
+    okg = len(g9_fail(cap)) == 1 and not g9_fail({**cap, "g9_accept": "x"}) and not g9_fail({})
+    bad += not okg
+    print(f"  {'OK ' if okg else 'LỖI'} khoảng cách giọng: trượt / được chấp nhận / chưa đo")
     print("selftest:", "ĐẠT" if not bad else f"TRƯỢT ({bad} ca)")
     sys.exit(1 if bad else 0)
+
+
+class G9Stop(Exception):
+    """Khoảng cách giọng trượt trước khi sinh ⇒ dừng, chờ người dùng quyết."""
+
+
+def g9_fail(st):
+    """Các cặp vai trượt G9 mà người dùng chưa chấp nhận."""
+    if st.get("g9_accept"):
+        return []
+    return [r for r in (st.get("g9") or {}).get("cap", []) if not r["dat"]]
 
 
 # ---------------------------------------------------------------- các bước
@@ -282,6 +304,8 @@ class Pipeline:
         self.st = rjson(self.P.state, None) if not a.fresh else None
         if self.st is None:
             self.st = {"done": [], "m3b": {}, "head": {}, "cer": {}, "rounds": [], "created": stamp}
+        if a.accept_g9:
+            self.st["g9_accept"] = a.accept_g9
 
     # --- trạng thái chạy tiếp
     def save(self):
@@ -304,7 +328,7 @@ class Pipeline:
         if '"--phase"' not in P.gen_script.read_text(encoding="utf-8"):
             raise SystemExit(f"{P.gen_script.name} là script kiểu cũ (không có --phase gen|asr|utmos|finalize). "
                              f"Cần bản tách pha như generate_higgs_prod_t43.py.")
-        for s in ("qc_voice_sentence.py", "qc_head_gate.py"):
+        for s in ("qc_voice_sentence.py", "qc_head_gate.py", "qc_voice_distance.py"):
             if not (HERE / s).exists():
                 raise SystemExit(f"thiếu .work/{s}")
         if self.a.dry_run:
@@ -334,6 +358,47 @@ class Pipeline:
     # --- lệnh của từng cổng
     def gen(self, step, extra=()):
         self.R.run(step, [PY, self.P.gen_script, "--lang", self.a.lang, "--phase", "gen", *extra])
+
+    def g9(self, step, pre):
+        """Cổng khoảng cách giọng; kết quả vào st["g9"]."""
+        P = self.P
+        cmd = [PY, HERE / "qc_voice_distance.py", "--json", P.g9]
+        if pre:
+            rc = self.R.run(step, cmd + ["--pre", "--ids-out", P.g9_ids], ok_codes=(0, 1, 3))
+            if rc == 3:
+                self.gen("G9 đọc thử", ["--regen", P.g9_ids, "--variant", "0", "--out-dir", P.g9_thu])
+                self.R.run(step + " (sau đọc thử)", cmd + ["--pre", "--probe", P.g9_thu], ok_codes=(0, 1))
+        else:
+            self.R.run(step, cmd, ok_codes=(0, 1))
+        if self.a.dry_run:
+            return
+        self.st["g9"] = rjson(P.g9)
+        self.save()
+        for r in self.st["g9"]["cap"]:
+            if not r["dat"]:
+                self.R.log(f"!! G9: {r['cap']} chỉ cách {r['nua_cung']} nửa cung ({r['cho_noi']} chỗ nối)"
+                           + (f" — đã chấp nhận: {self.st['g9_accept']}" if self.st.get("g9_accept") else ""))
+        if pre and g9_fail(self.st):
+            raise G9Stop()
+        if pre and P.g9_thu.exists():
+            self.reuse_probe()
+
+    def reuse_probe(self):
+        """Đưa câu đọc thử (v0, cùng seed) vào bộ chính để pha gen không sinh lại. Chỉ nhận câu đúng giọng hiện tại."""
+        P = self.P
+        role = rjson(HERE / f"g9_role_map{P.suf}_t{P.ep}.json")
+        thu, man_p = rjson(P.g9_thu / "higgs_manifest.json", {}), P.main / "higgs_manifest.json"
+        man = rjson(man_p, {})
+        P.main.mkdir(parents=True, exist_ok=True)
+        n = 0
+        for sid, m in thu.items():
+            src = P.g9_thu / fname(sid)
+            if sid not in man and m["ref_wav"] == role[m["role"]] and src.exists():
+                shutil.copy2(src, P.main / fname(sid))
+                man[sid] = m
+                n += 1
+        wjson(man_p, man)
+        self.R.log(f"· dùng lại {n} câu đọc thử cho bộ chính")
 
     def m3b(self, step, d, manifest, asr=True):
         cmd = [PY, HERE / "qc_voice_sentence.py", "--dir", d, "--manifest", manifest, "--fix"]
@@ -441,6 +506,8 @@ class Pipeline:
                    f"watchdog {a.stall_min} phút · state {P.state.name}")
         try:
             if not a.skip_gen:
+                if "gen0" not in self.st["done"]:
+                    self.once("g9pre", lambda: self.g9("G9 trước khi sinh", pre=True))
                 self.once("gen0", lambda: self.gen("gen v0"))
             self.once("m3b0", lambda: self.m3b("M3b bộ gốc", P.main, P.manifest))
             def asr0():   # đọc M3b + CER bộ gốc ĐÚNG MỘT LẦN: chạy tiếp sau vòng 1 không được đọc lại
@@ -461,6 +528,11 @@ class Pipeline:
                     continue
                 more = self.one_round(r)
                 self.st["done"].append(key)
+                if more:
+                    # Vòng mới có thể đã đổi take ⇒ A16/UTMOS/finalize của lượt trước không còn đúng
+                    # với bộ file hiện tại (A11 #211, JL 19/12/2026) ⇒ gỡ cờ để các bước này chạy lại.
+                    self.st["done"] = [d for d in self.st["done"]
+                                       if d not in ("a16", "g9", "utmos", "finalize")]
                 self.save()
                 if not more:
                     break
@@ -470,11 +542,16 @@ class Pipeline:
                 if not a.dry_run:
                     self.st["m3b"] = read_m3b(P.main)
             self.once("a16", final_m3b)
+            self.once("g9", lambda: self.g9("G9 bộ cuối", pre=False))
             if not a.no_utmos:
                 self.once("utmos", lambda: self.R.run("UTMOS", [PY, P.gen_script, "--lang", a.lang, "--phase", "utmos"]))
             if not a.no_finalize:
                 self.once("finalize", lambda: self.R.run("FINALIZE", [PY, P.gen_script, "--lang", a.lang,
                                                                        "--phase", "finalize"]))
+        except G9Stop:
+            self.R.log("!! DỪNG trước khi sinh: khoảng cách giọng trượt. Đổi giọng mẫu trong bảng gán vai "
+                       "(cần người dùng duyệt, L4) rồi chạy lại, hoặc --accept-g9 \"lý do\"")
+            return self.finish()
         except RuntimeError as e:
             self.R.log(f"!! DỪNG vì lỗi vận hành: {e}")
             self.finish(error=str(e))
@@ -492,12 +569,20 @@ class Pipeline:
         soft = {k: v for k, v in prob.items() if not is_hard(v)}
         unk = sorted(k for k, v in self.st["head"].items() if v["verdict"] == "UNKNOWN")
         n = len(self.st["m3b"]) or len(self.st["cer"])
-        verdict = "LỖI VẬN HÀNH" if error else ("ĐẠT" if not hard else "CÒN LỖI CỨNG")
+        gf = g9_fail(self.st)
+        verdict = "LỖI VẬN HÀNH" if error else ("CÒN LỖI CỨNG" if hard else
+                                                "TRƯỢT KHOẢNG CÁCH GIỌNG" if gf else "ĐẠT")
         L = [f"# Kết quả sinh + QC audio {P.tag} — {time.strftime('%d/%m/%Y %H:%M')}", "",
              f"**{verdict}** · {n} câu · lỗi cứng {len(hard)} · CER cao {len(soft)} · đầu câu UNKNOWN {len(unk)}"
              + (f" · lỗi: {error}" if error else ""), "",
              "| Vòng | Thư mục take | Câu sinh lại | Nhận | Giữ gốc |", "|---:|---|---:|---:|---:|"]
         L += [f"| {x['round']} | `{x['dir']}` | {x['asked']} | {x['taken']} | {x['kept']} |" for x in self.st["rounds"]]
+        if self.st.get("g9"):
+            L += ["", "## Khoảng cách giọng giữa các vai nói liền nhau (G9, ngưỡng 4 nửa cung)", ""]
+            L += [f"- {r['cap']}: {r['nua_cung']} nửa cung · {r['cho_noi']} chỗ nối · {'ĐẠT theo tai người dùng' if r.get('tai_duyet') else 'ĐẠT' if r['dat'] else 'TRƯỢT'}"
+                  for r in self.st["g9"]["cap"]]
+            if self.st.get("g9_accept"):
+                L += [f"- Người dùng chấp nhận: {self.st['g9_accept']}"]
         if hard:
             L += ["", "## Lỗi cứng còn lại — cần người quyết (sửa câu / sinh thêm / chấp nhận)", ""]
             L += [f"- `{k}`: {'; '.join(v)}" for k, v in sorted(hard.items())]
@@ -511,12 +596,12 @@ class Pipeline:
         L += ["", f"Log: `{rel(self.R.log_path)}` · trạng thái: `{rel(P.state)}`"]
         P.report.write_text("\n".join(L) + "\n", encoding="utf-8")
         self.R.step = "XONG"
-        self.R.status(verdict=verdict, hard=len(hard), soft=len(soft), unknown=len(unk))
-        self.R.log(f"KẾT QUẢ {P.tag}: {verdict} · cứng {len(hard)} · CER {len(soft)} · UNKNOWN {len(unk)} "
-                   f"→ {rel(P.report)}")
+        self.R.status(verdict=verdict, hard=len(hard), soft=len(soft), unknown=len(unk), g9_truot=len(gf))
+        self.R.log(f"KẾT QUẢ {P.tag}: {verdict} · cứng {len(hard)} · CER {len(soft)} · UNKNOWN {len(unk)} · "
+                   f"G9 trượt {len(gf)} cặp → {rel(P.report)}")
         if self.a.notify:
             notify(f"Amber eyes {P.tag}", f"{verdict}: cứng {len(hard)}, CER {len(soft)}, nghe {len(unk)}")
-        return 2 if error else (1 if hard else 0)
+        return 2 if error else (1 if hard or gf else 0)
 
 
 def notify(title, msg):
@@ -535,6 +620,7 @@ def main():
     ap.add_argument("--rounds", type=int, default=3, help="số vòng sinh lại tối đa (mặc định 3)")
     ap.add_argument("--stall-min", type=float, default=30, help="watchdog: phút im lặng thì coi là kẹt (L11)")
     ap.add_argument("--skip-gen", action="store_true", help="đã có bộ gốc, bỏ bước gen v0")
+    ap.add_argument("--accept-g9", metavar="LÝ_DO", help="người dùng đã chấp nhận hai giọng gần nhau (L4)")
     ap.add_argument("--no-utmos", action="store_true")
     ap.add_argument("--no-finalize", action="store_true", help="dừng trước timeline/master")
     ap.add_argument("--fresh", action="store_true", help="bỏ trạng thái cũ, làm lại từ đầu (không xoá audio)")
@@ -546,7 +632,8 @@ def main():
         selftest()
     if not (a.ep and a.lang):
         ap.error("cần --ep và --lang (hoặc --selftest)")
-    a.ep = "%02d" % int(a.ep)                       # T18: khoá luôn 2 chữ số
+    # T18: khoá số luôn 2 chữ số; tập đặc biệt ngoài chuỗi số (JL/JH) giữ nguyên mã chữ (19/12/2026)
+    a.ep = ("%02d" % int(a.ep)) if a.ep.isdigit() else a.ep.upper()
     sys.exit(Pipeline(a).run())
 
 
