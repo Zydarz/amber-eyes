@@ -29,9 +29,9 @@
 - [x] Kịch bản Tiếng Anh (01_KICH_BAN/Ho_So_Toi_Pham/Tap52_EN/)
 - [x] Kịch bản Tiếng Nhật (01_KICH_BAN/Ho_So_Toi_Pham/Tap52_JA/)
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap52_KO/)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
+- [x] Tách câu: 217 câu mỗi bản VI/EN/JA
+- [x] Diễn xuất & sinh audio TTS (Higgs v3 trên Mac, `generate_higgs_prod_t52.py`)
+- [ ] QC âm thanh: cổng master ĐẠT cả 3 bản; còn 10 câu VI + 6 câu JA chờ nghe; khoảng cách giọng JA đã duyệt bằng tai (`nghe_duyet/DANH_SACH_NGHE.md`)
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
