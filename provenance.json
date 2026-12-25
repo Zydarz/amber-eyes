@@ -175344,5 +175344,151 @@
     "font": null,
     "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; Apache-2.0, thương mại tự do; nhạc/SFX kho của dự án",
     "kiem_tra_thuong_mai": "đạt"
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap51/xuat_ban/Tap51_master.mp3",
+    "loai": "audio master Tập 51 tiếng Việt — 240 câu · 2358.43 s · -16.2 LUFS · TP -1.7 dBFS · còn 0 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t51.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-24",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_t51.json: H H.wav, D D_NEW_subbass-husky_t02.wav, C C_NEW_alto-brisk_t03.wav, N1 W5_HIGH.wav, N2 W_MALE_YOUNG.wav",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap51_EN/xuat_ban/Tap51_EN_master.mp3",
+    "loai": "audio master Tập 51 tiếng Anh — 240 câu · 2096.57 s · -16.2 LUFS · TP -1.7 dBFS · còn 12 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t51.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-24",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_EN_t51.json: H H_EN.wav, D D_EN.wav, C C_EN.wav, N1 W5_HIGH_EN.wav, N2 W_MALE_YOUNG_EN.wav",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap51_JA/xuat_ban/Tap51_JA_master.mp3",
+    "loai": "audio master Tập 51 tiếng Nhật — 240 câu · 2445.61 s · -16.2 LUFS · TP -1.7 dBFS · còn 23 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t51.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-24",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_JA_t51.json: H H_JA.wav, D D_JA.wav, C C_JA.wav, N1 W5_HIGH_JA.wav, N2 W_MALE_YOUNG_JA.wav",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150/C_NEW_alto-brisk_t03_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150/D_NEW_subbass-husky_t02_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150/H_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150/W5_HIGH_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150/W6_LOW_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150_en/C_EN_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150_ja/C_JA_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "assets/voice_ref_voxcpm2_pad150_ja/D_JA_PAD150.wav",
+    "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+    "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+    "ngay": "2026-12-24",
+    "prompt": null,
+    "seed": null,
+    "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+    "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 52."
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap52/xuat_ban/Tap52_master.mp3",
+    "loai": "audio master Tập 52 tiếng Việt — 217 câu · 2145.90 s · -16.2 LUFS · TP -1.7 dBFS · còn 10 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t52.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-24",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_t52.json: H H_PAD150.wav, D D_NEW_subbass-husky_t02_PAD150.wav, C C_NEW_alto-brisk_t03_PAD150.wav, N1 W6_LOW_PAD150.wav, N2 W5_HIGH_PAD150.wav; thẻ <|prosody:pause|> đầu câu ở các vòng sinh lại",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap52_EN/xuat_ban/Tap52_EN_master.mp3",
+    "loai": "audio master Tập 52 tiếng Anh — 217 câu · 1918.43 s · -16.2 LUFS · TP -1.7 dBFS · còn 0 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t52.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-25",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_EN_t52.json: H H_EN.wav, D D_EN.wav, C C_EN_PAD150.wav, N1 W6_LOW_EN.wav, N2 W5_HIGH_EN.wav; thẻ <|prosody:pause|> đầu câu từ lượt đầu",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+  },
+  {
+    "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap52_JA/xuat_ban/Tap52_JA_master.mp3",
+    "loai": "audio master Tập 52 tiếng Nhật — 217 câu · 2270.85 s · -16.2 LUFS · TP -1.7 dBFS · còn 6 lỗi cứng chờ người quyết",
+    "cong_cu": ".work/generate_higgs_prod_t52.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+    "ngay": "2026-12-25",
+    "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_JA_t52.json: H H_JA.wav, D D_JA_PAD150.wav, C C_JA_PAD150.wav, N1 W6_LOW_JA.wav, N2 W5_HIGH_JA.wav; thẻ <|prosody:pause|> đầu câu từ lượt đầu",
+    "seed": null,
+    "font": null,
+    "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+    "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
   }
 ]
