@@ -5,7 +5,7 @@
 - **LUẬT DỰNG (AGENTS.md H28):** AI dựng video PHẢI đọc file này (hoặc `.work/shot_map_tap53.json`) và dùng **đúng ảnh ở cột Tên ảnh cho đúng câu ở cột Câu** — CẤM tự chọn ảnh theo chủ đề, CẤM lặp ảnh, CẤM đổi thứ tự. Trước khi dựng chạy `py -3 .work/map_shot_anh.py --check 53` phải ĐẠT.
 - Cách dùng: dựng theo đúng thứ tự dòng; shot bắt đầu ở câu đầu của cột Câu và kéo tới hết câu cuối; ảnh = cột Tên ảnh.
 - Lỗi mapping (cần xử lý): 0
-- Shot dài ước > 15 s (H10, chỉ ước lượng — kiểm lại khi có timeline): 82 · > 30 s (H22): 0
+- Shot dài ước > 15 s (H10, chỉ ước lượng — kiểm lại khi có timeline): 83 · > 30 s (H22): 0
 
 | Shot | Hồi | Câu (đầu – cuối) | Số câu | Ước (s) | Tên ảnh (`assets/bg/<tên>.png`) | Có file | Mô tả cảnh |
 |---|---|---|---|---|---|---|---|
@@ -35,8 +35,8 @@
 | 1-024 | 1 | `1.10#3 – 1.10#4` | 2 | 19.0 | `t53_a1_24_insurance_office_forms_multiple_desks` | ✅ | Văn phòng bảo hiểm với nhiều bộ hồ sơ trống |
 | 1-025 | 1 | `1.10#5 – 1.10#6` | 2 | 17.0 | `t53_a1_25_silhouette_hand_stamping_blank_certificate` | ✅ | Bàn tay bóng đen đóng dấu lên giấy chứng nhận trống |
 | 1-026 | 1 | `1.10#7` | 1 | 9.3 | `t53_a1_26_machine_gears_grinding_cold_money` | ✅ | Cỗ máy kiếm tiền lạnh lùng, bánh răng và tiền |
-| 1-027 | 1 | `1.11#1 – 1.11#2` | 2 | 14.2 | `t53_a1_27_heavy_velvet_curtain_closed` | ✅ | Tấm màn nhung nặng nề che đậy tội ác |
-| 1-028 | 1 | `1.11#3 – 1.11#5` | 3 | 23.0 | `t53_a1_28_dark_spiral_staircase_descent` | ✅ | Cầu thang xoắn tối đi xuống, vòng xoáy leo thang |
+| 1-027 | 1 | `1.11#1 – 1.11#3` | 3 | 20.8 | `t53_a1_27_heavy_velvet_curtain_closed` | ✅ | Tấm màn nhung nặng nề che đậy tội ác |
+| 1-028 | 1 | `1.11#4 – 1.11#5` | 2 | 16.5 | `t53_a1_28_dark_spiral_staircase_descent` | ✅ | Cầu thang xoắn tối đi xuống, vòng xoáy leo thang |
 | 2-029 | 2 | `2.02#1 – 2.02#2` | 2 | 17.0 | `t53_a2_01_shadow_woman_before_police_oath_flag` | ✅ | Bóng nữ sĩ quan trước lá cờ lễ tuyên thệ |
 | 2-030 | 2 | `2.02#3 – 2.02#4` | 2 | 15.9 | `t53_a2_02_patrol_car_township_street_day` | ✅ | Xe tuần tra chạy qua khu dân cư Tembisa |
 | 2-031 | 2 | `2.02#5 – 2.02#6` | 2 | 18.4 | `t53_a2_03_theatrical_mask_on_dark_table` | ✅ | Chiếc mặt nạ nụ cười đặt trên bàn tối |
