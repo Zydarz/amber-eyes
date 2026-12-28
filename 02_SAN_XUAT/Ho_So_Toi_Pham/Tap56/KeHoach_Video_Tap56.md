@@ -29,9 +29,13 @@
 - [x] Kịch bản Tiếng Anh (01_KICH_BAN/Ho_So_Toi_Pham/Tap56_EN/)
 - [x] Kịch bản Tiếng Nhật (01_KICH_BAN/Ho_So_Toi_Pham/Tap56_JA/)
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap56_KO/)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
+- [x] Tách câu (`parse_kichban.py`)
+- [ ] Diễn xuất & sinh audio TTS (Higgs Mac, 28/12/2026: đã sinh VI/EN/JA; còn lỗi câu VI 6 · JA 10, chờ người quyết)
+- [x] QC master 4 cổng (nhịp nghỉ, mất giọng, sóng giọng, nhạc intro) — 3 ngôn ngữ ĐẠT; chưa nghe duyệt
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.

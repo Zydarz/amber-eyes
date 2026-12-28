@@ -35,3 +35,7 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.

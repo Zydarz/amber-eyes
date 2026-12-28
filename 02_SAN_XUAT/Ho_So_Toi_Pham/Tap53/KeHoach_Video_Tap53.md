@@ -29,9 +29,13 @@
 - [x] Kịch bản Tiếng Anh (01_KICH_BAN/Ho_So_Toi_Pham/Tap53_EN/)
 - [x] Kịch bản Tiếng Nhật (01_KICH_BAN/Ho_So_Toi_Pham/Tap53_JA/)
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap53_KO/)
-- [ ] Tách câu (`parse_kichban.py`)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
+- [x] Tách câu: 242 câu mỗi bản VI/EN/JA
+- [x] Diễn xuất & sinh audio TTS (Higgs v3 trên Mac, `generate_higgs_prod_t53.py`)
+- [ ] QC âm thanh: cổng master ĐẠT cả 3 bản; còn 13 câu VI + 2 câu EN + 1 câu JA chờ nghe (`nghe_duyet/DANH_SACH_NGHE.md`). Kịch bản còn câu trái K3/K4/K5 chờ người dùng quyết: `90_LUU_TRU/BaoCao_QC_Audio_Tap53_20261225.md`
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.

@@ -137,3 +137,7 @@ Cổng intro, sóng giọng, nhịp nghỉ, mất giọng: ĐẠT cả 3 ngôn n
 - Ảnh: 133 → 209 (76 ảnh thêm, 31 ảnh thay; Kaggle FLUX.2-klein). `map_shot_anh --check`, `qc_bg_mapping`, `qc_bg_usage`, `qc_intro_gate` ĐẠT. Shot trung bình 9,9–11,5 s, dài nhất 19,4 s; còn 17–29 shot > 15 s (quá mức H10).
 - Đã soi trên mp4: intro, chữ thẻ kết, logo, sóng giọng đổi hình.
 - Mô tả YouTube 3 ngôn ngữ viết lại 25/12/2026 theo mẫu Tập 50 (`.work/_t51_desc.py`), tag ở `tag_youtube_3ngonngu.txt`. 3 chỗ lời đọc lệch nguồn đã ghi ở mục ĐÍNH CHÍNH của mô tả: giờ bắt giữ, thời điểm mua dụng cụ, số thẻ căn cước.
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
