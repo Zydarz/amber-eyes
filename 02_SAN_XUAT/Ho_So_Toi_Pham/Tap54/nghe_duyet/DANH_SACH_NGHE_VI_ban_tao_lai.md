@@ -1,0 +1,15 @@
+# Tập 54 VI, bản tạo lại 26/12/2026: các chỗ cần nghe (mốc trên master)
+
+Danh sách VI trong `DANH_SACH_NGHE.md` là của bản cũ, không dùng nữa.
+
+| Mốc | Mã | Vai | Lý do | Câu | Máy nghe ra |
+|---|---|---|---|---|---|
+| 1:35 | 1.03#3 | D | có quãng lặng dài | Quần áo trong nhà thường là chị mặc trước, rồi em mặc lại. Chiếc áo khoác đỏ cô mặc hôm mất tích cũng từng là áo của chị gái. | Quần áo trong nhà, thường là chỉ mặt trước, rồi em mặt lại.  Chích áo quát đó của mặt hơn mất tích cũng tình là áo của chỉ gái. |
+| 4:19 | 1.07#6 | D | chữ khó nghe | Nếu mốc bắt đầu sai một ngày, mọi lời khai ngoại phạm dựa vào mốc đó cũng có thể sai theo. | Nếu mốc bắt đầu xe mục nghỉ, mỗi lời khai ngoài phạm dư vào mốc đó cũng có thể xây theo. |
+| 4:54 | 1.07#12 | D | chữ khó nghe | Cảnh sát Nam Kinh phong tỏa hiện trường và mở chuyên án. Vụ việc về sau được gọi bằng chính ngày phát hiện: vụ án một trên mười chín. | Cảnh sách nằm kinh phòng tỏ hiện trường và mở chuyên án.  Buộc việc bây giờ, được gọi bằng 9 hệ phát hiện, buu án 1 trên 19. |
+| 9:25 | 2.04#3 | D | có quãng lặng dài | Nói cách khác, chúng ta biết nơi mọi thứ kết thúc, nhưng không biết nơi mọi thứ bắt đầu. | Nơi cách khác, chúng ta biết nơi mọi thứ cơ tốt, nhưng không biết nơi mọi thứ bắt đầu. |
+| 9:39 | 2.04#5 | D | quãng lặng dài, nghi mất chữ đầu | Thiếu nó, người điều tra giống như đọc một cuốn sách đã bị xé mất những chương đầu. Giữ kín được nơi ấy có thể là thành công lớn nhất của hắn, lớn hơn cả việc phân tán vật chứng. | Thìu nó, người điều tra giống như độc một quân sách đã bị xe mất những chiân đầu.  Dự kiến được nơi ấy có thể là thành công lớn nhất của hắn, lớn hơn cả việc phần tán vật chính. |
+| 10:47 | 2.06#8 | D | nghi mất chữ đầu, chữ khó nghe | Phải hỏi ai có không gian, ai có thời gian, và ai có cơ hội tiếp cận cô. Ba câu hỏi ấy đến nay vẫn chưa có lời đáp công khai. | Vậy hỏi ai có không dàng, ai có thời gian, và ai có cứ hồi tiết tượng cô.  Bà cầu hỏi ấy đến này bấn chứ có lợi đáp công khai. |
+| 13:07 | 3.03#1 | D | nghi mất chữ đầu | Khả năng thứ nhất là một người quen. Người quen không cần dùng sức ở bước đầu, vì họ đã có sẵn lòng tin. Khả năng thứ hai là một người lạ mang vẻ ngoài đáng kính. | Cả năng thiến nhất là một người quên.  Người quên không cần dụng sức ở bức đầu,  vì họ đã có sẵn lòng tình.  Cả năng thứ hai là một người là mang vẽ ngoài đáng kính. |
+| 14:49 | 3.07#1 | N1 | có quãng lặng dài | Ở quê, tôi quen với việc ai cũng biết ai. Lên thành phố, tôi không biết phải tin người nào. Nên khi có ai đó tỏ ra quan tâm, tôi thấy nhẹ lòng. | Ở quê, tôi quan với việc ai cũng biết ai, lên thành phố tôi không biết phải tin người nào, nên khi có ai đó tỏ ra quan tâm, tôi thấy nhẹ lòng. |
+| 17:30 | 4.03#1 | D | có quãng lặng dài | Trước sức ép rất lớn, công an Nam Kinh đã tổ chức rà soát trên diện rộng. Khu vực trường học và các khu dân cư xung quanh được chú ý đặc biệt. | Trước sự ép rất lớn, công an nằm kinh đã tổ chức rả soát trên diện rộng.  Hù vực trường học và các khu dân cư xung quanh được chú ý đặc biệt. |

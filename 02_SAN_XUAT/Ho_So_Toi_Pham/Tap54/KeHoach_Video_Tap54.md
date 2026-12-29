@@ -31,13 +31,86 @@
 
 ## B3. Trạng thái các bước kỹ thuật (Checklist)
 
-- [x] Kịch bản Tiếng Việt (`01_KICH_BAN/Ho_So_Toi_Pham/Tap54/kichban_tap54_22112026.md` - 240 câu)
-- [ ] Kịch bản Tiếng Anh (`01_KICH_BAN/Ho_So_Toi_Pham/Tap54_EN/`)
-- [ ] Kịch bản Tiếng Nhật (`01_KICH_BAN/Ho_So_Toi_Pham/Tap54_JA/`)
-- [ ] Kịch bản Tiếng Hàn (`01_KICH_BAN/Ho_So_Toi_Pham/Tap54_KO/`)
-- [x] Tách câu (`parse_kichban.py` -> 240 câu chuẩn)
-- [ ] Diễn xuất & sinh audio TTS (`tts_sentences.py`)
-- [ ] QC âm thanh, nhịp nghỉ, LUFS (`qc_pause_gate.py`, `build_audio3.py`)
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
-- [ ] Render video hoàn thiện (`build_video3.py`)
-- [ ] Đóng gói xuất bản (`package.py --mux`)
+Cập nhật 26/12/2026. Bản 22/11 (240 câu) đã thay vì mô tả thi thể (V9) và lời nhân chứng không nguồn (K3).
+
+- [x] Kịch bản VI/EN/JA đã sửa, người dùng duyệt 25/12: `01_KICH_BAN/Ho_So_Toi_Pham/Tap54{,_EN,_JA}/` (bản 195 câu); mở rộng lên 301 câu, duyệt 26/12
+- [x] Sinh audio + QC + master 3 ngôn ngữ, 4 cổng master ĐẠT
+- [ ] Người dùng nghe duyệt, xử lý lỗi cứng của bản 301 câu: VI 7 · EN 1 · JA 1 (`nghe_duyet/DANH_SACH_NGHE.md`)
+- [ ] Lập lại bảng shot, `bg_jobs_tap54.json`, clip TikTok theo kịch bản mới (bản hiện có là của bản 240 câu)
+- [ ] Sinh ảnh, dựng hình, đóng gói
+
+
+---
+
+## Mở rộng kịch bản lên ~30 phút (26/12/2026) — VI đã duyệt 26/12/2026 · EN/JA duyệt 26/12/2026
+
+- Bản mới: `01_KICH_BAN/Ho_So_Toi_Pham/Tap54/kichban_tap54_26122026.md` (301 câu, trước là 195). Bản cũ: `.work/_cu/kichban_tap54_25122026_truoc_mo_rong_26122026.md`.
+- Đã sinh 26/12/2026: VI 1756,3 s · EN 1674,2 s · JA 1953,7 s; mỗi bản dùng lại 193 câu, sinh mới 108. Bản 195 câu: `.work/_cu/t54_195cau_20261226/`. EN/JA đã dịch: 301 câu, khớp VI theo từng lượt lời; ước EN 28,9 phút · JA 33,3 phút; bản cũ `.work/_cu/kichban_tap54_{EN,JA}_truoc_mo_rong_26122026.md`. Mã câu đã đổi; `n_element`, `summary`, `sfx_tap54.json` đã cập nhật. Bỏ `bgm_ambient_deep` (tiếng "e è"), Hồi 1 dùng piano, nền là `room_tone()`. Trộn lại lần 2 cùng ngày: thay nhạc hồi bằng bản `_sach`, bỏ tiếng gõ phím (tiếng "xè", A11 #215); bản trước: `.work/_cu/t54_301cau_truoc_sua_xe_20261226/`. Trộn lại lần 3 cùng ngày (người dùng vẫn nghe xè từ phút 12): bỏ nền `t2/amb_basement.wav` ở Hồi 2 và 5, nhạc hồi lọc dưới ~1,2 kHz (thêm `bgm_piano_minimal_v2_sach.mp3`), dịu s/x 52 câu VI (bản gốc: `.work/audio_s_higgs_t54/_truoc_deess/`; CER 52 câu 7,85 → 7,74%, riêng 1.07#12 tăng 5 → 15%, cần nghe). EN/JA không dịu s/x. **VI TẠO LẠI TOÀN BỘ 26/12/2026 (người dùng yêu cầu), thay mọi bản VI trên:** 186 lượt đọc (gộp 2–3 câu ngắn liền nhau trong `script_tap54.json`, chữ giữ nguyên kịch bản 301 câu; mã câu = mã câu đầu của lượt), 1697,6 s, −16,2 LUFS, TP −1,7, CER trung vị 6,54%, MOS 2,62; nền `ambient_deep`, không dịu s/x; ghép lại lần cuối cùng ngày vì người dùng nghe xè ở 9:48: nhạc hồi dùng bản `_sach`, bỏ `amb_basement` và `keyboard_night` (khung nghỉ có xè > −50 dB: 326 → 1, là tiếng bấm máy ghi âm 16:55; bản trước: `.work/_cu/t54_vi_truoc_loc_xe_26122026/`); còn 7 câu lỗi cứng, xem `nghe_duyet/DANH_SACH_NGHE_VI_ban_tao_lai.md`. Bản cũ: `.work/_cu/t54_vi_truoc_tao_lai_26122026/`. EN/JA vẫn là bản cũ 301 câu, số câu lệch VI; trộn lại EN/JA sẽ hỏng SFX vì `sfx_tap54.json` nay theo mã VI.
+- Sửa dữ kiện: ngày thông báo rút đơn 6/4 → tối 5/4/2021 (đã sửa cả 3 bản).
+
+| Phần thêm | Nguồn | Mức tin cậy |
+|---|---|---|
+| Hoàn cảnh gia đình, tính cách, thư đề 5/1, đêm lên Nam Kinh, không có mộ, "biển người", hướng bác sĩ/giết mổ | https://m.thepaper.cn/newsDetail_forward_1527901 (2016) | Báo lớn; tên trong bài là hóa danh |
+| Tiểu thuyết Quỳnh Dao, nhân chứng cuối ở đường Thanh Đảo, kiểm tra người đổ rác, chị đón cha mẹ, tha thứ | https://news.sina.cn/2016-01-30/detail-ifxnzanh0366323.d.html (Tân Kinh báo, 2016) | Báo lớn, phỏng vấn gia đình |
+| Mất tích chập tối 10/1, rà soát tháng 2–4 không thấy hiện trường đầu tiên, lập luận của đơn kiện | https://www.chinanews.com/gn/2021/03-30/9443981.shtml | Báo lớn |
+| Bị phạt lây, rút đơn 5/4, Thanh Minh, lý do rút | https://m.thepaper.cn/baijiahao_12070507 | Lời gia đình và luật sư |
+| Thông báo treo thưởng ghi 9/1 sau 17 giờ, mẫu ADN 2008, đính chính tin đồn, ảnh giả, người viết bài bị nghi | https://news.ifeng.com/c/851k11tTQIC | Trang tự xuất bản, dẫn lời chị và anh rể ⇒ kịch bản luôn ghi "theo gia đình" |
+| Phim truyền hình 2023, kiện, hòa giải 5/2025 (không rõ điều khoản) | https://news.ifeng.com/c/8fOjUnelPZ5 · https://m.jiemian.com/article/12804934.html | Báo |
+| Vụ 1992 trường y Nam Kinh: 15.601 người, ADN 2002, khớp 2020 | https://m.thepaper.cn/newsDetail_forward_10328446 | Báo lớn |
+| Vụ Bạch Ngân: ADN dòng họ 19/8, bắt 26/8/2016 | https://www.thepaper.cn/newsDetail_forward_2050799 | Báo lớn |
+
+Các nguồn mâu thuẫn về ngày mất tích (9/1 hay 10/1), ngày gia đình được báo tin (19 hay 20/1); kịch bản nêu cả hai hoặc nói "khoảng".
+
+## Bản VI đọc liền theo đoạn (27/12/2026) — người dùng DUYỆT 27/12/2026, đã thay master
+
+- Người dùng chê Chuyên gia "đọc xong lại ngắt" từ phút 11; nghe 4 mẫu (`nghe_duyet/thu_lien_mach/`) và chọn cách số 4: đọc liền cả đoạn, rút ngắn chỗ nghỉ.
+- 186 lượt → 71 đoạn (≤ 125 từ), chữ và giọng mẫu giữ nguyên. Nghỉ trong đoạn > 0,4 s rút còn 0,38 s (≥ 0,95 s còn 0,6 s); giữa đoạn 0,4–0,5 s, đổi vai 0,8 s. **Cố ý không theo cổng nhịp nghỉ A13, chỉ cho tập này.**
+- Trộn sạch: `bgm_music_box` intro + giọng + `room_tone` 90–450 Hz sau 22,4 s + tiếng động ngắn; không nhạc hồi, không `bgm_ambient_deep`, không nền môi trường.
+- Kết quả: 1483,4 s · −16,2 LUFS · đỉnh −2,3 dBFS · 0 khoảng câm > 0,3 s · CER trung vị 1,5% (Whisper small, KHÔNG so được với CER base của các bản trước).
+- File: `nghe_duyet/ban_lien_mach/`; script `.work/_lien_mach_t54.py`, `.work/_ghep_lien_mach_t54.py`; timeline `.work/audio_lien_t54/timeline.json`.
+- EN/JA làm cùng cách, người dùng yêu cầu 27/12/2026, CHƯA nghe duyệt: EN 82 đoạn · 1443,6 s · JA 81 đoạn · 1688,6 s; cả hai −16,2 LUFS, đỉnh −2,2 dBFS. JA đọc 瓊瑤 là けいよう.
+- Cổng master 3 ngôn ngữ: sóng giọng, mất giọng, intro ĐẠT; nhịp nghỉ TRƯỢT có chủ ý (trung vị 0,38 s).
+- Giọng gốc: `.work/audio_lien{,_EN,_JA}_t54/`. **CẤM chạy `build_audio3.py` hay `generate_higgs_prod_t54.py --phase finalize` cho tập này: sẽ ghi đè bằng cách cũ.** Trộn lại: `_ghep_lien_mach_t54.py` rồi `_cai_lien_mach_t54.py` (AE_EP=54 AE_LANG=..).
+- Dọn 27/12/2026: 4.072 file âm thanh cũ, 13,2 GB, chuyển vào Thùng rác `AmberEyes_Tap54_don_27122026`; mp3 của lượt ngay trước còn ở `.work/_cu/t54_truoc_lien_mach_27122026/`.
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
+
+## Tạo lại audio đọc liền (28/12/2026, người dùng yêu cầu)
+
+- Chạy lại toàn bộ bằng `.work/_run_t54_lien_lai.sh` (log `.work/logs/run_t54_lien_lai.log`): VI xong 10:15 · EN xong 11:35 · JA xong 13:05. Cả 3 ngôn ngữ **NGHI LỖI `[]`** ở vòng ghép (EN/JA có đoạn nghi lỗi vòng đầu — EN `p010/p067/p070`, JA `p003/p076` — sinh variant đã sạch).
+- Kết quả: VI 1.483,4 s · EN 1.443,6 s · JA 1.688,6 s; −16,3 LUFS · TP −2,2 dBFS (đo trên mp3 cuối). CER trung vị: VI 1,5% · EN 0,0% · JA 0,4% (Whisper small).
+- Cổng master ×3 ngôn ngữ **ĐẠT cả 9/9**: `qc_wave_gate` · `qc_voice_gap` (0 khoảng mất giọng, 0 câm trong câu, cùng lượt trộn) · `qc_intro_gate`. Nhịp nghỉ A13 trượt có chủ ý (ngoại lệ liên_mạch).
+- Bản trước khi tạo lại: `.work/_cu/t54_truoc_tao_lai_20261228/{VI,EN,JA}/`. Thư mục `.work/_cu/t54_truoc_lien_mach_27122026/` đã đổi tên thành `..._ban_goc` để `_cai_lien_mach_t54.py` chạy lại được.
+- Còn lại: người dùng nghe duyệt 3 master mới.
+
+## QC audio bản đọc liền mạch (28/12/2026)
+
+| Cổng | VI | EN | JA |
+|---|---|---|---|
+| A14 mất giọng · H24 sóng · A17 intro | ĐẠT | ĐẠT | ĐẠT |
+| LUFS / đỉnh dBFS | −16,2 / −2,3 | −16,2 / −2,2 | −16,2 / −2,2 |
+| A13 nhịp nghỉ (trung vị · <0,4 s) | TRƯỢT 0,38 s · 69% | TRƯỢT 0,38 s · 77% | TRƯỢT 0,38 s · 69% |
+| Câm > 0,3 s ở −60 dB | 0 | 0,34 s cuối file | 0,31 s cuối file |
+| CER trung vị / max (đoạn) | 1,50% / 6,08% | 0,00% / 4,24% | 0,40% / 10,67% |
+| G9 | ĐẠT | ĐẠT | ĐẠT (D–H 2,14 nc, cặp đã duyệt bằng tai) |
+| M3b từng đoạn | 1 cờ (p070) | 0 | 0 |
+| Đầu câu / đuôi | 2 cờ (p024, p065) | 1 cờ (p037) | 2 cờ (p055, p079) |
+
+Sáu đoạn bị cờ đã chép lại bằng Whisper small: đủ câu đầu đến câu cuối, khác biệt là lỗi chính tả/tên riêng của ASR. Chưa nghe tay.
+Cổng từng đoạn đo trên take đã chọn sau khi nén khoảng lặng (bản sao), không đổi file sản xuất.
+
+### Nới nhịp nghỉ (28/12/2026, người dùng chốt 0,6–0,7 s)
+
+Ghép lại với nghỉ giữa câu 0,65 s (`widen()` trong `.work/_ghep_lien_mach_t54.py`), không sinh lại giọng. Số đo bảng trên là của bản 0,38 s.
+
+| | VI | EN | JA |
+|---|---|---|---|
+| Thời lượng (s) | 1549,9 | 1514,9 | 1750,2 |
+| A13 trung vị · <0,4 s | 0,65 · 0% | 0,65 · 0% | 0,65 · 0% |
+| LUFS / đỉnh | −16,2 / −2,3 | −16,2 / −2,2 | −16,2 / −2,2 |
+| Câm > 0,3 s · A14 · H24 · A17 | 0 · ĐẠT | 0 · ĐẠT | 0 · ĐẠT |
+
+EN đoạn p059: 2 chỗ nối không có khoảng lặng sẵn, lặng được chèn ở điểm nhỏ nhất, cần nghe tay. Chưa nghe duyệt. Bản trước: `.work/_cu/t54_truoc_noi_nghi_28122026/`.
+- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.
