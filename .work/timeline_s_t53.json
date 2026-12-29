@@ -116,7 +116,7 @@
    "act": 1,
    "role": "H",
    "start": 140.94,
-   "end": 149.47,
+   "end": 148.817,
    "text": "Vào tháng ba năm 2012, một thi thể nam giới được tìm thấy tại khu vực hẻo lánh thuộc Olifantsfontein."
   },
   {
@@ -152,7 +152,7 @@
    "act": 1,
    "role": "H",
    "start": 183.81,
-   "end": 192.17,
+   "end": 191.938,
    "text": "Bà ta tỏ ra đau buồn tột độ, chủ động hỗ trợ cơ quan chức năng hoàn tất các thủ tục pháp y và giấy tờ chứng tử."
   },
   {
@@ -1520,7 +1520,7 @@
    "act": 4,
    "role": "H",
    "start": 1546.25,
-   "end": 1553.31,
+   "end": 1553.061,
    "text": "Thế nhưng, nữ cảnh sát đã đánh giá quá thấp sự bền bỉ của Thám tử Keshi Benneth Mabunda."
   },
   {
@@ -2123,7 +2123,7 @@
    "act": 5,
    "role": "H",
    "start": 2192.53,
-   "end": 2204.65,
+   "end": 2204.626,
    "text": "Mỗi hành trình giải mã tâm lý tội phạm cùng Amber Eyes không nhằm khơi gợi nỗi sợ hãi, mà để thắp sáng sự hiểu biết và nâng cao nhận thức bảo vệ bản thân cho mỗi chúng ta."
   },
   {
@@ -2196,32 +2196,32 @@
   {
    "type": "SFX",
    "id": "1.03",
-   "at": 140.59,
+   "at": 140.94,
    "desc": "Tiếng còi xe cảnh sát từ xa, tiếng máy bộ đàm rè nhẹ, tiếng lật giấy tờ hồ sơ vội vã."
   },
   {
    "type": "SFX",
    "id": "1.05",
-   "at": 202.19,
+   "at": 202.54,
    "desc": "Tiếng còi xe cứu thương vang vọng xa xăm, tiếng máy in hóa đơn ngân hàng kêu lạch cạch."
   },
   {
    "type": "SFX",
    "id": "1.08",
-   "at": 307.9,
+   "at": 308.6,
    "desc": "Tiếng gõ bàn phím máy tính đồn cảnh sát, tiếng còi xe tuần tra xa xăm."
-  },
-  {
-   "type": "BGM",
-   "id": "1.12",
-   "at": 462.58,
-   "desc": "Một nốt cello trầm đục ngân dài rồi chìm vào khoảng không im lặng đến nghẹt thở."
   },
   {
    "type": "ACT",
    "act": 2,
    "start": 462.58,
    "end": 464.58
+  },
+  {
+   "type": "BGM",
+   "id": "1.12",
+   "at": 464.58,
+   "desc": "Một nốt cello trầm đục ngân dài rồi chìm vào khoảng không im lặng đến nghẹt thở."
   },
   {
    "type": "BGM",
@@ -2232,15 +2232,8 @@
   {
    "type": "SFX",
    "id": "2.03",
-   "at": 521.42,
+   "at": 522.12,
    "desc": "Tiếng xóc bài cờ bạc dồn dập, tiếng xèng kim loại rơi loảng xoảng trong sòng bài casino."
-  },
-  {
-   "type": "NGHI",
-   "id": "2.12",
-   "start": 975.77,
-   "end": 977.27,
-   "desc": "Tiếng drone u uất kéo dài rồi tan biến"
   },
   {
    "type": "ACT",
@@ -2257,20 +2250,20 @@
   {
    "type": "SFX",
    "id": "3.03",
-   "at": 1014.31,
+   "at": 1014.66,
    "desc": "Tiếng bước chân rụt rè trong căn nhà gỗ, tiếng thở dài nặng trĩu, tiếng rót nước vào cốc thủy tinh."
-  },
-  {
-   "type": "BGM",
-   "id": "3.11",
-   "at": 1410.69,
-   "desc": "Một nốt piano trầm buồn ngân vang rồi từ từ hòa quyện vào tiếng cello u uất."
   },
   {
    "type": "ACT",
    "act": 4,
    "start": 1410.69,
    "end": 1412.69
+  },
+  {
+   "type": "BGM",
+   "id": "3.11",
+   "at": 1412.69,
+   "desc": "Một nốt piano trầm buồn ngân vang rồi từ từ hòa quyện vào tiếng cello u uất."
   },
   {
    "type": "BGM",
@@ -2281,14 +2274,8 @@
   {
    "type": "SFX",
    "id": "4.06",
-   "at": 1668.27,
+   "at": 1668.97,
    "desc": "Tiếng đóng sầm cửa xe cảnh sát, tiếng còng số tám khóa lách cách đanh thép."
-  },
-  {
-   "type": "BGM",
-   "id": "4.11",
-   "at": 1886.18,
-   "desc": "Một nốt nhạc u uất lắng xuống rồi tan biến vào tiếng thở dài nặng nhọc."
   },
   {
    "type": "ACT",
@@ -2298,15 +2285,15 @@
   },
   {
    "type": "BGM",
-   "id": "5.01",
+   "id": "4.11",
    "at": 1888.18,
-   "desc": "Nhạc nền chuyển sang giai điệu Piano ấm áp, sâu lắng, mang âm hưởng triết lý nhân văn và thức tỉnh lương tri sâu sắc."
+   "desc": "Một nốt nhạc u uất lắng xuống rồi tan biến vào tiếng thở dài nặng nhọc."
   },
   {
    "type": "BGM",
-   "id": "5.06",
-   "at": 2252.66,
-   "desc": "Nhạc nền ngân vang ấm áp, trang trọng rồi từ từ nhỏ dần và kết thúc trọn vẹn trong sự thanh thản."
+   "id": "5.01",
+   "at": 1888.18,
+   "desc": "Nhạc nền chuyển sang giai điệu Piano ấm áp, sâu lắng, mang âm hưởng triết lý nhân văn và thức tỉnh lương tri sâu sắc."
   }
  ],
  "acts": {

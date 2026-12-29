@@ -31,10 +31,23 @@
 - [x] Kịch bản Tiếng Hàn (01_KICH_BAN/Ho_So_Toi_Pham/Tap52_KO/)
 - [x] Tách câu: 217 câu mỗi bản VI/EN/JA
 - [x] Diễn xuất & sinh audio TTS (Higgs v3 trên Mac, `generate_higgs_prod_t52.py`)
-- [ ] QC âm thanh: cổng master ĐẠT cả 3 bản; còn 10 câu VI + 6 câu JA chờ nghe; khoảng cách giọng JA đã duyệt bằng tai (`nghe_duyet/DANH_SACH_NGHE.md`)
-- [ ] Bảng shot hình ảnh (`parse_shots.py`)
-- [ ] Render video hoàn thiện (`build_video3.py`)
+- [ ] QC âm thanh: cổng master ĐẠT cả 3 bản; còn 10 câu VI + 6 câu JA chờ nghe, G9 JA trượt (`nghe_duyet/DANH_SACH_NGHE.md`)
+- [x] Bảng shot hình ảnh (`map_shot_anh.py --shots`)
+- [x] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## B4. Nhật ký dựng video 3 ngôn ngữ (25/12/2026)
+
+| Bản | File `xuat_ban/*_master.mp4` | Hình / timeline (s) | LUFS | True peak (dBFS) | Lỗi giải mã |
+|---|---|---|---:|---:|---:|
+| VI | `Tap52_master.mp4` (851 MB) | 2145,87 / 2145,90 | −16,0 | −2,0 | 0 |
+| EN | `Tap52_EN_master.mp4` (760 MB) | 1918,40 / 1918,43 | −16,1 | −3,7 | 0 |
+| JA | `Tap52_JA_master.mp4` (901 MB) | 2270,83 / 2270,85 | −16,1 | −3,6 | 0 |
+
+- 154 shot + thẻ kết, 154 ảnh. Cổng `map_shot_anh --check`, `qc_bg_usage`, `qc_wave_gate` (stem giả), `qc_intro_gate`, `qc_pause_gate` ĐẠT. Mất giọng chỉ kiểm thay thế bằng `qc_master_voice_presence.py`, A14 đầy đủ chưa chạy.
+- **Người dùng chốt dựng ngay với ảnh hiện có (25/12/2026).** Hạn chế đã biết: 63 ảnh gánh 2 câu, shot > 15 s: VI 63 · EN 52 · JA 64 (dài nhất 26,5 s, quá mức H10); khoảng 29 ảnh có chữ AI, lộ mặt, khung chia đôi hoặc sai cảnh (danh sách `FIX` trong `.work/_t52_new_shots.py`); 92 ảnh thay/thêm đã đẩy sinh trên Kaggle (kernel `amber-eyes-flux2-t52-a/b`), chưa dùng.
+- Phụ đề JA có 56 cue > 6 s bị cắt bớt thời gian hiển thị.
+- Còn lại: nghe 19 câu trong `nghe_duyet/`, xem toàn tập.
 
 ## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
 - Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).

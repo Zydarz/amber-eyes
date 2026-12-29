@@ -2373,6 +2373,18 @@ def work(args):
 
 
 
+def wave_guard(stop=True):
+    """H24: thiếu stem ⇒ badge chỉ còn vạch phẳng mà render vẫn "xong" ⇒ chặn trước khi dựng."""
+    import qc_wave_gate
+    if not qc_wave_gate.check():
+        return
+    msg = (f"H24 TRƯỢT — sóng giọng trên badge sẽ mất hoặc sai (Tập {ED.EPN} · {ED.LANG}).\n"
+           "  Thiếu stem: chạy .work/make_pseudo_stems.py rồi .work/qc_wave_gate.py (cùng AE_EP, AE_LANG) đến khi ĐẠT.")
+    if stop:
+        raise SystemExit("DỪNG, không dựng hình. " + msg)
+    print("CẢNH BÁO: " + msg, flush=True)
+
+
 def main():
 
     ap = argparse.ArgumentParser()
@@ -2394,6 +2406,7 @@ def main():
     vd.mkdir(parents=True, exist_ok=True)
 
     if a.stills:
+        wave_guard(stop=False)
 
         sd = vd / "stills"
 
@@ -2447,6 +2460,7 @@ def main():
 
         return
 
+    wave_guard()
     f0, f1 = int(a.t0 * FPS), int(a.t1 * FPS)
 
     n = a.workers

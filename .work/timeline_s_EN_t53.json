@@ -2196,32 +2196,32 @@
   {
    "type": "SFX",
    "id": "1.03",
-   "at": 115.21,
+   "at": 115.56,
    "desc": "Distant police sirens wailing, faint radio static crackle, rapid flipping of investigative case files."
   },
   {
    "type": "SFX",
    "id": "1.05",
-   "at": 162.63,
+   "at": 162.98,
    "desc": "Echoing ambulance siren from afar, rhythmic mechanical clatter of a bank receipt printer."
   },
   {
    "type": "SFX",
    "id": "1.08",
-   "at": 250.3,
+   "at": 251.0,
    "desc": "Clicking keyboards inside a busy police precinct, faint patrol car sirens echoing in the distance."
-  },
-  {
-   "type": "BGM",
-   "id": "1.12",
-   "at": 393.99,
-   "desc": "A deep, hollow cello note lingers mournfully, gradually dissolving into suffocating silence."
   },
   {
    "type": "ACT",
    "act": 2,
    "start": 393.99,
    "end": 395.99
+  },
+  {
+   "type": "BGM",
+   "id": "1.12",
+   "at": 395.99,
+   "desc": "A deep, hollow cello note lingers mournfully, gradually dissolving into suffocating silence."
   },
   {
    "type": "BGM",
@@ -2232,15 +2232,8 @@
   {
    "type": "SFX",
    "id": "2.03",
-   "at": 444.0,
+   "at": 444.7,
    "desc": "Rhythmic shuffling of casino cards, metallic cascade of slot machine tokens clattering."
-  },
-  {
-   "type": "NGHI",
-   "id": "2.12",
-   "start": 879.08,
-   "end": 880.58,
-   "desc": "A somber drone stretches out and fades into nothingness"
   },
   {
    "type": "ACT",
@@ -2257,20 +2250,20 @@
   {
    "type": "SFX",
    "id": "3.03",
-   "at": 910.38,
+   "at": 910.73,
    "desc": "Hesitant footsteps across worn floorboards, a heavy sigh, water poured softly into a glass."
-  },
-  {
-   "type": "BGM",
-   "id": "3.11",
-   "at": 1280.76,
-   "desc": "A melancholic piano chord rings out, slowly dissolving into a sorrowful cello line."
   },
   {
    "type": "ACT",
    "act": 4,
    "start": 1280.76,
    "end": 1282.76
+  },
+  {
+   "type": "BGM",
+   "id": "3.11",
+   "at": 1282.76,
+   "desc": "A melancholic piano chord rings out, slowly dissolving into a sorrowful cello line."
   },
   {
    "type": "BGM",
@@ -2281,14 +2274,8 @@
   {
    "type": "SFX",
    "id": "4.06",
-   "at": 1517.28,
+   "at": 1517.98,
    "desc": "Police cruiser door slamming shut, sharp metallic click of handcuffs snapping tight."
-  },
-  {
-   "type": "BGM",
-   "id": "4.11",
-   "at": 1716.18,
-   "desc": "A somber chord settles low, trailing off into a heavy, resonant sigh."
   },
   {
    "type": "ACT",
@@ -2298,15 +2285,15 @@
   },
   {
    "type": "BGM",
-   "id": "5.01",
+   "id": "4.11",
    "at": 1718.18,
-   "desc": "Music shifts to warm, profound piano harmonies embodying humanitarian reflection and moral awakening."
+   "desc": "A somber chord settles low, trailing off into a heavy, resonant sigh."
   },
   {
    "type": "BGM",
-   "id": "5.06",
-   "at": 2020.53,
-   "desc": "Score swells warmly with dignified reverence, gradually fading into gentle, lasting peace."
+   "id": "5.01",
+   "at": 1718.18,
+   "desc": "Music shifts to warm, profound piano harmonies embodying humanitarian reflection and moral awakening."
   }
  ],
  "acts": {
