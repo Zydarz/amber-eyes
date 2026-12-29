@@ -37,3 +37,18 @@
 - [ ] Bảng shot hình ảnh (`parse_shots.py`)
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
+
+## Audio 3 ngôn ngữ — sinh 27/12/2026 (Higgs Mac, quy trình chính thức), CHƯA nghe duyệt
+
+- Người dùng chốt 27/12: giữ nguyên lời kịch bản (kể cả lời nhân chứng ngôi "tôi" và câu gợi bạo lực đã được AI nêu), chỉ cần khớp mã câu; 242 câu mỗi bản đã khớp sẵn.
+- Master: VI 2193,2 s · EN 1911,2 s · JA 2365,3 s; cả ba −16,2 LUFS, đỉnh ≤ −1,7 dBFS, 4 cổng master ĐẠT.
+- Câu: VI 11 lỗi cứng + 1 UNKNOWN · EN 4 lỗi cứng · JA 0 lỗi cứng + 1 UNKNOWN. Danh sách: `xuat_ban/CanNghe_Tap55*_higgs.md`.
+- G9: đạt; riêng JA D–H 1,9 nửa cung, qua theo danh sách cặp đã được người dùng duyệt tai.
+- Hai lời nhân chứng cùng giọng `W5_HIGH` (G9). Hồi 4 dùng cello (vĩ cầm trượt cổng tiếng xè).
+- JA: bước đóng gói lỗi lúc 16:21 vì ổ đĩa đầy, đã chạy lại 16:24 và đạt.
+- Kịch bản EN/JA trong checklist B3 đã có (242 câu). Chưa làm: bảng shot, ảnh, dựng hình, đóng gói.
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
+- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.

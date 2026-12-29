@@ -55,3 +55,8 @@
 - Viết lại cả 3 bản theo mẫu Tập 45: `mo_ta.txt` · `description_EN.txt` · `description_JA.txt` (bản sao trong `xuat_ban/`). Tiêu đề VI 97 · EN 98 · JA 95 ký tự; mô tả VI 4.561 · EN 4.829 · JA ~2.617 ký tự; 15 hashtag mỗi bản. Bản cũ: `.work/_cu/t53_20261225/mo_ta_truoc_20261228/`.
 - Kịch bản lệch nguồn, đã ghi mục ĐÍNH CHÍNH trong mô tả (lời đọc CHƯA sửa): nơi bị bắt (sau khi lên taxi), tổng án kèm theo, mẹ làm chứng bênh con, cấp hàm Mabunda và cáo buộc thuê giết ông.
 - Chưa tìm được nguồn: đổ lỗi "thầy phù thủy" (Hồi 4), kế hoạch chuốc thuốc mê (Hồi 2), "sáu mươi lăm nghìn Rand".
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
+- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.

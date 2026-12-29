@@ -48,3 +48,8 @@
 - **Người dùng chốt dựng ngay với ảnh hiện có (25/12/2026).** Hạn chế đã biết: 63 ảnh gánh 2 câu, shot > 15 s: VI 63 · EN 52 · JA 64 (dài nhất 26,5 s, quá mức H10); khoảng 29 ảnh có chữ AI, lộ mặt, khung chia đôi hoặc sai cảnh (danh sách `FIX` trong `.work/_t52_new_shots.py`); 92 ảnh thay/thêm đã đẩy sinh trên Kaggle (kernel `amber-eyes-flux2-t52-a/b`), chưa dùng.
 - Phụ đề JA có 56 cue > 6 s bị cắt bớt thời gian hiển thị.
 - Còn lại: nghe 19 câu trong `nghe_duyet/`, xem toàn tập.
+
+## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
+- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
+- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
+- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.

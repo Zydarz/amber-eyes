@@ -23,6 +23,9 @@ def main():
     if set(langs) - {"vi", "en", "ja"}:
         ap.error("--langs chỉ nhận vi, en, ja")
     say = lambda m: print(f"[{time.strftime('%d/%m %H:%M:%S')}] {m}", flush=True)
+    # log ổ cứng/swap suốt lượt chạy (xem lại: python3 .work/giam_sat_o_cung.py --tom-tat)
+    subprocess.Popen([sys.executable, str(HERE / "giam_sat_o_cung.py"), "--theo-pid", str(os.getpid())],
+                     cwd=HERE.parent, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
     res = {}
     for lang in langs:
         suf = {"vi": "", "en": "_EN", "ja": "_JA"}[lang]

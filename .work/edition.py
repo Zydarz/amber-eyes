@@ -39,6 +39,7 @@ def w(name):
 # Mọi chỗ trước đây viết cứng cho Tập 01 trong các script (A12) nằm ở đây.
 EPISODES = {
     "01": {
+        "floor": "ambient_deep",  # nền cũ, giữ đúng bản đã xuất (26/12/2026)
         "wave_norm": 0.12,   # H24: ghim hằng cũ để dựng lại ra đúng bản đã xuất; tập khác mặc định "auto"
         "script": WORK / ("script_tap01_new_en.json" if EN else "script_tap01_new_vn.json"),
         "script_ja": WORK / "script_tap01_new_ja.json",
@@ -3445,12 +3446,9 @@ EPISODES = {
             4: "Hồi 4 · Điểm mù của một thời đại",
             5: "Hồi 5 · Những người ở lại",
         },
-        # bed theo thẻ [BGM] đầu mỗi hồi của kịch bản VN (A10)
-        # 26/12/2026: chỉ dùng đoạn sạch "_sach", bản gốc có cụm nhiễu xè mỗi vòng lặp (qc_bed_hiss.py)
-        "floor": "ambient_deep",   # nền như Tập 51–53
+        "floor": "ambient_deep",
         "bed": {1: "bgm_piano_warm_sach.mp3", 2: "bgm_sub_drone_sach.mp3", 3: "bgm_cello_sad_v2_sach.mp3",
                 4: "bgm_piano_minimal_v2_sach.mp3", 5: "bgm_piano_warm_sach.mp3"},
-        # Mọi đoạn minh hoạ dùng giọng N1: giọng N2 nam trẻ cách Chuyên gia < 4 nửa cung ở VI/EN (G9), 4.05 kề C.
         "n1": ("NGƯỜI BÌNH THƯỜNG", "Nhân vật minh họa", "NGƯỜI BÌNH THƯỜNG"),
         "n2": ("NGƯỜI BÌNH THƯỜNG 2", "Nhân vật minh họa", "NGƯỜI BÌNH THƯỜNG"),
         "n_element": {"1.09": "N1", "3.07": "N1", "4.05": "N1", "5.08": "N1"},
@@ -3463,13 +3461,19 @@ EPISODES = {
         "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "VOICE", "N2": "VOICE"},
         "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "一般人", "N2": "一般人"},
         "summary": ("1.02#1", "5.09#6"),
-        "thumb": (("DIAO AIQING", "NANJING 1996") if EN else ("刁愛青事件", "南京 1996") if JA else ("ĐIÊU ÁI THANH", "NAM KINH 1996")),
+        "thumb": ("DIAO AIQING", "NANJING 1996") if EN else ("刁愛青事件", "南京 1996") if JA else ("ĐIÊU ÁI THANH", "NAM KINH 1996"),
         "thumb_bg": "t54_a1_01_nanjing_winter_campus_boulevard",
         "hashtags": "#TrueCrime #DiaoAiqing #Nanjing #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn",
-        "mux_af": ("alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
-                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
-        "bg2": {}, "combo": {}, "flag_hold_shots": (), "inset": {}, "need": [],
-        "route_pins": {}, "sfx_cues": [], "text_scrim": [],
+        "mux_af": "alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
+                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+        "bg2": {},
+        "combo": {},
+        "flag_hold_shots": (),
+        "inset": {},
+        "need": [],
+        "route_pins": {},
+        "sfx_cues": [],
+        "text_scrim": [],
     },
     "55": {
         "script": WORK / ("script_tap55_EN.json" if EN else "script_tap55.json"),
@@ -3513,10 +3517,66 @@ EPISODES = {
         "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "SURVIVOR", "N2": "WIFE"},
         "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "生存者", "N2": "妻"},
         "summary": ("1.02#1", "5.05#13"),
-        "thumb": (("VAMPIRE OF DÜSSELDORF", "PETER KÜRTEN") if EN else ("吸血鬼", "デュッセルドルフ") if JA else ("\"MA CÀ RỒNG\"", "DÜSSELDORF 1929")),
+        "thumb": ("VAMPIRE OF DÜSSELDORF", "PETER KÜRTEN") if EN else ("吸血鬼", "デュッセルドルフ") if JA else ("\"MA CÀ RỒNG\"", "DÜSSELDORF 1929"),
         "thumb_bg": "t55_a1_01_weimar_germany_bleak_city_1929",
-        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
         "hashtags": "#TrueCrime #PeterKurten #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn",
+        "mux_af": "alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
+                   "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1",
+        "bg2": {},
+        "combo": {},
+        "flag_hold_shots": (),
+        "inset": {},
+        "need": [],
+        "route_pins": {},
+        "sfx_cues": [],
+        "text_scrim": [],
+        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
+    },
+    "56": {
+        "script": WORK / ("script_tap56_EN.json" if EN else "script_tap56.json"),
+        "script_ja": WORK / "script_tap56_JA.json",
+        "dir": "Tap56_EN" if EN else "Tap56",
+        "dir_ja": "Tap56_JA",
+        "plan": "Production_Plan_Tap56_EN.md" if EN else "KeHoach_Video_Tap56.md",
+        "plan_ja": "Production_Plan_Tap56_JA.md",
+        "master": "Tap56_EN_master" if EN else "Tap56_master",
+        "master_ja": "Tap56_JA_master",
+        "srt": "Tap56_EN.srt" if EN else "Tap56.srt",
+        "srt_ja": "Tap56_JA.srt",
+        "acting": WORK / ("acting_tap56_EN.json" if EN else "acting_tap56.json"),
+        "acting_ja": WORK / "acting_tap56_JA.json",
+        "sfx_sheet": WORK / "sfx_tap56.json",
+        "title": "Bộ Ba Garanhuns — Cuồng giáo trong một mái nhà",
+        "case": "Garanhuns",
+        "cast": None,
+        "act1_cue": "1.02",
+        "click_cues": ("1.02", "4.02"),
+        "act_titles": {
+            1: "Hồi 1 · Tiếng chuông báo động",
+            2: "Hồi 2 · Vỏ bọc ngụy trang",
+            3: "Hồi 3 · Đấu trí trong phòng thẩm vấn",
+            4: "Hồi 4 · Công lý bẻ gãy dối trá",
+            5: "Hồi 5 · Bản án và cảnh báo đỏ",
+        },
+        # bed theo thẻ [BGM] đầu mỗi hồi (A10), chỉ dùng bản "_sach" (A11 #215).
+        "bed": {1: "bgm_sub_drone_sach.mp3", 2: "bgm_piano_minimal_v2_sach.mp3", 3: "bgm_sub_drone_sach.mp3",
+                4: "bgm_cello_sad_v2_sach.mp3", 5: "bgm_piano_warm_sach.mp3"},
+        # Hai lời nhân chứng dùng cùng clip W5_HIGH (G9).
+        "n1": ("NGƯỜI BÌNH THƯỜNG", "Nhân chứng · lời minh họa", "NGƯỜI BÌNH THƯỜNG"),
+        "n2": ("NGƯỜI BÌNH THƯỜNG 2", "Isabel Cristina · lời minh họa", "NGƯỜI BÌNH THƯỜNG"),
+        "n_element": {"1.07": "N1", "4.06": "N2"},
+        "roles_en": {"H": ("HOST", "Your Narrator"), "D": ("INVESTIGATOR", "Garanhuns Case File"),
+                     "C": ("PSYCHOLOGIST", "Behavioral & Forensic Psychology"),
+                     "N1": ("ORDINARY PERSON", "Illustrative voice"), "N2": ("ORDINARY PERSON 2", "Illustrative voice")},
+        "roles_ja": {"H": ("ホスト", "ナレーター"), "D": ("捜査官", "ガラニュンス事件記録"),
+                     "C": ("心理学者", "犯罪心理学"),
+                     "N1": ("一般人", "イメージ音声"), "N2": ("一般人2", "イメージ音声")},
+        "sub_tags_en": {"H": "HOST", "D": "INVESTIGATOR", "C": "PSYCHOLOGIST", "N1": "VOICE", "N2": "VOICE"},
+        "sub_tags_ja": {"H": "ホスト", "D": "捜査官", "C": "心理学者", "N1": "一般人", "N2": "一般人"},
+        "summary": ("1.02#2", "5.05#1"),
+        "thumb": (("GARANHUNS", "BRAZIL 2012") if EN else ("ガラニュンス", "2012年") if JA else ("BỘ BA GARANHUNS", "BRAZIL 2012")),
+        "thumb_bg": "t56_a1_01",  # CHƯA có ảnh: đặt lại khi lập bảng shot mới
+        "hashtags": "#TrueCrime #Garanhuns #Brazil #CriminalPsychology #TamLyToiPham #AmberEyes #HoSoVuAn",
         "mux_af": ("alimiter=limit=0.63:attack=5:release=50:level=disabled:latency=1" if (EN or JA) else
                    "alimiter=limit=0.7943:attack=5:release=50:level=disabled:latency=1"),
         "bg2": {}, "combo": {}, "flag_hold_shots": (), "inset": {}, "need": [],

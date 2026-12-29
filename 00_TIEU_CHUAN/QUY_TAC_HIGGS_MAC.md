@@ -209,6 +209,7 @@ Higgs Audio v3 sinh âm thanh thường để lại khoảng lặng kéo dài sa
 ### 7.2 Chạy
 
 ```bash
+source /Users/duonganhhai/ai/.venv/bin/activate   # bắt buộc: python3 của Xcode (3.9) không nạp được Higgs (Tập 53)
 nohup caffeinate -i python3 .work/run_audio_all.py --ep XX > .work/logs/run_tXX_all.log 2>&1 &
 ```
 
@@ -358,3 +359,5 @@ m109 = (next((m for m in markers if m.get("id") and m.get("id") == silence_id), 
 4. **Sau khi trộn phải có phép đo xác nhận các lớp âm thanh bắt buộc** (theo bảng A4.4) — không suy ra từ phép đo của tập khác.
 
 Chi tiết đầy đủ: `90_LUU_TRU/BaoCao_Loi_Intro_MusicBox_Tap30_20261209.md`.
+
+> **Log ổ cứng (27/12/2026):** lượt chạy Tập 55 lỗi "No space left on device" ở bản JA (trống 49 → 3,1 GB rồi tự hồi), nguyên nhân CHƯA chứng minh (nghi swap). `run_audio_all.py` nay tự bật `.work/giam_sat_o_cung.py`; sau lượt chạy (hoặc khi lỗi) đọc: `python3 .work/giam_sat_o_cung.py --tom-tat`.
