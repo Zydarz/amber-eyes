@@ -1,0 +1,25 @@
+{
+ "episode": "53",
+ "lang": "ja",
+ "sentences": 242,
+ "cer_median": 9.161,
+ "cer_mean": 9.24,
+ "cer_max": 25.862,
+ "cer_trigger_pct": 15.0,
+ "utmos_mean": 3.182,
+ "utmos_min": 1.851,
+ "utmos_max": 3.934,
+ "f0_medians": {
+  "H": 109.3,
+  "N1": 289.2,
+  "D": 93.8,
+  "C": 230.8,
+  "N2": 172.7
+ },
+ "timeline_total": 2551.26,
+ "pause_median": 0.65,
+ "pause_short_pct": 0.0,
+ "lufs": "-16.2",
+ "true_peak": "-1.7",
+ "lra": "4.0"
+}

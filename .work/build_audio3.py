@@ -91,6 +91,19 @@ def place(track, x, t, gain=1.0):
         track[i:j] += x[: j - i] * gain
 
 
+def room_tone(sec=60.0, lo=35.0, hi=450.0, seed=54):
+    """Tiếng phòng trầm không có nốt nhạc: nhiễu nâu 35–450 Hz, tất định theo seed."""
+    n = int(sec * SR)
+    f = np.fft.rfftfreq(n, 1 / SR)
+    rng = np.random.default_rng(seed)
+    g = np.maximum(f, 1.0)
+    amp = (1 / g) / np.sqrt(1 + (lo / g) ** 8) / np.sqrt(1 + (g / hi) ** 8)
+    spec = (rng.normal(size=len(f)) + 1j * rng.normal(size=len(f))) * amp
+    spec[0] = 0
+    x = np.fft.irfft(spec, n)
+    return (x / np.abs(x).max() * 0.5).astype(np.float32)
+
+
 def click(length=0.06):
     n = int(length * SR)
     rng = np.random.default_rng(3)
@@ -190,7 +203,13 @@ def main():
     # 0.5–13.4 s part with a 1 s crossfade, at -34 dB under the voice.
     amb_full = load(BGM / "bgm_ambient_deep.mp3")
     amb = amb_full[int(0.5 * SR):int(13.4 * SR)]
-    floor = norm_to_voice(loop_to(amb, N, xf=1.0), -31)
+    # 26/12/2026 (người dùng duyệt, Tập 54): bgm_ambient_deep có nốt ngân 180–410 Hz, lặp 13 s
+    # nghe thành tiếng "e è" ở khoảng nghỉ ⇒ nền mặc định là tiếng phòng không cao độ.
+    # Tập ghim "floor": "ambient_deep" (Tập 01) giữ nền cũ để dựng lại đúng bản đã xuất.
+    if ED.EP.get("floor") == "ambient_deep":
+        floor = norm_to_voice(loop_to(amb, N, xf=1.0), -31)
+    else:
+        floor = norm_to_voice(loop_to(room_tone(), N, xf=2.0), -31)
     music += floor
 
     # voice-activity envelope for ducking: -26 under speech, -14 in pauses

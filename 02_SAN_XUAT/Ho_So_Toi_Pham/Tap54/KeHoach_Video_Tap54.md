@@ -76,3 +76,41 @@ Các nguồn mâu thuẫn về ngày mất tích (9/1 hay 10/1), ngày gia đìn
 ## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
 - Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
 - Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
+
+## Tạo lại audio đọc liền (28/12/2026, người dùng yêu cầu)
+
+- Chạy lại toàn bộ bằng `.work/_run_t54_lien_lai.sh` (log `.work/logs/run_t54_lien_lai.log`): VI xong 10:15 · EN xong 11:35 · JA xong 13:05. Cả 3 ngôn ngữ **NGHI LỖI `[]`** ở vòng ghép (EN/JA có đoạn nghi lỗi vòng đầu — EN `p010/p067/p070`, JA `p003/p076` — sinh variant đã sạch).
+- Kết quả: VI 1.483,4 s · EN 1.443,6 s · JA 1.688,6 s; −16,3 LUFS · TP −2,2 dBFS (đo trên mp3 cuối). CER trung vị: VI 1,5% · EN 0,0% · JA 0,4% (Whisper small).
+- Cổng master ×3 ngôn ngữ **ĐẠT cả 9/9**: `qc_wave_gate` · `qc_voice_gap` (0 khoảng mất giọng, 0 câm trong câu, cùng lượt trộn) · `qc_intro_gate`. Nhịp nghỉ A13 trượt có chủ ý (ngoại lệ liên_mạch).
+- Bản trước khi tạo lại: `.work/_cu/t54_truoc_tao_lai_20261228/{VI,EN,JA}/`. Thư mục `.work/_cu/t54_truoc_lien_mach_27122026/` đã đổi tên thành `..._ban_goc` để `_cai_lien_mach_t54.py` chạy lại được.
+- Còn lại: người dùng nghe duyệt 3 master mới.
+
+## QC audio bản đọc liền mạch (28/12/2026)
+
+| Cổng | VI | EN | JA |
+|---|---|---|---|
+| A14 mất giọng · H24 sóng · A17 intro | ĐẠT | ĐẠT | ĐẠT |
+| LUFS / đỉnh dBFS | −16,2 / −2,3 | −16,2 / −2,2 | −16,2 / −2,2 |
+| A13 nhịp nghỉ (trung vị · <0,4 s) | TRƯỢT 0,38 s · 69% | TRƯỢT 0,38 s · 77% | TRƯỢT 0,38 s · 69% |
+| Câm > 0,3 s ở −60 dB | 0 | 0,34 s cuối file | 0,31 s cuối file |
+| CER trung vị / max (đoạn) | 1,50% / 6,08% | 0,00% / 4,24% | 0,40% / 10,67% |
+| G9 | ĐẠT | ĐẠT | ĐẠT (D–H 2,14 nc, cặp đã duyệt bằng tai) |
+| M3b từng đoạn | 1 cờ (p070) | 0 | 0 |
+| Đầu câu / đuôi | 2 cờ (p024, p065) | 1 cờ (p037) | 2 cờ (p055, p079) |
+
+Sáu đoạn bị cờ đã chép lại bằng Whisper small: đủ câu đầu đến câu cuối, khác biệt là lỗi chính tả/tên riêng của ASR. Chưa nghe tay.
+Cổng từng đoạn đo trên take đã chọn sau khi nén khoảng lặng (bản sao), không đổi file sản xuất.
+
+### Nới nhịp nghỉ (28/12/2026, người dùng chốt 0,6–0,7 s)
+
+Ghép lại với nghỉ giữa câu 0,65 s (`widen()` trong `.work/_ghep_lien_mach_t54.py`), không sinh lại giọng. Số đo bảng trên là của bản 0,38 s.
+
+| | VI | EN | JA |
+|---|---|---|---|
+| Thời lượng (s) | 1549,9 | 1514,9 | 1750,2 |
+| A13 trung vị · <0,4 s | 0,65 · 0% | 0,65 · 0% | 0,65 · 0% |
+| LUFS / đỉnh | −16,2 / −2,3 | −16,2 / −2,2 | −16,2 / −2,2 |
+| Câm > 0,3 s · A14 · H24 · A17 | 0 · ĐẠT | 0 · ĐẠT | 0 · ĐẠT |
+
+EN đoạn p059: 2 chỗ nối không có khoảng lặng sẵn, lặng được chèn ở điểm nhỏ nhất, cần nghe tay. Chưa nghe duyệt. Bản trước: `.work/_cu/t54_truoc_noi_nghi_28122026/`.
+- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.

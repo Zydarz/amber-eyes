@@ -1,0 +1,55 @@
+{
+ "_doc": "Âm thanh Tập 56 theo thẻ [SFX]. Không dùng amb_basement, keyboard_night (A11 #215).",
+ "ambience": [],
+ "cues": [
+  [
+   "1.04#1",
+   "start",
+   0.0,
+   "lock_door.wav",
+   -29
+  ],
+  [
+   "1.06#1",
+   "start",
+   0.0,
+   "police_siren_distant.wav",
+   -29
+  ],
+  [
+   "1.09#1",
+   "start",
+   0.0,
+   "paper_rustle.wav",
+   -27
+  ],
+  [
+   "2.04#1",
+   "start",
+   0.0,
+   "footsteps.wav",
+   -29
+  ],
+  [
+   "3.04#1",
+   "start",
+   0.0,
+   "lock_door.wav",
+   -28
+  ],
+  [
+   "4.04#1",
+   "start",
+   0.0,
+   "police_siren_distant.wav",
+   -29
+  ],
+  [
+   "5.05#8",
+   "end",
+   0.0,
+   "chime_warm.wav",
+   -26
+  ]
+ ]
+}

@@ -1,0 +1,3243 @@
+{
+ "done": [
+  "g9pre",
+  "gen0",
+  "m3b0",
+  "asr0",
+  "head0",
+  "vong1",
+  "vong2",
+  "vong3",
+  "a16",
+  "g9",
+  "utmos",
+  "finalize"
+ ],
+ "m3b": {
+  "1.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f1d8bad59cbebbce"
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "94cdada58b45bf6e"
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fbafc3983dcc75b4"
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8c007cc258abbc9e"
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2c850c71b483d611"
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e9986c132b04bef3"
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c6dd88aff82a9b91"
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f59240cf288e3c44"
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c754dca74dabc39d"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "52ecb6835c9fb5a8"
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e9f29e9996ff6a03"
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e927b00b78959d0c"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "733bda90a5be8fef"
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a885eaf6a9ea7355"
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3fc0b8075710934a"
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fe0ba25e50e3827a"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4d9c8fb7db8db949"
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e48ec937d5789120"
+  },
+  "1.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "30bed0884e5c5b1c"
+  },
+  "1.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cb067e85f05db1d6"
+  },
+  "1.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3fe0f74163897a9e"
+  },
+  "1.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ad384f8ebdb81080"
+  },
+  "1.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aeb6ce727d504f53"
+  },
+  "1.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bd30f01dd33357fb"
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ff686e2da0e43d18"
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5d17fe19b2a17fdd"
+  },
+  "1.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e3d70f7f829d6fb0"
+  },
+  "1.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "48851b66275dc631"
+  },
+  "1.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "021fd832b9a0e9af"
+  },
+  "1.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2dd63971c362c936"
+  },
+  "1.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bd2c42a3534cbeae"
+  },
+  "1.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34f25b7939931d3c"
+  },
+  "1.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f48e7bf009ab5d5a"
+  },
+  "1.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "95ffe27462ae1ede"
+  },
+  "1.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "823634bb249f9162"
+  },
+  "1.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3245eefb85851072"
+  },
+  "1.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c1e93a3d7fdf5d10"
+  },
+  "1.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "98fbf9e6be6fdee6"
+  },
+  "1.10#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ef4aad222b400ff8"
+  },
+  "1.10#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4ca2f400567427d4"
+  },
+  "1.10#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "00cdfce4a3a06dfc"
+  },
+  "1.11#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ed11b2643f3391d8"
+  },
+  "1.11#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b427a71b9496bc03"
+  },
+  "1.11#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d0871debead99296"
+  },
+  "1.11#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6104e5dcf6a0b993"
+  },
+  "1.11#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cf51d994b1596ba8"
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bf3c59ac5a98cb97"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "efbe423f2ab91719"
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3cbbb1b6ec3ef8e1"
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3a316b7f0665ce83"
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1d3e32cc6eb6251d"
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6b29eeee50335d90"
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e16344bc6bc57eea"
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0e0efdd26b3546f4"
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "27776f4f208ebcb0"
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "44a682783f1174ca"
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a951784864a6c0c4"
+  },
+  "2.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1298f5aaf9d200aa"
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "411bdffeef1354a5"
+  },
+  "2.04#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ce59acbc44acc4f2"
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "12d533093e918d76"
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8e2995a36ca7f3ab"
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "13d645480c3de3cc"
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c89848ed4c3b5999"
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "daa28d0186a4e5da"
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "27a535f3bce8c38e"
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9b1e04b4ac2031c8"
+  },
+  "2.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "158708bfec1711e3"
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7e587eca083a7a3b"
+  },
+  "2.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c779a9f869818b0b"
+  },
+  "2.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1b177a71205ad795"
+  },
+  "2.06#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7e5fc3362e69967b"
+  },
+  "2.06#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "338245d15ebe2091"
+  },
+  "2.06#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9ce5302da7b5d590"
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c71402d3de0a784d"
+  },
+  "2.06#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5688df4fe5d6fc76"
+  },
+  "2.06#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "36ec917b10f59345"
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2290f08e252ff0eb"
+  },
+  "2.06#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34d1f48ef8b45164"
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cc06bd8dce18e35f"
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "332184cc921aac03"
+  },
+  "2.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "51d99110ace76df7"
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5621b2d0b065e4e8"
+  },
+  "2.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "89b877ea48c79dab"
+  },
+  "2.08#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9c92129b77fa330b"
+  },
+  "2.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3139c54748954b6a"
+  },
+  "2.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "06ac6edbb1da24cd"
+  },
+  "2.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d2b7172a497cb1a5"
+  },
+  "2.08#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "dd93f3bba8330b30"
+  },
+  "2.08#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cf69438a14702d6b"
+  },
+  "2.08#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b19c99743ea905fc"
+  },
+  "2.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0a9d17571aad29ce"
+  },
+  "2.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a9ed99b39a623a37"
+  },
+  "2.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "0483e54f60279f84"
+  },
+  "2.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a58faf54d3d426ae"
+  },
+  "2.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9c8b1bad1ab939ab"
+  },
+  "2.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "510a0a35815fece0"
+  },
+  "2.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f98b9dfe255f920e"
+  },
+  "2.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1d69b357eaa819c4"
+  },
+  "2.10#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d18ad837548309ca"
+  },
+  "2.10#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2d34d053cf90c50e"
+  },
+  "2.11#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8cc6f268bee9b89a"
+  },
+  "2.11#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6a6f831602f6afeb"
+  },
+  "2.11#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c4d44a30b3d1fd72"
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ba0adadfabed6b6d"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b073433bac0e7420"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e22f19fd84a657d3"
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "677f5e7812e3bf0b"
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2ee2e776691a5123"
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e0a10fc382b3364b"
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "589c3e8d06d7354d"
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e50696b611e3351b"
+  },
+  "3.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c797c8ca63ede676"
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4964fbb19652d6a9"
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "16d49452934efeb9"
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7c8cefe760aa5647"
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "cac6c8f1d394c854"
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3cfe843dd183030a"
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "609bcce1bd3570fa"
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c1c00879de54d6bb"
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d0db3066606aded1"
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5adfb1b25e7044d1"
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "955f2b9e1a193e75"
+  },
+  "3.06#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "41c49b54233d04c3"
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6fec30dab69ca950"
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8c1163b95a500641"
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "9c4364b16a108d2e"
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7fe8d4c3c03d641d"
+  },
+  "3.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2b49186d62f4fc8d"
+  },
+  "3.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a4cf9fd5e03878e6"
+  },
+  "3.07#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2198125ab680043b"
+  },
+  "3.07#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "91dbe7ded1ffba8e"
+  },
+  "3.07#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d67699e80a68f606"
+  },
+  "3.07#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6b91770754ee2861"
+  },
+  "3.07#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34faa39437c9a951"
+  },
+  "3.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "13a92583c3bc92e6"
+  },
+  "3.08#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3492fd17e39c6cb2"
+  },
+  "3.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c021ab9f1ca69c40"
+  },
+  "3.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "643fa23f1a4a0aa1"
+  },
+  "3.08#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3dee54085ea89a65"
+  },
+  "3.08#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b5eddc29ae126643"
+  },
+  "3.08#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1fe8211850aba27e"
+  },
+  "3.08#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1cb194c7f16257a8"
+  },
+  "3.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "ef0c26ae365e19ec"
+  },
+  "3.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5acb2873294e8820"
+  },
+  "3.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "128fabd77272905d"
+  },
+  "3.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "67cb066276890e7d"
+  },
+  "3.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fa3898a65a63c377"
+  },
+  "3.09#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e48032830d4a6c2a"
+  },
+  "3.09#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "86a61c0e076676d5"
+  },
+  "3.09#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3f8036003ddfb82c"
+  },
+  "3.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "169b0db218cca540"
+  },
+  "3.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e51ae58129234403"
+  },
+  "3.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7d380d6b5e7a7eed"
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b57d36aeb4a4a49a"
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c2acaa14e4c63bdb"
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a3bfcb8f5d416f70"
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8b049a697707db53"
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "05cac16b048a34f4"
+  },
+  "4.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fb640efa2c512e31"
+  },
+  "4.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "70635c027dd50dec"
+  },
+  "4.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "05ada10fc93a3c2c"
+  },
+  "4.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3f73bc95d64ddd12"
+  },
+  "4.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "64d631aa853b4060"
+  },
+  "4.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c58cdabe18004727"
+  },
+  "4.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a870b28230d26519"
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f74beb94d30839b2"
+  },
+  "4.03#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6cf5b29273badc32"
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f7dc5730aa7d4f63"
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "db59059e1917b188"
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "68f08129e7ba533b"
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "989714e28b572e3b"
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "57dacf7f790bc4c9"
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "943e32b178f00af1"
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "01cbe357667dc614"
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3b693bf4f8894fbe"
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "25e5a5d269f4b024"
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "39ddbefdac498d45"
+  },
+  "4.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4af276f365615e57"
+  },
+  "4.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "991e33649dff1386"
+  },
+  "4.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e58bffc97727287d"
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8a81c94c2f36a089"
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6f3c041723d0da38"
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e087ad76d7b991d9"
+  },
+  "4.07#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3ceda5e5adf1488e"
+  },
+  "4.07#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "aa84309d2c692f56"
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "74a32a802057d809"
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4b36768ad632635f"
+  },
+  "4.08#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d721ef4e58e322b1"
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "22f0cfdac24d6b9e"
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4dc8e48fdb63291d"
+  },
+  "4.09#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e576bce106dfb1c0"
+  },
+  "4.09#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bc65d2dd5ef7dfb4"
+  },
+  "4.09#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "026ac30d25fdf7ce"
+  },
+  "4.09#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "61380920deece3ab"
+  },
+  "4.09#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b31c72fc271ce11d"
+  },
+  "4.09#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "bf51e7dc687942df"
+  },
+  "4.09#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "fcdb8316557c0f3e"
+  },
+  "4.09#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f47bc06adacbb5e0"
+  },
+  "4.09#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "828d9285ca1190f6"
+  },
+  "4.10#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "87318a246e527d4e"
+  },
+  "4.10#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "2a8a583db51b6d0b"
+  },
+  "4.10#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "4ae72680a96c8546"
+  },
+  "4.10#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d4b64cf302963d30"
+  },
+  "4.10#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "73359d5d244443fa"
+  },
+  "4.10#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "f65f849b3977fbf1"
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "71454c8f86548c2d"
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b6e2b079384a27d8"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5cdd3ab8d7018d63"
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "04ef8ddb4708b032"
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "923cf8a2cda68c82"
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5ffe6f58b6823172"
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "8004906a8b831c70"
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b6f854ff91447d87"
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "34093e876891aec3"
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "37917a77f43eb918"
+  },
+  "5.03#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "6f92e10267eba1fc"
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "7b547556504fc167"
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b450fb1278c1a0f2"
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c1108c74785c13db"
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "70f2826a3e23e78a"
+  },
+  "5.04#1": {
+   "verdict": "NGHE",
+   "why": [
+    "dài 10.1s / dự kiến 6.8s"
+   ],
+   "sha": "a37733350127db76"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "a37a945ec7f5182a"
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "3f9765f16773aa70"
+  },
+  "5.04#4": {
+   "verdict": "REGEN",
+   "why": [
+    "có lời 69%"
+   ],
+   "sha": "8e90f8ea193acef2"
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d769093d3fd43424"
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d7eb1f1382f77d98"
+  },
+  "5.05#1": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c71f6ec87b52b070"
+  },
+  "5.05#2": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c93f3ef8df123f51"
+  },
+  "5.05#3": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "c9e2371724ca74fb"
+  },
+  "5.05#4": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "103cab98cb01ade5"
+  },
+  "5.05#5": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1cc51edadb8f7ac2"
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "e6539ae28c2b1436"
+  },
+  "5.05#7": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "1f384657e21478cc"
+  },
+  "5.05#8": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d21ce4ade784a15f"
+  },
+  "5.05#9": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "15ddbda01d6391dc"
+  },
+  "5.05#10": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d2758dc7b78b8689"
+  },
+  "5.05#11": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "d94f4fe4c8fb0414"
+  },
+  "5.05#12": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "55084cb8cc7eb9fb"
+  },
+  "5.05#13": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "5310e46579a5b569"
+  },
+  "5.05#14": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "b25222b6a9af4928"
+  },
+  "5.05#15": {
+   "verdict": "OK",
+   "why": [],
+   "sha": "941288d804011416"
+  }
+ },
+ "head": {
+  "1.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi góc tối của xã hội luôn ấn chứa."
+  },
+  "1.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "giữa vùng đất TEMPISA Sầm ước của tỉnh."
+  },
+  "1.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người dân mây đây, vốn quen thuộc với nhật."
+  },
+  "1.02#4": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Chắc phục màu xanh cuối lực lượng cánh sắc."
+  },
+  "1.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người ta tin rằng những ai đeo trên nữ."
+  },
+  "1.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Các phương tình truyền thông để phương thầy bế giờ."
+  },
+  "1.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, chính điểm tên mặt đỉnh."
+  },
+  "1.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tại những khu phố nghèo vên đô như Tembys."
+  },
+  "1.02#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự gảng gì trước phát của những gia đình?"
+  },
+  "1.02#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ai cũng tinh rằng mình biết đó người."
+  },
+  "1.02#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chính sử mất cảnh giác tập thể ấy đã..."
+  },
+  "1.02#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 trong những tủy án mạng tục lệ báo hiểm"
+  },
+  "1.04#1": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Dào tháng 3, năm 2012."
+  },
+  "1.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nạn nhân được xác định là Ngoa Đà La, buổi..."
+  },
+  "1.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cái chết bất thường giữa nhiều thương tổng nghiêm."
+  },
+  "1.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng điều kỳ lạng là"
+  },
+  "1.04#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Và ta tỏ ra đâu buồn thuộc độ, chú."
+  },
+  "1.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Không ai mãi mai nghi ngờ rằng, phía sau"
+  },
+  "1.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chỉ một thời gian ngắn, sau khi nặng nhận..."
+  },
+  "1.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Người đứng tên nhận trọng vẻng số tiền bồi thử."
+  },
+  "1.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong cọng đồng lâu đổng nghèo, số tiền ánh"
+  },
+  "1.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thay vì dùng số tỉnh ấy để cầm lòng."
+  },
+  "1.06#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Vị ngọt ngào của dòng tiền kiếm được quá."
+  },
+  "1.06#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó không phải là một sự việc bộ phát đơn lệp."
+  },
+  "1.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hãy hình dung cảm giác bàn hoàng của toàn bộ."
+  },
+  "1.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Rosemary từng là một đồng đổi mẫn cắt."
+  },
+  "1.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chị ấy thường suyên xung phong dạc quyết các hột."
+  },
+  "1.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi khi nghe tin người thân trong gia đình chỉ ạ."
+  },
+  "1.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chúng tôi thực sự không thể nào ngơ răng."
+  },
+  "1.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự ra đi liên tiếp của những người thân trong."
+  },
+  "1.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tháng 6, 52.13."
+  },
+  "1.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tiếp đó, các cháu trụt là brilliant."
+  },
+  "1.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi cách chết, đều kéo theo 1 hồ sơk..."
+  },
+  "1.09#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Một đáng may đèn kết chóc bao trường lấy giống."
+  },
+  "1.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nghi Phạm là trung sĩ Nô Mia, Los Angeles."
+  },
+  "1.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ngay tì những vụ việc đầu tiên, lối tượng đã bỏ..."
+  },
+  "1.10#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Và ta biết chính xác các hạng bầu hiểm nhân thỏa thẩm đĩnh."
+  },
+  "1.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta âm thậm đến tên mua hàng chục khập đồng."
+  },
+  "1.10#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi nạn nhân tử vong, với tư cách là một xịp."
+  },
+  "1.10#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tổng số tiền mà nối tượng để chiếm đoạt, qua cắt."
+  },
+  "1.10#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đây không phải là hành vi của một cái quận trí."
+  },
+  "1.11#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tấm mạng nhung ché đầy tội ác tưởng trình nhu."
+  },
+  "1.11#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những lời sị sào ghi ngợ trong gia đình."
+  },
+  "1.11#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, cái át một khi đã nếm trở."
+  },
+  "1.11#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cơn niễn quyền lực gia cơ bạc đã đảm chất."
+  },
+  "1.11#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bản năng sinh tồn của bóng tối đã trứng."
+  },
+  "2.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Điều gì đã biến một nữ sĩ quan cảnh sát?"
+  },
+  "2.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Để cả lời cho câu hỏi ấy, chúng ta..."
+  },
+  "2.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ở nơi làm việc, bà ta xây giữ 1."
+  },
+  "2.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tại khu nhân cư Tembisa, bắt."
+  },
+  "2.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, tất cả sự tự tế ấy..."
+  },
+  "2.02#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Ấn sâu phía sau nụ gửi thân thêm."
+  },
+  "2.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hồ sơ trình sắc tài chính cho thấy, lối từ."
+  },
+  "2.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi khi tan cá trực tại đồng cắn sắc, bà tạng."
+  },
+  "2.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những móng đợi ngập đầu từ cách tay cho vây nặng."
+  },
+  "2.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Để duy trì cần nghiệm cửa bạc và lỗ sống xong."
+  },
+  "2.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tháng 15, 2015"
+  },
+  "2.04#6": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Mà bása là chạy khu comba ta."
+  },
+  "2.04#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, sau lưng người bản đời, lúc."
+  },
+  "2.04#8": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Thì thể của Maurice Mabasa, sau đó được..."
+  },
+  "2.04#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hành vi bảo tảng bức thường mề cho thấy, kết."
+  },
+  "2.04#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ngay sao buông ăn mang? Đờ lâu buu."
+  },
+  "2.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi nạn nhân nả xuống là một lần."
+  },
+  "2.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta coi cái chết của người thân, dưới 1."
+  },
+  "2.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự tàn nhẫn không chỉ dừng lại ở hạnh phúc."
+  },
+  "2.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta đất thần đến nhà xác để nhận nhận."
+  },
+  "2.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự vô cảm ấy bắt ngùm từ mục."
+  },
+  "2.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Dưới gốc độ tâm lý học tội phạm, Rosemary."
+  },
+  "2.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đặc điện nỗi bật nhất ở đối tượng này chính là cơm."
+  },
+  "2.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong nảo bộ của bà ta tùm tại 2 ngân kéo hoàn"
+  },
+  "2.06#4": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Nàng kéo thứ nhất là hình ảnh một nữ trung sĩ cảnh."
+  },
+  "2.06#5": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Càng kéo thứ 2 là một kẻ tính toán lạnh luôn."
+  },
+  "2.06#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hiện tượng này gắn liền với khái niệm vật hoa."
+  },
+  "2.06#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đối với nần lâu vụ, người em gái."
+  },
+  "2.06#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Dưới làng kỉnh mếu mõ của Lòng Tham, họ chỉ..."
+  },
+  "2.06#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi thấu cảm cảm xúc bị trịt tiêu hoàn toàn,"
+  },
+  "2.06#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trái lại, việc nhìn thấy các kế hoạch diễn ra..."
+  },
+  "2.06#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta tự huyển hoặc rằng bình nắm trong tên."
+  },
+  "2.06#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bảo tưởng toàn năng ấy chính là chiếc bệy tâm lý tự giảm."
+  },
+  "2.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự trót lọt của xấu dụ án mạn liên."
+  },
+  "2.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Không một viên thân trà nào đã câu hỏi."
+  },
+  "2.07#3": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Chế khuy hiệu cảnh sát lớp lãnh trên ngực đã..."
+  },
+  "2.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng khi những con mọi trong gia đình."
+  },
+  "2.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đầu năm 2018"
+  },
+  "2.08#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Và Maria là một người mẹ giá yêu."
+  },
+  "2.08#3": {
+   "verdict": "CUT",
+   "offset": 6,
+   "frag": "Đồ lộ vụ đã tích cận một sát thủ đánh thuê."
+  },
+  "2.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thủ đoàn của bà ta là yêu cầu sách thủ giá."
+  },
+  "2.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chưa dừng lại ở đó, đối tượng tiếp tục link."
+  },
+  "2.08#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mục tiêu lệnh này là người em ghét trụt cho..."
+  },
+  "2.08#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kế hoạch ma quỷ mà nữ cảnh sát vật ra."
+  },
+  "2.08#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mức thủ lao mà bà ta hứa hẹn cả chục."
+  },
+  "2.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Một người phụ nữ khoác áo cận xác sẵn sẵn sẵn sẵn sẵn sẵn sẵn sẵn sàng."
+  },
+  "2.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó là sự sợp đấu toàn diện của mỗi trụ."
+  },
+  "2.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhìn chính trông thầy khác đen tối nhất."
+  },
+  "2.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 tý sáng đúng tý lên nói đab."
+  },
+  "2.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi một kẻ thái nhân cắt đạt tới đỉnh cao của áo tự."
+  },
+  "2.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Rosesmarry đột lâu vụ tên rẳng đồng tìm."
+  },
+  "2.10#3": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Mà ta đánh đồng những kể đánh thuyền ngoài sã hội."
+  },
+  "2.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó chính là sai lầm chết người và là điểm mùi."
+  },
+  "2.10#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kẻ thủ ác đã không thể hiểu được rằng, ngay cả..."
+  },
+  "2.10#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chính sự ngộ nhận về răng dưới Tam Lý ấy."
+  },
+  "2.11#1": {
+   "verdict": "CUT",
+   "offset": 8,
+   "frag": "Chíp 7 tội ác tưởng chừng như hoàn hảo."
+  },
+  "2.11#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Con đường dẫn tới công lý chuẩn bị được."
+  },
+  "2.11#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những bước chân bí mật trong đêm tối, sắp..."
+  },
+  "3.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tại sao một kẻ đánh thư từng sống bỏ?"
+  },
+  "3.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Điều gì đã khiến những tên tội phạm chuyên nghiệp?"
+  },
+  "3.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cơ kế Tam Li nào đã đánh sập lòng."
+  },
+  "3.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đây chính là đút thắc nhân bản sâu sắc nhất."
+  },
+  "3.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hãy quay trở lại thời điểm sát tủ."
+  },
+  "3.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hắn mang theo dũ khí trong người, bước dập."
+  },
+  "3.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, khi cắn cửa gộm ở ra."
+  },
+  "3.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà cụ không hề phòng bị ứng cầm."
+  },
+  "3.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "khoảng khách 2 ấn mắt chảm nhau dưới trên."
+  },
+  "3.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tại cơ quan điều ta, và sau đó là..."
+  },
+  "3.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hắn khai rằng khi nhìn vào gương mặt đôn hậu."
+  },
+  "3.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bàn tầy hẳng đuong rảy không thể đúc khùng khí."
+  },
+  "3.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thay bị ra tay sắc hại nặng nhìn."
+  },
+  "3.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hắn chấp nhận mức số tiền thụ lao còn lại."
+  },
+  "3.05#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Nó là sự thức bại đầu tiên trong trối kế hôm."
+  },
+  "3.05#7": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Anh mắt cùng người mẹ ngheo khó, là bố tình."
+  },
+  "3.06#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự trùng bước của Lakiwe Mokizet."
+  },
+  "3.06#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta lập tức chuyện hướng sàng cho bụ lô."
+  },
+  "3.06#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, một lần nữa, kẻ thú."
+  },
+  "3.06#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cơn giản sẽ nổi tâm trong tâm trí những tâm..."
+  },
+  "3.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Dưới góc độ tâm lý học hành vi, sự chuyển."
+  },
+  "3.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong tâm lý học đạo đức có những quy trưởng mang."
+  },
+  "3.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 kể tồi phạm có thể sẵn sàng trụng cấp, hẳn."
+  },
+  "3.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng hành vì sát hại kẻ xô xinh."
+  },
+  "3.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi Rosemary Lovoo, yêu cầu thiếu sống."
+  },
+  "3.07#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nỗi kinh hoàng chút sự độc ác vi nhân tính cũng."
+  },
+  "3.07#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đồng thời, sự hối hận ở đây còn được thúc đoàn."
+  },
+  "3.07#8": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Quynh nên nhe nhận thức sâu sắc rằng một kẻ sẵn"
+  },
+  "3.07#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hắn hiểu rằng việc thực hiện hợp đồng này đồng nhĩa với..."
+  },
+  "3.07#10": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự kết hợp dữ lương trì trỗi dậy và bản năng sinh."
+  },
+  "3.07#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "đó là lúc bản năng bảo vệ giống loài đã chiến thắng."
+  },
+  "3.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thay vì đổ sang đốt nhà người vô tội."
+  },
+  "3.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lời khai của một tay gian hồ về việc mô"
+  },
+  "3.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng sự chân thực trong nỗi sở hạ."
+  },
+  "3.08#4": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "nó là Thắm tử cấp cao kiss."
+  },
+  "3.08#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thám tử Mahbunda nay lập tức nhận ra."
+  },
+  "3.08#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Một sự phối hợp chưa tình có tiền lệ."
+  },
+  "3.08#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Họ hiểu rằng chỉ một sơn xuất nhỏ."
+  },
+  "3.08#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kế vật danh lưỡi bắt qua tan kể chủ mưa."
+  },
+  "3.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ở đây chúng ta chính kiến một sự tương phản tâm lý."
+  },
+  "3.09#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 bên là nữ cảnh sát được đầu tạo bài bản."
+  },
+  "3.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "một bên là những kẻ ngoài lê xã hội từng làm..."
+  },
+  "3.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự hối hẵn chân thực không đau đến bằng đề vị."
+  },
+  "3.09#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Chính sự dừng lại của những kẻ đánh thua đã trở thành."
+  },
+  "3.09#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "đó là bài học đắc giá về việc bản chức kiện luôn."
+  },
+  "3.09#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự phản tỉnh ấy đã cư vớt không chỉ xấu xin mạng."
+  },
+  "3.09#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 lần răng đạo đức rõ rượt đã được phạt trá dưới sử."
+  },
+  "3.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "1 kết hoạt phản gián, già gài 7 gầm."
+  },
+  "3.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Kẻ thủ ác giấn tin ninh ràng."
+  },
+  "3.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Giờ khách đền tội của nữ cảnh sát biến."
+  },
+  "4.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tháng 3 năm 2008."
+  },
+  "4.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bên trông xe là Rose Married."
+  },
+  "4.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nữ công sĩ mồi ở ghê phụ."
+  },
+  "4.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta giận cho kỳ lưỡng các tấm xanh."
+  },
+  "4.02#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng người tài xếp đang lái xe."
+  },
+  "4.03#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đoạn video nghiệp bụ ghi lại cuộc tạo đối trên xe ủ."
+  },
+  "4.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong thước viềm được phát công cây tại viên sách sử."
+  },
+  "4.03#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta thậm chí còn kỳ nói thẳng nhiên, bà dạng."
+  },
+  "4.03#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi chiếc xe dừng lại tại 1 điểm hẹn quy định."
+  },
+  "4.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tại thời điểm bị tra tay vào công số 8."
+  },
+  "4.03#6": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Và ta tin chắc đằng, với nghiệp dụ cắn."
+  },
+  "4.03#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, sự tự tin mù quan ngay"
+  },
+  "4.03#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Từng cứ chỉ và lại nói của đối tượng trên chức xe."
+  },
+  "4.03#9": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Chứng dịch Vây Bắc đã thành công văn dội."
+  },
+  "4.04#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, nửa cảnh sát đã đánh giác quá."
+  },
+  "4.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong xuất nhiều tháng trước đó, tháng từ..."
+  },
+  "4.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ông đã làm việc không nửa nghĩ với hành..."
+  },
+  "4.04#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Từng bản hợp đồng không từng trữ ký."
+  },
+  "4.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bản cáo trạng không chỉ dám vào dụng."
+  },
+  "4.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tôi từng là một kẻ sống bằng những việc làm đến."
+  },
+  "4.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nhưng khi người đàn bả ế chỉ vòng môi nhà."
+  },
+  "4.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó không còn là chuyện phạm pháp thông thường nữa."
+  },
+  "4.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hình ảnh những đứa bé phô tội, cứ ăn."
+  },
+  "4.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tôi biết rằng nếu tôi đồng ý làm theo lửa."
+  },
+  "4.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Việc tôi bước vào đồn cảnh sát để tôi..."
+  },
+  "4.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tôi thả chấp nhận ngồi tù vì những lỗi lợi..."
+  },
+  "4.05#8": {
+   "verdict": "CUT",
+   "offset": 4,
+   "frag": "Khuành khắc nhìn thấy cách đặc nhiệm ực vào bắt."
+  },
+  "4.07#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "khi bị đưa vào phòng thẩm vấn của cơ quan"
+  },
+  "4.07#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đối diện với tháng tử, Marbunda."
+  },
+  "4.07#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta đổ lỗi cho các thầy phủ thủy Trình."
+  },
+  "4.07#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng khi đoạn video ghi ăn."
+  },
+  "4.07#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Từng câu trữ lạnh lùng, do chính miệng."
+  },
+  "4.07#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những lời chối trá tin vì nhất, đám."
+  },
+  "4.08#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thay vị cuối đầu nhận tội trước những chứng cứ."
+  },
+  "4.08#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta tham chí cùng tìm cách liên hệ với thay dân n"
+  },
+  "4.08#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hành viên quan cố đến cùng này cho thêm mức."
+  },
+  "4.08#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tuy nhiên, mọi toàn tính bệnh thiệu của bà ta..."
+  },
+  "4.09#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Quang sát diễn biến Hành Vê của Rosemary Nguyen."
+  },
+  "4.09#2": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Nhi nhận thấy quyền lực hành pháp và sự giới tác không."
+  },
+  "4.09#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tuy nhiên, ở những kẻ có nhân cắt thái nhân cắt."
+  },
+  "4.09#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thay vào đó nó biến thành sự tự tự."
+  },
+  "4.09#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà ta giao khóc thảm thích, thang vãng về những."
+  },
+  "4.09#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những dọc nước mắt ấy hoàn toàn không phải để khóc."
+  },
+  "4.09#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó chỉ là những dọc nước mắc soxa cho sự."
+  },
+  "4.09#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự tương phản giữa nụ cư nhảo mạng ngoài hành lạng."
+  },
+  "4.09#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "đó là chân dung của một nhân cách ái kỷ không bao giờ."
+  },
+  "4.10#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cuộc điều tra kéo dài nhiều năm rộng rã."
+  },
+  "4.10#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Ánh sáng của công lý và lòng dũng."
+  },
+  "4.10#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Những bí mặt đen tối từng được chung"
+  },
+  "4.10#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Một phản quyết mang tính lịch sử, đợi..."
+  },
+  "4.10#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bản cáo trạng đăng thép ấy là thành ..."
+  },
+  "4.10#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mọi nha đường chống trạy của tồi ác."
+  },
+  "5.02#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Tháng 11, năm 2000, 012."
+  },
+  "5.02#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "kháng phòng cho kín người tham dự từ"
+  },
+  "5.02#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đứng trước dành món hợp, kể từng 1."
+  },
+  "5.02#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Không còn chức áo đồng phục cảnh sắc chê chắn."
+  },
+  "5.02#5": {
+   "verdict": "OK",
+   "offset": 1,
+   "frag": "Anh mắt của công lý từ hàng triệu có người."
+  },
+  "5.02#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cả cán phòng đến thử, chờ đợi, tương lời."
+  },
+  "5.02#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đó là thời khách mà sự thật và lưu."
+  },
+  "5.02#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Một sự franc-fet không chỉ dẫn riêng cho 1."
+  },
+  "5.03#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Hồ sơ Rosemary Nulovu đế lại một..."
+  },
+  "5.03#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Vụ án này phá vỡ hoàng toàn đình kiến nơi thơ."
+  },
+  "5.03#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lòng tham bệnh lý kết hợp với cơ nghiện cơ bạc bạc."
+  },
+  "5.03#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Đồng thời, sự việc cũng giống lên hồi trung cảnh."
+  },
+  "5.03#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "chúng ta thường có xu hướng hạ thấp cảnh giác trước những..."
+  },
+  "5.03#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thế nhưng, lịch sử tư pháp đã chứng minh rằng..."
+  },
+  "5.03#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Việc nhận diện sớm các chỉ dấu thao túng và bốc tích."
+  },
+  "5.04#1": {
+   "verdict": "CUT",
+   "offset": 3,
+   "frag": "Thấm phánh Rama Rumo Monama"
+  },
+  "5.04#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cộng thêm 30 năm tụ giam cho các tội danh."
+  },
+  "5.04#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Trong phần tuyên áng đành thép, kéo dài nhiều dựa đồng."
+  },
+  "5.04#4": {
+   "verdict": "CUT",
+   "offset": 2,
+   "frag": "Bạn án niềm khắc này là lời khẳng định đánh."
+  },
+  "5.04#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thắng lợi của chuyên án cũng là minh chứng cho sự..."
+  },
+  "5.04#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Các quý trình thấm định báo hiếm nhân thò trên toàn quốc."
+  },
+  "5.05#1": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Khi bạn ăn lịch sử được tuyên đọc, một."
+  },
+  "5.05#2": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Bà Mẹ, Maria Musquan áng"
+  },
+  "5.05#3": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nỗi đầu mất đi những đứa con, đứa."
+  },
+  "5.05#4": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Nhưng ít nhất, Linh Hồn của Maurice M."
+  },
+  "5.05#5": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Từ tham kịch đấm nước mắt của Hồ Shurros."
+  },
+  "5.05#6": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thứ nhớ, hãy luôn cảm giác cao độn."
+  },
+  "5.05#7": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thứ 2, việc đối không bao giờ chú quanh"
+  },
+  "5.05#8": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Thứ 3, khi phát hiện các giấu hiệu."
+  },
+  "5.05#9": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Mỗi hành trình giải mát tâm lý tồi phạm."
+  },
+  "5.05#10": {
+   "verdict": "CUT",
+   "offset": 5,
+   "frag": "Kích mặc nạ hoàn hảo của cây áp có thể..."
+  },
+  "5.05#11": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Xin hãy luôn chân trọng cuộc sống bạng."
+  },
+  "5.05#12": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Lòng dũng cảm giám nhìn thẳng dọ bún."
+  },
+  "5.05#13": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Cảm ơn quý vị khăn giả đã luôn đồng hành."
+  },
+  "5.05#14": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Sự ủng hộ gia đồng cảm của quý vị."
+  },
+  "5.05#15": {
+   "verdict": "OK",
+   "offset": 0,
+   "frag": "Xin chào và hẹn gặp lại quý vị trong những."
+  }
+ },
+ "cer": {
+  "4.05#1": {
+   "cer": 0.024390243902439025
+  },
+  "4.05#2": {
+   "cer": 0.09285714285714286
+  },
+  "4.05#3": {
+   "cer": 0.009174311926605505
+  },
+  "4.05#4": {
+   "cer": 0.0761904761904762
+  },
+  "4.05#5": {
+   "cer": 0.06015037593984962
+  },
+  "4.05#6": {
+   "cer": 0.03676470588235294
+  },
+  "4.05#7": {
+   "cer": 0.09929078014184398
+  },
+  "4.05#8": {
+   "cer": 0.12698412698412698
+  },
+  "1.02#1": {
+   "cer": 0.14814814814814814
+  },
+  "1.02#2": {
+   "cer": 0.1694915254237288
+  },
+  "1.02#3": {
+   "cer": 0.08904109589041095
+  },
+  "1.02#4": {
+   "cer": 0.027972027972027972
+  },
+  "1.02#5": {
+   "cer": 0.06944444444444445
+  },
+  "1.02#6": {
+   "cer": 0.05027932960893855
+  },
+  "1.02#7": {
+   "cer": 0.09278350515463918
+  },
+  "1.02#8": {
+   "cer": 0.12582781456953643
+  },
+  "1.02#9": {
+   "cer": 0.10884353741496598
+  },
+  "1.02#10": {
+   "cer": 0.08053691275167785
+  },
+  "1.02#11": {
+   "cer": 0.10377358490566038
+  },
+  "1.02#12": {
+   "cer": 0.14
+  },
+  "1.04#1": {
+   "cer": 0.11290322580645161
+  },
+  "1.04#2": {
+   "cer": 0.20422535211267606
+  },
+  "1.04#3": {
+   "cer": 0.1056338028169014
+  },
+  "1.04#4": {
+   "cer": 0.10967741935483871
+  },
+  "1.04#5": {
+   "cer": 0.09174311926605505
+  },
+  "1.04#6": {
+   "cer": 0.11888111888111888
+  },
+  "1.06#1": {
+   "cer": 0.060810810810810814
+  },
+  "1.06#2": {
+   "cer": 0.048
+  },
+  "1.06#3": {
+   "cer": 0.08196721311475409
+  },
+  "1.06#4": {
+   "cer": 0.1095890410958904
+  },
+  "1.06#5": {
+   "cer": 0.1
+  },
+  "1.06#6": {
+   "cer": 0.05442176870748299
+  },
+  "1.07#1": {
+   "cer": 0.10743801652892562
+  },
+  "1.07#2": {
+   "cer": 0.11711711711711711
+  },
+  "1.07#3": {
+   "cer": 0.07086614173228346
+  },
+  "1.07#4": {
+   "cer": 0.04411764705882353
+  },
+  "1.07#5": {
+   "cer": 0.022388059701492536
+  },
+  "1.09#1": {
+   "cer": 0.03076923076923077
+  },
+  "1.09#2": {
+   "cer": 0.0472972972972973
+  },
+  "1.09#3": {
+   "cer": 0.19696969696969696
+  },
+  "1.09#4": {
+   "cer": 0.03816793893129771
+  },
+  "1.09#5": {
+   "cer": 0.14728682170542637
+  },
+  "1.10#1": {
+   "cer": 0.03759398496240601
+  },
+  "1.10#2": {
+   "cer": 0.07432432432432433
+  },
+  "1.10#3": {
+   "cer": 0.11940298507462686
+  },
+  "1.10#4": {
+   "cer": 0.02702702702702703
+  },
+  "1.10#5": {
+   "cer": 0.11510791366906475
+  },
+  "1.10#6": {
+   "cer": 0.08771929824561403
+  },
+  "1.10#7": {
+   "cer": 0.10294117647058823
+  },
+  "1.11#1": {
+   "cer": 0.13978494623655913
+  },
+  "1.11#2": {
+   "cer": 0.09230769230769231
+  },
+  "1.11#3": {
+   "cer": 0.03333333333333333
+  },
+  "1.11#4": {
+   "cer": 0.13793103448275862
+  },
+  "1.11#5": {
+   "cer": 0.08396946564885496
+  },
+  "2.02#1": {
+   "cer": 0.044444444444444446
+  },
+  "2.02#2": {
+   "cer": 0.13043478260869565
+  },
+  "2.02#3": {
+   "cer": 0.13333333333333333
+  },
+  "2.02#4": {
+   "cer": 0.11570247933884298
+  },
+  "2.02#5": {
+   "cer": 0.06569343065693431
+  },
+  "2.02#6": {
+   "cer": 0.07258064516129033
+  },
+  "2.04#1": {
+   "cer": 0.1366906474820144
+  },
+  "2.04#2": {
+   "cer": 0.11363636363636363
+  },
+  "2.04#3": {
+   "cer": 0.11811023622047244
+  },
+  "2.04#4": {
+   "cer": 0.09027777777777778
+  },
+  "2.04#5": {
+   "cer": 0.045454545454545456
+  },
+  "2.04#6": {
+   "cer": 0.10256410256410256
+  },
+  "2.04#7": {
+   "cer": 0.09243697478991597
+  },
+  "2.04#8": {
+   "cer": 0.15441176470588236
+  },
+  "2.04#9": {
+   "cer": 0.08943089430894309
+  },
+  "2.04#10": {
+   "cer": 0.1865671641791045
+  },
+  "2.05#1": {
+   "cer": 0.053763440860215055
+  },
+  "2.05#2": {
+   "cer": 0.0990990990990991
+  },
+  "2.05#3": {
+   "cer": 0.11267605633802817
+  },
+  "2.05#4": {
+   "cer": 0.06802721088435375
+  },
+  "2.05#5": {
+   "cer": 0.06741573033707865
+  },
+  "2.06#1": {
+   "cer": 0.08661417322834646
+  },
+  "2.06#2": {
+   "cer": 0.03508771929824561
+  },
+  "2.06#3": {
+   "cer": 0.06557377049180328
+  },
+  "2.06#4": {
+   "cer": 0.05
+  },
+  "2.06#5": {
+   "cer": 0.05303030303030303
+  },
+  "2.06#6": {
+   "cer": 0.08421052631578947
+  },
+  "2.06#7": {
+   "cer": 0.08955223880597014
+  },
+  "2.06#8": {
+   "cer": 0.04411764705882353
+  },
+  "2.06#9": {
+   "cer": 0.05970149253731343
+  },
+  "2.06#10": {
+   "cer": 0.06060606060606061
+  },
+  "2.06#11": {
+   "cer": 0.030534351145038167
+  },
+  "2.06#12": {
+   "cer": 0.10185185185185185
+  },
+  "2.07#1": {
+   "cer": 0.10869565217391304
+  },
+  "2.07#2": {
+   "cer": 0.08088235294117647
+  },
+  "2.07#3": {
+   "cer": 0.1897810218978102
+  },
+  "2.07#4": {
+   "cer": 0.09352517985611511
+  },
+  "2.08#1": {
+   "cer": 0.08783783783783784
+  },
+  "2.08#2": {
+   "cer": 0.09090909090909091
+  },
+  "2.08#3": {
+   "cer": 0.41911764705882354
+  },
+  "2.08#4": {
+   "cer": 0.09558823529411764
+  },
+  "2.08#5": {
+   "cer": 0.11510791366906475
+  },
+  "2.08#6": {
+   "cer": 0.11940298507462686
+  },
+  "2.08#7": {
+   "cer": 0.16778523489932887
+  },
+  "2.08#8": {
+   "cer": 0.15217391304347827
+  },
+  "2.09#1": {
+   "cer": 0.1044776119402985
+  },
+  "2.09#2": {
+   "cer": 0.08235294117647059
+  },
+  "2.09#3": {
+   "cer": 0.06666666666666667
+  },
+  "2.09#4": {
+   "cer": 0.0784313725490196
+  },
+  "2.10#1": {
+   "cer": 0.021897810218978103
+  },
+  "2.10#2": {
+   "cer": 0.09929078014184398
+  },
+  "2.10#3": {
+   "cer": 0.0707070707070707
+  },
+  "2.10#4": {
+   "cer": 0.08421052631578947
+  },
+  "2.10#5": {
+   "cer": 0.0880503144654088
+  },
+  "2.10#6": {
+   "cer": 0.09183673469387756
+  },
+  "2.11#1": {
+   "cer": 0.10714285714285714
+  },
+  "2.11#2": {
+   "cer": 0.0859375
+  },
+  "2.11#3": {
+   "cer": 0.03529411764705882
+  },
+  "3.02#1": {
+   "cer": 0.11
+  },
+  "3.02#2": {
+   "cer": 0.018691588785046728
+  },
+  "3.02#3": {
+   "cer": 0.04918032786885246
+  },
+  "3.02#4": {
+   "cer": 0.09375
+  },
+  "3.04#1": {
+   "cer": 0.11864406779661017
+  },
+  "3.04#2": {
+   "cer": 0.11851851851851852
+  },
+  "3.04#3": {
+   "cer": 0.10738255033557047
+  },
+  "3.04#4": {
+   "cer": 0.11538461538461539
+  },
+  "3.04#5": {
+   "cer": 0.10810810810810811
+  },
+  "3.05#1": {
+   "cer": 0.20168067226890757
+  },
+  "3.05#2": {
+   "cer": 0.128
+  },
+  "3.05#3": {
+   "cer": 0.21052631578947367
+  },
+  "3.05#4": {
+   "cer": 0.19469026548672566
+  },
+  "3.05#5": {
+   "cer": 0.047619047619047616
+  },
+  "3.05#6": {
+   "cer": 0.11650485436893204
+  },
+  "3.05#7": {
+   "cer": 0.14563106796116504
+  },
+  "3.06#1": {
+   "cer": 0.14166666666666666
+  },
+  "3.06#2": {
+   "cer": 0.08661417322834646
+  },
+  "3.06#3": {
+   "cer": 0.06
+  },
+  "3.06#4": {
+   "cer": 0.05405405405405406
+  },
+  "3.07#1": {
+   "cer": 0.10062893081761007
+  },
+  "3.07#2": {
+   "cer": 0.1038961038961039
+  },
+  "3.07#3": {
+   "cer": 0.1076923076923077
+  },
+  "3.07#4": {
+   "cer": 0.08333333333333333
+  },
+  "3.07#5": {
+   "cer": 0.11333333333333333
+  },
+  "3.07#6": {
+   "cer": 0.18253968253968253
+  },
+  "3.07#7": {
+   "cer": 0.02631578947368421
+  },
+  "3.07#8": {
+   "cer": 0.13636363636363635
+  },
+  "3.07#9": {
+   "cer": 0.08130081300813008
+  },
+  "3.07#10": {
+   "cer": 0.03508771929824561
+  },
+  "3.07#11": {
+   "cer": 0.038834951456310676
+  },
+  "3.08#1": {
+   "cer": 0.08633093525179857
+  },
+  "3.08#2": {
+   "cer": 0.047619047619047616
+  },
+  "3.08#3": {
+   "cer": 0.06569343065693431
+  },
+  "3.08#4": {
+   "cer": 0.04861111111111111
+  },
+  "3.08#5": {
+   "cer": 0.112
+  },
+  "3.08#6": {
+   "cer": 0.04929577464788732
+  },
+  "3.08#7": {
+   "cer": 0.10434782608695652
+  },
+  "3.08#8": {
+   "cer": 0.09523809523809523
+  },
+  "3.09#1": {
+   "cer": 0.08108108108108109
+  },
+  "3.09#2": {
+   "cer": 0.0703125
+  },
+  "3.09#3": {
+   "cer": 0.08275862068965517
+  },
+  "3.09#4": {
+   "cer": 0.09090909090909091
+  },
+  "3.09#5": {
+   "cer": 0.037037037037037035
+  },
+  "3.09#6": {
+   "cer": 0.058823529411764705
+  },
+  "3.09#7": {
+   "cer": 0.030534351145038167
+  },
+  "3.09#8": {
+   "cer": 0.13043478260869565
+  },
+  "3.10#1": {
+   "cer": 0.13274336283185842
+  },
+  "3.10#2": {
+   "cer": 0.1437908496732026
+  },
+  "3.10#3": {
+   "cer": 0.08196721311475409
+  },
+  "4.02#1": {
+   "cer": 0.11363636363636363
+  },
+  "4.02#2": {
+   "cer": 0.1320754716981132
+  },
+  "4.02#3": {
+   "cer": 0.09836065573770492
+  },
+  "4.02#4": {
+   "cer": 0.15503875968992248
+  },
+  "4.02#5": {
+   "cer": 0.11920529801324503
+  },
+  "4.03#1": {
+   "cer": 0.12213740458015267
+  },
+  "4.03#2": {
+   "cer": 0.13855421686746988
+  },
+  "4.03#3": {
+   "cer": 0.11666666666666667
+  },
+  "4.03#4": {
+   "cer": 0.0472972972972973
+  },
+  "4.03#5": {
+   "cer": 0.09027777777777778
+  },
+  "4.03#6": {
+   "cer": 0.10317460317460317
+  },
+  "4.03#7": {
+   "cer": 0.08620689655172414
+  },
+  "4.03#8": {
+   "cer": 0.08333333333333333
+  },
+  "4.03#9": {
+   "cer": 0.19642857142857142
+  },
+  "4.04#1": {
+   "cer": 0.09302325581395349
+  },
+  "4.04#2": {
+   "cer": 0.12030075187969924
+  },
+  "4.04#3": {
+   "cer": 0.055944055944055944
+  },
+  "4.04#4": {
+   "cer": 0.08888888888888889
+  },
+  "4.04#5": {
+   "cer": 0.0916030534351145
+  },
+  "4.07#1": {
+   "cer": 0.05755395683453238
+  },
+  "4.07#2": {
+   "cer": 0.08088235294117647
+  },
+  "4.07#3": {
+   "cer": 0.10526315789473684
+  },
+  "4.07#4": {
+   "cer": 0.1044776119402985
+  },
+  "4.07#5": {
+   "cer": 0.10344827586206896
+  },
+  "4.07#6": {
+   "cer": 0.10909090909090909
+  },
+  "4.08#1": {
+   "cer": 0.17293233082706766
+  },
+  "4.08#2": {
+   "cer": 0.08904109589041095
+  },
+  "4.08#3": {
+   "cer": 0.08264462809917356
+  },
+  "4.08#4": {
+   "cer": 0.07216494845360824
+  },
+  "4.09#1": {
+   "cer": 0.07913669064748201
+  },
+  "4.09#2": {
+   "cer": 0.02877697841726619
+  },
+  "4.09#3": {
+   "cer": 0.07317073170731707
+  },
+  "4.09#4": {
+   "cer": 0.02
+  },
+  "4.09#5": {
+   "cer": 0.06818181818181818
+  },
+  "4.09#6": {
+   "cer": 0.06481481481481481
+  },
+  "4.09#7": {
+   "cer": 0.125
+  },
+  "4.09#8": {
+   "cer": 0.08391608391608392
+  },
+  "4.09#9": {
+   "cer": 0.10185185185185185
+  },
+  "4.10#1": {
+   "cer": 0.0948905109489051
+  },
+  "4.10#2": {
+   "cer": 0.06870229007633588
+  },
+  "4.10#3": {
+   "cer": 0.08771929824561403
+  },
+  "4.10#4": {
+   "cer": 0.07377049180327869
+  },
+  "4.10#5": {
+   "cer": 0.05309734513274336
+  },
+  "4.10#6": {
+   "cer": 0.14606741573033707
+  },
+  "5.02#1": {
+   "cer": 0.054187192118226604
+  },
+  "5.02#2": {
+   "cer": 0.040268456375838924
+  },
+  "5.02#3": {
+   "cer": 0.09523809523809523
+  },
+  "5.02#4": {
+   "cer": 0.07333333333333333
+  },
+  "5.02#5": {
+   "cer": 0.08759124087591241
+  },
+  "5.02#6": {
+   "cer": 0.08641975308641975
+  },
+  "5.02#7": {
+   "cer": 0.10655737704918032
+  },
+  "5.02#8": {
+   "cer": 0.03225806451612903
+  },
+  "5.03#1": {
+   "cer": 0.1347517730496454
+  },
+  "5.03#2": {
+   "cer": 0.0641025641025641
+  },
+  "5.03#3": {
+   "cer": 0.03896103896103896
+  },
+  "5.03#4": {
+   "cer": 0.06015037593984962
+  },
+  "5.03#5": {
+   "cer": 0.10294117647058823
+  },
+  "5.03#6": {
+   "cer": 0.09333333333333334
+  },
+  "5.03#7": {
+   "cer": 0.1171875
+  },
+  "5.04#1": {
+   "cer": 0.36220472440944884
+  },
+  "5.04#2": {
+   "cer": 0.1366906474820144
+  },
+  "5.04#3": {
+   "cer": 0.0684931506849315
+  },
+  "5.04#4": {
+   "cer": 0.06358381502890173
+  },
+  "5.04#5": {
+   "cer": 0.09929078014184398
+  },
+  "5.04#6": {
+   "cer": 0.0979020979020979
+  },
+  "5.05#1": {
+   "cer": 0.056962025316455694
+  },
+  "5.05#2": {
+   "cer": 0.11333333333333333
+  },
+  "5.05#3": {
+   "cer": 0.08823529411764706
+  },
+  "5.05#4": {
+   "cer": 0.1048951048951049
+  },
+  "5.05#5": {
+   "cer": 0.16766467065868262
+  },
+  "5.05#6": {
+   "cer": 0.05555555555555555
+  },
+  "5.05#7": {
+   "cer": 0.10303030303030303
+  },
+  "5.05#8": {
+   "cer": 0.125
+  },
+  "5.05#9": {
+   "cer": 0.07100591715976332
+  },
+  "5.05#10": {
+   "cer": 0.1
+  },
+  "5.05#11": {
+   "cer": 0.12295081967213115
+  },
+  "5.05#12": {
+   "cer": 0.07971014492753623
+  },
+  "5.05#13": {
+   "cer": 0.10975609756097561
+  },
+  "5.05#14": {
+   "cer": 0.07627118644067797
+  },
+  "5.05#15": {
+   "cer": 0.0
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "dir": "audio_s_higgs_t53_var1",
+   "asked": 86,
+   "taken": 63,
+   "kept": 23
+  },
+  {
+   "round": 2,
+   "dir": "audio_s_higgs_t53_var2",
+   "asked": 36,
+   "taken": 11,
+   "kept": 25
+  },
+  {
+   "round": 3,
+   "dir": "audio_s_higgs_t53_var3",
+   "asked": 31,
+   "taken": 5,
+   "kept": 26
+  }
+ ],
+ "created": "20261225_083429",
+ "g9": {
+  "dat": true,
+  "f0": {
+   "H": 117.9,
+   "N1": 278.3,
+   "D": 87.0,
+   "C": 208.9,
+   "N2": 173.7
+  },
+  "cap": [
+   {
+    "cap": "C-D",
+    "cho_noi": 2,
+    "nua_cung": 15.17,
+    "dat": true,
+    "tai_duyet": false
+   },
+   {
+    "cap": "C-H",
+    "cho_noi": 10,
+    "nua_cung": 9.9,
+    "dat": true,
+    "tai_duyet": false
+   },
+   {
+    "cap": "D-H",
+    "cho_noi": 12,
+    "nua_cung": 5.26,
+    "dat": true,
+    "tai_duyet": false
+   },
+   {
+    "cap": "H-N1",
+    "cho_noi": 2,
+    "nua_cung": 14.87,
+    "dat": true,
+    "tai_duyet": false
+   },
+   {
+    "cap": "H-N2",
+    "cho_noi": 2,
+    "nua_cung": 6.71,
+    "dat": true,
+    "tai_duyet": false
+   }
+  ]
+ }
+}

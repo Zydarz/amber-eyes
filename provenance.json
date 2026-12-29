@@ -186536,5 +186536,184 @@
   "font": null,
   "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
   "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "assets/voice_ref_voxcpm2_pad150/W_MALE_YOUNG_PAD150.wav",
+  "loai": "giọng mẫu Higgs, bản thêm 150 ms lặng ở đầu",
+  "cong_cu": "VoxCPM2 (clip gốc) + Python wave",
+  "ngay": "2026-12-25",
+  "prompt": null,
+  "seed": null,
+  "dieu_khoan": "theo clip gốc cùng tên (bỏ _PAD150)",
+  "ghi_chu": "Phần tiếng giữ nguyên từng byte. Dùng cho Tập 53."
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap53/xuat_ban/Tap53_master.mp3",
+  "loai": "audio master Tập 53 tiếng Việt — 242 câu · 2261.66 s · -16.2 LUFS · TP -1.7 dBFS · còn 13 lỗi cứng chờ người quyết",
+  "cong_cu": ".work/generate_higgs_prod_t53.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+  "ngay": "2026-12-25",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_t53.json: H H_PAD150.wav, D D_NEW_subbass-husky_t02_PAD150.wav, C C_NEW_alto-brisk_t03_PAD150.wav, N1 W5_HIGH_PAD150.wav, N2 W_MALE_YOUNG_PAD150.wav; thẻ <|prosody:pause|> đầu câu ở các vòng sinh lại",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap53_EN/xuat_ban/Tap53_EN_master.mp3",
+  "loai": "audio master Tập 53 tiếng Anh — 242 câu · 2029.53 s · -16.2 LUFS · TP -1.7 dBFS · còn 2 lỗi cứng chờ người quyết",
+  "cong_cu": ".work/generate_higgs_prod_t53.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+  "ngay": "2026-12-25",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_EN_t53.json: H H_EN.wav, D D_EN.wav, C C_EN_PAD150.wav, N1 W5_HIGH_EN.wav, N2 W_MALE_YOUNG_EN.wav; thẻ <|prosody:pause|> đầu câu từ lượt đầu",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap53_JA/xuat_ban/Tap53_JA_master.mp3",
+  "loai": "audio master Tập 53 tiếng Nhật — 242 câu · 2551.26 s · -16.2 LUFS · TP -1.7 dBFS · còn 1 lỗi cứng chờ người quyết",
+  "cong_cu": ".work/generate_higgs_prod_t53.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/run_audio_qc.py + .work/build_audio3.py + cổng qc_intro_gate/qc_wave_gate/qc_pause_gate/qc_voice_gap",
+  "ngay": "2026-12-25",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_JA_t53.json: H H_JA.wav, D D_JA_PAD150.wav, C C_JA_PAD150.wav, N1 W5_HIGH_JA.wav, N2 W_MALE_YOUNG_JA.wav; thẻ <|prosody:pause|> đầu câu từ lượt đầu",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54/xuat_ban/Tap54_master.mp3",
+  "loai": "audio master Tập 54 tiếng Việt, đọc liền 71 đoạn · 1483.4 s · -16.2 LUFS · intro bgm_music_box + giọng + room_tone() 90–450 Hz + tiếng động ngắn, không nhạc hồi",
+  "cong_cu": ".work/_lien_mach_t54.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py",
+  "ngay": "2026-12-27",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_t54.json: H H_PAD150.wav, D D_NEW_subbass-husky_t02_PAD150.wav, C C_NEW_alto-brisk_t03_PAD150.wav, N1 W5_HIGH_PAD150.wav",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54_EN/xuat_ban/Tap54_EN_master.mp3",
+  "loai": "audio master Tập 54 tiếng Anh, đọc liền 82 đoạn · 1443.6 s · -16.2 LUFS · intro bgm_music_box + giọng + room_tone() 90–450 Hz + tiếng động ngắn, không nhạc hồi",
+  "cong_cu": ".work/_lien_mach_t54.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py",
+  "ngay": "2026-12-27",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_EN_t54.json: H H_EN.wav, D D_EN.wav, C C_EN_PAD150.wav, N1 W5_HIGH_EN.wav",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54_JA/xuat_ban/Tap54_JA_master.mp3",
+  "loai": "audio master Tập 54 tiếng Nhật, đọc liền 81 đoạn · 1688.6 s · -16.2 LUFS · intro bgm_music_box + giọng + room_tone() 90–450 Hz + tiếng động ngắn, không nhạc hồi",
+  "cong_cu": ".work/_lien_mach_t54.py (Higgs Audio v3 bosonai/higgs-audio-v3-tts-4b, MLX) + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py",
+  "ngay": "2026-12-27",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_JA_t54.json: H H_JA.wav, D D_JA_PAD150.wav, C C_JA_PAD150.wav, N1 W5_HIGH_JA.wav",
+  "seed": null,
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54/xuat_ban/Tap54_master.mp3",
+  "loai": "audio master Tập 54 tiếng Việt TẠO LẠI 28/12/2026, đọc liền 71 đoạn · 1483,4 s · -16,3 LUFS · TP -2,2 dBFS · NGHI LỖI [] · 9/9 cổng master ĐẠT; bản trước ở .work/_cu/t54_truoc_tao_lai_20261228/VI/",
+  "cong_cu": ".work/_run_t54_lien_lai.sh (.work/_lien_mach_t54.py Higgs Audio v3 MLX + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py); log .work/logs/run_t54_lien_lai.log",
+  "ngay": "2026-12-28",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_t54.json: H H_PAD150.wav, D D_NEW_subbass-husky_t02_PAD150.wav, C C_NEW_alto-brisk_t03_PAD150.wav, N1 W5_HIGH_PAD150.wav; thẻ <|prosody:pause|> đầu đoạn",
+  "seed": "tiền định theo sha256(text|variant) trong _lien_mach_t54.py gen()",
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54_EN/xuat_ban/Tap54_EN_master.mp3",
+  "loai": "audio master Tập 54 tiếng Anh TẠO LẠI 28/12/2026, đọc liền 82 đoạn · 1443,6 s · -16,3 LUFS · TP -2,2 dBFS · NGHI LỖI [] · 9/9 cổng master ĐẠT; bản trước ở .work/_cu/t54_truoc_tao_lai_20261228/EN/",
+  "cong_cu": ".work/_run_t54_lien_lai.sh (.work/_lien_mach_t54.py Higgs Audio v3 MLX + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py); log .work/logs/run_t54_lien_lai.log",
+  "ngay": "2026-12-28",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_EN_t54.json: H H_EN.wav, D D_EN.wav, C C_EN_PAD150.wav, N1 W5_HIGH_EN.wav; thẻ <|prosody:pause|> đầu đoạn",
+  "seed": "tiền định theo sha256(text|variant) trong _lien_mach_t54.py gen()",
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap54_JA/xuat_ban/Tap54_JA_master.mp3",
+  "loai": "audio master Tập 54 tiếng Nhật TẠO LẠI 28/12/2026, đọc liền 81 đoạn · 1688,6 s · -16,3 LUFS · TP -2,2 dBFS · NGHI LỖI [] · 9/9 cổng master ĐẠT; bản trước ở .work/_cu/t54_truoc_tao_lai_20261228/JA/",
+  "cong_cu": ".work/_run_t54_lien_lai.sh (.work/_lien_mach_t54.py Higgs Audio v3 MLX + .work/_ghep_lien_mach_t54.py + .work/_cai_lien_mach_t54.py); log .work/logs/run_t54_lien_lai.log",
+  "ngay": "2026-12-28",
+  "prompt": "giọng mẫu VoxCPM2 theo .work/g9_role_map_JA_t54.json: H H_JA.wav, D D_JA_PAD150.wav, C C_JA_PAD150.wav, N1 W5_HIGH_JA.wav; thẻ <|prosody:pause|> đầu đoạn",
+  "seed": "tiền định theo sha256(text|variant) trong _lien_mach_t54.py gen()",
+  "font": null,
+  "dieu_khoan": "Giọng tổng hợp từ mô tả văn bản (VoxCPM2), không clone giọng người thật; nhạc/SFX kho của dự án",
+  "kiem_tra_thuong_mai": "theo giấy phép các bộ giọng/nhạc đã dùng ở tập trước; chưa kiểm lại riêng cho tập này"
+ },
+ {
+  "file": "assets/bgm/bgm_piano_warm_sach.mp3",
+  "loai": "nhạc nền (BGM) — bản sạch: cắt 0–25 s + lowpass 1200 Hz ×3 từ bgm_piano_warm.mp3 (bỏ cụm nhiễu xè)",
+  "cong_cu": "MiniMax Music — sinh nhạc qua mcode-tools",
+  "ngay": "2026-12-26",
+  "prompt": null,
+  "mo_ta": "Hồi 5 · piano ấm + đoạn kết",
+  "dieu_khoan": "Sinh bằng MiniMax — PHẢI kiểm tra điều khoản thương mại của MiniMax trước khi bật kiếm tiền (A13); nhạc AI có thể bị Content ID nhận nhầm",
+  "kiem_tra_thuong_mai": "chưa"
+ },
+ {
+  "file": "assets/bgm/bgm_cello_sad_v2_sach.mp3",
+  "loai": "nhạc nền (BGM) — bản sạch: cắt 1,5–20 s + lowpass 1200 Hz ×3 từ bgm_cello_sad_v2.mp3 (bỏ cụm nhiễu xè)",
+  "cong_cu": "MiniMax Music — sinh nhạc qua mcode-tools",
+  "ngay": "2026-12-26",
+  "prompt": null,
+  "mo_ta": "Hồi 3 · cello biến thể",
+  "dieu_khoan": "Sinh bằng MiniMax — PHẢI kiểm tra điều khoản thương mại của MiniMax trước khi bật kiếm tiền (A13); nhạc AI có thể bị Content ID nhận nhầm",
+  "kiem_tra_thuong_mai": "chưa"
+ },
+ {
+  "file": "assets/bgm/bgm_sub_drone_sach.mp3",
+  "loai": "nhạc nền (BGM) — bản sạch: lowpass 400 Hz ×2 từ bgm_sub_drone.mp3 (bỏ cụm nhiễu xè)",
+  "cong_cu": "MiniMax Music — sinh nhạc qua mcode-tools",
+  "ngay": "2026-12-26",
+  "prompt": null,
+  "mo_ta": "Hồi 4 · sub-bass drone",
+  "dieu_khoan": "Sinh bằng MiniMax — PHẢI kiểm tra điều khoản thương mại của MiniMax trước khi bật kiếm tiền (A13); nhạc AI có thể bị Content ID nhận nhầm",
+  "kiem_tra_thuong_mai": "chưa"
+ },
+ {
+  "file": "assets/bgm/bgm_piano_minimal_v2_sach.mp3",
+  "loai": "nhạc nền (BGM) — bản sạch: lowpass 1200 Hz ×3 từ bgm_piano_minimal_v2.mp3 (bỏ nhiễu xè)",
+  "cong_cu": "MiniMax Music — sinh nhạc qua mcode-tools",
+  "ngay": "2026-12-26",
+  "prompt": null,
+  "mo_ta": "Hồi 4 · piano tối giản biến thể",
+  "dieu_khoan": "Sinh bằng MiniMax — PHẢI kiểm tra điều khoản thương mại của MiniMax trước khi bật kiếm tiền (A13); nhạc AI có thể bị Content ID nhận nhầm",
+  "kiem_tra_thuong_mai": "chưa"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap56/xuat_ban/Tap56_master.mp3",
+  "loai": "audio master",
+  "cong_cu": "Higgs Audio v3 (MLX, Mac) · giọng mẫu VoxCPM2 theo g9_role_map của Tập 56 · .work/run_audio_all.py",
+  "ngay": "2026-12-28",
+  "prompt": "Đọc kịch bản Tập 56; nhạc nền/SFX theo .work/edition.py và .work/sfx_tap56.json",
+  "dieu_khoan": "Chưa đối chiếu lại điều khoản ở lượt này",
+  "kiem_tra_thuong_mai": "chưa kiểm",
+  "ghi_chu": "Master đạt 4 cổng; câu CẦN NGƯỜI QUYẾT: 6 lỗi cứng, 10 CER cao; chưa nghe duyệt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap56_EN/xuat_ban/Tap56_EN_master.mp3",
+  "loai": "audio master",
+  "cong_cu": "Higgs Audio v3 (MLX, Mac) · giọng mẫu VoxCPM2 theo g9_role_map của Tập 56 · .work/run_audio_all.py",
+  "ngay": "2026-12-28",
+  "prompt": "Đọc kịch bản Tập 56; nhạc nền/SFX theo .work/edition.py và .work/sfx_tap56.json",
+  "dieu_khoan": "Chưa đối chiếu lại điều khoản ở lượt này",
+  "kiem_tra_thuong_mai": "chưa kiểm",
+  "ghi_chu": "Master đạt 4 cổng; câu ĐẠT: 0 lỗi cứng, 21 CER cao; chưa nghe duyệt"
+ },
+ {
+  "file": "02_SAN_XUAT/Ho_So_Toi_Pham/Tap56_JA/xuat_ban/Tap56_JA_master.mp3",
+  "loai": "audio master",
+  "cong_cu": "Higgs Audio v3 (MLX, Mac) · giọng mẫu VoxCPM2 theo g9_role_map của Tập 56 · .work/run_audio_all.py",
+  "ngay": "2026-12-28",
+  "prompt": "Đọc kịch bản Tập 56; nhạc nền/SFX theo .work/edition.py và .work/sfx_tap56.json",
+  "dieu_khoan": "Chưa đối chiếu lại điều khoản ở lượt này",
+  "kiem_tra_thuong_mai": "chưa kiểm",
+  "ghi_chu": "Master đạt 4 cổng; câu CẦN NGƯỜI QUYẾT: 10 lỗi cứng, 7 CER cao, 1 UNKNOWN; chưa nghe duyệt"
  }
 ]
