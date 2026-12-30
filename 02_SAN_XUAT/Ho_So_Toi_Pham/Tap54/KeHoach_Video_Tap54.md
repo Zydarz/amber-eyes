@@ -161,3 +161,16 @@ EN đoạn p059: 2 chỗ nối không có khoảng lặng sẵn, lặng được
 - **29 ảnh mới:** Cloudflare FLUX.1 schnell (người dùng chọn 30/12/2026). Soi 100 %: 13 đạt ngay, **16 sinh lại** với prompt mới (chữ AI, viền trắng, lệch lời), 3 phương án/ảnh (`.work/_regen_cf_t54_m16.py`); `a5_m01` tô đen vệt nhãn trên máy đánh chữ. Bản bị thay: `.work/_cu/bg_old_20261230_093853/t54_replaced/`. `provenance.json` +29 dòng.
 - **Số đo:** `map_shot_anh.py --check 54` ĐẠT (189 shot, 0 lỗi, 0 thiếu ảnh) · `qc_bg_mapping.py 54` ĐẠT · `scan_bg_content.py 54` 0/0/0. Chạy thử `--shots` ra file tạm: VI 190 shot (dài nhất 18,9 s, 7 shot > 15 s) · EN 190 (19,8 s, 9) · JA 190 (23,5 s, 26).
 - **Còn lại:** nghe duyệt 3 master → `--shots` thật ×3 → `_patch_endcard_t54.py` → làm lại stem (đang là bản 29/12, audio cũ) + H24 → ảnh tĩnh (chờ duyệt) → dựng.
+
+## Sửa intro, dựng lại stem + shots, ảnh tĩnh (30/12/2026, máy dựng)
+
+- **Intro:** bản dựng 29/12 lỗi: EN hiện thẻ miễn trừ tiếng Việt (thiếu khoá `intro`), JA đen (thiếu `intro_kenh_JA_t54.mov`). Đã thêm khoá vào `edition.py` và chép file từ `intro_kenh_JA_t53.mov`; so cấu hình Tập 01/30/53/55 x 3 ngôn ngữ: không đổi (L9).
+- **Stem giả lập** làm lại từ master mới (chỉ dùng cho sóng, không thay A14). **H24 ĐẠT** VI/EN/JA: chạm trần tối đa 2,9 %, độ lệch chuẩn từ 0,22, p95 0,90, 0 câu phẳng.
+- **Shots:** 190/bản, thẻ kết có chữ ở cả 3 bản. **Ảnh tĩnh:** 190 x 3, 0 lỗi. Soi mắt: VI 190/190 (tờ ghép), EN/JA 4 shot mỗi bản (cùng nền). Bản cũ: `.work/_cu/20261230_dung_lai_t54/`.
+- **CHỜ NGƯỜI DÙNG QUYẾT, ảnh cũ vi phạm luật:** 2-065 bóng người không đầu (K4/H4, vụ phân xác) · 4-143, 1-030 lộ mặt người nhà nạn nhân, 1-012 bóng nạn nhân (H1) · chữ trong ảnh 1-036, 1-026, 4-117, 4-125, 2-046, 2-052 (H26) · badge Điều tra viên VI ghi "DieuAiThanh" (khoá `case`).
+
+## Render 3 bản 347 câu (30/12/2026, 3 worker, 10:01-14:06)
+
+- Người dùng chốt: render luôn, GIỮ 10 ảnh cũ và badge "DieuAiThanh" nêu ở mục trên.
+- mp4 / timeline (s): VI 1806,133 / 1806,139 · EN 1779,733 / 1779,758 · JA 2085,433 / 2085,462. LUFS / đỉnh: −16,2 / −2,1 · −16,4 / −3,7 · −16,3 / −3,8. Câm > 0,3 s: 0. Intro đúng ngôn ngữ, sóng đổi hình qua 3 khung liên tiếp, thẻ kết có chữ (đọc khung từ mp4). Giải mã toàn bộ: 0 lỗi cả 3 bản. Script: `.work/_qc_mp4_t54.sh`; ảnh bằng chứng: `.work/_cu/20261230_dung_lai_t54/v{vi,en,ja}.png`.
+- **Mốc chương** trong 3 file mô tả đã sửa theo timeline mới (hồi 2-5): VI 06:58 · 12:35 · 18:03 · 24:10 | EN 06:51 · 12:27 · 18:04 · 23:56 | JA 07:40 · 14:20 · 21:05 · 28:07. **Chưa sửa:** intro JA dùng chung mọi tập: thẻ 2, dòng 3 bị cắt chữ ở mép phải.

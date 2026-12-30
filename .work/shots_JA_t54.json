@@ -1,5 +1,5 @@
 {
- "total": 1750.231,
+ "total": 2085.462,
  "shots": [
   {
    "id": "1-001",
@@ -1237,7 +1237,7 @@
    "id": "1-041",
    "act": 1,
    "start": 445.88,
-   "end": 461.0,
+   "end": 460.75,
    "role": null,
    "sentences": [
     "1.11#1",
@@ -1268,8 +1268,8 @@
   {
    "id": "2-042",
    "act": 2,
-   "start": 461.0,
-   "end": 474.38,
+   "start": 460.75,
+   "end": 474.13,
    "role": null,
    "sentences": [
     "2.02#1",
@@ -1299,8 +1299,8 @@
   {
    "id": "2-043",
    "act": 2,
-   "start": 474.38,
-   "end": 479.53,
+   "start": 474.13,
+   "end": 479.28,
    "role": null,
    "sentences": [
     "2.02#3"
@@ -1329,8 +1329,8 @@
   {
    "id": "2-044",
    "act": 2,
-   "start": 479.53,
-   "end": 488.51,
+   "start": 479.28,
+   "end": 488.26,
    "role": null,
    "sentences": [
     "2.02#4",
@@ -1360,8 +1360,8 @@
   {
    "id": "2-045",
    "act": 2,
-   "start": 488.51,
-   "end": 500.43,
+   "start": 488.26,
+   "end": 500.18,
    "role": null,
    "sentences": [
     "2.02#6",
@@ -1391,8 +1391,8 @@
   {
    "id": "2-046",
    "act": 2,
-   "start": 500.43,
-   "end": 505.25,
+   "start": 500.18,
+   "end": 505.0,
    "role": null,
    "sentences": [
     "2.02#8"
@@ -1421,8 +1421,8 @@
   {
    "id": "2-047",
    "act": 2,
-   "start": 505.25,
-   "end": 516.03,
+   "start": 505.0,
+   "end": 515.78,
    "role": null,
    "sentences": [
     "2.03#1",
@@ -1452,8 +1452,8 @@
   {
    "id": "2-048",
    "act": 2,
-   "start": 516.03,
-   "end": 534.88,
+   "start": 515.78,
+   "end": 534.63,
    "role": null,
    "sentences": [
     "2.03#3",
@@ -1484,8 +1484,8 @@
   {
    "id": "2-049",
    "act": 2,
-   "start": 534.88,
-   "end": 542.75,
+   "start": 534.63,
+   "end": 542.5,
    "role": null,
    "sentences": [
     "2.03#6"
@@ -1514,8 +1514,8 @@
   {
    "id": "2-050",
    "act": 2,
-   "start": 542.75,
-   "end": 552.36,
+   "start": 542.5,
+   "end": 552.11,
    "role": null,
    "sentences": [
     "2.03#7",
@@ -1545,8 +1545,8 @@
   {
    "id": "2-051",
    "act": 2,
-   "start": 552.36,
-   "end": 566.52,
+   "start": 552.11,
+   "end": 566.27,
    "role": null,
    "sentences": [
     "2.04#1",
@@ -1576,8 +1576,8 @@
   {
    "id": "2-052",
    "act": 2,
-   "start": 566.52,
-   "end": 579.881,
+   "start": 566.27,
+   "end": 579.631,
    "role": null,
    "sentences": [
     "2.04#3",
@@ -1607,8 +1607,8 @@
   {
    "id": "2-053",
    "act": 2,
-   "start": 579.881,
-   "end": 593.851,
+   "start": 579.631,
+   "end": 593.451,
    "role": null,
    "sentences": [
     "2.04#5",
@@ -1638,16 +1638,16 @@
   {
    "id": "2-054",
    "act": 2,
-   "start": 593.851,
-   "end": 602.971,
+   "start": 593.451,
+   "end": 609.051,
    "role": null,
    "sentences": [
-    "2.05#1",
-    "2.05#2"
+    "2.04#7",
+    "2.04#8"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_55_red_thread_between_two_blank_cards_cut",
+   "bg": "t54_a2_m01_early_forensic_laboratory_lyon",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -1669,17 +1669,16 @@
   {
    "id": "2-055",
    "act": 2,
-   "start": 602.971,
-   "end": 618.411,
+   "start": 609.051,
+   "end": 623.631,
    "role": null,
    "sentences": [
-    "2.05#3",
-    "2.05#4",
-    "2.05#5"
+    "2.04#9",
+    "2.04#10"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_28_corkboard_tangled_strings_blank_cards",
+   "bg": "t54_a2_m02_fibers_and_soil_under_magnifier",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -1701,15 +1700,16 @@
   {
    "id": "2-056",
    "act": 2,
-   "start": 618.411,
-   "end": 623.561,
+   "start": 623.631,
+   "end": 634.791,
    "role": null,
    "sentences": [
-    "2.06#1"
+    "2.04#11",
+    "2.04#12"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_19_detective_desk_profession_lists_blank",
+   "bg": "t54_a2_m03_two_worlds_touching_light_beams",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -1731,16 +1731,15 @@
   {
    "id": "2-057",
    "act": 2,
-   "start": 623.561,
-   "end": 631.221,
+   "start": 634.791,
+   "end": 639.791,
    "role": null,
    "sentences": [
-    "2.06#2",
-    "2.06#3"
+    "2.04#13"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_21_biology_lab_bench_market_dawn",
+   "bg": "t54_a2_m04_investigator_lamp_not_giving_up",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -1762,16 +1761,16 @@
   {
    "id": "2-058",
    "act": 2,
-   "start": 631.221,
-   "end": 639.401,
+   "start": 639.791,
+   "end": 648.911,
    "role": null,
    "sentences": [
-    "2.06#4",
-    "2.06#5"
+    "2.05#1",
+    "2.05#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_25_busy_market_blur_vs_still_workbench",
+   "bg": "t54_a2_55_red_thread_between_two_blank_cards_cut",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -1793,16 +1792,17 @@
   {
    "id": "2-059",
    "act": 2,
-   "start": 639.401,
-   "end": 649.481,
+   "start": 648.911,
+   "end": 664.351,
    "role": null,
    "sentences": [
-    "2.06#6",
-    "2.06#7"
+    "2.05#3",
+    "2.05#4",
+    "2.05#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_56_corridor_many_doors_only_one_lit_keeping_options_open",
+   "bg": "t54_a2_28_corkboard_tangled_strings_blank_cards",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -1824,16 +1824,15 @@
   {
    "id": "2-060",
    "act": 2,
-   "start": 649.481,
-   "end": 659.211,
+   "start": 664.351,
+   "end": 669.501,
    "role": null,
    "sentences": [
-    "2.06#8",
-    "2.06#9"
+    "2.06#1"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_27_million_city_rooftops_winter_fog_aerial",
+   "bg": "t54_a2_19_detective_desk_profession_lists_blank",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -1855,16 +1854,16 @@
   {
    "id": "2-061",
    "act": 2,
-   "start": 659.211,
-   "end": 670.151,
+   "start": 669.501,
+   "end": 677.161,
    "role": null,
    "sentences": [
-    "2.07#1",
-    "2.07#2"
+    "2.06#2",
+    "2.06#3"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_29_empty_room_glass_wall_faceless_dummy",
+   "bg": "t54_a2_21_biology_lab_bench_market_dawn",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -1886,16 +1885,16 @@
   {
    "id": "2-062",
    "act": 2,
-   "start": 670.151,
-   "end": 680.171,
+   "start": 677.161,
+   "end": 685.341,
    "role": null,
    "sentences": [
-    "2.07#3",
-    "2.07#4"
+    "2.06#4",
+    "2.06#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_30_geometric_shapes_on_steel_workbench",
+   "bg": "t54_a2_25_busy_market_blur_vs_still_workbench",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -1917,16 +1916,16 @@
   {
    "id": "2-063",
    "act": 2,
-   "start": 680.171,
-   "end": 687.991,
+   "start": 685.341,
+   "end": 695.421,
    "role": null,
    "sentences": [
-    "2.07#5",
-    "2.07#6"
+    "2.06#6",
+    "2.06#7"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_31_glass_wall_between_man_and_crowd",
+   "bg": "t54_a2_56_corridor_many_doors_only_one_lit_keeping_options_open",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -1948,16 +1947,16 @@
   {
    "id": "2-064",
    "act": 2,
-   "start": 687.991,
-   "end": 699.321,
+   "start": 695.421,
+   "end": 705.151,
    "role": null,
    "sentences": [
-    "2.07#7",
-    "2.07#8"
+    "2.06#8",
+    "2.06#9"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a2_33_man_silhouette_walking_among_crowd_street",
+   "bg": "t54_a2_27_million_city_rooftops_winter_fog_aerial",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -1979,8 +1978,194 @@
   {
    "id": "2-065",
    "act": 2,
-   "start": 699.321,
-   "end": 711.911,
+   "start": 705.151,
+   "end": 716.351,
+   "role": null,
+   "sentences": [
+    "2.07#1",
+    "2.07#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_29_empty_room_glass_wall_faceless_dummy",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-066",
+   "act": 2,
+   "start": 716.351,
+   "end": 726.611,
+   "role": null,
+   "sentences": [
+    "2.07#3",
+    "2.07#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_30_geometric_shapes_on_steel_workbench",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-067",
+   "act": 2,
+   "start": 726.611,
+   "end": 734.631,
+   "role": null,
+   "sentences": [
+    "2.07#5",
+    "2.07#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_31_glass_wall_between_man_and_crowd",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-068",
+   "act": 2,
+   "start": 734.631,
+   "end": 746.011,
+   "role": null,
+   "sentences": [
+    "2.07#7",
+    "2.07#8"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_33_man_silhouette_walking_among_crowd_street",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-069",
+   "act": 2,
+   "start": 746.011,
+   "end": 763.831,
+   "role": null,
+   "sentences": [
+    "2.07#9",
+    "2.07#10"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_m05_crime_novels_and_films_shelf",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-070",
+   "act": 2,
+   "start": 763.831,
+   "end": 780.421,
+   "role": null,
+   "sentences": [
+    "2.07#11",
+    "2.07#12"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_m06_silhouette_reading_in_shadow",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "2-071",
+   "act": 2,
+   "start": 780.421,
+   "end": 793.011,
    "role": null,
    "sentences": [
     "2.08#1",
@@ -2008,10 +2193,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-066",
+   "id": "2-072",
    "act": 2,
-   "start": 711.911,
-   "end": 726.171,
+   "start": 793.011,
+   "end": 807.271,
    "role": null,
    "sentences": [
     "2.09#2",
@@ -2039,10 +2224,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-067",
+   "id": "2-073",
    "act": 2,
-   "start": 726.171,
-   "end": 737.171,
+   "start": 807.271,
+   "end": 818.271,
    "role": null,
    "sentences": [
     "2.09#4",
@@ -2070,10 +2255,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-068",
+   "id": "2-074",
    "act": 2,
-   "start": 737.171,
-   "end": 750.811,
+   "start": 818.271,
+   "end": 831.911,
    "role": null,
    "sentences": [
     "2.09#6",
@@ -2101,10 +2286,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-069",
+   "id": "2-075",
    "act": 2,
-   "start": 750.811,
-   "end": 758.881,
+   "start": 831.911,
+   "end": 839.981,
    "role": null,
    "sentences": [
     "2.09#8"
@@ -2131,10 +2316,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-070",
+   "id": "2-076",
    "act": 2,
-   "start": 758.881,
-   "end": 769.231,
+   "start": 839.981,
+   "end": 850.331,
    "role": null,
    "sentences": [
     "2.09#9",
@@ -2162,10 +2347,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "2-071",
+   "id": "2-077",
    "act": 2,
-   "start": 769.231,
-   "end": 779.261,
+   "start": 850.331,
+   "end": 860.111,
    "role": null,
    "sentences": [
     "2.10#2",
@@ -2193,10 +2378,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-072",
+   "id": "3-078",
    "act": 3,
-   "start": 779.261,
-   "end": 787.441,
+   "start": 860.111,
+   "end": 868.291,
    "role": null,
    "sentences": [
     "3.02#1",
@@ -2224,10 +2409,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-073",
+   "id": "3-079",
    "act": 3,
-   "start": 787.441,
-   "end": 797.961,
+   "start": 868.291,
+   "end": 878.811,
    "role": null,
    "sentences": [
     "3.02#3",
@@ -2255,10 +2440,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-074",
+   "id": "3-080",
    "act": 3,
-   "start": 797.961,
-   "end": 806.391,
+   "start": 878.811,
+   "end": 887.241,
    "role": null,
    "sentences": [
     "3.02#5",
@@ -2286,10 +2471,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-075",
+   "id": "3-081",
    "act": 3,
-   "start": 806.391,
-   "end": 814.311,
+   "start": 887.241,
+   "end": 895.161,
    "role": null,
    "sentences": [
     "3.03#1",
@@ -2317,10 +2502,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-076",
+   "id": "3-082",
    "act": 3,
-   "start": 814.311,
-   "end": 823.631,
+   "start": 895.161,
+   "end": 904.481,
    "role": null,
    "sentences": [
     "3.03#3",
@@ -2348,10 +2533,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-077",
+   "id": "3-083",
    "act": 3,
-   "start": 823.631,
-   "end": 839.011,
+   "start": 904.481,
+   "end": 919.861,
    "role": null,
    "sentences": [
     "3.03#5",
@@ -2380,10 +2565,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-078",
+   "id": "3-084",
    "act": 3,
-   "start": 839.011,
-   "end": 851.131,
+   "start": 919.861,
+   "end": 931.901,
    "role": null,
    "sentences": [
     "3.04#1",
@@ -2411,10 +2596,10 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-079",
+   "id": "3-085",
    "act": 3,
-   "start": 851.131,
-   "end": 871.671,
+   "start": 931.901,
+   "end": 952.231,
    "role": null,
    "sentences": [
     "3.04#3",
@@ -2443,206 +2628,17 @@
    "transition": "dissolve"
   },
   {
-   "id": "3-080",
-   "act": 3,
-   "start": 871.671,
-   "end": 886.181,
-   "role": null,
-   "sentences": [
-    "3.05#1",
-    "3.05#2",
-    "3.05#3"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_53_trophy_case_university_hallway_polished_glow",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "3-081",
-   "act": 3,
-   "start": 886.181,
-   "end": 901.451,
-   "role": null,
-   "sentences": [
-    "3.05#4",
-    "3.05#5",
-    "3.05#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_14_compartment_cabinet_drawers_dark_glow",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "3-082",
-   "act": 3,
-   "start": 901.451,
-   "end": 903.681,
-   "role": null,
-   "sentences": [
-    "3.05#7"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_17_family_dinner_table_warm_lit_window_exterior",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "3-083",
-   "act": 3,
-   "start": 903.681,
-   "end": 915.491,
-   "role": null,
-   "sentences": [
-    "3.05#8",
-    "3.05#9"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_15_model_clerk_office_morning_silhouette",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "3-084",
-   "act": 3,
-   "start": 915.491,
-   "end": 926.951,
-   "role": null,
-   "sentences": [
-    "3.06#1",
-    "3.07#1",
-    "3.07#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_24_young_students_arriving_city_train_station",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "3-085",
-   "act": 3,
-   "start": 926.951,
-   "end": 935.311,
-   "role": null,
-   "sentences": [
-    "3.07#3",
-    "3.07#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a3_25_poetry_and_classic_books_shelf_lamp",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
    "id": "3-086",
    "act": 3,
-   "start": 935.311,
-   "end": 944.901,
+   "start": 952.231,
+   "end": 960.801,
    "role": null,
    "sentences": [
-    "3.07#5",
-    "3.07#6"
+    "3.04#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_23_book_open_on_bench_blank_pages_invitation",
+   "bg": "t54_a3_m01_gate_closing_behind_silence",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -2664,16 +2660,15 @@
   {
    "id": "3-087",
    "act": 3,
-   "start": 944.901,
-   "end": 953.561,
+   "start": 960.801,
+   "end": 968.181,
    "role": null,
    "sentences": [
-    "3.08#1",
-    "3.08#2"
+    "3.04#7"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_29_scales_of_justice_dawn_light_archive_window",
+   "bg": "t54_a3_m02_void_black_room_single_key",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -2695,16 +2690,17 @@
   {
    "id": "3-088",
    "act": 3,
-   "start": 953.561,
-   "end": 964.221,
+   "start": 968.181,
+   "end": 982.691,
    "role": null,
    "sentences": [
-    "3.08#3",
-    "3.08#4"
+    "3.05#1",
+    "3.05#2",
+    "3.05#3"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_22_lonely_dorm_window_light_at_night_lone",
+   "bg": "t54_a3_53_trophy_case_university_hallway_polished_glow",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -2726,16 +2722,17 @@
   {
    "id": "3-089",
    "act": 3,
-   "start": 964.221,
-   "end": 978.001,
+   "start": 982.691,
+   "end": 997.961,
    "role": null,
    "sentences": [
-    "3.08#5",
-    "3.08#6"
+    "3.05#4",
+    "3.05#5",
+    "3.05#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_54_dusk_bench_two_distant_silhouettes_too_close_too_fast",
+   "bg": "t54_a3_14_compartment_cabinet_drawers_dark_glow",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -2757,15 +2754,15 @@
   {
    "id": "3-090",
    "act": 3,
-   "start": 978.001,
-   "end": 984.131,
+   "start": 997.961,
+   "end": 1000.191,
    "role": null,
    "sentences": [
-    "3.08#7"
+    "3.05#7"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_55_private_room_door_ajar_lamplit_corridor",
+   "bg": "t54_a3_17_family_dinner_table_warm_lit_window_exterior",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -2787,16 +2784,16 @@
   {
    "id": "3-091",
    "act": 3,
-   "start": 984.131,
-   "end": 999.171,
+   "start": 1000.191,
+   "end": 1012.001,
    "role": null,
    "sentences": [
-    "3.08#8",
-    "3.08#9"
+    "3.05#8",
+    "3.05#9"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_56_glass_of_water_untouched_on_table_polite_refusal",
+   "bg": "t54_a3_15_model_clerk_office_morning_silhouette",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -2818,16 +2815,17 @@
   {
    "id": "3-092",
    "act": 3,
-   "start": 999.171,
-   "end": 1012.941,
+   "start": 1012.001,
+   "end": 1023.461,
    "role": null,
    "sentences": [
-    "3.08#10",
-    "3.08#11"
+    "3.06#1",
+    "3.07#1",
+    "3.07#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_57_open_gate_path_leaving_freely_soft_light",
+   "bg": "t54_a3_24_young_students_arriving_city_train_station",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -2849,16 +2847,16 @@
   {
    "id": "3-093",
    "act": 3,
-   "start": 1012.941,
-   "end": 1022.101,
+   "start": 1023.461,
+   "end": 1031.821,
    "role": null,
    "sentences": [
-    "3.09#1",
-    "3.09#2"
+    "3.07#3",
+    "3.07#4"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_27_map_three_km_radius_around_campus_aerial",
+   "bg": "t54_a3_25_poetry_and_classic_books_shelf_lamp",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -2880,16 +2878,16 @@
   {
    "id": "3-094",
    "act": 3,
-   "start": 1022.101,
-   "end": 1031.441,
+   "start": 1031.821,
+   "end": 1041.411,
    "role": null,
    "sentences": [
-    "3.09#3",
-    "3.09#4"
+    "3.07#5",
+    "3.07#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_28_night_patrol_empty_street_dawn_watch",
+   "bg": "t54_a3_23_book_open_on_bench_blank_pages_invitation",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -2911,15 +2909,16 @@
   {
    "id": "3-095",
    "act": 3,
-   "start": 1031.441,
-   "end": 1037.091,
+   "start": 1041.411,
+   "end": 1050.071,
    "role": null,
    "sentences": [
-    "3.09#5"
+    "3.08#1",
+    "3.08#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_29_bicycle_with_front_basket_morning_commuters",
+   "bg": "t54_a4_29_scales_of_justice_dawn_light_archive_window",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -2941,16 +2940,16 @@
   {
    "id": "3-096",
    "act": 3,
-   "start": 1037.091,
-   "end": 1046.141,
+   "start": 1050.071,
+   "end": 1060.731,
    "role": null,
    "sentences": [
-    "3.09#6",
-    "3.09#7"
+    "3.08#3",
+    "3.08#4"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a3_30_calm_cyclist_silhouette_early_market_road",
+   "bg": "t54_a3_22_lonely_dorm_window_light_at_night_lone",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -2972,502 +2971,508 @@
   {
    "id": "3-097",
    "act": 3,
-   "start": 1046.141,
-   "end": 1057.931,
+   "start": 1060.731,
+   "end": 1074.511,
    "role": null,
    "sentences": [
-    "3.10#1",
+    "3.08#5",
+    "3.08#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_54_dusk_bench_two_distant_silhouettes_too_close_too_fast",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-098",
+   "act": 3,
+   "start": 1074.511,
+   "end": 1080.641,
+   "role": null,
+   "sentences": [
+    "3.08#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_55_private_room_door_ajar_lamplit_corridor",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-099",
+   "act": 3,
+   "start": 1080.641,
+   "end": 1095.681,
+   "role": null,
+   "sentences": [
+    "3.08#8",
+    "3.08#9"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_56_glass_of_water_untouched_on_table_polite_refusal",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-100",
+   "act": 3,
+   "start": 1095.681,
+   "end": 1109.301,
+   "role": null,
+   "sentences": [
+    "3.08#10",
+    "3.08#11"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_57_open_gate_path_leaving_freely_soft_light",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-101",
+   "act": 3,
+   "start": 1109.301,
+   "end": 1127.741,
+   "role": null,
+   "sentences": [
+    "3.08#12",
+    "3.08#13"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m03_security_specialist_book_desk",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-102",
+   "act": 3,
+   "start": 1127.741,
+   "end": 1142.001,
+   "role": null,
+   "sentences": [
+    "3.08#14",
+    "3.08#15"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m04_unsolicited_hand_on_bag",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-103",
+   "act": 3,
+   "start": 1142.001,
+   "end": 1157.311,
+   "role": null,
+   "sentences": [
+    "3.08#16",
+    "3.08#17"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m05_brain_intuition_light_dark",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-104",
+   "act": 3,
+   "start": 1157.311,
+   "end": 1166.471,
+   "role": null,
+   "sentences": [
+    "3.09#1",
+    "3.09#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_27_map_three_km_radius_around_campus_aerial",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-105",
+   "act": 3,
+   "start": 1166.471,
+   "end": 1175.811,
+   "role": null,
+   "sentences": [
+    "3.09#3",
+    "3.09#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_28_night_patrol_empty_street_dawn_watch",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-106",
+   "act": 3,
+   "start": 1175.811,
+   "end": 1181.461,
+   "role": null,
+   "sentences": [
+    "3.09#5"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_29_bicycle_with_front_basket_morning_commuters",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-107",
+   "act": 3,
+   "start": 1181.461,
+   "end": 1190.511,
+   "role": null,
+   "sentences": [
+    "3.09#6",
+    "3.09#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_30_calm_cyclist_silhouette_early_market_road",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-108",
+   "act": 3,
+   "start": 1190.511,
+   "end": 1197.601,
+   "role": null,
+   "sentences": [
+    "3.10#1"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m06_geographic_profiling_blank_map_pins",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-109",
+   "act": 3,
+   "start": 1197.601,
+   "end": 1210.011,
+   "role": null,
+   "sentences": [
     "3.10#2"
    ],
    "template": null,
    "variant": "",
+   "bg": "t54_a3_m07_criminologist_desk_1990s_computer",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-110",
+   "act": 3,
+   "start": 1210.011,
+   "end": 1225.371,
+   "role": null,
+   "sentences": [
+    "3.10#3",
+    "3.10#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m08_concentric_rings_distance_decay",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-111",
+   "act": 3,
+   "start": 1225.371,
+   "end": 1236.451,
+   "role": null,
+   "sentences": [
+    "3.10#5",
+    "3.10#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m09_buffer_zone_neighborhood_aerial",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-112",
+   "act": 3,
+   "start": 1236.451,
+   "end": 1253.861,
+   "role": null,
+   "sentences": [
+    "3.10#7",
+    "3.10#8"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a3_m10_map_and_magnifier_caution",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "3-113",
+   "act": 3,
+   "start": 1253.861,
+   "end": 1265.401,
+   "role": null,
+   "sentences": [
+    "3.11#1",
+    "3.11#2"
+   ],
+   "template": null,
+   "variant": "",
    "bg": "t54_a3_31_man_dissolving_into_crowd_blurred_street",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-098",
-   "act": 4,
-   "start": 1057.931,
-   "end": 1068.911,
-   "role": null,
-   "sentences": [
-    "4.02#1",
-    "4.02#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_01_1990s_chinese_megacity_skyline_haze_opening",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-099",
-   "act": 4,
-   "start": 1068.911,
-   "end": 1073.321,
-   "role": null,
-   "sentences": [
-    "4.02#3"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_04_empty_lamp_post_no_camera_main_street",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-100",
-   "act": 4,
-   "start": 1073.321,
-   "end": 1079.131,
-   "role": null,
-   "sentences": [
-    "4.02#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_06_old_rotary_phone_no_internet_no_lab",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-101",
-   "act": 4,
-   "start": 1079.131,
-   "end": 1083.801,
-   "role": null,
-   "sentences": [
-    "4.02#5"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_05_paper_residence_register_desk_neighborhood",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-102",
-   "act": 4,
-   "start": 1083.801,
-   "end": 1089.671,
-   "role": null,
-   "sentences": [
-    "4.02#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_51_empty_1990s_lab_bench_dusty_glassware",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-103",
-   "act": 4,
-   "start": 1089.671,
-   "end": 1095.611,
-   "role": null,
-   "sentences": [
-    "4.02#7"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_07_urban_blindspot_fog_over_alleys_bicycles",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-104",
-   "act": 4,
-   "start": 1095.611,
-   "end": 1104.911,
-   "role": null,
-   "sentences": [
-    "4.03#1",
-    "4.03#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_08_police_mobilization_rows_officers_briefing",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-105",
-   "act": 4,
-   "start": 1104.911,
-   "end": 1110.201,
-   "role": null,
-   "sentences": [
-    "4.03#3"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_09_campus_lockdown_checkpoint_dorm_search",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-106",
-   "act": 4,
-   "start": 1110.201,
-   "end": 1114.451,
-   "role": null,
-   "sentences": [
-    "4.03#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_10_door_knocking_household_alley_night_police",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-107",
-   "act": 4,
-   "start": 1114.451,
-   "end": 1119.081,
-   "role": null,
-   "sentences": [
-    "4.03#5"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_15_suspect_documents_checked_released_gate_night",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-108",
-   "act": 4,
-   "start": 1119.081,
-   "end": 1124.671,
-   "role": null,
-   "sentences": [
-    "4.03#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_14_overloaded_paper_files_desk_stacks_dim_station",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-109",
-   "act": 4,
-   "start": 1124.671,
-   "end": 1132.581,
-   "role": null,
-   "sentences": [
-    "4.03#7",
-    "4.03#8"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_16_old_case_files_yellowed_pages_cabinet",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-110",
-   "act": 4,
-   "start": 1132.581,
-   "end": 1144.501,
-   "role": null,
-   "sentences": [
-    "4.04#1",
-    "4.04#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_52_sea_of_uniformed_caps_from_behind_snowy_square",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-111",
-   "act": 4,
-   "start": 1144.501,
-   "end": 1160.061,
-   "role": null,
-   "sentences": [
-    "4.04#3",
-    "4.04#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_53_plain_apartment_kitchen_doorway_officers_shadows_entering",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-112",
-   "act": 4,
-   "start": 1160.061,
-   "end": 1165.891,
-   "role": null,
-   "sentences": [
-    "4.04#5"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_12_cyclists_stopped_dawn_checkpoint_huaqiao",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "4-113",
-   "act": 4,
-   "start": 1165.891,
-   "end": 1177.751,
-   "role": null,
-   "sentences": [
-    "4.04#6",
-    "4.04#7"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a2_20_hospital_corridor_surgeon_silhouettes",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3489,16 +3494,16 @@
   {
    "id": "4-114",
    "act": 4,
-   "start": 1177.751,
-   "end": 1188.571,
+   "start": 1265.401,
+   "end": 1276.381,
    "role": null,
    "sentences": [
-    "4.04#8",
-    "4.04#9"
+    "4.02#1",
+    "4.02#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_54_sealed_sample_envelopes_on_desk_never_answered",
+   "bg": "t54_a4_01_1990s_chinese_megacity_skyline_haze_opening",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3520,16 +3525,15 @@
   {
    "id": "4-115",
    "act": 4,
-   "start": 1188.571,
-   "end": 1198.301,
+   "start": 1276.381,
+   "end": 1280.791,
    "role": null,
    "sentences": [
-    "4.04#10",
-    "4.05#1"
+    "4.02#3"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_17_retired_officer_silhouette_window_memory",
+   "bg": "t54_a4_04_empty_lamp_post_no_camera_main_street",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -3551,16 +3555,15 @@
   {
    "id": "4-116",
    "act": 4,
-   "start": 1198.301,
-   "end": 1208.961,
+   "start": 1280.791,
+   "end": 1286.601,
    "role": null,
    "sentences": [
-    "4.05#2",
-    "4.05#3"
+    "4.02#4"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_18_worn_out_shoes_alley_manholes_night_search",
+   "bg": "t54_a4_06_old_rotary_phone_no_internet_no_lab",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3582,16 +3585,15 @@
   {
    "id": "4-117",
    "act": 4,
-   "start": 1208.961,
-   "end": 1220.171,
+   "start": 1286.601,
+   "end": 1291.271,
    "role": null,
    "sentences": [
-    "4.05#4",
-    "4.05#5"
+    "4.02#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_19_empty_chairs_old_task_force_meeting_room",
+   "bg": "t54_a4_05_paper_residence_register_desk_neighborhood",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3613,16 +3615,15 @@
   {
    "id": "4-118",
    "act": 4,
-   "start": 1220.171,
-   "end": 1234.311,
+   "start": 1291.271,
+   "end": 1297.141,
    "role": null,
    "sentences": [
-    "4.06#1",
-    "4.06#2"
+    "4.02#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_55_dark_room_many_glowing_screens_abstract_forum_glow",
+   "bg": "t54_a4_51_empty_1990s_lab_bench_dusty_glassware",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -3644,16 +3645,15 @@
   {
    "id": "4-119",
    "act": 4,
-   "start": 1234.311,
-   "end": 1248.311,
+   "start": 1297.141,
+   "end": 1303.081,
    "role": null,
    "sentences": [
-    "4.06#3",
-    "4.06#4"
+    "4.02#7"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_56_crowd_of_shadows_all_pointing_at_one_lone_silhouette",
+   "bg": "t54_a4_07_urban_blindspot_fog_over_alleys_bicycles",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3675,16 +3675,16 @@
   {
    "id": "4-120",
    "act": 4,
-   "start": 1248.311,
-   "end": 1264.311,
+   "start": 1303.081,
+   "end": 1312.101,
    "role": null,
    "sentences": [
-    "4.06#5",
-    "4.06#6"
+    "4.03#1",
+    "4.03#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_57_sister_silhouette_window_holding_phone_evening_correction",
+   "bg": "t54_a4_08_police_mobilization_rows_officers_briefing",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3706,15 +3706,15 @@
   {
    "id": "4-121",
    "act": 4,
-   "start": 1264.311,
-   "end": 1271.471,
+   "start": 1312.101,
+   "end": 1317.131,
    "role": null,
    "sentences": [
-    "4.06#7"
+    "4.03#3"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_58_stack_of_blank_photo_prints_fake_scene_on_desk",
+   "bg": "t54_a4_09_campus_lockdown_checkpoint_dorm_search",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -3736,17 +3736,15 @@
   {
    "id": "4-122",
    "act": 4,
-   "start": 1271.471,
-   "end": 1289.901,
+   "start": 1317.131,
+   "end": 1320.721,
    "role": null,
    "sentences": [
-    "4.07#1",
-    "4.07#2",
-    "4.07#3"
+    "4.03#4"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_59_brain_silhouette_puzzle_missing_piece_dark",
+   "bg": "t54_a4_10_door_knocking_household_alley_night_police",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3768,16 +3766,15 @@
   {
    "id": "4-123",
    "act": 4,
-   "start": 1289.901,
-   "end": 1302.781,
+   "start": 1320.721,
+   "end": 1325.571,
    "role": null,
    "sentences": [
-    "4.07#4",
-    "4.07#5"
+    "4.03#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_60_whispering_silhouettes_chain_echo_rumor_repeated",
+   "bg": "t54_a4_15_suspect_documents_checked_released_gate_night",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3799,15 +3796,15 @@
   {
    "id": "4-124",
    "act": 4,
-   "start": 1302.781,
-   "end": 1311.091,
+   "start": 1325.571,
+   "end": 1331.321,
    "role": null,
    "sentences": [
-    "4.07#6"
+    "4.03#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_03_old_father_silhouette_doorway_waiting",
+   "bg": "t54_a4_14_overloaded_paper_files_desk_stacks_dim_station",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -3829,16 +3826,16 @@
   {
    "id": "4-125",
    "act": 4,
-   "start": 1311.091,
-   "end": 1321.831,
+   "start": 1331.321,
+   "end": 1338.621,
    "role": null,
    "sentences": [
-    "4.07#7",
-    "4.07#8"
+    "4.03#7",
+    "4.03#8"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_20_calm_man_vs_panicked_crowd_split_dusk",
+   "bg": "t54_a4_16_old_case_files_yellowed_pages_cabinet",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3860,15 +3857,16 @@
   {
    "id": "4-126",
    "act": 4,
-   "start": 1321.831,
-   "end": 1327.401,
+   "start": 1338.621,
+   "end": 1351.601,
    "role": null,
    "sentences": [
-    "4.07#9"
+    "4.03#9",
+    "4.03#10"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_21_officer_questioning_calm_silhouette_table",
+   "bg": "t54_a4_m01_evidence_bags_sealed_log",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3890,16 +3888,17 @@
   {
    "id": "4-127",
    "act": 4,
-   "start": 1327.401,
-   "end": 1336.481,
+   "start": 1351.601,
+   "end": 1366.051,
    "role": null,
    "sentences": [
-    "4.07#10",
-    "4.07#11"
+    "4.03#11",
+    "4.03#12",
+    "4.03#13"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_61_two_silhouettes_calm_and_trembling_hands_table",
+   "bg": "t54_a4_m02_cold_storage_evidence_shelves",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -3921,16 +3920,15 @@
   {
    "id": "4-128",
    "act": 4,
-   "start": 1336.481,
-   "end": 1346.681,
+   "start": 1366.051,
+   "end": 1373.491,
    "role": null,
    "sentences": [
-    "4.07#12",
-    "4.07#13"
+    "4.03#14"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_23_justification_mirror_dim_room_silhouette_back",
+   "bg": "t54_a4_m03_archivist_hands_storing_files",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -3952,15 +3950,16 @@
   {
    "id": "4-129",
    "act": 4,
-   "start": 1346.681,
-   "end": 1353.661,
+   "start": 1373.491,
+   "end": 1385.411,
    "role": null,
    "sentences": [
-    "4.07#14"
+    "4.04#1",
+    "4.04#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_27_aging_man_shadow_on_wall_noose_light",
+   "bg": "t54_a4_52_sea_of_uniformed_caps_from_behind_snowy_square",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -3982,16 +3981,16 @@
   {
    "id": "4-130",
    "act": 4,
-   "start": 1353.661,
-   "end": 1366.741,
+   "start": 1385.411,
+   "end": 1400.971,
    "role": null,
    "sentences": [
-    "4.08#1",
-    "4.08#2"
+    "4.04#3",
+    "4.04#4"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_24_beijing_ministry_building_2016_dawn",
+   "bg": "t54_a4_53_plain_apartment_kitchen_doorway_officers_shadows_entering",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -4013,16 +4012,15 @@
   {
    "id": "4-131",
    "act": 4,
-   "start": 1366.741,
-   "end": 1379.141,
+   "start": 1400.971,
+   "end": 1406.801,
    "role": null,
    "sentences": [
-    "4.08#3",
-    "4.08#4"
+    "4.04#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a4_62_open_law_book_pen_amber_lamp_blank_pages",
+   "bg": "t54_a4_12_cyclists_stopped_dawn_checkpoint_huaqiao",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -4044,49 +4042,694 @@
   {
    "id": "4-132",
    "act": 4,
-   "start": 1379.141,
-   "end": 1394.491,
+   "start": 1406.801,
+   "end": 1418.661,
    "role": null,
    "sentences": [
-    "4.08#5",
-    "4.08#6"
+    "4.04#6",
+    "4.04#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a2_20_hospital_corridor_surgeon_silhouettes",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-133",
+   "act": 4,
+   "start": 1418.661,
+   "end": 1429.481,
+   "role": null,
+   "sentences": [
+    "4.04#8",
+    "4.04#9"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_54_sealed_sample_envelopes_on_desk_never_answered",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-134",
+   "act": 4,
+   "start": 1429.481,
+   "end": 1439.211,
+   "role": null,
+   "sentences": [
+    "4.04#10",
+    "4.05#1"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_17_retired_officer_silhouette_window_memory",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-135",
+   "act": 4,
+   "start": 1439.211,
+   "end": 1449.871,
+   "role": null,
+   "sentences": [
+    "4.05#2",
+    "4.05#3"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_18_worn_out_shoes_alley_manholes_night_search",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-136",
+   "act": 4,
+   "start": 1449.871,
+   "end": 1461.081,
+   "role": null,
+   "sentences": [
+    "4.05#4",
+    "4.05#5"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_19_empty_chairs_old_task_force_meeting_room",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-137",
+   "act": 4,
+   "start": 1461.081,
+   "end": 1475.221,
+   "role": null,
+   "sentences": [
+    "4.06#1",
+    "4.06#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_55_dark_room_many_glowing_screens_abstract_forum_glow",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-138",
+   "act": 4,
+   "start": 1475.221,
+   "end": 1489.221,
+   "role": null,
+   "sentences": [
+    "4.06#3",
+    "4.06#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_56_crowd_of_shadows_all_pointing_at_one_lone_silhouette",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-139",
+   "act": 4,
+   "start": 1489.221,
+   "end": 1505.221,
+   "role": null,
+   "sentences": [
+    "4.06#5",
+    "4.06#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_57_sister_silhouette_window_holding_phone_evening_correction",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-140",
+   "act": 4,
+   "start": 1505.221,
+   "end": 1512.381,
+   "role": null,
+   "sentences": [
+    "4.06#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_58_stack_of_blank_photo_prints_fake_scene_on_desk",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-141",
+   "act": 4,
+   "start": 1512.381,
+   "end": 1530.811,
+   "role": null,
+   "sentences": [
+    "4.07#1",
+    "4.07#2",
+    "4.07#3"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_59_brain_silhouette_puzzle_missing_piece_dark",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-142",
+   "act": 4,
+   "start": 1530.811,
+   "end": 1543.751,
+   "role": null,
+   "sentences": [
+    "4.07#4",
+    "4.07#5"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_60_whispering_silhouettes_chain_echo_rumor_repeated",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-143",
+   "act": 4,
+   "start": 1543.751,
+   "end": 1552.161,
+   "role": null,
+   "sentences": [
+    "4.07#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_03_old_father_silhouette_doorway_waiting",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-144",
+   "act": 4,
+   "start": 1552.161,
+   "end": 1564.731,
+   "role": null,
+   "sentences": [
+    "4.07#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_m04_1920s_psychology_lab_waitress_cafe",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-145",
+   "act": 4,
+   "start": 1564.731,
+   "end": 1577.891,
+   "role": null,
+   "sentences": [
+    "4.07#8",
+    "4.07#9"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_m05_curiosity_lamp_real_people",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-146",
+   "act": 4,
+   "start": 1577.891,
+   "end": 1586.201,
+   "role": null,
+   "sentences": [
+    "4.07#10"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_m06_empty_family_table_real_people",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-147",
+   "act": 4,
+   "start": 1586.201,
+   "end": 1597.501,
+   "role": null,
+   "sentences": [
+    "4.07#11",
+    "4.07#12"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_20_calm_man_vs_panicked_crowd_split_dusk",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-148",
+   "act": 4,
+   "start": 1597.501,
+   "end": 1603.191,
+   "role": null,
+   "sentences": [
+    "4.07#13"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_21_officer_questioning_calm_silhouette_table",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-149",
+   "act": 4,
+   "start": 1603.191,
+   "end": 1612.351,
+   "role": null,
+   "sentences": [
+    "4.07#14",
+    "4.07#15"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_61_two_silhouettes_calm_and_trembling_hands_table",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-150",
+   "act": 4,
+   "start": 1612.351,
+   "end": 1622.811,
+   "role": null,
+   "sentences": [
+    "4.07#16",
+    "4.07#17"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_23_justification_mirror_dim_room_silhouette_back",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-151",
+   "act": 4,
+   "start": 1622.811,
+   "end": 1629.832,
+   "role": null,
+   "sentences": [
+    "4.07#18"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_27_aging_man_shadow_on_wall_noose_light",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-152",
+   "act": 4,
+   "start": 1629.832,
+   "end": 1642.992,
+   "role": null,
+   "sentences": [
+    "4.08#1",
+    "4.08#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_24_beijing_ministry_building_2016_dawn",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-153",
+   "act": 4,
+   "start": 1642.992,
+   "end": 1654.712,
+   "role": null,
+   "sentences": [
+    "4.08#3",
+    "4.08#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_62_open_law_book_pen_amber_lamp_blank_pages",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "4-154",
+   "act": 4,
+   "start": 1654.712,
+   "end": 1664.402,
+   "role": null,
+   "sentences": [
+    "4.08#5"
    ],
    "template": null,
    "variant": "",
    "bg": "t54_a4_28_candle_and_open_case_file_desk_veteran_hands",
    "bg2": null,
    "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-133",
-   "act": 5,
-   "start": 1394.491,
-   "end": 1403.231,
-   "role": null,
-   "sentences": [
-    "5.02#1",
-    "5.02#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_02_daughters_room_preserved_bed_desk_light",
-   "bg2": null,
-   "inset": null,
    "camera": "push",
    "segments": [],
    "beats": [],
@@ -4104,17 +4747,17 @@
    "transition": "dissolve"
   },
   {
-   "id": "5-134",
-   "act": 5,
-   "start": 1403.231,
-   "end": 1407.921,
+   "id": "4-155",
+   "act": 4,
+   "start": 1664.402,
+   "end": 1668.152,
    "role": null,
    "sentences": [
-    "5.02#3"
+    "4.08#6"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_05_sister_silhouette_government_office_corridor",
+   "bg": "t54_a4_m07_winter_lamp_street_thirty_years",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -4134,18 +4777,19 @@
    "transition": "dissolve"
   },
   {
-   "id": "5-135",
-   "act": 5,
-   "start": 1407.921,
-   "end": 1422.441,
+   "id": "4-156",
+   "act": 4,
+   "start": 1668.152,
+   "end": 1682.542,
    "role": null,
    "sentences": [
-    "5.02#4",
-    "5.02#5"
+    "4.08#7",
+    "4.08#8",
+    "4.08#9"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_06_courtroom_empty_benches_2021_morning",
+   "bg": "t54_a4_m08_modern_nanjing_skyline_changed",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -4165,674 +4809,17 @@
    "transition": "dissolve"
   },
   {
-   "id": "5-136",
-   "act": 5,
-   "start": 1422.441,
-   "end": 1434.101,
+   "id": "4-157",
+   "act": 4,
+   "start": 1682.542,
+   "end": 1687.691,
    "role": null,
    "sentences": [
-    "5.02#6",
-    "5.02#7"
+    "4.08#10"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_07_legal_documents_withdrawn_folder_on_chair",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-137",
-   "act": 5,
-   "start": 1434.101,
-   "end": 1443.981,
-   "role": null,
-   "sentences": [
-    "5.02#8",
-    "5.02#9"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_08_empty_swing_chair_quiet_field_dusk",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-138",
-   "act": 5,
-   "start": 1443.981,
-   "end": 1458.901,
-   "role": null,
-   "sentences": [
-    "5.02#10",
-    "5.02#11"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_01_kitchen_quiet_old_clock_stopped_hands_dusk",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-139",
-   "act": 5,
-   "start": 1458.901,
-   "end": 1473.021,
-   "role": null,
-   "sentences": [
-    "5.02#12",
-    "5.02#13"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_51_qingming_hillside_path_rain_empty_clearing",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-140",
-   "act": 5,
-   "start": 1473.021,
-   "end": 1489.461,
-   "role": null,
-   "sentences": [
-    "5.02#14",
-    "5.02#15"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_52_dark_living_room_television_glow_drama_blur",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-141",
-   "act": 5,
-   "start": 1489.461,
-   "end": 1504.911,
-   "role": null,
-   "sentences": [
-    "5.02#16",
-    "5.02#17"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_53_mediation_table_two_empty_chairs_amber_lamp",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-142",
-   "act": 5,
-   "start": 1504.911,
-   "end": 1515.851,
-   "role": null,
-   "sentences": [
-    "5.03#1",
-    "5.03#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_54_unfinished_jigsaw_puzzle_missing_pieces_lamp",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-143",
-   "act": 5,
-   "start": 1515.851,
-   "end": 1526.451,
-   "role": null,
-   "sentences": [
-    "5.03#3",
-    "5.03#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_55_worn_loop_path_in_snow_around_empty_bench",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-144",
-   "act": 5,
-   "start": 1526.451,
-   "end": 1537.901,
-   "role": null,
-   "sentences": [
-    "5.03#5",
-    "5.03#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_21_candle_lantern_floating_gentle_water_night",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-145",
-   "act": 5,
-   "start": 1537.901,
-   "end": 1558.941,
-   "role": null,
-   "sentences": [
-    "5.04#1",
-    "5.04#2",
-    "5.04#3"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_56_family_living_room_old_sofa_tea_window_winter_interview",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-146",
-   "act": 5,
-   "start": 1558.941,
-   "end": 1577.871,
-   "role": null,
-   "sentences": [
-    "5.05#1",
-    "5.05#2",
-    "5.05#3"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_13_dawn_over_nanjing_archive_hope_window",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-147",
-   "act": 5,
-   "start": 1577.871,
-   "end": 1601.351,
-   "role": null,
-   "sentences": [
-    "5.05#4",
-    "5.05#5",
-    "5.05#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_18_lonely_old_man_bench_empty_park_dusk",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-148",
-   "act": 5,
-   "start": 1601.351,
-   "end": 1610.911,
-   "role": null,
-   "sentences": [
-    "5.06#1",
-    "5.06#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_10_dna_double_helix_light_lab_glass_modern",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-149",
-   "act": 5,
-   "start": 1610.911,
-   "end": 1626.191,
-   "role": null,
-   "sentences": [
-    "5.06#3",
-    "5.06#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_11_police_analysis_room_family_tree_branches_blank",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-150",
-   "act": 5,
-   "start": 1626.191,
-   "end": 1638.451,
-   "role": null,
-   "sentences": [
-    "5.06#5",
-    "5.06#6"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_12_dna_map_data_streams_dark_with_closing_gap",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-151",
-   "act": 5,
-   "start": 1638.451,
-   "end": 1654.651,
-   "role": null,
-   "sentences": [
-    "5.06#7",
-    "5.06#8"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a1_21_missing_persons_files_records_room",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-152",
-   "act": 5,
-   "start": 1654.651,
-   "end": 1671.131,
-   "role": null,
-   "sentences": [
-    "5.06#9",
-    "5.06#10"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a4_26_evidence_archive_sealed_boxes_refrigerated_room",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-153",
-   "act": 5,
-   "start": 1671.131,
-   "end": 1683.531,
-   "role": null,
-   "sentences": [
-    "5.06#11",
-    "5.06#12",
-    "5.06#13"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_24_amber_light_courtroom_lamp_unextinguished_flame",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-154",
-   "act": 5,
-   "start": 1683.531,
-   "end": 1694.451,
-   "role": null,
-   "sentences": [
-    "5.07#1",
-    "5.08#1",
-    "5.08#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_19_students_graduate_silhouettes_campus_walk_autumn",
-   "bg2": null,
-   "inset": null,
-   "camera": "push",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-155",
-   "act": 5,
-   "start": 1694.451,
-   "end": 1703.301,
-   "role": null,
-   "sentences": [
-    "5.08#3",
-    "5.08#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_23_phone_light_family_connection_night_walk_path",
-   "bg2": null,
-   "inset": null,
-   "camera": "pull",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-156",
-   "act": 5,
-   "start": 1703.301,
-   "end": 1713.341,
-   "role": null,
-   "sentences": [
-    "5.09#1",
-    "5.09#2"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_22_urban_survival_lessons_crossroads_lamp_halo_boundary",
-   "bg2": null,
-   "inset": null,
-   "camera": "pan",
-   "segments": [],
-   "beats": [],
-   "beat_text": "",
-   "flags": {
-    "bust": false,
-    "nobust": false,
-    "intro": false,
-    "handoff": [],
-    "dual": false,
-    "guests": false,
-    "p2": false
-   },
-   "hold": false,
-   "transition": "dissolve"
-  },
-  {
-   "id": "5-157",
-   "act": 5,
-   "start": 1713.341,
-   "end": 1727.601,
-   "role": null,
-   "sentences": [
-    "5.09#3",
-    "5.09#4"
-   ],
-   "template": null,
-   "variant": "",
-   "bg": "t54_a5_20_young_woman_silhouette_safety_streetlamp_night_path",
+   "bg": "t54_a4_m09_open_file_single_lamp",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -4854,16 +4841,16 @@
   {
    "id": "5-158",
    "act": 5,
-   "start": 1727.601,
-   "end": 1735.861,
+   "start": 1687.691,
+   "end": 1696.431,
    "role": null,
    "sentences": [
-    "5.09#5",
-    "5.09#6"
+    "5.02#1",
+    "5.02#2"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_25_archive_room_open_case_file_lamp_justice",
+   "bg": "t54_a5_02_daughters_room_preserved_bed_desk_light",
    "bg2": null,
    "inset": null,
    "camera": "pull",
@@ -4885,15 +4872,15 @@
   {
    "id": "5-159",
    "act": 5,
-   "start": 1735.861,
-   "end": 1739.411,
+   "start": 1696.431,
+   "end": 1701.121,
    "role": null,
    "sentences": [
-    "5.09#7"
+    "5.02#3"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_26_podcast_studio_amber_lighting_microphone_empty",
+   "bg": "t54_a5_05_sister_silhouette_government_office_corridor",
    "bg2": null,
    "inset": null,
    "camera": "pan",
@@ -4915,15 +4902,16 @@
   {
    "id": "5-160",
    "act": 5,
-   "start": 1739.411,
-   "end": 1741.231,
+   "start": 1701.121,
+   "end": 1715.641,
    "role": null,
    "sentences": [
-    "5.09#8"
+    "5.02#4",
+    "5.02#5"
    ],
    "template": null,
    "variant": "",
-   "bg": "t54_a5_27_amber_eyes_closing_card_file_shut_golden_eyes",
+   "bg": "t54_a5_06_courtroom_empty_benches_2021_morning",
    "bg2": null,
    "inset": null,
    "camera": "push",
@@ -4945,8 +4933,907 @@
   {
    "id": "5-161",
    "act": 5,
-   "start": 1741.231,
-   "end": 1750.231,
+   "start": 1715.641,
+   "end": 1727.301,
+   "role": null,
+   "sentences": [
+    "5.02#6",
+    "5.02#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_07_legal_documents_withdrawn_folder_on_chair",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-162",
+   "act": 5,
+   "start": 1727.301,
+   "end": 1737.181,
+   "role": null,
+   "sentences": [
+    "5.02#8",
+    "5.02#9"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_08_empty_swing_chair_quiet_field_dusk",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-163",
+   "act": 5,
+   "start": 1737.181,
+   "end": 1752.102,
+   "role": null,
+   "sentences": [
+    "5.02#10",
+    "5.02#11"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_01_kitchen_quiet_old_clock_stopped_hands_dusk",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-164",
+   "act": 5,
+   "start": 1752.102,
+   "end": 1766.222,
+   "role": null,
+   "sentences": [
+    "5.02#12",
+    "5.02#13"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_51_qingming_hillside_path_rain_empty_clearing",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-165",
+   "act": 5,
+   "start": 1766.222,
+   "end": 1782.662,
+   "role": null,
+   "sentences": [
+    "5.02#14",
+    "5.02#15"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_52_dark_living_room_television_glow_drama_blur",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-166",
+   "act": 5,
+   "start": 1782.662,
+   "end": 1798.112,
+   "role": null,
+   "sentences": [
+    "5.02#16",
+    "5.02#17"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_53_mediation_table_two_empty_chairs_amber_lamp",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-167",
+   "act": 5,
+   "start": 1798.112,
+   "end": 1808.932,
+   "role": null,
+   "sentences": [
+    "5.03#1",
+    "5.03#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_54_unfinished_jigsaw_puzzle_missing_pieces_lamp",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-168",
+   "act": 5,
+   "start": 1808.932,
+   "end": 1813.462,
+   "role": null,
+   "sentences": [
+    "5.03#3"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_55_worn_loop_path_in_snow_around_empty_bench",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-169",
+   "act": 5,
+   "start": 1813.462,
+   "end": 1825.852,
+   "role": null,
+   "sentences": [
+    "5.03#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_m01_researcher_study_1970s",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-170",
+   "act": 5,
+   "start": 1825.852,
+   "end": 1840.792,
+   "role": null,
+   "sentences": [
+    "5.03#5",
+    "5.03#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_m02_living_with_question_window_rain",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-171",
+   "act": 5,
+   "start": 1840.792,
+   "end": 1855.532,
+   "role": null,
+   "sentences": [
+    "5.03#7",
+    "5.03#8"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_m03_incense_and_ritual_shape_grief",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-172",
+   "act": 5,
+   "start": 1855.532,
+   "end": 1861.562,
+   "role": null,
+   "sentences": [
+    "5.03#9"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_m04_community_lanterns_remember",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-173",
+   "act": 5,
+   "start": 1861.562,
+   "end": 1873.132,
+   "role": null,
+   "sentences": [
+    "5.03#10",
+    "5.03#11"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_21_candle_lantern_floating_gentle_water_night",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-174",
+   "act": 5,
+   "start": 1873.132,
+   "end": 1894.172,
+   "role": null,
+   "sentences": [
+    "5.04#1",
+    "5.04#2",
+    "5.04#3"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_56_family_living_room_old_sofa_tea_window_winter_interview",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-175",
+   "act": 5,
+   "start": 1894.172,
+   "end": 1913.102,
+   "role": null,
+   "sentences": [
+    "5.05#1",
+    "5.05#2",
+    "5.05#3"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_13_dawn_over_nanjing_archive_hope_window",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-176",
+   "act": 5,
+   "start": 1913.102,
+   "end": 1936.582,
+   "role": null,
+   "sentences": [
+    "5.05#4",
+    "5.05#5",
+    "5.05#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_18_lonely_old_man_bench_empty_park_dusk",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-177",
+   "act": 5,
+   "start": 1936.582,
+   "end": 1946.142,
+   "role": null,
+   "sentences": [
+    "5.06#1",
+    "5.06#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_10_dna_double_helix_light_lab_glass_modern",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-178",
+   "act": 5,
+   "start": 1946.142,
+   "end": 1961.422,
+   "role": null,
+   "sentences": [
+    "5.06#3",
+    "5.06#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_11_police_analysis_room_family_tree_branches_blank",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-179",
+   "act": 5,
+   "start": 1961.422,
+   "end": 1973.682,
+   "role": null,
+   "sentences": [
+    "5.06#5",
+    "5.06#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_12_dna_map_data_streams_dark_with_closing_gap",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-180",
+   "act": 5,
+   "start": 1973.682,
+   "end": 1989.882,
+   "role": null,
+   "sentences": [
+    "5.06#7",
+    "5.06#8"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a1_21_missing_persons_files_records_room",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-181",
+   "act": 5,
+   "start": 1989.882,
+   "end": 2006.362,
+   "role": null,
+   "sentences": [
+    "5.06#9",
+    "5.06#10"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a4_26_evidence_archive_sealed_boxes_refrigerated_room",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-182",
+   "act": 5,
+   "start": 2006.362,
+   "end": 2018.762,
+   "role": null,
+   "sentences": [
+    "5.06#11",
+    "5.06#12",
+    "5.06#13"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_24_amber_light_courtroom_lamp_unextinguished_flame",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-183",
+   "act": 5,
+   "start": 2018.762,
+   "end": 2029.682,
+   "role": null,
+   "sentences": [
+    "5.07#1",
+    "5.08#1",
+    "5.08#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_19_students_graduate_silhouettes_campus_walk_autumn",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-184",
+   "act": 5,
+   "start": 2029.682,
+   "end": 2038.532,
+   "role": null,
+   "sentences": [
+    "5.08#3",
+    "5.08#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_23_phone_light_family_connection_night_walk_path",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-185",
+   "act": 5,
+   "start": 2038.532,
+   "end": 2048.572,
+   "role": null,
+   "sentences": [
+    "5.09#1",
+    "5.09#2"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_22_urban_survival_lessons_crossroads_lamp_halo_boundary",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-186",
+   "act": 5,
+   "start": 2048.572,
+   "end": 2062.832,
+   "role": null,
+   "sentences": [
+    "5.09#3",
+    "5.09#4"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_20_young_woman_silhouette_safety_streetlamp_night_path",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-187",
+   "act": 5,
+   "start": 2062.832,
+   "end": 2071.092,
+   "role": null,
+   "sentences": [
+    "5.09#5",
+    "5.09#6"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_25_archive_room_open_case_file_lamp_justice",
+   "bg2": null,
+   "inset": null,
+   "camera": "push",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-188",
+   "act": 5,
+   "start": 2071.092,
+   "end": 2074.642,
+   "role": null,
+   "sentences": [
+    "5.09#7"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_26_podcast_studio_amber_lighting_microphone_empty",
+   "bg2": null,
+   "inset": null,
+   "camera": "pull",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-189",
+   "act": 5,
+   "start": 2074.642,
+   "end": 2076.462,
+   "role": null,
+   "sentences": [
+    "5.09#8"
+   ],
+   "template": null,
+   "variant": "",
+   "bg": "t54_a5_27_amber_eyes_closing_card_file_shut_golden_eyes",
+   "bg2": null,
+   "inset": null,
+   "camera": "pan",
+   "segments": [],
+   "beats": [],
+   "beat_text": "",
+   "flags": {
+    "bust": false,
+    "nobust": false,
+    "intro": false,
+    "handoff": [],
+    "dual": false,
+    "guests": false,
+    "p2": false
+   },
+   "hold": false,
+   "transition": "dissolve"
+  },
+  {
+   "id": "5-190",
+   "act": 5,
+   "start": 2076.462,
+   "end": 2085.462,
    "role": null,
    "sentences": [],
    "template": "T2",

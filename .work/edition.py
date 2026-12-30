@@ -3434,6 +3434,7 @@ EPISODES = {
         "acting": WORK / ("acting_tap54_EN.json" if EN else "acting_tap54.json"),
         "acting_ja": WORK / "acting_tap54_JA.json",
         "sfx_sheet": WORK / "sfx_tap54.json",
+        "intro": "intro_kenh_EN.mov" if EN else "intro_kenh.mov",
         "title": "Kỳ Án Điêu Ái Thanh — Bí Ẩn Đại Học Nam Kinh",
         "case": "DieuAiThanh",
         "cast": None,
