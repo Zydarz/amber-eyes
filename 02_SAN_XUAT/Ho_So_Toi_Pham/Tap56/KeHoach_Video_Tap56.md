@@ -36,7 +36,15 @@
 - [ ] Render video hoàn thiện (`build_video3.py`)
 - [ ] Đóng gói xuất bản (`package.py --mux`)
 
-## Dọn đĩa (28/12/2026, người dùng duyệt xoá vĩnh viễn)
-- Đã xoá stems, bản đọc từng câu và output thô, `.wav` master. Còn `.mp3` + `.srt` (VI/EN/JA).
-- Sửa câu hoặc trộn lại: phải sinh giọng từ đầu. Dựng video: dùng `.mp3`, chạy `make_pseudo_stems.py` rồi `qc_wave_gate.py`.
-- 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.
+## Dựng video 3 bản — 30/12/2026 (3 worker)
+
+**Cổng audio:** T20 timeline = master (VI 1948,91 · EN 1697,64 · JA 2122,72 s) · intro A17 ĐẠT ×3 · nhịp nghỉ A13 ĐẠT ×3 (trung vị 0,75/0,75/0,65 s, 0 % < 0,4 s) · H24 ĐẠT ×3 (stem giả `make_pseudo_stems.py`) · A14 kiểm thay thế: VI/EN ĐẠT, **JA TRƯỢT** — câu `2.05#1` (D) dài 23,8 s, CER 343 %: Higgs đọc ra đoạn văn KHÔNG có trong kịch bản (ảo giác). Câu này cũng làm nền `t56_a2_11…` đứng 32 s (> 30 s H22). **Người dùng chốt 30/12/2026: dựng JA luôn dù có lỗi** ⇒ sinh lại câu này sau thì phải trộn lại master JA + dựng lại hình (H14).
+**Ảnh nền:** `qc_bg_mapping` + `map_shot_anh --check` ĐẠT (116 ảnh). Soi mắt 116/116: `t56_a4_26_olinda_courthouse_sunrise_steps` có chữ AI "OUINDA OUDAI" ⇒ xoá bằng vá gương cục bộ (PIL, không AI), bản gốc `.work/_cu/t56_bg_fix_20261230/`. Còn nét giả-chữ không đọc được ở `a1_17` (băng cảnh sát), `a1_20` (biển cửa hàng), `a5_09` (tờ giấy) — để nguyên.
+**Shots:** `map_shot_anh.py --shots 56 --endcard t56_a5_16_closing_card_amber_eyes_file_closed` + `_patch_endcard_t56.py` (H33).
+**Thành phẩm (đo trên mp4):**
+| Bản | Hình / tiếng (s) | LUFS · đỉnh | Giải mã | Thẻ kết | Sóng đổi 3 khung |
+|---|---|---|---|---|---|
+| VI | 1948,900 / 1948,885 | −16,0 · −1,9 dBFS | 0 lỗi | ✅ | ✅ |
+| EN | 1697,633 / 1697,621 | −16,1 · −3,7 dBFS | 0 lỗi | ✅ | ✅ |
+| JA | 2122,700 / 2122,688 | −16,0 · −3,7 dBFS | 0 lỗi | ✅ | ✅ |
+Log ffmpeg "Broken pipe" lúc kết thúc part là vô hại (Tập 55 cũng có).
