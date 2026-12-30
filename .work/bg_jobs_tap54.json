@@ -371,6 +371,34 @@
   "prompt": "Old thick book lying open with ragged torn-out page stubs at the front, the visible pages completely blank smooth cream paper with no writing at all, lamp light on a dark desk. No people, no lettering, nothing written anywhere."
  },
  {
+  "name": "t54_a2_m01_early_forensic_laboratory_lyon",
+  "act": 2,
+  "desc": "Phòng thí nghiệm pháp y sơ khai ở Lyon",
+  "prompt": "An early twentieth century forensic laboratory in a French city attic, brass microscopes, glass bottles, wooden benches, sepia toned noir light, no people.",
+  "sentences": "2.04#7,2.04#8"
+ },
+ {
+  "name": "t54_a2_m02_fibers_and_soil_under_magnifier",
+  "act": 2,
+  "desc": "Sợi vải, hạt đất dưới kính lúp",
+  "prompt": "Macro shot of a single cloth fiber and grains of soil under a large magnifying glass on a lab bench, dramatic light.",
+  "sentences": "2.04#9,2.04#10"
+ },
+ {
+  "name": "t54_a2_m03_two_worlds_touching_light_beams",
+  "act": 2,
+  "desc": "Nơi hai thế giới chạm nhau",
+  "prompt": "Two beams of light, one cold and one warm, meeting on a dark concrete floor, abstract noir symbolism.",
+  "sentences": "2.04#11,2.04#12"
+ },
+ {
+  "name": "t54_a2_m04_investigator_lamp_not_giving_up",
+  "act": 2,
+  "desc": "Lý do để không bỏ cuộc",
+  "prompt": "A lone investigator silhouette at a desk late at night, lamp glow, files stacked, determined mood, face hidden.",
+  "sentences": "2.04#13"
+ },
+ {
   "name": "t54_a2_55_red_thread_between_two_blank_cards_cut",
   "act": 2,
   "sentences": "2.05#1,2.05#2",
@@ -446,6 +474,20 @@
   "sentences": "2.07#7,2.07#8",
   "desc": "Bóng người bình thản hòa vào dòng người trên phố như một công dân vô tội.",
   "prompt": "A calm silhouette walking away among ordinary pedestrians and cyclists on a busy 1990s Nanjing street, face completely hidden, morning haze."
+ },
+ {
+  "name": "t54_a2_m05_crime_novels_and_films_shelf",
+  "act": 2,
+  "desc": "Ý thức pháp y: sách, báo, phim",
+  "prompt": "A bookshelf with novels with blank spines, a few plain video cassettes and an old television set, completely blank and unmarked surfaces with no writing at all, dim room.",
+  "sentences": "2.07#9,2.07#10"
+ },
+ {
+  "name": "t54_a2_m06_silhouette_reading_in_shadow",
+  "act": 2,
+  "desc": "Dấu hiệu cách nghĩ, không chỉ ra ai",
+  "prompt": "A silhouetted person reading under a lamp in a dark room, face entirely hidden, ambiguous.",
+  "sentences": "2.07#11,2.07#12"
  },
  {
   "name": "t54_a2_57_chalk_line_threshold_across_dark_floor_doorway",
@@ -553,6 +595,20 @@
   "prompt": "Empty park bench under a single streetlamp on a cold night with a space for two, falling leaves, solitary mood. No people, no lettering, nothing written anywhere."
  },
  {
+  "name": "t54_a3_m01_gate_closing_behind_silence",
+  "act": 3,
+  "desc": "Từ đó gia đình không còn tin tức",
+  "prompt": "An iron gate slowly closing at night, the street beyond swallowed in darkness, finality.",
+  "sentences": "3.04#6"
+ },
+ {
+  "name": "t54_a3_m02_void_black_room_single_key",
+  "act": 3,
+  "desc": "Khoảng trống, chỉ một người giữ câu trả lời",
+  "prompt": "A pitch black room with a single old key lying in a small pool of light on the floor.",
+  "sentences": "3.04#7"
+ },
+ {
   "name": "t54_a3_53_trophy_case_university_hallway_polished_glow",
   "act": 3,
   "sentences": "3.05#1,3.05#2,3.05#3",
@@ -644,6 +700,27 @@
   "prompt": "Open iron gate with a clear road beyond lit by soft light, symbol of the right to leave freely. No people, no lettering, nothing written anywhere."
  },
  {
+  "name": "t54_a3_m03_security_specialist_book_desk",
+  "act": 3,
+  "desc": "Gavin de Becker và Món quà của nỗi sợ",
+  "prompt": "A closed hardcover book with a plain blank cover on a desk beside reading glasses and a cup of coffee, completely blank and unmarked surfaces with no writing at all.",
+  "sentences": "3.08#12,3.08#13"
+ },
+ {
+  "name": "t54_a3_m04_unsolicited_hand_on_bag",
+  "act": 3,
+  "desc": "Lời hứa không ai yêu cầu",
+  "prompt": "A silhouetted hand reaching toward a shopping bag on a dim stairway landing, unsettling, faces unseen.",
+  "sentences": "3.08#14,3.08#15"
+ },
+ {
+  "name": "t54_a3_m05_brain_intuition_light_dark",
+  "act": 3,
+  "desc": "Trực giác nhận ra trước khi gọi tên",
+  "prompt": "Abstract noir image of a faint light flickering inside a dark doorway, symbol of intuition and unease.",
+  "sentences": "3.08#16,3.08#17"
+ },
+ {
   "name": "t54_a3_27_map_three_km_radius_around_campus_aerial",
   "act": 3,
   "sentences": "3.09#1,3.09#2",
@@ -672,9 +749,44 @@
   "prompt": "A calm lone cyclist silhouette riding along a quiet morning market road, face invisible, steady motion, soft grey light."
  },
  {
+  "name": "t54_a3_m06_geographic_profiling_blank_map_pins",
+  "act": 3,
+  "desc": "Lập hồ sơ địa lý",
+  "prompt": "A large blank city map pinned to a wall with several red pins and no labels, completely blank and unmarked surfaces with no writing at all, dim office light.",
+  "sentences": "3.10#1"
+ },
+ {
+  "name": "t54_a3_m07_criminologist_desk_1990s_computer",
+  "act": 3,
+  "desc": "Kim Rossmo phát triển công thức",
+  "prompt": "A 1990s research office desk with a boxy computer monitor glowing blank, scattered plain papers, night.",
+  "sentences": "3.10#2"
+ },
+ {
+  "name": "t54_a3_m08_concentric_rings_distance_decay",
+  "act": 3,
+  "desc": "Suy giảm theo khoảng cách và vùng đệm",
+  "prompt": "Concentric rings of light spreading on dark water, abstract visualization of distance decay.",
+  "sentences": "3.10#3,3.10#4"
+ },
+ {
+  "name": "t54_a3_m09_buffer_zone_neighborhood_aerial",
+  "act": 3,
+  "desc": "Vùng đệm quanh nơi quen thuộc",
+  "prompt": "Aerial night view of a residential neighborhood with a faint ring of darkness around one block, abstract.",
+  "sentences": "3.10#5,3.10#6"
+ },
+ {
+  "name": "t54_a3_m10_map_and_magnifier_caution",
+  "act": 3,
+  "desc": "Bản đồ chỉ gợi ý nơi tìm",
+  "prompt": "A magnifying glass resting on a blank paper map with no labels, completely blank and unmarked surfaces with no writing at all, cautious mood.",
+  "sentences": "3.10#7,3.10#8"
+ },
+ {
   "name": "t54_a3_31_man_dissolving_into_crowd_blurred_street",
   "act": 3,
-  "sentences": "3.10#1,3.10#2",
+  "sentences": "3.11#1,3.11#2",
   "desc": "Bóng người hòa tan vào đám đông mờ nhòe, tàng hình trước nhân chứng.",
   "prompt": "A single silhouette almost dissolving into a blurred crowd on a busy street, soft focus, faces hidden, muted palette."
  },
@@ -761,6 +873,27 @@
   "sentences": "4.03#7,4.03#8",
   "desc": "Hồ sơ cũ ố vàng trong tủ sắt, nỗi trăn trở của các thế hệ trinh sát.",
   "prompt": "Open steel filing cabinet filled with yellowed old case files in an archive room, a silhouette of a veteran investigator reading, desk lamp."
+ },
+ {
+  "name": "t54_a4_m01_evidence_bags_sealed_log",
+  "act": 4,
+  "desc": "Niêm phong vật chứng có ghi nhận",
+  "prompt": "Plain sealed evidence bags on a steel table beside a closed logbook, completely blank and unmarked surfaces with no writing at all, sterile light.",
+  "sentences": "4.03#9,4.03#10"
+ },
+ {
+  "name": "t54_a4_m02_cold_storage_evidence_shelves",
+  "act": 4,
+  "desc": "Chuỗi lưu giữ vật chứng",
+  "prompt": "Rows of sealed plain boxes in a cold evidence storage room, metal shelves, blue light, completely blank and unmarked surfaces with no writing at all.",
+  "sentences": "4.03#11,4.03#12,4.03#13"
+ },
+ {
+  "name": "t54_a4_m03_archivist_hands_storing_files",
+  "act": 4,
+  "desc": "Công việc thầm lặng của người lưu hồ sơ",
+  "prompt": "A silhouetted archivist placing a plain box on a high shelf in a quiet archive, face unseen, soft light.",
+  "sentences": "4.03#14"
  },
  {
   "name": "t54_a4_52_sea_of_uniformed_caps_from_behind_snowy_square",
@@ -868,37 +1001,58 @@
   "prompt": "Silhouette of an elderly farmer sitting on a doorstep at dusk looking at a dirt road, face hidden, hands clasped, melancholic light."
  },
  {
+  "name": "t54_a4_m04_1920s_psychology_lab_waitress_cafe",
+  "act": 4,
+  "desc": "Thí nghiệm Zeigarnik năm 1927",
+  "prompt": "A 1920s Berlin café interior with empty tables and coffee cups, sepia noir light, no people.",
+  "sentences": "4.07#7"
+ },
+ {
+  "name": "t54_a4_m05_curiosity_lamp_real_people",
+  "act": 4,
+  "desc": "Sau mỗi giả thuyết là người thật",
+  "prompt": "A warm lamp beside an empty family chair in a modest home, real people behind every theory.",
+  "sentences": "4.07#8,4.07#9"
+ },
+ {
+  "name": "t54_a4_m06_empty_family_table_real_people",
+  "act": 4,
+  "desc": "Sau mỗi giả thuyết là những con người thật",
+  "prompt": "A modest family dinner table with four empty chairs and steaming tea cups under a warm lamp, quiet presence of real people, no faces.",
+  "sentences": "4.07#10"
+ },
+ {
   "name": "t54_a4_20_calm_man_vs_panicked_crowd_split_dusk",
   "act": 4,
-  "sentences": "4.07#7,4.07#8",
+  "sentences": "4.07#11,4.07#12",
   "desc": "Đối lập: kẻ nghiệp dư hoảng loạn và bóng người bình tĩnh án binh bất động.",
   "prompt": "Split composition: blurred panicking silhouettes running on one side and a motionless calm silhouette on the other, dusk, faces hidden."
  },
  {
   "name": "t54_a4_21_officer_questioning_calm_silhouette_table",
   "act": 4,
-  "sentences": "4.07#9",
+  "sentences": "4.07#13",
   "desc": "Bóng người bình thản ngồi đối đáp với điều tra viên qua chiếc bàn gỗ.",
   "prompt": "Interview room with an investigator silhouette across a wooden table from a perfectly calm silhouette, faces completely hidden, single lamp."
  },
  {
   "name": "t54_a4_61_two_silhouettes_calm_and_trembling_hands_table",
   "act": 4,
-  "sentences": "4.07#10,4.07#11",
+  "sentences": "4.07#14,4.07#15",
   "desc": "Hai bóng người đối diện bàn, một bình thản, một run tay.",
   "prompt": "Two faceless silhouettes across a plain interview table, one perfectly still, the other with trembling hands, cold light. No people, no lettering, nothing written anywhere."
  },
  {
   "name": "t54_a4_23_justification_mirror_dim_room_silhouette_back",
   "act": 4,
-  "sentences": "4.07#12,4.07#13",
+  "sentences": "4.07#16,4.07#17",
   "desc": "Tấm gương phủ bụi trong phòng tối, ẩn dụ tự bào chữa và tự lừa dối.",
   "prompt": "Dusty mirror reflecting a dim room with only a back-turned silhouette, face completely hidden, symbolic self-deception, cold light."
  },
  {
   "name": "t54_a4_27_aging_man_shadow_on_wall_noose_light",
   "act": 4,
-  "sentences": "4.07#14",
+  "sentences": "4.07#18",
   "desc": "Bóng người già trên tường, ánh đèn siết lại, ẩn dụ sự truy xét ngày càng gần.",
   "prompt": "Shadow of an elderly man on a bare wall cast by a single bulb, only the shadow visible, a thin tightening ring of light around it suggested abstractly."
  },
@@ -919,9 +1073,30 @@
  {
   "name": "t54_a4_28_candle_and_open_case_file_desk_veteran_hands",
   "act": 4,
-  "sentences": "4.08#5,4.08#6",
+  "sentences": "4.08#5",
   "desc": "Ngọn nến và hồ sơ vụ án mở trên bàn làm việc của các thế hệ trinh sát.",
   "prompt": "Open case file completely blank and unmarked with no writing at all on a desk beside a lit candle, an empty chair, soft amber glow, no people."
+ },
+ {
+  "name": "t54_a4_m07_winter_lamp_street_thirty_years",
+  "act": 4,
+  "desc": "Gần ba mươi năm từ buổi tối mùa đông ấy",
+  "prompt": "An old winter street lamp glowing in light snow on an empty Nanjing lane at evening, nostalgic, sense of decades passing.",
+  "sentences": "4.08#6"
+ },
+ {
+  "name": "t54_a4_m08_modern_nanjing_skyline_changed",
+  "act": 4,
+  "desc": "Nam Kinh đã thay đổi rất nhiều",
+  "prompt": "Modern Nanjing skyline at dusk with glass towers along a river, contrasting with old rooftops in the foreground.",
+  "sentences": "4.08#7,4.08#8,4.08#9"
+ },
+ {
+  "name": "t54_a4_m09_open_file_single_lamp",
+  "act": 4,
+  "desc": "Hồ sơ vẫn mở",
+  "prompt": "An open plain case folder on a dark desk under a single lamp, completely blank and unmarked surfaces with no writing at all.",
+  "sentences": "4.08#10"
  },
  {
   "name": "t54_a5_02_daughters_room_preserved_bed_desk_light",
@@ -996,14 +1171,42 @@
  {
   "name": "t54_a5_55_worn_loop_path_in_snow_around_empty_bench",
   "act": 5,
-  "sentences": "5.03#3,5.03#4",
+  "sentences": "5.03#3",
   "desc": "Lối mòn vòng tròn trên tuyết quanh chiếc ghế trống.",
   "prompt": "Circular worn footpath in snow looping around an empty bench in a quiet yard, symbol of a mind circling the same place. No people, no lettering, nothing written anywhere."
  },
  {
+  "name": "t54_a5_m01_researcher_study_1970s",
+  "act": 5,
+  "desc": "Pauline Boss và khái niệm mất mát mơ hồ",
+  "prompt": "A 1970s university study room with bookshelves of plain blank spines and a typewriter, warm light, no people.",
+  "sentences": "5.03#4"
+ },
+ {
+  "name": "t54_a5_m02_living_with_question_window_rain",
+  "act": 5,
+  "desc": "Học sống cùng câu hỏi",
+  "prompt": "A rain soaked window with a cup of tea on the sill, quiet acceptance.",
+  "sentences": "5.03#5,5.03#6"
+ },
+ {
+  "name": "t54_a5_m03_incense_and_ritual_shape_grief",
+  "act": 5,
+  "desc": "Nghi lễ cho nỗi đau một hình hài",
+  "prompt": "A small home altar with incense and a flower, no photograph, soft candlelight, completely blank and unmarked surfaces with no writing at all.",
+  "sentences": "5.03#7,5.03#8"
+ },
+ {
+  "name": "t54_a5_m04_community_lanterns_remember",
+  "act": 5,
+  "desc": "Cộng đồng ghi nhớ nạn nhân",
+  "prompt": "Paper lanterns floating on a calm river at night, gentle remembrance.",
+  "sentences": "5.03#9"
+ },
+ {
   "name": "t54_a5_21_candle_lantern_floating_gentle_water_night",
   "act": 5,
-  "sentences": "5.03#5,5.03#6",
+  "sentences": "5.03#10,5.03#11",
   "desc": "Đèn hoa đăng trôi trên mặt nước đêm, linh hồn thanh thản.",
   "prompt": "Paper lanterns drifting gently on dark calm water at night with warm reflections, no writing, no people."
  },

@@ -114,3 +114,43 @@ Ghép lại với nghỉ giữa câu 0,65 s (`widen()` trong `.work/_ghep_lien_m
 
 EN đoạn p059: 2 chỗ nối không có khoảng lặng sẵn, lặng được chèn ở điểm nhỏ nhất, cần nghe tay. Chưa nghe duyệt. Bản trước: `.work/_cu/t54_truoc_noi_nghi_28122026/`.
 - 28/12/2026: người dùng báo đã làm video và cho xoá nốt `.mp3`, clip nghe duyệt, `.zip`. Dự án không còn audio của tập này; ghi chú "còn .mp3" ở trên hết hiệu lực.
+
+## Mở rộng lần 2 lên ~30 phút (29/12/2026) — VI người dùng DUYỆT 29/12/2026 · EN/JA đã dịch, CHƯA duyệt
+
+- Lý do: bản đọc liền 0,65 s chỉ dài 1549,9 s (VI). Bản nháp: `02_SAN_XUAT/Ho_So_Toi_Pham/Tap54/DeXuat_KichBan_MoRong_Tap54_29122026.md` (kịch bản đang dùng giữ nguyên).
+- Thêm 46 câu, 4.204 ký tự, ước +285 s (16,5 ký tự/s + nghỉ 0,65 s) ⇒ VI ~30:35. Không thêm dữ kiện mới về người thật; chỉ thêm khái niệm tâm lý/hình sự, nói có chừng mực.
+- Chưa làm: dịch EN/JA, cập nhật mã câu/`summary`/`sfx_tap54.json`, sinh giọng.
+
+| Phần thêm (vị trí) | Nguồn |
+|---|---|
+| Nguyên lý Locard (Hồi 2, ĐTV) | https://en.wikipedia.org/wiki/Locard%27s_exchange_principle · https://en.wikipedia.org/wiki/Edmond_Locard |
+| Ý thức pháp y (Hồi 2, CG) | Khái niệm chung trong tội phạm học, không dẫn số liệu |
+| Rossmo, suy giảm theo khoảng cách, vùng đệm (Hồi 3, CG) | https://en.wikipedia.org/wiki/Rossmo%27s_formula |
+| de Becker: gán ghép cùng phe, lời hứa không ai yêu cầu (Hồi 3, CG) | https://en.wikipedia.org/wiki/The_Gift_of_Fear |
+| Chuỗi lưu giữ vật chứng (Hồi 4, ĐTV) | Khái niệm chung |
+| Hiệu ứng Zeigarnik 1927, có nêu giới hạn (Hồi 4, CG) | https://www.simplypsychology.org/zeigarnik-effect.html |
+| Mất mát mơ hồ, Pauline Boss (Hồi 5, CG) | https://www.ambiguousloss.com/about/origins-history/ · https://en.wikipedia.org/wiki/Ambiguous_loss |
+| Không có mộ phần (Hồi 5) | đã có nguồn: https://m.thepaper.cn/newsDetail_forward_1527901 (2016) |
+
+### Kết quả mở rộng lần 2 (30/12/2026)
+
+- Kịch bản: `01_KICH_BAN/Ho_So_Toi_Pham/Tap54/kichban_tap54_29122026.md` (347 câu; VI 234 lượt đọc), EN/JA 347 câu, mã câu khớp 100 %. Script chèn: `.work/_mo_rong_t54_lan2.py`. JA: gộp 11 dòng có 2 dấu 。 cho khớp số câu; bỏ tên sách bản Nhật chưa có nguồn.
+- Chuẩn bị: `.work/_chuan_bi_t54_lan2.py` (script/manifest/timeline ước, đổi mã 14 câu trong sfx/acting) · `.work/_dung_lai_t54_lan2.py` (dùng lại giọng đoạn không đổi lời: VI 61/80 · EN 64/91 · JA 69/93) · chạy `.work/_run_t54_mo_rong_lan2.sh` (log `.work/logs/run_t54_mo_rong_lan2.log`). `_cai_lien_mach_t54.py`: số câu đọc từ script, thư mục lưu qua `AE_T54_BACKUP`.
+- Bản trước: `.work/_cu/t54_truoc_mo_rong_lan2_29122026/`.
+
+| | VI | EN | JA |
+|---|---|---|---|
+| Thời lượng (s) | 1806,1 | 1779,8 | 2085,5 |
+| LUFS / đỉnh dBFS | −16,2 / −2,3 | −16,2 / −2,2 | −16,2 / −2,2 |
+| Câm > 0,3 s · lỗi giải mã | 0 · 0 | 0 · 0 | 0 · 0 |
+| A13 · A14 · H24 · A17 | ĐẠT ×4 | ĐẠT ×4 | ĐẠT ×4 |
+| Đoạn còn cờ ASR | 0 | p079 (5.03#1–4): Whisper ghi "1970s" thay "nineteen seventies", cần nghe | 0 |
+
+- Còn lại: người dùng nghe duyệt 3 master; lập lại bảng shot / `bg_jobs` theo 347 câu (H23/H28).
+
+## Lập lại bg_jobs + bảng mapping theo 347 câu (30/12/2026)
+
+- Máy dựng đã có **160 ảnh** theo `bg_jobs` 160 job (kịch bản 301 câu, commit 10b22d39) và đã dựng bản video 301 câu ⇒ bản video đó **CŨ** so với audio 347 câu (H14), phải dựng lại.
+- `.work/_bg_jobs_t54_347.py`: **giữ nguyên 160 job (tên, prompt, ảnh)**, đổi mã câu cũ → mới theo lời EN (khớp 301/301); 2 job bị đoạn mới chèn vào giữa (`a4_28` mất 4.08#10, `a5_55` mất 5.03#9) chỉ giữ đoạn liền đầu (H28e); **29 job mới** `t54_aX_mNN_*` phủ 46 câu mới + 2 câu tách ra (prompt mới, H1 không vẽ nạn nhân, H26 bề mặt trơn). Bản 160 job lưu `.work/_cu/t54_truoc_mo_rong_lan2_29122026/work/bg_jobs_tap54_160job_maydung.json`.
+- Số đo: `qc_bg_mapping.py 54` **ĐẠT** (M1 0/189 · M5 0/347 · M4 189/189; M3 "thanh" = "Tiết Thanh minh") · `scan_bg_content.py 54` 0/0/0 · `map_shot_anh.py 54`: 189 shot, ~31,3 phút, lỗi 0, lặp ảnh 0, 9 shot > 15 s (tối đa 21 s — job cũ giờ phủ câu dài hơn). `--check` chỉ TRƯỢT vì máy Mac không có ảnh.
+- **Việc trên máy dựng:** sinh **29 ảnh mới** (tên `t54_a*_m*`, Kaggle FLUX H21) → soi 100 % (H2/H19) → `map_shot_anh.py --check 54` ĐẠT → `map_shot_anh.py --shots 54 --lang vi|en|ja` (ghi đè `shots*_t54.json` 301 câu cũ) → `_patch_endcard_t54.py` (H33) → ảnh tĩnh (dừng chờ duyệt) → dựng lại 3 ngôn ngữ.

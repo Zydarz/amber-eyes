@@ -141,6 +141,13 @@ In other words, we know where everything ended, but not where everything began.
 The original scene is usually where the most links to an offender remain, from physical traces to the reason they were there at all.
 Without it, an investigator is reading a book whose first chapters have been torn out.
 Keeping that place hidden may have been the offender's greatest success, greater even than scattering the evidence.
+Forensic science has a principle linked to the French scientist Edmond Locard: every contact leaves a trace.
+He founded one of the first modern forensic laboratories, in the city of Lyon.
+By that principle, when one person touches another person or a place, each carries away a little of the other.
+It might be a fiber of cloth, a grain of soil, or a tiny biological trace.
+So the first scene is not just a location, it is the place where two worlds touched.
+Every effort the offender made to hide things was, in the end, a race against that principle.
+And that same principle gives investigators a reason not to give up.
 
 **HOST** *(analyzing)*:
 What deserves attention is the link between offender and victim.
@@ -169,6 +176,10 @@ When another person is turned into an object, horror and remorse are switched of
 That does not mean a loss of sanity.
 A person can still calculate clearly while moral feeling is completely shut down.
 And that very clarity is what lets them return to ordinary life.
+Researchers also speak of forensic awareness, meaning an offender's understanding of how police look for traces.
+A person with high forensic awareness often puts more effort into erasing traces than into the crime itself.
+That knowledge can come from a job, from books, newspapers and films, or from a past brush with the law.
+So it hints at how a person thinks, but it cannot point to who that person is.
 
 **HOST** *(raising a question)*:
 But what could push a human being across that line?
@@ -218,6 +229,8 @@ According to her family and their lawyer, she was punished for someone else's mi
 A person who feels wronged often does not look for a crowd, but for one person willing to listen.
 If someone asked how she was at that moment, the question would have carried far more weight than usual.
 This is only one way to picture it, because no one knows whom she met on that road.
+All we know for certain is that she walked out through the gate, and from then on her family never heard from her again.
+Everything that happened after that moment is a void, and only one person still holds the answer.
 
 **PSYCHOLOGIST** *(academic but clear)*:
 One concept worth naming is the halo effect.
@@ -253,6 +266,12 @@ The third is being made to feel guilty for saying no, or for wanting to let some
 The fourth is a small refusal that is not respected, even if it is only about a drink or a ride.
 A truly kind person will accept the answer no, while someone with an agenda will try to negotiate with it.
 You do not need to prove that a person is dangerous before you have the right to leave.
+The American security specialist Gavin de Becker, in his book The Gift of Fear, describes a few more signals like these.
+One is forced teaming, when a stranger keeps saying we, as if the two of you were in the same situation.
+Another is the unsolicited promise, something like I will just help for a minute and then go.
+He argues that a promise no one asked for is the most suspicious thing of all.
+And above all, he urges us not to brush aside our own unease just because we are afraid of seeming impolite.
+That feeling is often the brain recognizing something before we are able to name it.
 
 **INVESTIGATOR** *(analyzing the area)*:
 The places where evidence was found were in the central area, not far from the university.
@@ -262,6 +281,16 @@ But scattering may also have been meant to make police look in the wrong place.
 As for transport, bicycles were very common in Chinese cities at the time.
 Someone cycling with a load in the early morning would barely be noticed.
 That is a reasonable assumption, not a conclusion by investigators.
+
+**PSYCHOLOGIST** *(explaining, measured)*:
+That kind of reasoning about place has its own research field, called geographic profiling.
+The method is associated with the criminologist Kim Rossmo, who developed a formula in the mid nineteen nineties to estimate where an offender lives.
+Its core idea is distance decay: the farther a place is from somewhere a person knows well, the less likely they are to act there.
+But right next to home, that likelihood is also low, because people fear being recognized by neighbors.
+Researchers call that area the buffer zone.
+The method was built mainly for series of incidents with many locations linked to the same offender.
+In this case, the locations are where evidence was left, not where the victim was met, so every inference must be even more cautious.
+A map can only suggest where to look, it can never point to a specific person.
 
 **HOST** *(closing Act 3)*:
 An offender may have hidden behind the most ordinary of surfaces.
@@ -291,6 +320,12 @@ A plausible statement could get a name crossed off the list.
 If no comparison sample was kept then, it is very hard to go back and check later.
 As time passes, witnesses' memories fade and neighborhoods change.
 That is the familiar hardship of old cases.
+In old cases, there is a rule that people in the profession always remind each other of.
+Evidence must be sealed, with a clear record of who handled it, when, and where it was stored.
+This is called the chain of custody.
+A properly preserved sample can wait for decades, until technology is able to read it.
+But a sample that has been contaminated or lost cannot be saved by any technology.
+So the quiet work of the people who stored the files yesterday may decide a name tomorrow.
 
 **HOST** *(recalling the atmosphere)*:
 Chinese media would later describe the methods of that year as human wave tactics.
@@ -329,6 +364,10 @@ A dramatic theory gives the feeling that everything has been explained, even whe
 There is also confirmation bias, which means we notice only the details that fit what we already believe.
 When thousands of people do this together, a rumor is repeated so often that it begins to sound like fact.
 The price is paid by people who never chose to enter the story, the family and those who are wrongly suspected.
+Some psychological studies, beginning with Bluma Zeigarnik's experiments in nineteen twenty seven, suggest that unfinished tasks are often remembered longer than finished ones.
+The effect does not always appear, but it helps explain why a case without an ending keeps returning to collective memory.
+Curiosity in itself is not wrong.
+It only becomes a problem when we forget that behind every theory there are real people.
 
 **PSYCHOLOGIST** *(analyzing)*:
 If the offender really had strong self control, they would understand that running away draws attention.
@@ -346,6 +385,10 @@ The Criminal Investigation Bureau of China's Ministry of Public Security spoke o
 The core message was that a crime already discovered and under investigation is not bound by the time limit.
 Police affirmed they would pursue it to the end, as the law provides.
 In 2022, when rumors spread that the offender had been caught, Nanjing police denied them and said the case was still under investigation.
+Nearly thirty years have passed since that winter evening.
+The students of her generation have now reached middle age.
+The city of Nanjing has also changed a great deal.
+But in the case file, time seems to have stopped in January 1996.
 The file remains open.
 
 ---
@@ -379,6 +422,11 @@ The dead cannot speak for themselves, so the living must protect even the memory
 Psychology has a concept for loss that cannot find closure.
 The family knows the person they love is gone, but not why, or by whose hand.
 Without an answer, the mind keeps returning to the same place.
+The family researcher Pauline Boss calls this ambiguous loss, a concept she developed in the nineteen seventies while working with families of soldiers missing in action.
+In her view, it is the most stressful kind of loss, because it has no clear ending.
+She does not advise families to force closure, but to learn to live with a question that has no answer.
+A grave, a ritual, a day of remembrance, these seemingly small things give grief a shape.
+As a 2016 report noted, Aiqing's family does not even have such a place to return to.
 Seeking accountability, even through the law, is sometimes a way to give grief somewhere to go.
 So what a community can do is remember the victim without turning tragedy into a guessing game.
 Accusing someone without evidence only creates one more victim.
